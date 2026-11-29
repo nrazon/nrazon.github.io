@@ -1,7 +1,16 @@
 {
- "uretim": "2026-11-28T14:13:00Z",
+ "uretim": "2026-11-29T14:15:44Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-11-29",
+   "baslik": "Barnard 68: Dark Molecular Cloud",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "ozet_en": "Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars.",
+   "kredi": "FORS Team, 8.2-meter VLT Antu, ESO",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-11-28",
    "baslik": "Apollo 17 VIP Site Anaglyph",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
    "ozet_en": "Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory are read V-G-R.",
    "kredi": "Apostolos Kyriazis",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-11-19",
-   "baslik": "The Horsehead and Flame Nebulas",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas/",
-   "ozet_en": "Explanation: Today's image could have been a painting. But what do these colors mean? The brightest star, left of the center, is blue Alnitak (the Girdle): a triple star system best known for being the easternmost star in Orion's Belt.",
-   "kredi": "Mark E. Killion",
    "nasa_kaynakli": false
   }
  ],
@@ -192,17 +192,10 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-11-28",
-   "2026-12-12"
+   "2026-11-29",
+   "2026-12-13"
   ],
   "liste": [
-   {
-    "ad": "(2026 WK3)",
-    "tarih": "2026-Nov-28 10:50",
-    "mesafe_ay": 1.5,
-    "hiz_kms": 9.2,
-    "cap_m": 16
-   },
    {
     "ad": "(2025 CP1)",
     "tarih": "2026-Nov-30 17:53",
@@ -243,7 +236,7 @@
     "tarih": "2026-Dec-08 03:32",
     "mesafe_ay": 11.5,
     "hiz_kms": 6.3,
-    "cap_m": 31
+    "cap_m": 32
    },
    {
     "ad": "(2016 NV)",
@@ -251,6 +244,27 @@
     "mesafe_ay": 14.3,
     "hiz_kms": 10.4,
     "cap_m": 379
+   },
+   {
+    "ad": "(2026 WB4)",
+    "tarih": "2026-Dec-11 17:02",
+    "mesafe_ay": 7.5,
+    "hiz_kms": 3.1,
+    "cap_m": 16
+   },
+   {
+    "ad": "(2010 VQ)",
+    "tarih": "2026-Dec-12 04:55",
+    "mesafe_ay": 4.6,
+    "hiz_kms": 4.3,
+    "cap_m": 10
+   },
+   {
+    "ad": "(2025 XN6)",
+    "tarih": "2026-Dec-12 22:26",
+    "mesafe_ay": 6.9,
+    "hiz_kms": 12.2,
+    "cap_m": 5
    }
   ],
   "kredi": "NASA/JPL CNEOS"
@@ -368,25 +382,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-11-28T00:58:03.424224",
-  "MEAN_MOTION": 15.49639368,
-  "ECCENTRICITY": 0.00073952,
-  "INCLINATION": 51.6312,
-  "RA_OF_ASC_NODE": 209.2135,
-  "ARG_OF_PERICENTER": 72.8625,
-  "MEAN_ANOMALY": 287.3173,
+  "EPOCH": "2026-11-28T21:05:16.896192",
+  "MEAN_MOTION": 15.49647047,
+  "ECCENTRICITY": 0.0007434,
+  "INCLINATION": 51.6313,
+  "RA_OF_ASC_NODE": 205.0615,
+  "ARG_OF_PERICENTER": 75.453,
+  "MEAN_ANOMALY": 284.7282,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 59715,
-  "BSTAR": 9.0937955e-05,
-  "MEAN_MOTION_DOT": 4.674e-05,
+  "REV_AT_EPOCH": 59728,
+  "BSTAR": 9.3977e-05,
+  "MEAN_MOTION_DOT": 4.847e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-11-27",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-11-27&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-11-28",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-11-28&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
