@@ -1,5 +1,61 @@
 [
  {
+  "slug": "lumisprigs",
+  "cat": "games",
+  "icon": "lumisprigs/icon.png",
+  "names": {
+   "tr": "Lumisprigs",
+   "en": "Lumisprigs",
+   "es": "Lumisprigs",
+   "pt": "Lumisprigs"
+  },
+  "tint": "#E8665A",
+  "pkg": "com.lumisprigs.nesimapps",
+  "new": "2027-01-31",
+  "desc": {
+   "tr": "Sevimli parçaları birleştir, zincir kur ve altı uçan adayı süsle.",
+   "en": "Merge cute pieces, chain big combos and decorate six floating islands.",
+   "es": "Une piezas adorables, encadena combos y decora seis islas flotantes.",
+   "pt": "Junte peças fofas, faça combos em cadeia e decore seis ilhas flutuantes."
+  },
+  "status": "soon",
+  "popular": false,
+  "desc_live": {
+   "tr": "Sevimli parçaları birleştir, zincir kur ve altı uçan adayı süsle.",
+   "en": "Merge cute pieces, chain big combos and decorate six floating islands.",
+   "es": "Une piezas adorables, encadena combos y decora seis islas flotantes.",
+   "pt": "Junte peças fofas, faça combos em cadeia e decore seis ilhas flutuantes."
+  }
+ },
+ {
+  "slug": "pathkins",
+  "cat": "games",
+  "icon": "pathkins/icon.png",
+  "names": {
+   "tr": "Pathkins",
+   "en": "Pathkins",
+   "es": "Pathkins",
+   "pt": "Pathkins"
+  },
+  "tint": "#3F8F4E",
+  "pkg": "com.pathkins.nesimapps",
+  "new": "2027-01-31",
+  "desc": {
+   "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
+   "en": "Your real steps move a tiny explorer. Find things, hatch friends, build a camp.",
+   "es": "Tus pasos reales mueven a un pequeño explorador: descubre, haz amigos y acampa.",
+   "pt": "Seus passos reais movem um pequeno explorador: descubra, faça amigos e acampe."
+  },
+  "status": "soon",
+  "popular": false,
+  "desc_live": {
+   "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
+   "en": "Your real steps move a tiny explorer. Find things, hatch friends, build a camp.",
+   "es": "Tus pasos reales mueven a un pequeño explorador: descubre, haz amigos y acampa.",
+   "pt": "Seus passos reais movem um pequeno explorador: descubra, faça amigos e acampe."
+  }
+ },
+ {
   "slug": "flowlings",
   "cat": "games",
   "icon": "flowlings/icon.png",
