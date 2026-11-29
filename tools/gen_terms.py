@@ -174,6 +174,8 @@ SEC_TAIL = [
 IOS_APPS = __import__("json").load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ios_apps.json"), encoding="utf-8"))
 DATE_IOS = {"en": "15 November 2026", "tr": "15 Kasım 2026", "es": "15 de noviembre de 2026", "pt": "15 de novembro de 2026"}  # App Store maddesi eklenen uygulamalarda yürürlük tarihi
 DATE_OWN = {"lumisprigs": {"en": "29 November 2026", "tr": "29 Kasım 2026", "es": "29 de noviembre de 2026", "pt": "29 de novembro de 2026"}}
+# App Store incelemesine hazirlanan ama henuz yayinda olmayanlar (ios_apps.json yayindakilerin listesi; rozetleri surer)
+APPLE_TERMS = {"lumisprigs"}
 APPLE_ADD = {
     "en": " Apple, iPhone and the App Store are trademarks of Apple Inc. On iPhone, use of the app is also subject to Apple's Licensed Application End User License Agreement (Standard EULA); Apple is not a party to these terms and is not responsible for the app.",
     "tr": " Apple, iPhone ve App Store, Apple Inc.'in ticari markalarıdır. iPhone'da uygulamanın kullanımı ayrıca Apple'ın Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi'ne (Standart EULA) tabidir; Apple bu şartların tarafı değildir ve uygulamadan sorumlu değildir.",
@@ -225,7 +227,7 @@ def build(slug, spec):
         body = []
         for i, (h, p) in enumerate(secs, 1):
             ptxt = fill(p[l], name, kind, l)
-            if slug in IOS_APPS and "Google Play and Android" in p["en"]:  # Ownership bolumu: Apple ticari marka + EULA
+            if (slug in IOS_APPS or slug in APPLE_TERMS) and "Google Play and Android" in p["en"]:  # Ownership bolumu: Apple ticari marka + EULA
                 ptxt += APPLE_ADD[l]
             body.append(f"    <h3>{i}. {fill(h[l], name, kind, l)}</h3>\n    <p>{ptxt}</p>")
         body.append(f'    <p><a href="privacy.html#{l}">{PRIV_WORD[l]}</a></p>')
