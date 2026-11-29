@@ -22,6 +22,7 @@ APPS = {
     "nudgelings": ("Nudgelings", "game", True, True, True, None),
     "slinglings": ("Slinglings", "game", True, True, True, None),
     "flowlings": ("Flowlings", "game", True, True, True, None),
+    "lumisprigs": ("Lumisprigs", "game", True, True, True, None),
     "pathkins": ("Pathkins", "game", True, True, False, "walk"),
     "pentolings": ("Pentolings", "game", True, True, True, None),
     "tombalings": ("Tombalings", "game", True, True, True, None),
@@ -172,6 +173,7 @@ SEC_TAIL = [
 
 IOS_APPS = __import__("json").load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ios_apps.json"), encoding="utf-8"))
 DATE_IOS = {"en": "15 November 2026", "tr": "15 Kasım 2026", "es": "15 de noviembre de 2026", "pt": "15 de novembro de 2026"}  # App Store maddesi eklenen uygulamalarda yürürlük tarihi
+DATE_OWN = {"lumisprigs": {"en": "29 November 2026", "tr": "29 Kasım 2026", "es": "29 de noviembre de 2026", "pt": "29 de novembro de 2026"}}
 APPLE_ADD = {
     "en": " Apple, iPhone and the App Store are trademarks of Apple Inc. On iPhone, use of the app is also subject to Apple's Licensed Application End User License Agreement (Standard EULA); Apple is not a party to these terms and is not responsible for the app.",
     "tr": " Apple, iPhone ve App Store, Apple Inc.'in ticari markalarıdır. iPhone'da uygulamanın kullanımı ayrıca Apple'ın Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi'ne (Standart EULA) tabidir; Apple bu şartların tarafı değildir ve uygulamadan sorumlu değildir.",
@@ -227,7 +229,7 @@ def build(slug, spec):
                 ptxt += APPLE_ADD[l]
             body.append(f"    <h3>{i}. {fill(h[l], name, kind, l)}</h3>\n    <p>{ptxt}</p>")
         body.append(f'    <p><a href="privacy.html#{l}">{PRIV_WORD[l]}</a></p>')
-        parts.append(f'  <section id="{l}" lang="{l}">\n    <h2>{T["h"][l]}</h2>\n    <p class="meta">{T["eff"][l]}: {DATE_IOS[l] if slug in IOS_APPS else DATE[l]}</p>\n    <p>{fill(T["intro"][l], name, kind, l)}</p>\n' + "\n".join(body) + "\n  </section>")
+        parts.append(f'  <section id="{l}" lang="{l}">\n    <h2>{T["h"][l]}</h2>\n    <p class="meta">{T["eff"][l]}: {DATE_OWN.get(slug, DATE_IOS if slug in IOS_APPS else DATE)[l]}</p>\n    <p>{fill(T["intro"][l], name, kind, l)}</p>\n' + "\n".join(body) + "\n  </section>")
     nav = "\n".join(f'    <a href="#{l}">{LANG_NAMES[l]}</a>' for l in langs)
     meta = " · ".join(T["h"][l] for l in langs)
     html = f'''<!doctype html>
