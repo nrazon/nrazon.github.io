@@ -21,7 +21,8 @@ GUIDE_MODULES = ["mahjong", "solitaire", "blocks", "beamies", "arrows", "logic",
                 "freecell", "spider", "tripeaks", "shisen", "mahjong_stuck", "nudge_slide", "nudge_push", "g2048_beyond", "blocks_advanced",
                 "mahjong_tiles", "solitaire_types", "pento", "pento_drop", "tombala", "bingo",
                 "tile_match", "nuzzlings", "brassline", "quake_lists", "uzay_screens", "pulse_howto", "choose_cozy_puzzle", "slinglings_howto", "slinglings_routes", "snowlings_countdown", "snowlings_games"]  # Pentolings rehberleri ("pento", "pento_drop") yayin gunu eklenir  # "maze" (Grumblings): yayin gunu eklenir (tools/guides/maze.py hazir)
-SOCIAL = ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965"]
+SOCIAL = ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965",
+          "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]
 
 T = {
     "en": {"back": "← Nesim Apps", "idx_title": "How-to-play guides: rules, tips and strategy", "idx_h1": "How-to-play guides", "idx_desc": "Rules, tips and strategy for Mahjong Solitaire, Klondike, block puzzles, arrow puzzles, logic puzzles, 2048 and Tic-Tac-Toe.",
