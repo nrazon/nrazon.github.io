@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local HTML With Images on Android and iOS: Use Data URIs</title>
+<meta name="description" content="Showing bundled HTML pages with many images in Compose Multiplatform: inline the images as data URIs, then use WebView and WKWebView.">
+<link rel="canonical" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#D9302C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Local HTML With Images on Android and iOS: Use Data URIs">
+<meta property="og:description" content="Showing bundled HTML pages with many images in Compose Multiplatform: inline the images as data URIs, then use WebView and WKWebView.">
+<meta property="og:url" content="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Local HTML With Images on Android and iOS: Use Data URIs">
+<meta name="twitter:description" content="Showing bundled HTML pages with many images in Compose Multiplatform: inline the images as data URIs, then use WebView and WKWebView.">
+<style>:root { --accent:#D9302C; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Local HTML With Images on Android and iOS: Use Data URIs", "description": "Showing bundled HTML pages with many images in Compose Multiplatform: inline the images as data URIs, then use WebView and WKWebView.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS, Jetpack Compose", "about": {"@type": "SoftwareApplication", "name": "MedyaFobi", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://nesimapps.com/medyafobi/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Local HTML With Images on Android and iOS: Use Data URIs", "item": "https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a data URI?", "acceptedAnswer": {"@type": "Answer", "text": "An address that contains the data itself, written as data, a media type, and usually base64 text. The browser needs no separate file."}}, {"@type": "Question", "name": "Does inlining slow the page down?", "acceptedAnswer": {"@type": "Answer", "text": "For small images the effect is small. For large photographs the encoding and the longer string can be noticeable."}}, {"@type": "Question", "name": "Do I need JavaScript for this?", "acceptedAnswer": {"@type": "Answer", "text": "No. The HTML is prepared in Kotlin before it reaches the web view."}}, {"@type": "Question", "name": "Can the same Kotlin code serve both platforms?", "acceptedAnswer": {"@type": "Answer", "text": "The preparation can. Only the small view wrapper differs: WebView on Android and WKWebView on iOS."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/show-local-html-with-images-on-android-and-ios-data-uris/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>Local HTML With Images on Android and iOS: Use Data URIs</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-11-30</p>
+    <p class="tags"><a href="/blog/#android">#Android</a><a href="/blog/#ios">#iOS</a><a href="/blog/#compose">#Jetpack Compose</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">An old app of mine shows a few bundled HTML pages with pictures, including one page with seventy logos. When I moved it to Compose Multiplatform, both platforms had to render the same pages from the same files. Turning the images into data URIs made that simple.</p>
+    <h2>The problem with relative image paths</h2>
+    <p>The pages are ordinary HTML fragments with image tags that name a file next to them. In the old Android app those files sat in the assets folder, and a web view could be pointed at it.</p>
+    <p>In a Compose Multiplatform module the files live in the shared resources. They are read through a function that returns bytes. I did not want to depend on where each platform keeps them on disk, or to write two different ways of turning a resource name into a file address.</p>
+    <h2>Inline the images before showing the page</h2>
+    <p>The solution is to give the web view a single self contained string. Before rendering, a short function walks through the HTML, finds every source attribute that is a plain relative name and reads that file from the resources. It then replaces the name with a data URI: the media type, followed by the file contents encoded in base64.</p>
+    <p>The pattern skips anything that already contains a colon, so web addresses and existing data URIs are left alone. If a file cannot be read, that attribute stays as it was and the rest of the page still renders. The base64 encoder in the Kotlin standard library is enough, so no extra dependency is needed.</p>
+    <h2>What it costs</h2>
+    <p>Base64 makes data about a third larger. That matters for big photographs and hardly at all for small logos. My whole set is eighty two images and roughly seven hundred kilobytes, and only the images of the open page are encoded.</p>
+    <p>The work runs in a coroutine when the page opens, and the result is remembered for that page, so scrolling and recomposition do not repeat it. For pages with many large photos I would not use this approach. I would copy the files to a cache folder or serve them through a custom scheme handler.</p>
+    <h2>One function builds the page</h2>
+    <p>The same function wraps the fragment in a complete document on both platforms. It adds the viewport tag and a small style sheet with the colours of the current theme, so the page follows light and dark mode.</p>
+    <p>Two details of the old content are handled with style rules and not by editing the files. The heading that repeats the screen title is hidden. On the references page the logos are laid out three to a row on white cards, so that dark logos stay visible on a dark background.</p>
+    <h2>The Android side</h2>
+    <p>The Android implementation is a WebView inside an AndroidView. It loads the string with a base address of the website, so any remaining relative link resolves to the real site.</p>
+    <p>JavaScript is switched off, because these pages do not need it. A tap on a link is intercepted and opened outside the app, which keeps the web view from turning into a small browser with no address bar.</p>
+    <h2>The iOS side</h2>
+    <p>On iOS the same string goes into a WKWebView with JavaScript disabled in the page preferences, and again with the website as the base address. A navigation delegate cancels link activations and hands the address to the app, which opens it outside.</p>
+    <p>Two things are easy to miss. The web view holds its navigation delegate only weakly, so the composable must keep its own reference, or links silently stop working. And the update block runs more often than expected, so it loads the string only when it differs from the last one.</p>
+    <p>The view is also made transparent, with its scroll view background cleared, so the theme colour behind it shows through while the page loads.</p>
+    <h2>Walking through the function</h2>
+    <p>The function keeps a position in the original text and a buffer for the result. For each match it reads the file, and only if that succeeds does it copy the text up to the match, followed by the new source attribute. At the end it appends whatever is left. A failed read is simply skipped, so the original attribute is copied along with the rest.</p>
+    <p>The media type is chosen from the file extension: PNG files are declared as PNG and everything else as JPEG, which matches the two formats in these pages. If your content mixes more formats, that line needs to know about them, because a wrong type can leave an image blank on one platform and not the other.</p>
+    <p>The function is a suspending function, since reading shared resources is asynchronous. That is why the conversion happens in a coroutine and not while the screen is being composed.</p>
+    <h2>Theme changes and recomposition</h2>
+    <p>While the page is being prepared the screen draws nothing for a moment. Once the inlined text is ready, the full document is built from it and from the current colours. Both the content and the dark mode flag are keys of the remembered value, so switching the system theme rebuilds the document without reading the files again.</p>
+    <p>The views then compare the new string with what they already show. Without that comparison, any unrelated recomposition could reload the page and throw the reader back to the top, which is the sort of bug that only appears when someone is halfway down a long page.</p>
+    <h2>Testing without a phone</h2>
+    <p>My store screenshots are produced by a test that runs on the computer. There the page is rendered with a base element that points at the resource folder on disk, so the same page builder can be used without inlining. That works because the test knows the real path.</p>
+    <p>That is exactly the difference between the two situations. When you control the file location, a base address is fine. Inside an installed app on two platforms, a self contained string removes a whole class of path problems.</p>
+    <aside class="gcta"><img class="ic" src="/medyafobi/icon.svg" alt="MedyaFobi icon" width="64" height="64"><div class="tx"><b>Try it free: MedyaFobi</b><span>Free on Google Play. No account needed.</span></div><a class="play" href="https://play.google.com/store/apps/details?id=com.nesim.medyafobi&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dblog%26utm_campaign%3Dwebview-data-uri-images"><img src="/badges/google-play-en.svg" alt="Google Play" width="162" height="48"></a><a class="small" href="/medyafobi/">About MedyaFobi</a></aside>
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>What is a data URI?</summary><p>An address that contains the data itself, written as data, a media type, and usually base64 text. The browser needs no separate file.</p></details><details><summary>Does inlining slow the page down?</summary><p>For small images the effect is small. For large photographs the encoding and the longer string can be noticeable.</p></details><details><summary>Do I need JavaScript for this?</summary><p>No. The HTML is prepared in Kotlin before it reaches the web view.</p></details><details><summary>Can the same Kotlin code serve both platforms?</summary><p>The preparation can. Only the small view wrapper differs: WebView on Android and WKWebView on iOS.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>From Blender Renders to Compose: Sprite Atlas and Layers</b></div></a></li><li><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Four-Language Static Site in Python: hreflang and Sitemap</b></div></a></li><li><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</b></div></a></li><li><a href="/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"><img src="/astrolings/icon.png" alt="Astrolings icon" width="48" height="48"><div><b>java.time to Kotlin Multiplatform: What I Wrote by Hand</b></div></a></li><li><a href="/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Browser Game Demos: Porting App Rules to JavaScript</b></div></a></li><li><a href="/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Crawl Status per Page and ThrottleHost</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

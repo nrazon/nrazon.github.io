@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>java.time to Kotlin Multiplatform: What I Wrote by Hand</title>
+<meta name="description" content="Moving Android date code to shared Kotlin: kotlinx-datetime, Turkish month names, the ISO week key, a small year-month type and golden tests.">
+<link rel="canonical" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#6A5ACD">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="java.time to Kotlin Multiplatform: What I Wrote by Hand">
+<meta property="og:description" content="Moving Android date code to shared Kotlin: kotlinx-datetime, Turkish month names, the ISO week key, a small year-month type and golden tests.">
+<meta property="og:url" content="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="java.time to Kotlin Multiplatform: What I Wrote by Hand">
+<meta name="twitter:description" content="Moving Android date code to shared Kotlin: kotlinx-datetime, Turkish month names, the ISO week key, a small year-month type and golden tests.">
+<style>:root { --accent:#6A5ACD; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "java.time to Kotlin Multiplatform: What I Wrote by Hand", "description": "Moving Android date code to shared Kotlin: kotlinx-datetime, Turkish month names, the ISO week key, a small year-month type and golden tests.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Android, Dev notes", "about": {"@type": "SoftwareApplication", "name": "Astrolings", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://nesimapps.com/astrolings/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "java.time to Kotlin Multiplatform: What I Wrote by Hand", "item": "https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can common Kotlin code use java.time?", "acceptedAnswer": {"@type": "Answer", "text": "No. Code in the common source set cannot import java packages. Use kotlinx-datetime and kotlin.time, or write the few helpers you need."}}, {"@type": "Question", "name": "How do I compute an ISO week number by hand?", "acceptedAnswer": {"@type": "Answer", "text": "Take the Thursday of the week. Its year is the week year, and the week number is (day of year of that Thursday minus 1) divided by 7, plus 1."}}, {"@type": "Question", "name": "What is a golden test?", "acceptedAnswer": {"@type": "Answer", "text": "A test that compares current output with output saved earlier from a version you trust. It is very useful during a rewrite."}}, {"@type": "Question", "name": "Do I have to replace org.json?", "acceptedAnswer": {"@type": "Answer", "text": "Only in shared code. org.json can stay in Android only modules, but common code needs a multiplatform parser such as kotlinx-serialization."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>java.time to Kotlin Multiplatform: What I Wrote by Hand</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-11-30</p>
+    <p class="tags"><a href="/blog/#ios">#iOS</a><a href="/blog/#android">#Android</a><a href="/blog/#devlog">#Dev notes</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">My horoscope and moon app was written for Android with java.time, org.json and a Turkish Locale. Shared Kotlin code has none of those. This is what replaced each piece, which parts I wrote myself and how I checked that users see exactly the same text as before.</p>
+    <h2>Three Android habits that do not travel</h2>
+    <p>Code in the common source set of a Kotlin Multiplatform project cannot import java packages. The compiler says so quickly, but the list of places is longer than expected. Dates are the obvious one. Less obvious are the Turkish month and day names that came from Locale, the String.format calls that padded numbers, and the JSON files that were read with org.json, a class set that ships with Android and not with iOS.</p>
+    <p>I replaced java.time with kotlinx-datetime for dates and kotlin.time.Instant for moments, and org.json with kotlinx-serialization. For everything else I wrote a small file of date helpers. That file is under a hundred lines and it is the only place where the app knows how Turkish dates look.</p>
+    <h2>Names of months and days: just write them down</h2>
+    <p>The old code asked the system for the Turkish name of a month. Common code has no such formatter that I wanted to depend on, so the twelve month names and seven day names are now two constant lists. Extension properties on LocalDate give the name for a date: one for the month, one for the weekday.</p>
+    <p>Writing nineteen words by hand sounds like a step backwards. It has two advantages. The output can no longer change because a phone has different locale data, and the iPhone and Android versions cannot disagree. The app is Turkish only, so there is nothing to translate. If it had several languages I would put these lists next to the other translated strings.</p>
+    <p>The same thinking applies to upper casing. In Turkish the upper case of i is İ and the upper case of the dotless ı is I. A tiny function handles those two letters and leaves every other character to the standard rule.</p>
+    <h2>The ISO week key</h2>
+    <p>The app downloads a themed content pack for each week and names it by a key such as 2026-W46. The old code used the week based year and week of year fields from java.time. I rebuilt it from the rule behind the ISO 8601 definition: a week belongs to the year that contains its Thursday.</p>
+    <p>So the function first finds the Thursday of the week by adding four minus the weekday number, where Monday is one. The year of that Thursday is the year of the key. The week number is the day of year of the Thursday, minus one, divided by seven, plus one. That is the whole algorithm, three lines of arithmetic.</p>
+    <p>The trap this avoids is the turn of the year. The first of January 2027 is a Friday. Its Thursday is the last day of 2026, so the key is 2026-W53, not 2027-W01. Code that takes the calendar year of the date itself gets this wrong once every few years, which is exactly the kind of bug that nobody tests in November.</p>
+    <h2>A small year and month type</h2>
+    <p>The sky screen shows a month calendar of moon phases and lets you step to the next or previous month. The old code used YearMonth. In the shared module I wrote a data class with a year, a month and three things the screen actually needs: the length of the month, the date of a given day and a way to add months.</p>
+    <p>Adding months converts the pair into one running month number, adds the offset and splits it again, with floor division so that negative steps behave. Month length is a short when expression plus the usual leap year rule. A birthday picker needs February to allow the twenty ninth even without a year, so there is a second function for the maximum day of a month.</p>
+    <p>None of this is a claim about what the libraries can or cannot do. I wanted a type with exactly these operations and a text form of year, dash, month, because that string is also used as a key.</p>
+    <h2>From org.json to a handful of extensions</h2>
+    <p>The text bank behind the daily readings is a set of JSON files. The old code walked them with getJSONObject, getJSONArray and optString. Rewriting every call site to a new style would have meant touching a lot of lines that had no bugs.</p>
+    <p>Instead I added a few extension functions on JsonObject with short names: obj, arr and str for required values, and optObj, optArr and optStr for optional ones. The required ones throw when a key is missing, as before. The optional string returns an empty string when the key is absent or explicitly null. The call sites then read almost like the old ones, which made the change easy to review.</p>
+    <h2>Rounding and number padding</h2>
+    <p>Two more small things were hiding in the old code. One was String.format with two digits, now a function called pad2. The other was rounding. The old code rounded halves away from zero when it turned a value into a whole number, so I wrote that rule explicitly instead of picking whichever rounding function looked right.</p>
+    <p>Differences like these never crash. They change a number by one on a few days of the year, and a returning user notices before you do.</p>
+    <h2>Proving that nothing changed</h2>
+    <p>Before touching the code I made the old Android version write down what it produced. For every day from November 2026 to the end of 2027 and for all twelve signs, it recorded a short hash of every field of the daily reading. It also saved a few complete texts, and the times of moon sign changes, new and full moons and planetary retrograde changes.</p>
+    <p>Those files now sit next to the tests. The shared code must produce the same lines, and when it does not, the failure names the file and the line number. The test fixes the time zone to Istanbul, so it gives the same result on any machine. When I change the text bank on purpose, an environment variable rewrites the expected files, after I have looked at the difference.</p>
+    <p>This is the part I would repeat in any rewrite. Reading the new code carefully is useful. Comparing its output with the old code on more than four hundred days is evidence.</p>
+    <aside class="gcta"><img class="ic" src="/astrolings/icon.png" alt="Astrolings icon" width="64" height="64"><div class="tx"><b>Try it free: Astrolings</b><span>Free on Google Play. No account needed.</span></div><a class="play" href="https://play.google.com/store/apps/details?id=com.astrolings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dblog%26utm_campaign%3Dkmp-dates-without-java-time"><img src="/badges/google-play-en.svg" alt="Google Play" width="162" height="48"></a><a class="small" href="/astrolings/">About Astrolings</a></aside>
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>Can common Kotlin code use java.time?</summary><p>No. Code in the common source set cannot import java packages. Use kotlinx-datetime and kotlin.time, or write the few helpers you need.</p></details><details><summary>How do I compute an ISO week number by hand?</summary><p>Take the Thursday of the week. Its year is the week year, and the week number is (day of year of that Thursday minus 1) divided by 7, plus 1.</p></details><details><summary>What is a golden test?</summary><p>A test that compares current output with output saved earlier from a version you trust. It is very useful during a rewrite.</p></details><details><summary>Do I have to replace org.json?</summary><p>Only in shared code. org.json can stay in Android only modules, but common code needs a multiplatform parser such as kotlinx-serialization.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/"><img src="/astrolings/icon.png" alt="Astrolings icon" width="48" height="48"><div><b>Open Source Astronomy on Android and iOS With One Patch Script</b></div></a></li><li><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>From Blender Renders to Compose: Sprite Atlas and Layers</b></div></a></li><li><a href="/blog/show-local-html-with-images-on-android-and-ios-data-uris/"><img src="/medyafobi/icon.svg" alt="MedyaFobi icon" width="48" height="48"><div><b>Local HTML With Images on Android and iOS: Use Data URIs</b></div></a></li><li><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Four-Language Static Site in Python: hreflang and Sitemap</b></div></a></li><li><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</b></div></a></li><li><a href="/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Browser Game Demos: Porting App Rules to JavaScript</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

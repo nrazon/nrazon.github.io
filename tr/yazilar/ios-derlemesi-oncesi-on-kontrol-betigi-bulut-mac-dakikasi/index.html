@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</title>
+<meta name="description" content="iPhone uygulamalarımı Windows&#x27;tan bulut Mac&#x27;te derliyorum. Kısa bir Python betiği projeyi önce denetliyor, bilinen hatalar dakika harcamıyor.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru">
+<meta property="og:description" content="iPhone uygulamalarımı Windows&#x27;tan bulut Mac&#x27;te derliyorum. Kısa bir Python betiği projeyi önce denetliyor, bilinen hatalar dakika harcamıyor.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru">
+<meta name="twitter:description" content="iPhone uygulamalarımı Windows&#x27;tan bulut Mac&#x27;te derliyorum. Kısa bir Python betiği projeyi önce denetliyor, bilinen hatalar dakika harcamıyor.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru", "description": "iPhone uygulamalarımı Windows'tan bulut Mac'te derliyorum. Kısa bir Python betiği projeyi önce denetliyor, bilinen hatalar dakika harcamıyor.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Geliştirici notları"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru", "item": "https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Windows'ta iOS uygulaması derlenebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Kotlin kodunun büyük bölümünü yazıp derleyebilirsiniz ama bağlama, imzalama ve yayımlama için macOS gerekir; örneğin bir bulut derleme hizmetiyle."}}, {"@type": "Question", "name": "Ön kontrol betiğine neler konmalı?", "acceptedAnswer": {"@type": "Answer", "text": "Yalnız dosya okuyarak hızlıca yapılan ve gerçekten yaşanmış hatalara karşılık gelen denetimler. Mesajlar ne yapılacağını söylemeli."}}, {"@type": "Question", "name": "Temiz sonuç derlemenin başaracağını garanti eder mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Swift ve Xcode hataları Mac'te yine çıkabilir. Betik yalnız bilinen hataları ayıklar."}}, {"@type": "Question", "name": "Betik otomatik çalışmalı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Çalışabilir, örneğin göndermeden önce. Ben bulut derlemesini başlatmadan hemen önce elle çalıştırıyorum; önemli olan an o."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-11-30</p>
+    <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Windows&#x27;ta geliştiriyorum ve iPhone uygulamalarımı aylık kotası sınırlı, kiralık bir bulut Mac&#x27;te derliyorum. Bilinen bir nedenden başarısız olan her derleme boşa gidiyor. Bu yüzden proje dosyalarını okuyup daha önce bir kez yaptığım hataları geri çeviren küçük bir Python betiği yazdım.</p>
+    <h2>Derlemeden önce neden denetlemeli</h2>
+    <p>Bulut derleme hizmetindeki ücretsiz planım ayda 500 macOS dakikası veriyor ve bir derleme kabaca sekiz on dakika sürüyor. Ayar dosyasında eksik tek bir satır bu yüzden ayın kayda değer bir bölümüne mal olabiliyor; özellikle hata ancak yükleme aşamasında, bütün derleme bittikten sonra ortaya çıkıyorsa.</p>
+    <p>Betik derlemenin yerini almaya çalışmıyor. Windows&#x27;ta bir framework bağlayamaz, Swift derleyemez. Yalnızca metin dosyalarını okuyup tek bir soruyu yanıtlıyor: burada başarısız olacağını ya da reddedileceğini zaten bildiğim bir şey var mı?</p>
+    <h2>Birinci denetim: sarmalayıcı çalıştırılabilir olmalı</h2>
+    <p>Windows&#x27;ta eklenen Gradle sarmalayıcısı git&#x27;e çalıştırılabilir izni olmadan kaydedilir. Mac de işe yarar hiçbir şey yapmadan izin reddedildi diyerek durur. Betik git&#x27;e dosya kipini soruyor ve çalıştırılabilir olanı bekliyor. Yanlışsa mesajın içinde onu düzelten git komutu da yazıyor, çünkü onu bir daha aramak istemiyorum.</p>
+    <h2>İkinci denetim: proje tarifi</h2>
+    <p>iOS projelerim bir YAML dosyasından üretiliyor, depoda Xcode projesi durmuyor. Betik bu dosyayı çözümleyip canımı yakmış değerlere bakıyor:</p>
+    <ul><li>Pazarlama sürümü derleme ayarından gelmeli. Yoksa mağaza ikinci yüklemeyi sürüm dizisi kapandı diye reddedebiliyor.</li><li>Derleme numarası satırı, derleme betiğinin yeniden yazdığı biçimde bulunmalı.</li><li>Reklamlı uygulamalar herkese açık deneme kimliklerini değil gerçek reklam kimliklerini ve reklam ağı kimlik listesini taşımalı.</li><li>Çökme sembollerini yükleyen betik adımı bulunmalı ve ölçüm paketi güncel olan olmalı.</li><li>Firebase ayar dosyası var olmalı, bu paket kimliğine ait olmalı ve ölçüm açık olmalı.</li></ul>
+    <p>Son madde beni şaşırtmıştı. Konsoldan indirilen ayar dosyası ölçüm kapalı gelebiliyor ve hiçbir şey hata vermiyor. Veri sonradan yok oluyor, hepsi bu.</p>
+    <h2>Üçüncü denetim: derleme akışı</h2>
+    <p>İkinci YAML dosyası bulut iş akışlarını tarif ediyor. Betik iki akış arıyor: yalnız simülatör için derleyen ve deneme sürümü yayımlayan. Yayımlama akışında imzalama adımlarını adlarıyla, derleme numarasını özellik listesine yazan adımı ve yayımlama komutunu arıyor.</p>
+    <p>Bir şeyi de yasaklıyor. İmzasız arşiv alıp sonradan imzalamak, gömülü framework&#x27;leri imzasız bırakmış ve mağaza yüklemeyi geçersiz imza hatasıyla reddetmişti. O bayrak yeniden görünürse betik beni durduruyor.</p>
+    <h2>Dördüncü denetim: Swift argüman etiketleri</h2>
+    <p>Kotlin arayüzleri Swift protokollerine dönüşür. Swift&#x27;in uyguladığı iki arayüzde aynı adlı ama farklı imzalı bir yöntem varsa üretilen etiketler değişir ve Swift dosyası artık derlenmez. Bu ancak Mac&#x27;te görünür.</p>
+    <p>Betik iki arayüz dosyasındaki yöntem adlarını ve imzalarını karşılaştırıyor. İlk halinde ortak olan her addan şikâyet ediyordu. Sonra imzaları aynı olan bir uygulama sorunsuz derlendi; kuralı yalnız imzası farklı olan adlara daralttım. Boş yere uyaran bir denetim kısa sürede görmezden gelinir.</p>
+    <h2>Beşinci ve altıncı: ortak kod ve mağaza metni</h2>
+    <p>Ortak Kotlin kodu iOS için ancak Java&#x27;dan uzak durursa derlenir. Betik ortak kaynak kümesinde sızmış birkaç kalıbı arıyor: Java sistem saati, herhangi bir java içe aktarması, IO dağıtıcısı ve yalnız Android&#x27;e ait geri tuşu işleyicisi. Her mesaj dosyayı ve yerine ne konacağını söylüyor.</p>
+    <p>Son denetim mağaza metni dosyamı okuyor. Mağaza bazı metin alanlarında emojiyi geçersiz karakter diyen muğlak bir mesajla reddediyor; betik de bu bloklarda temel aralığın dışındaki karakterleri arıyor.</p>
+    <h2>İstisnaları bilen denetimler</h2>
+    <p>Her uygulama aynı değil ve bunu görmezden gelen bir denetim gürültüye dönüşür. Uygulamalarımdan ikisinde hiç reklam yok. Betik önce proje dosyasında reklam kütüphanesini arıyor, yoksa reklamla ilgili denetimleri atlıyor. Afiş ya da tam ekran reklam kimliğini de yalnız proje bunları gerçekten tanımlıyorsa istiyor.</p>
+    <p>Kimliklerde de aynı mantık var. Kendi yayıncı hesabımdan gelen gerçek kimlik kabul ediliyor, herkese açık deneme kimlikleri edilmiyor. Deneme kimliği kusursuz derlenip çalışır; tehlikesi de bu: sürümün hiç gelir getirmeyeceğini ve reklam ağı kurallarını çiğneyebileceğini kimse söylemez.</p>
+    <h2>Bilgi nerede duruyor</h2>
+    <p>Betiğin yanında numaralı tuzakların yazılı olduğu düz bir belge var. Her madde ne olduğunu, belirtisinin nasıl göründüğünü ve neyin düzelttiğini söylüyor. Betik dosya okuyarak yakalanabilen maddeleri otomatikleştiriyor; takılıp kalan bir mağaza formu ya da alınmış bir ad gibi geri kalanlar belgede duruyor.</p>
+    <p>Yeni bir denetim ancak gerçek bir hatadan sonra ekleniyor. Bir gün neyin ters gidebileceğini tahmin etmeye çalışmıyorum, çünkü tahminle yazılan denetimler fark edilmesi zor biçimlerde yanlış oluyor. Hata yaşanınca önce maddeyi yazıyor, sonra birkaç satır kodun bunu yakalayıp yakalayamayacağını soruyorum.</p>
+    <p>Bu sıra mesajları da işe yarar tutuyor. Her birini canım yandıktan hemen sonra yazdığım için yalnız bir şeyin yanlış olduğunu değil, ne yazmam ya da neyi değiştirmem gerektiğini söylüyor.</p>
+    <h2>Çalıştırmak ve sonrası</h2>
+    <p>Komut satırında bir ya da birkaç uygulama klasörü veriyorum. Her biri için temiz ya da sorunlu diyen bir satır ve ardından liste yazılıyor; bir şey tutmadıysa çıkış kodu sıfır olmuyor. Yakın zamanda iki eski port üzerinde çalıştırdığımda ikisinde de beşer açık madde çıktı; hepsi hiç tamamlanmamış, bilinen işlerdi. Bunu derleme günlüğünde okumaktansa kendi bilgisayarımda okumak daha iyi.</p>
+    <p>Temiz sonuçtan sonraki sıra şöyle: önce iOS hedeflerini yerelde derlemek (Kotlin tarafı Windows&#x27;ta da derleniyor), sonra simülatör akışı, en son deneme sürümü. Betik akıllı değil. Değeri, içindeki her satırın bana bir kez zamana mal olmuş olması ve benim yerime hatırlaması.</p>
+    
+    <section class="faq"><h2>Sık sorulan sorular</h2><details><summary>Windows&#x27;ta iOS uygulaması derlenebilir mi?</summary><p>Kotlin kodunun büyük bölümünü yazıp derleyebilirsiniz ama bağlama, imzalama ve yayımlama için macOS gerekir; örneğin bir bulut derleme hizmetiyle.</p></details><details><summary>Ön kontrol betiğine neler konmalı?</summary><p>Yalnız dosya okuyarak hızlıca yapılan ve gerçekten yaşanmış hatalara karşılık gelen denetimler. Mesajlar ne yapılacağını söylemeli.</p></details><details><summary>Temiz sonuç derlemenin başaracağını garanti eder mi?</summary><p>Hayır. Swift ve Xcode hataları Mac&#x27;te yine çıkabilir. Betik yalnız bilinen hataları ayıklar.</p></details><details><summary>Betik otomatik çalışmalı mı?</summary><p>Çalışabilir, örneğin göndermeden önce. Ben bulut derlemesini başlatmadan hemen önce elle çalıştırıyorum; önemli olan an o.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender Render&#x27;ından Compose&#x27;a: Sprite Atlası ve Katmanlar</b></div></a></li><li><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</b></div></a></li><li><a href="/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tarayıcıda Oyun Demoları: Kuralları JavaScript&#x27;e Taşımak</b></div></a></li><li><a href="/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Sayfa Başına Tarama Durumu ve ThrottleHost</b></div></a></li><li><a href="/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Java&#x27;dan Kotlin Multiplatform&#x27;a: Sayı Biçimlendirme Tuzakları</b></div></a></li><li><a href="/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Elle Modellemeden 3B Maskot: Yalnızca Blender Betiğiyle</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

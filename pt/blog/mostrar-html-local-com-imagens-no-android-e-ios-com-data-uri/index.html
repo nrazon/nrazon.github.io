@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML local com imagens no Android e iOS: use data URI</title>
+<meta name="description" content="Mostrar páginas HTML embutidas e cheias de imagens no Compose Multiplatform: incorpore as imagens como data URI e use WebView e WKWebView.">
+<link rel="canonical" href="https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#D9302C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="HTML local com imagens no Android e iOS: use data URI">
+<meta property="og:description" content="Mostrar páginas HTML embutidas e cheias de imagens no Compose Multiplatform: incorpore as imagens como data URI e use WebView e WKWebView.">
+<meta property="og:url" content="https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HTML local com imagens no Android e iOS: use data URI">
+<meta name="twitter:description" content="Mostrar páginas HTML embutidas e cheias de imagens no Compose Multiplatform: incorpore as imagens como data URI e use WebView e WKWebView.">
+<style>:root { --accent:#D9302C; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "HTML local com imagens no Android e iOS: use data URI", "description": "Mostrar páginas HTML embutidas e cheias de imagens no Compose Multiplatform: incorpore as imagens como data URI e use WebView e WKWebView.", "inLanguage": "pt", "mainEntityOfPage": "https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS, Jetpack Compose", "about": {"@type": "SoftwareApplication", "name": "MedyaFobi", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://nesimapps.com/medyafobi/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "HTML local com imagens no Android e iOS: use data URI", "item": "https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é um data URI?", "acceptedAnswer": {"@type": "Answer", "text": "Um endereço que contém os próprios dados: a palavra data, um tipo de conteúdo e em geral texto em base64. O navegador não precisa de outro arquivo."}}, {"@type": "Question", "name": "Incorporar as imagens deixa a página lenta?", "acceptedAnswer": {"@type": "Answer", "text": "Com imagens pequenas o efeito é pequeno. Com fotografias grandes, a codificação e a string longa podem ser sentidas."}}, {"@type": "Question", "name": "É preciso JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O HTML é preparado em Kotlin antes de chegar à visualização web."}}, {"@type": "Question", "name": "O mesmo código Kotlin serve para as duas plataformas?", "acceptedAnswer": {"@type": "Answer", "text": "A preparação sim. Só muda o pequeno invólucro da visualização: WebView no Android e WKWebView no iOS."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/show-local-html-with-images-on-android-and-ios-data-uris/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/" hreflang="pt" data-lang="pt" aria-current="page">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/pt/">Nesim Apps</a> › <a href="/pt/blog/">Blog</a></nav>
+    <h1>HTML local com imagens no Android e iOS: use data URI</h1>
+    <p class="by">Por Nesim Razon, desenvolvedor mobile independente · 2026-11-30</p>
+    <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#compose">#Jetpack Compose</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Um app antigo meu mostra algumas páginas HTML embutidas com imagens, entre elas uma com setenta logotipos. Ao levá-lo para o Compose Multiplatform, as duas plataformas precisavam desenhar as mesmas páginas a partir dos mesmos arquivos. Transformar as imagens em data URI simplificou tudo.</p>
+    <h2>O problema dos caminhos relativos</h2>
+    <p>As páginas são trechos HTML comuns, com etiquetas de imagem que citam um arquivo ao lado. No app antigo de Android esses arquivos ficavam na pasta de assets e dava para apontar a visualização web para ela.</p>
+    <p>Num módulo do Compose Multiplatform os arquivos ficam nos recursos compartilhados e são lidos por uma função que devolve bytes. Eu não queria depender de onde cada plataforma guarda esses arquivos, nem escrever duas maneiras diferentes de transformar o nome de um recurso num endereço de arquivo.</p>
+    <h2>Incorporar as imagens antes de mostrar a página</h2>
+    <p>A solução é entregar à visualização web uma única string que se basta. Antes de desenhar, uma função curta percorre o HTML, encontra cada atributo de origem que seja um nome relativo simples e lê esse arquivo dos recursos. Depois troca o nome por um data URI: o tipo de conteúdo seguido do arquivo codificado em base64.</p>
+    <p>O padrão ignora tudo o que já contém dois-pontos, então endereços web e data URI existentes ficam como estão. Se um arquivo não puder ser lido, aquele atributo permanece e o resto da página aparece do mesmo jeito. O codificador base64 da biblioteca padrão do Kotlin é suficiente, sem dependência extra.</p>
+    <h2>Quanto custa</h2>
+    <p>O base64 aumenta os dados em cerca de um terço. Isso pesa em fotografias grandes e quase nada em logotipos pequenos. Meu conjunto inteiro são oitenta e duas imagens e cerca de setecentos kilobytes, e só as da página aberta são codificadas.</p>
+    <p>O trabalho roda numa corrotina quando a página abre e o resultado é guardado para ela, então rolar ou recompor não repete nada. Para páginas com muitas fotos grandes eu não usaria esse método: copiaria os arquivos para uma pasta de cache ou os serviria por um tratador de esquema próprio.</p>
+    <h2>Uma função monta a página</h2>
+    <p>A mesma função envolve o trecho num documento completo nas duas plataformas. Ela acrescenta a etiqueta de viewport e uma pequena folha de estilo com as cores do tema atual, de modo que a página acompanha o modo claro e escuro.</p>
+    <p>Dois detalhes do conteúdo antigo são resolvidos com regras de estilo, sem editar os arquivos. O título que repete o nome da tela fica oculto. Na página de referências, os logotipos aparecem três por linha sobre cartões brancos, para que os escuros continuem visíveis num fundo escuro.</p>
+    <h2>O lado do Android</h2>
+    <p>A implementação no Android é um WebView dentro de um AndroidView. Ele carrega a string usando o endereço do site como base, então qualquer link relativo que reste se resolve para o site real.</p>
+    <p>O JavaScript fica desligado porque essas páginas não precisam dele. O toque num link é interceptado e aberto fora do app, para que a visualização web não vire um navegador pequeno e sem barra de endereços.</p>
+    <h2>O lado do iOS</h2>
+    <p>No iOS a mesma string vai para um WKWebView com JavaScript desativado nas preferências da página, também com o site como endereço base. Um delegado de navegação cancela a ativação de links e entrega o endereço ao app, que o abre fora.</p>
+    <p>Há duas coisas fáceis de esquecer. A visualização web guarda o delegado só com uma referência fraca, então o componente precisa manter a sua, ou os links param de funcionar sem aviso. E o bloco de atualização roda mais vezes do que se espera, por isso só recarrega quando a string muda.</p>
+    <p>A visualização também fica transparente, com o fundo da área de rolagem limpo, para que a cor do tema apareça enquanto a página carrega.</p>
+    <h2>Passando pela função</h2>
+    <p>A função mantém uma posição no texto original e um buffer para o resultado. A cada ocorrência ela lê o arquivo e, só se conseguir, copia o texto até ali, seguido do novo atributo de origem. No final acrescenta o que sobrar. Uma leitura que falha é pulada, e o atributo original é copiado junto com o resto.</p>
+    <p>O tipo de conteúdo é escolhido pela extensão: arquivos PNG são declarados como PNG e todo o resto como JPEG, que são os dois formatos dessas páginas. Se o seu conteúdo mistura mais formatos, essa linha precisa conhecê-los, porque um tipo errado pode deixar uma imagem em branco numa plataforma e não na outra.</p>
+    <p>Como ler recursos compartilhados é assíncrono, a função é suspensível. Por isso a conversão acontece numa corrotina e não enquanto a tela está sendo composta.</p>
+    <h2>Troca de tema e recomposição</h2>
+    <p>Enquanto a página é preparada, a tela não desenha nada por um instante. Quando o texto com as imagens fica pronto, o documento completo é montado a partir dele e das cores atuais. Tanto o conteúdo quanto o indicador de modo escuro são chaves do valor lembrado, então mudar o tema do sistema reconstrói o documento sem ler os arquivos de novo.</p>
+    <p>As visualizações também comparam a string nova com a que já estão mostrando. Sem essa comparação, qualquer recomposição sem relação poderia recarregar a página e jogar o leitor de volta ao topo, o tipo de defeito que só aparece quando alguém está no meio de uma página longa.</p>
+    <h2>Testar sem telefone</h2>
+    <p>As capturas de tela da loja são geradas por um teste que roda no computador. Ali a página é desenhada com um elemento base apontando para a pasta de recursos no disco, de modo que o mesmo montador de páginas é usado sem incorporar nada. Funciona porque o teste conhece o caminho real.</p>
+    <p>Essa é exatamente a diferença entre as duas situações. Quando você controla onde o arquivo está, um endereço base resolve. Dentro de um app instalado em duas plataformas, uma string que se basta elimina toda uma família de problemas de caminho.</p>
+    <aside class="gcta"><img class="ic" src="/medyafobi/icon.svg" alt="MedyaFobi icon" width="64" height="64"><div class="tx"><b>Experimente grátis: MedyaFobi</b><span>Grátis no Google Play. Sem conta.</span></div><a class="play" href="https://play.google.com/store/apps/details?id=com.nesim.medyafobi&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dblog%26utm_campaign%3Dwebview-data-uri-images"><img src="/badges/google-play-en.svg" alt="Google Play" width="162" height="48"></a><a class="small" href="/medyafobi/">Sobre MedyaFobi</a></aside>
+    <section class="faq"><h2>Perguntas frequentes</h2><details><summary>O que é um data URI?</summary><p>Um endereço que contém os próprios dados: a palavra data, um tipo de conteúdo e em geral texto em base64. O navegador não precisa de outro arquivo.</p></details><details><summary>Incorporar as imagens deixa a página lenta?</summary><p>Com imagens pequenas o efeito é pequeno. Com fotografias grandes, a codificação e a string longa podem ser sentidas.</p></details><details><summary>É preciso JavaScript?</summary><p>Não. O HTML é preparado em Kotlin antes de chegar à visualização web.</p></details><details><summary>O mesmo código Kotlin serve para as duas plataformas?</summary><p>A preparação sim. Só muda o pequeno invólucro da visualização: WebView no Android e WKWebView no iOS.</p></details></section>
+    <section><h2>Mais do blog</h2><ul class="glist"><li><a href="/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Do Blender ao Compose: atlas de sprites e camadas</b></div></a></li><li><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Um site estático em quatro idiomas com Python e hreflang</b></div></a></li><li><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Pré-verificação para iOS: poupar minutos de Mac na nuvem</b></div></a></li><li><a href="/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/"><img src="/astrolings/icon.png" alt="Astrolings icon" width="48" height="48"><div><b>De java.time ao Kotlin Multiplatform: o que escrevi à mão</b></div></a></li><li><a href="/pt/blog/demos-de-jogos-no-navegador-levando-as-regras-do-app-para-javascript/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Demos no navegador: levando as regras do app para JavaScript</b></div></a></li><li><a href="/pt/blog/bing-geturlinfo-status-de-rastreamento-por-pagina-e-a-armadilha-throttlehost/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: rastreamento por página e o ThrottleHost</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pré-verificação para iOS: poupar minutos de Mac na nuvem</title>
+<meta name="description" content="Compilo apps de iPhone a partir do Windows num Mac na nuvem. Um script em Python revisa o projeto antes, e erros conhecidos não gastam minutos.">
+<link rel="canonical" href="https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Pré-verificação para iOS: poupar minutos de Mac na nuvem">
+<meta property="og:description" content="Compilo apps de iPhone a partir do Windows num Mac na nuvem. Um script em Python revisa o projeto antes, e erros conhecidos não gastam minutos.">
+<meta property="og:url" content="https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pré-verificação para iOS: poupar minutos de Mac na nuvem">
+<meta name="twitter:description" content="Compilo apps de iPhone a partir do Windows num Mac na nuvem. Um script em Python revisa o projeto antes, e erros conhecidos não gastam minutos.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Pré-verificação para iOS: poupar minutos de Mac na nuvem", "description": "Compilo apps de iPhone a partir do Windows num Mac na nuvem. Um script em Python revisa o projeto antes, e erros conhecidos não gastam minutos.", "inLanguage": "pt", "mainEntityOfPage": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Notas de desenvolvimento"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Pré-verificação para iOS: poupar minutos de Mac na nuvem", "item": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dá para compilar um app iOS no Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Você pode escrever e compilar boa parte do código Kotlin, mas ligar, assinar e publicar exigem macOS, por exemplo com um serviço de build na nuvem."}}, {"@type": "Question", "name": "O que entra num script de pré-verificação?", "acceptedAnswer": {"@type": "Answer", "text": "Apenas verificações rápidas que leem arquivos e correspondem a erros que realmente aconteceram. As mensagens devem dizer o que fazer."}}, {"@type": "Question", "name": "Um resultado limpo garante que o build passa?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Erros de Swift ou do Xcode ainda podem aparecer no Mac. Ele só elimina as falhas conhecidas."}}, {"@type": "Question", "name": "O script deve rodar automaticamente?", "acceptedAnswer": {"@type": "Answer", "text": "Pode, por exemplo antes de um push. Eu rodo à mão logo antes de iniciar um build na nuvem, que é quando importa."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/" hreflang="pt" data-lang="pt" aria-current="page">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/pt/">Nesim Apps</a> › <a href="/pt/blog/">Blog</a></nav>
+    <h1>Pré-verificação para iOS: poupar minutos de Mac na nuvem</h1>
+    <p class="by">Por Nesim Razon, desenvolvedor mobile independente · 2026-11-30</p>
+    <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Desenvolvo no Windows e compilo meus aplicativos de iPhone num Mac alugado na nuvem, com uma cota mensal limitada. Cada build que falha por um motivo conhecido é desperdício. Por isso escrevi um pequeno script em Python que lê os arquivos do projeto e barra os erros que já cometi uma vez.</p>
+    <h2>Por que verificar antes de compilar</h2>
+    <p>Meu plano gratuito no serviço de build oferece 500 minutos de macOS por mês, e um build leva de oito a dez minutos. Uma única linha faltando num arquivo de configuração pode custar uma parte considerável do mês, principalmente quando o erro só aparece no envio, depois que o build inteiro terminou.</p>
+    <p>O script não tenta substituir o build. No Windows ele não consegue ligar um framework nem compilar Swift. Ele só lê arquivos de texto e responde a uma pergunta: há aqui algo que eu já sei que vai falhar ou ser recusado?</p>
+    <h2>Primeira verificação: o wrapper precisa ser executável</h2>
+    <p>Um wrapper do Gradle adicionado pelo Windows fica no git sem a permissão de execução. O Mac então para com uma mensagem de permissão negada antes de fazer qualquer coisa útil. O script pergunta ao git o modo do arquivo e espera o executável. Se estiver errado, a mensagem inclui o comando do git que corrige, porque não quero procurá-lo de novo.</p>
+    <h2>Segunda verificação: a descrição do projeto</h2>
+    <p>Meus projetos de iOS são gerados a partir de um arquivo YAML, então não há projeto do Xcode no repositório. O script lê esse arquivo e procura os valores que já me atrapalharam:</p>
+    <ul><li>A versão comercial deve vir da configuração de build. Senão a loja pode recusar um segundo envio porque a série da versão está fechada.</li><li>A linha do número do build precisa estar no formato que o script de build reescreve.</li><li>Apps com anúncios devem ter identificadores reais, não os públicos de teste, e uma lista de identificadores de redes de anúncios.</li><li>Deve existir a etapa que envia os símbolos de falhas, e o pacote de análise deve ser o atual.</li><li>O arquivo de configuração do Firebase deve existir, pertencer a este identificador de pacote e ter a análise ligada.</li></ul>
+    <p>O último item me surpreendeu. O arquivo baixado do console pode vir com a análise desligada e nada falha. Os dados simplesmente faltam depois.</p>
+    <h2>Terceira verificação: a receita de build</h2>
+    <p>O segundo arquivo YAML descreve os fluxos na nuvem. O script exige dois: um que só compila para o simulador e outro que publica uma versão de teste. No fluxo de publicação ele procura pelo nome as etapas de assinatura, a etapa que grava o número do build na lista de propriedades e o comando de publicação.</p>
+    <p>Ele também proíbe uma coisa. Arquivar sem assinar e assinar depois deixou os frameworks embutidos sem assinatura, e a loja recusou o envio com erro de assinatura inválida. Se essa opção reaparecer, o script me impede.</p>
+    <h2>Quarta verificação: rótulos de argumentos no Swift</h2>
+    <p>Interfaces do Kotlin viram protocolos do Swift. Quando duas interfaces implementadas pelo Swift têm um método com o mesmo nome e assinatura diferente, os rótulos gerados mudam e o arquivo Swift deixa de compilar. Isso só aparece num Mac.</p>
+    <p>O script compara nomes e assinaturas entre os dois arquivos de interface. No começo reclamava de qualquer nome em comum. Depois um app com assinaturas idênticas compilou sem problema, então restringi a regra aos nomes com assinatura diferente. Uma verificação que dá alarme falso logo passa a ser ignorada.</p>
+    <h2>Quinta e sexta: código comum e texto da loja</h2>
+    <p>O código compartilhado do Kotlin só compila para iOS se ficar longe do Java. O script procura no conjunto comum alguns padrões que já escaparam: o relógio do sistema do Java, qualquer importação java, o dispatcher de IO e um tratador do botão voltar exclusivo do Android. Cada mensagem aponta o arquivo e a substituição.</p>
+    <p>A última verificação lê meu arquivo com a ficha da loja. A loja recusa emojis em vários campos com uma mensagem vaga sobre caracteres inválidos, por isso o script procura nesses blocos caracteres fora da faixa básica.</p>
+    <h2>Verificações que conhecem as exceções</h2>
+    <p>Nem todo app é igual, e uma verificação que ignora isso vira ruído. Dois dos meus apps não têm anúncio nenhum. O script procura primeiro a biblioteca de anúncios no arquivo do projeto e, se não existir, pula as verificações relacionadas. Ele só exige um identificador de banner ou de anúncio em tela cheia quando o projeto realmente o declara.</p>
+    <p>O mesmo vale para os identificadores. Um identificador real da minha própria conta de editor é aceito, os públicos de teste não. Um identificador de teste compila e funciona perfeitamente, e é justamente por isso que é perigoso: nada avisa que a versão não vai gerar receita e pode violar as regras da rede de anúncios.</p>
+    <h2>Onde o conhecimento fica</h2>
+    <p>Ao lado do script há um documento simples com armadilhas numeradas. Cada entrada diz o que aconteceu, como era o sintoma e o que resolveu. O script automatiza as entradas que podem ser detectadas lendo arquivos, e o documento guarda o resto, como um formulário da loja que trava ou um nome já ocupado.</p>
+    <p>Uma verificação nova só entra depois de uma falha real. Não tento adivinhar o que pode dar errado algum dia, porque verificações imaginadas costumam estar erradas de jeitos difíceis de perceber. Quando a falha acontece, primeiro escrevo a entrada e depois pergunto se algumas linhas de código a teriam pegado.</p>
+    <p>Essa ordem também mantém as mensagens úteis. Como escrevi cada uma logo depois de sofrer com o problema, ela diz o que digitar ou o que mudar, e não apenas que algo está errado.</p>
+    <h2>Como rodar e o que vem depois</h2>
+    <p>Passo uma ou mais pastas de apps na linha de comando. Cada uma recebe uma linha dizendo limpo ou com problema, seguida da lista, e o código de saída é diferente de zero se algo falhar. Quando rodei há pouco em duas adaptações antigas, ambas mostraram cinco itens abertos, todos trabalho conhecido que nunca foi concluído. Melhor ler isso no meu notebook do que num log de build.</p>
+    <p>Depois de um resultado limpo, a ordem é: compilar localmente os alvos de iOS, o que funciona no Windows para a parte em Kotlin, depois o fluxo do simulador e só então a versão de teste. O script não é esperto. O valor dele está em que cada linha já me custou tempo uma vez, e ele lembra por mim.</p>
+    
+    <section class="faq"><h2>Perguntas frequentes</h2><details><summary>Dá para compilar um app iOS no Windows?</summary><p>Você pode escrever e compilar boa parte do código Kotlin, mas ligar, assinar e publicar exigem macOS, por exemplo com um serviço de build na nuvem.</p></details><details><summary>O que entra num script de pré-verificação?</summary><p>Apenas verificações rápidas que leem arquivos e correspondem a erros que realmente aconteceram. As mensagens devem dizer o que fazer.</p></details><details><summary>Um resultado limpo garante que o build passa?</summary><p>Não. Erros de Swift ou do Xcode ainda podem aparecer no Mac. Ele só elimina as falhas conhecidas.</p></details><details><summary>O script deve rodar automaticamente?</summary><p>Pode, por exemplo antes de um push. Eu rodo à mão logo antes de iniciar um build na nuvem, que é quando importa.</p></details></section>
+    <section><h2>Mais do blog</h2><ul class="glist"><li><a href="/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Do Blender ao Compose: atlas de sprites e camadas</b></div></a></li><li><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Um site estático em quatro idiomas com Python e hreflang</b></div></a></li><li><a href="/pt/blog/demos-de-jogos-no-navegador-levando-as-regras-do-app-para-javascript/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Demos no navegador: levando as regras do app para JavaScript</b></div></a></li><li><a href="/pt/blog/bing-geturlinfo-status-de-rastreamento-por-pagina-e-a-armadilha-throttlehost/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: rastreamento por página e o ThrottleHost</b></div></a></li><li><a href="/pt/blog/armadilhas-ao-formatar-numeros-na-mudanca-de-java-para-kotlin-multiplatform/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>De Java para Kotlin Multiplatform: armadilhas com números</b></div></a></li><li><a href="/pt/blog/mascotes-3d-so-com-scripts-python-no-blender-sem-modelagem-manual/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Mascotes 3D só com scripts do Blender, sem modelar à mão</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

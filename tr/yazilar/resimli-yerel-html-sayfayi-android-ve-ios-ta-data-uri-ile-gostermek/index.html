@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resimli Yerel HTML&#x27;i Android ve iOS&#x27;ta Göstermek: Data URI</title>
+<meta name="description" content="Compose Multiplatform&#x27;da bol resimli gömülü HTML sayfaları göstermek: resimleri data URI olarak içine göm, sonra WebView ve WKWebView kullan.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#D9302C">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Resimli Yerel HTML&#x27;i Android ve iOS&#x27;ta Göstermek: Data URI">
+<meta property="og:description" content="Compose Multiplatform&#x27;da bol resimli gömülü HTML sayfaları göstermek: resimleri data URI olarak içine göm, sonra WebView ve WKWebView kullan.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resimli Yerel HTML&#x27;i Android ve iOS&#x27;ta Göstermek: Data URI">
+<meta name="twitter:description" content="Compose Multiplatform&#x27;da bol resimli gömülü HTML sayfaları göstermek: resimleri data URI olarak içine göm, sonra WebView ve WKWebView kullan.">
+<style>:root { --accent:#D9302C; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Resimli Yerel HTML'i Android ve iOS'ta Göstermek: Data URI", "description": "Compose Multiplatform'da bol resimli gömülü HTML sayfaları göstermek: resimleri data URI olarak içine göm, sonra WebView ve WKWebView kullan.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS, Jetpack Compose", "about": {"@type": "SoftwareApplication", "name": "MedyaFobi", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://nesimapps.com/medyafobi/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Resimli Yerel HTML'i Android ve iOS'ta Göstermek: Data URI", "item": "https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Data URI nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Verinin kendisini içeren adres: data sözcüğü, ortam türü ve çoğunlukla base64 metni. Tarayıcının ayrı bir dosyaya ihtiyacı olmaz."}}, {"@type": "Question", "name": "Resimleri gömmek sayfayı yavaşlatır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Küçük resimlerde etkisi azdır. Büyük fotoğraflarda kodlama ve uzayan metin hissedilebilir."}}, {"@type": "Question", "name": "Bunun için JavaScript gerekir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. HTML, web görünümüne ulaşmadan önce Kotlin'de hazırlanır."}}, {"@type": "Question", "name": "Aynı Kotlin kodu iki platforma da yeter mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hazırlık kısmı yeter. Yalnız küçük görünüm sarmalayıcısı farklıdır: Android'de WebView, iOS'ta WKWebView."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/show-local-html-with-images-on-android-and-ios-data-uris/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Resimli Yerel HTML&#x27;i Android ve iOS&#x27;ta Göstermek: Data URI</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-11-30</p>
+    <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#compose">#Jetpack Compose</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Eski bir uygulamam resimli birkaç gömülü HTML sayfası gösteriyor; bunlardan birinde yetmiş logo var. Uygulamayı Compose Multiplatform&#x27;a taşırken iki platformun da aynı dosyalardan aynı sayfaları çizmesi gerekiyordu. Resimleri data URI&#x27;ye çevirmek bunu kolaylaştırdı.</p>
+    <h2>Göreli resim yollarının sorunu</h2>
+    <p>Sayfalar, yanlarındaki bir dosyanın adını veren resim etiketleri olan sıradan HTML parçaları. Eski Android uygulamasında bu dosyalar assets klasöründeydi ve web görünümü oraya yöneltilebiliyordu.</p>
+    <p>Compose Multiplatform modülünde dosyalar ortak kaynaklarda duruyor ve bayt döndüren bir fonksiyonla okunuyor. Her platformun bunları diskte nerede tuttuğuna bağımlı olmak ya da bir kaynak adını dosya adresine çevirmenin iki ayrı yolunu yazmak istemedim.</p>
+    <h2>Sayfayı göstermeden önce resimleri içine gömmek</h2>
+    <p>Çözüm web görünümüne kendi kendine yeten tek bir metin vermek. Çizimden önce kısa bir fonksiyon HTML&#x27;i geziyor, düz göreli ad olan her kaynak niteliğini buluyor ve o dosyayı kaynaklardan okuyor. Sonra adın yerine bir data URI koyuyor: önce ortam türü, ardından base64 ile kodlanmış dosya içeriği.</p>
+    <p>Kalıp içinde iki nokta geçen her şeyi atlıyor; böylece web adreslerine ve zaten data URI olanlara dokunulmuyor. Bir dosya okunamazsa o nitelik olduğu gibi kalıyor ve sayfanın geri kalanı yine çiziliyor. Kotlin standart kütüphanesindeki base64 kodlayıcı yeterli, ek bağımlılık gerekmiyor.</p>
+    <h2>Bedeli ne</h2>
+    <p>Base64 veriyi yaklaşık üçte bir büyütür. Büyük fotoğraflarda bu önemlidir, küçük logolarda neredeyse hiç. Benim bütün resimlerim seksen iki tane ve kabaca yedi yüz kilobayt; üstelik yalnız açılan sayfanın resimleri kodlanıyor.</p>
+    <p>İş sayfa açılırken bir eşyordamda yapılıyor ve sonuç o sayfa için saklanıyor; kaydırma ve yeniden çizim işi tekrarlatmıyor. Bol büyük fotoğraflı sayfalarda bu yöntemi kullanmazdım. Dosyaları önbellek klasörüne kopyalar ya da özel bir şema işleyicisiyle sunardım.</p>
+    <h2>Sayfayı tek fonksiyon kuruyor</h2>
+    <p>Aynı fonksiyon iki platformda da parçayı tam bir belgeye sarıyor. Görünüm alanı etiketini ve güncel temanın renklerini taşıyan küçük bir stil sayfasını ekliyor; böylece sayfa açık ve koyu temaya uyuyor.</p>
+    <p>Eski içeriğin iki ayrıntısı dosyalar değiştirilmeden stil kurallarıyla halloluyor. Ekran başlığını tekrar eden başlık gizleniyor. Referanslar sayfasında logolar beyaz kartlar üzerinde sıraya üçer diziliyor; koyu renkli logolar koyu zeminde de görünür kalıyor.</p>
+    <h2>Android tarafı</h2>
+    <p>Android uygulaması, AndroidView içinde bir WebView. Metni sitenin adresini temel adres yaparak yüklüyor; geride kalan göreli bir bağlantı varsa gerçek siteye çözülüyor.</p>
+    <p>Bu sayfaların ihtiyacı olmadığı için JavaScript kapalı. Bağlantıya dokunuş yakalanıp uygulamanın dışında açılıyor; böylece web görünümü adres çubuğu olmayan küçük bir tarayıcıya dönüşmüyor.</p>
+    <h2>iOS tarafı</h2>
+    <p>iOS&#x27;ta aynı metin, sayfa ayarlarında JavaScript kapatılmış bir WKWebView&#x27;a, yine sitenin adresi temel adres yapılarak veriliyor. Bir gezinme temsilcisi bağlantı etkinleştirmelerini iptal edip adresi uygulamaya iletiyor, uygulama da dışarıda açıyor.</p>
+    <p>Gözden kaçması kolay iki şey var. Web görünümü gezinme temsilcisini yalnız zayıf bir bağla tutuyor; bileşenin kendi referansını saklaması gerekiyor, yoksa bağlantılar sessizce çalışmaz oluyor. Ayrıca güncelleme bloğu beklenenden sık çalışıyor, bu yüzden metin yalnız öncekinden farklıysa yeniden yükleniyor.</p>
+    <p>Görünüm ayrıca saydam yapılıyor ve kaydırma görünümünün zemini temizleniyor; sayfa yüklenirken arkadaki tema rengi görünüyor.</p>
+    <h2>Fonksiyonun içinden geçmek</h2>
+    <p>Fonksiyon özgün metinde bir konum ve sonuç için bir tampon tutuyor. Her eşleşmede dosyayı okuyor ve ancak başarırsa eşleşmeye kadarki metni, ardından yeni kaynak niteliğini kopyalıyor. En sonda kalan ne varsa ekliyor. Okunamayan dosya atlanıyor; özgün nitelik de metnin geri kalanıyla birlikte kopyalanmış oluyor.</p>
+    <p>Ortam türü dosya uzantısından seçiliyor: PNG dosyaları PNG, geri kalan her şey JPEG olarak bildiriliyor; bu sayfalardaki iki biçime uyuyor. İçeriğinizde daha fazla biçim varsa o satırın bunları bilmesi gerekir, çünkü yanlış tür bir resmi bir platformda boş bırakıp diğerinde bırakmayabilir.</p>
+    <p>Ortak kaynakları okumak eşzamansız olduğu için fonksiyon askıya alınabilen bir fonksiyon. Dönüşümün ekran kurulurken değil bir eşyordamda yapılmasının nedeni bu.</p>
+    <h2>Tema değişimi ve yeniden çizim</h2>
+    <p>Sayfa hazırlanırken ekran bir an hiçbir şey çizmiyor. Resimleri gömülmüş metin hazır olunca tam belge ondan ve güncel renklerden kuruluyor. Hem içerik hem koyu tema bayrağı saklanan değerin anahtarı; sistem teması değişince dosyalar yeniden okunmadan belge yeniden kuruluyor.</p>
+    <p>Görünümler de yeni metni ekranda duranla karşılaştırıyor. Bu karşılaştırma olmasa ilgisiz herhangi bir yeniden çizim sayfayı yeniden yükleyip okuyucuyu en başa atabilirdi; yalnız uzun bir sayfanın ortasındayken ortaya çıkan türden bir hata.</p>
+    <h2>Telefonsuz denemek</h2>
+    <p>Mağaza ekran görüntülerimi bilgisayarda çalışan bir test üretiyor. Orada sayfa, diskteki kaynak klasörünü gösteren bir temel adres öğesiyle çiziliyor; aynı sayfa kurucu resimler gömülmeden kullanılabiliyor. Test gerçek yolu bildiği için bu çalışıyor.</p>
+    <p>İki durum arasındaki fark tam da bu. Dosyanın yeri sizin denetiminizdeyse temel adres yeterli. İki platformda kurulu bir uygulamanın içinde ise kendi kendine yeten bir metin, yol sorunlarının bütün bir sınıfını ortadan kaldırıyor.</p>
+    <aside class="gcta"><img class="ic" src="/medyafobi/icon.svg" alt="MedyaFobi icon" width="64" height="64"><div class="tx"><b>Ücretsiz dene: MedyaFobi</b><span>Google Play&#x27;de ücretsiz. Hesap gerekmez.</span></div><a class="play" href="https://play.google.com/store/apps/details?id=com.nesim.medyafobi&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dblog%26utm_campaign%3Dwebview-data-uri-images"><img src="/badges/google-play-tr.svg" alt="Google Play" width="162" height="48"></a><a class="small" href="/medyafobi/">MedyaFobi hakkında</a></aside>
+    <section class="faq"><h2>Sık sorulan sorular</h2><details><summary>Data URI nedir?</summary><p>Verinin kendisini içeren adres: data sözcüğü, ortam türü ve çoğunlukla base64 metni. Tarayıcının ayrı bir dosyaya ihtiyacı olmaz.</p></details><details><summary>Resimleri gömmek sayfayı yavaşlatır mı?</summary><p>Küçük resimlerde etkisi azdır. Büyük fotoğraflarda kodlama ve uzayan metin hissedilebilir.</p></details><details><summary>Bunun için JavaScript gerekir mi?</summary><p>Hayır. HTML, web görünümüne ulaşmadan önce Kotlin&#x27;de hazırlanır.</p></details><details><summary>Aynı Kotlin kodu iki platforma da yeter mi?</summary><p>Hazırlık kısmı yeter. Yalnız küçük görünüm sarmalayıcısı farklıdır: Android&#x27;de WebView, iOS&#x27;ta WKWebView.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender Render&#x27;ından Compose&#x27;a: Sprite Atlası ve Katmanlar</b></div></a></li><li><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</b></div></a></li><li><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</b></div></a></li><li><a href="/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/"><img src="/astrolings/icon.png" alt="Astrolings icon" width="48" height="48"><div><b>java.time&#x27;dan Kotlin Multiplatform&#x27;a: Elle Yazdıklarım</b></div></a></li><li><a href="/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tarayıcıda Oyun Demoları: Kuralları JavaScript&#x27;e Taşımak</b></div></a></li><li><a href="/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Sayfa Başına Tarama Durumu ve ThrottleHost</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

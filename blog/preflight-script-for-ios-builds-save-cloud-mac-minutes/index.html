@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</title>
+<meta name="description" content="I build iPhone apps from Windows on a cloud Mac. A short Python script checks the project first, so known mistakes cost no build minutes.">
+<link rel="canonical" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="A Preflight Script for iOS Builds: Save Cloud Mac Minutes">
+<meta property="og:description" content="I build iPhone apps from Windows on a cloud Mac. A short Python script checks the project first, so known mistakes cost no build minutes.">
+<meta property="og:url" content="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Preflight Script for iOS Builds: Save Cloud Mac Minutes">
+<meta name="twitter:description" content="I build iPhone apps from Windows on a cloud Mac. A short Python script checks the project first, so known mistakes cost no build minutes.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "A Preflight Script for iOS Builds: Save Cloud Mac Minutes", "description": "I build iPhone apps from Windows on a cloud Mac. A short Python script checks the project first, so known mistakes cost no build minutes.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Dev notes"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "A Preflight Script for iOS Builds: Save Cloud Mac Minutes", "item": "https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I build an iOS app on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "You can write and compile much of the Kotlin code, but linking, signing and publishing need macOS, for example through a cloud build service."}}, {"@type": "Question", "name": "What belongs in a preflight script?", "acceptedAnswer": {"@type": "Answer", "text": "Only checks that read files quickly and that match mistakes which really happened. Keep the messages actionable."}}, {"@type": "Question", "name": "Does a clean preflight guarantee a successful build?", "acceptedAnswer": {"@type": "Answer", "text": "No. Swift and Xcode errors can still appear on the Mac. It only removes the known failures."}}, {"@type": "Question", "name": "Should the script run automatically?", "acceptedAnswer": {"@type": "Answer", "text": "It can, for example before a push. I run it by hand right before starting a cloud build, which is when it matters."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-11-30</p>
+    <p class="tags"><a href="/blog/#ios">#iOS</a><a href="/blog/#devlog">#Dev notes</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">I develop on Windows and build my iPhone apps on a rented cloud Mac with a limited monthly allowance. Every failed build that fails for a known reason is a waste. So I wrote a small Python script that reads the project files and refuses the mistakes I have already made once.</p>
+    <h2>Why check before building</h2>
+    <p>My free plan on the cloud build service gives 500 macOS minutes a month, and one build takes roughly eight to ten minutes. A single missing line in a settings file can therefore cost a noticeable share of the month, especially when the error only appears at upload time, after the whole build has finished.</p>
+    <p>The script does not try to replace the build. It cannot link a framework or compile Swift on Windows. It only reads text files and answers one question: is there anything here that I already know will fail or will be rejected?</p>
+    <h2>Check one: the wrapper must be executable</h2>
+    <p>A Gradle wrapper added on Windows is stored in git without the executable bit. The Mac then stops with a permission denied message before doing anything useful. The script asks git for the file mode and expects the executable one. If it is wrong, the message includes the exact git command that fixes it, because I do not want to search for it again.</p>
+    <h2>Check two: the project description</h2>
+    <p>My iOS projects are generated from a YAML file, so no Xcode project lives in the repository. The script parses that file and looks for the values that have bitten me:</p>
+    <ul><li>The marketing version must come from the build setting. Otherwise the store can refuse a second upload because the version train is closed.</li><li>The build number line must be present in the form the build script rewrites.</li><li>Apps with ads must carry real ad identifiers, not the public test ones, and a list of ad network identifiers.</li><li>A script phase that uploads crash symbols must exist, and the analytics package must be the current one.</li><li>The Firebase settings file must exist, belong to this bundle identifier and have analytics switched on.</li></ul>
+    <p>The last item surprised me. The settings file downloaded from the console can arrive with analytics set to off, and nothing fails. The data is simply missing later.</p>
+    <h2>Check three: the build recipe</h2>
+    <p>The second YAML file describes the cloud workflows. The script requires two of them, one that only builds for the simulator and one that publishes a test build. In the publishing workflow it looks for the signing steps by name, the step that writes the build number into the property list and the publish command.</p>
+    <p>It also forbids one thing. Archiving without signing and signing later left the embedded frameworks unsigned, and the store rejected the upload with an invalid signature error. If that flag appears again, the script stops me.</p>
+    <h2>Check four: Swift argument labels</h2>
+    <p>Kotlin interfaces become Swift protocols. When two interfaces that Swift implements have a method with the same name but a different signature, the generated labels change and the Swift file no longer compiles. This shows up only on a Mac.</p>
+    <p>The script compares method names and signatures between the two interface files. At first it complained about any shared name. Then one app with identical signatures compiled without trouble, so I narrowed the rule to names that differ in signature. A check that raises false alarms soon gets ignored.</p>
+    <h2>Check five and six: shared code and store text</h2>
+    <p>Shared Kotlin code compiles for iOS only if it stays away from Java. The script searches the common source set for a few patterns that have slipped in: the Java system clock, any java import, the IO dispatcher and an Android only back handler. Each message names the file and the replacement.</p>
+    <p>The last check reads my store listing file. The store rejects emoji in several text fields with a vague message about invalid characters, so the script looks for characters outside the basic range in those blocks.</p>
+    <h2>Checks that know about exceptions</h2>
+    <p>Not every app is the same, and a check that ignores that becomes noise. Two of my apps carry no ads at all. The script first looks for the ad library in the project file and skips the ad related checks when it is absent. It only asks for a banner or full screen ad identifier when the project actually declares one.</p>
+    <p>The same goes for identifiers. A real identifier from my own publisher account is accepted, the public test identifiers are not. A test identifier compiles and runs perfectly, which is exactly why it is dangerous: nothing tells you that the release will earn nothing and may break the ad network rules.</p>
+    <h2>Where the knowledge lives</h2>
+    <p>Next to the script sits a plain document with numbered pitfalls. Each entry says what happened, what the symptom looked like and what fixed it. The script automates the entries that can be detected by reading files, and the document keeps the rest, such as a store form that gets stuck or a name that is already taken.</p>
+    <p>A new check is added only after a real failure. I do not try to guess what might go wrong someday, because guessed checks tend to be wrong in ways that are hard to see. When a failure happens, I first write the entry, then ask whether a few lines of code could have caught it.</p>
+    <p>That order also keeps the messages useful. Since I wrote each one right after being bitten, it tells me what to type or what to change, not only that something is wrong.</p>
+    <h2>Running it and what comes after</h2>
+    <p>I pass one or more app folders on the command line. Each gets a line saying clean or problem, followed by the list, and the exit code is non zero if anything failed. When I ran it recently on two older ports, both showed five open items, all of them known work that had never been finished. Better to read that on my laptop than in a build log.</p>
+    <p>After a clean result the order is: compile the iOS targets locally, which does work on Windows for the Kotlin side, then run the simulator workflow, and only then the test build. The script is not clever. Its value is that every line in it once cost me time, and it remembers so that I do not have to.</p>
+    
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>Can I build an iOS app on Windows?</summary><p>You can write and compile much of the Kotlin code, but linking, signing and publishing need macOS, for example through a cloud build service.</p></details><details><summary>What belongs in a preflight script?</summary><p>Only checks that read files quickly and that match mistakes which really happened. Keep the messages actionable.</p></details><details><summary>Does a clean preflight guarantee a successful build?</summary><p>No. Swift and Xcode errors can still appear on the Mac. It only removes the known failures.</p></details><details><summary>Should the script run automatically?</summary><p>It can, for example before a push. I run it by hand right before starting a cloud build, which is when it matters.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>From Blender Renders to Compose: Sprite Atlas and Layers</b></div></a></li><li><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Four-Language Static Site in Python: hreflang and Sitemap</b></div></a></li><li><a href="/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Browser Game Demos: Porting App Rules to JavaScript</b></div></a></li><li><a href="/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Crawl Status per Page and ThrottleHost</b></div></a></li><li><a href="/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Java to Kotlin Multiplatform: Number Formatting Traps</b></div></a></li><li><a href="/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>3D Mascots With Only Blender Python Scripts, No Modelling</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

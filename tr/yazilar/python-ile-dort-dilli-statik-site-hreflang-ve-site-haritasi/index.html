@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</title>
+<meta name="description" content="Küçük uygulama sitem düz Python ile üretiliyor: tek komut, her dile ayrı klasör, hreflang bağlantıları, yapılandırılmış veri ve dürüst site haritası.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Python ile Dört Dilli Statik Site: hreflang ve Site Haritası">
+<meta property="og:description" content="Küçük uygulama sitem düz Python ile üretiliyor: tek komut, her dile ayrı klasör, hreflang bağlantıları, yapılandırılmış veri ve dürüst site haritası.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Python ile Dört Dilli Statik Site: hreflang ve Site Haritası">
+<meta name="twitter:description" content="Küçük uygulama sitem düz Python ile üretiliyor: tek komut, her dile ayrı klasör, hreflang bağlantıları, yapılandırılmış veri ve dürüst site haritası.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Python ile Dört Dilli Statik Site: hreflang ve Site Haritası", "description": "Küçük uygulama sitem düz Python ile üretiliyor: tek komut, her dile ayrı klasör, hreflang bağlantıları, yapılandırılmış veri ve dürüst site haritası.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Geliştirici notları"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Python ile Dört Dilli Statik Site: hreflang ve Site Haritası", "item": "https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "hreflang ne işe yarar?", "acceptedAnswer": {"@type": "Answer", "text": "Arama motorlarına hangi adreslerin aynı sayfanın başka dillerdeki hali olduğunu söyler; böylece her ziyaretçiye uygun olanı gösterebilirler."}}, {"@type": "Question", "name": "Her dilin ayrı adresi olmalı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Tek adreste metni JavaScript ile değiştirmek arama motoruna dizine ekleyecek tek bir sürüm bırakır."}}, {"@type": "Question", "name": "Site haritasındaki tarih ne zaman değişmeli?", "acceptedAnswer": {"@type": "Answer", "text": "Yalnız o sayfanın içeriği değiştiğinde. Her üretimde değişen tarih tarayıcıya hiçbir şey söylemez."}}, {"@type": "Question", "name": "Statik site altyapısı gerekli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Küçük bir site için değil. Özellikleri kendiniz yazmaya razıysanız birkaç betik yeter."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-11-30</p>
+    <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Sitemde İngilizce, Türkçe, İspanyolca ve Portekizce uygulama sayfaları, rehberler ve yazılar var. Arkasında bir site altyapısı yok, yalnız Python betikleri ve statik barındırma. Parçaların nasıl birleştiğini ve arama motorları için hangi ayrıntıların önemli olduğunu anlatıyorum.</p>
+    <h2>Her şeyi tek komut üretiyor</h2>
+    <p>Tek bir betik diğerlerini sabit bir sırayla çalıştırıyor: ana sayfa, uygulama ayrıntı sayfaları, rehberler, yazılar, küçük bir çekiliş aracı ve en son dil ayırıcı. Adımlardan biri hata verirse üretim orada duruyor.</p>
+    <p>Başlamadan önce üretilmiş dil klasörlerini tamamen siliyor. Sert görünse de adı değişen bir sayfanın tek bir dilde eski kopya bırakmamasını garanti ediyor. O klasörlerdeki her şey kaynaklardan yeniden üretilebildiği için değerli bir şey kaybolmuyor.</p>
+    <h2>Çevirileri tutmanın iki yolu</h2>
+    <p>Eski sayfalar, yani ana sayfa ve uygulama sayfaları, önce bütün dilleri bir arada içeren tek bir belge olarak üretiliyor. Çevrilen her öğe bir dil niteliği taşıyor. Ayırıcı sonra her dil için bir kopya alıyor, başka dillere ait öğeleri siliyor ve sonucu o dilin kendi adresine yazıyor.</p>
+    <p>Yazılar ve rehberler tersine çalışıyor. Her biri dil başına bir blok içeren bir Python sözlüğü ve üretici her dili doğrudan kendi klasörüne yazıyor. Bu uzun metne daha uygun; çeviren kişi üç dille iç içe geçmiş paragraflar yerine kesintisiz tek bir yazı görüyor.</p>
+    <p>İkisi de aynı biçimde sonlanıyor: İngilizce kök dizinde, diğer diller kendi klasörlerinde. Yalnız tek dilde var olan bir sayfa, örneğin sadece Türkçe bir uygulama, o dili varsayılan olarak kullanıyor.</p>
+    <h2>İnsanın okuyabileceği adresler</h2>
+    <p>Her dilin kendi dilinde yazılmış ayrı bir adres parçası var. Türkçe yazı, sonuna dil kodu eklenmiş İngilizce bir adreste değil, Türkçe klasör adı altında Türkçe bir adreste duruyor. Bu yüzden yazı modülü dört ayrı adres parçası saklıyor ve üretici bunları tahmin etmeye çalışmıyor.</p>
+    <p>İç bağlantılar özen istiyor. İngilizce sayfada çalışan göreli bir bağlantı bir klasör derinde kırılabiliyor. Ayırıcı göreli adresleri kökten başlayan adreslere çeviriyor ve sayfanın aynı dilde karşılığı varsa bağlantıyı oraya yöneltiyor. İspanyolca okuyan ziyaretçi İspanyolca kalıyor.</p>
+    <h2>Her sayfanın başlık bölümüne neler giriyor</h2>
+    <p>Arama motorları dil sürümlerini sayfanın başlık bölümünden öğreniyor. Üretilen her sayfada şunlar var:</p>
+    <ul><li>Kendisine işaret eden asıl adres bağlantısı; böylece kopyalar birbiriyle yarışmıyor.</li><li>Mevcut her dil için, bulunduğu dil dahil, bir alternatif bağlantı.</li><li>İngilizceye, İngilizce yoksa tek dile işaret eden varsayılan alternatif.</li><li>Doğru dil bölgesiyle sosyal medya önizleme etiketleri ve varsa o dile ait önizleme görseli.</li><li>Yazıyı, gezinme yolunu ve soru cevapları tarif eden yapılandırılmış veri.</li></ul>
+    <p>Altmış karakter civarını aşan başlıklar iki nokta gibi doğal bir kırılma yerinde kısaltılıyor, açıklamalar cümle sonunda kesiliyor. Sayfada görünen başlık tam haliyle kalıyor.</p>
+    <h2>Tarihleri bir anlam taşıyan site haritası</h2>
+    <p>Site haritası her adresi alternatifleriyle birlikte listeliyor. Benim önemsediğim ayrıntı son değişiklik tarihi. Her üretim her sayfaya bugünün tarihini basarsa bu tarih hiçbir bilgi taşımaz.</p>
+    <p>Bu yüzden üretici her adres için bir içerik özeti tutan küçük bir dosya saklıyor. Tarih yalnız özet değişince değişiyor. Diskte artık bulunmayan sayfalar kayıttan düşürülüyor, aramada görünmemesi işaretlenen sayfalar listeye alınmıyor. Şu anda dosyada beş yüzden biraz fazla adres var.</p>
+    <h2>Üretilmiş dosyalarla git&#x27;te yaşamak</h2>
+    <p>Barındırma hizmeti depoyu olduğu gibi sunduğu için çıktılar da depoya işleniyor. Windows&#x27;ta bu gürültü yaratıyor: pek çok dosya yalnız satır sonları yüzünden değişmiş görünüyor. Kaydetmeden önce satır sonu farklarını yok sayarak içeriği gerçekten değişen dosyaları listeliyor ve yalnız onları ekliyorum.</p>
+    <p>Aynı alışkanlık sürprizlere karşı da koruyor. Bir yazı değişikliği kımıldamaması gereken sayfalarda da fark gösteriyorsa üreticide bir yan etki vardır ve bunu kısa bir listede fark etmek çok daha kolay.</p>
+    <h2>Veritabanı olmadan etiketler ve ilgili yazılar</h2>
+    <p>Her yazı en çok üç etiket taşıyabiliyor. Etiket kısa bir anahtar; her dilde görünen adı tek bir tabloda duruyor. Yazı tabloda olmayan bir anahtar kullanırsa üretim yazının adını söyleyerek duruyor; böylece bir yazım hatası çevrilmemiş bir etiket doğuramıyor.</p>
+    <p>Yazı listesinde etiketler düğme olarak görünüyor. Birkaç satır JavaScript uymayan girdileri gizliyor ve seçilen etiket adreste kare işaretinden sonra kalıyor; süzülmüş liste paylaşılabiliyor. JavaScript yoksa listenin tamamı gösteriliyor.</p>
+    <p>Her yazının sonunda üretici en çok altı yazı daha seçiyor: önce aynı uygulamayla ilgili olanlar, sonra en son eklenenler. Üretim anında hesaplanan basit bir sıralama bu ve her yeni yazıya eski sayfalardan gelen bağlantılar sağlıyor.</p>
+    <h2>Saatini bekleyen videolar</h2>
+    <p>İngilizce yazıların birçoğunun anlatımlı videosu var. Üretici video kimliklerini ve yayın saatlerini küçük bir kayıtta tutuyor ve yazıya tıklayınca yüklenen bir kutu koyuyor; okuyucu istemedikçe video oynatıcı indirilmiyor.</p>
+    <p>Videolar çoğu kez yayın tarihinden epey önce yükleniyor. Onlar için kutu üretiliyor ama gizli kalıyor ve kısa bir betik yayın saati geçince gösteriyor. O gün siteyi yeniden üretmem gerekmiyor ve okuyucu henüz özel olan bir videonun oynatıcısını görmüyor.</p>
+    <h2>Yine böyle mi yapardım</h2>
+    <p>Bu boyutta bir site için evet. Yazı eklemek bir modül yazıp adını bir listeye eklemek demek. Betikler bir ay sonra da okuyabileceğim kadar sade ve güncellenecek bir bağımlılık ağacı yok.</p>
+    <p>Bedeli, etiketlerden video yerleştirmeye kadar her özelliği benim yazmam. Siteyi birkaç kişi düzenleseydi ya da içerik günde defalarca değişseydi önce hazır bir üreticiye bakardım. Arada bir birkaç içerik yayımlayan tek bir kişi için birkaç betiği anlamak, yarım öğreneceğim bir altyapıyı anlamaktan kolay.</p>
+    
+    <section class="faq"><h2>Sık sorulan sorular</h2><details><summary>hreflang ne işe yarar?</summary><p>Arama motorlarına hangi adreslerin aynı sayfanın başka dillerdeki hali olduğunu söyler; böylece her ziyaretçiye uygun olanı gösterebilirler.</p></details><details><summary>Her dilin ayrı adresi olmalı mı?</summary><p>Evet. Tek adreste metni JavaScript ile değiştirmek arama motoruna dizine ekleyecek tek bir sürüm bırakır.</p></details><details><summary>Site haritasındaki tarih ne zaman değişmeli?</summary><p>Yalnız o sayfanın içeriği değiştiğinde. Her üretimde değişen tarih tarayıcıya hiçbir şey söylemez.</p></details><details><summary>Statik site altyapısı gerekli mi?</summary><p>Küçük bir site için değil. Özellikleri kendiniz yazmaya razıysanız birkaç betik yeter.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender Render&#x27;ından Compose&#x27;a: Sprite Atlası ve Katmanlar</b></div></a></li><li><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</b></div></a></li><li><a href="/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tarayıcıda Oyun Demoları: Kuralları JavaScript&#x27;e Taşımak</b></div></a></li><li><a href="/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Sayfa Başına Tarama Durumu ve ThrottleHost</b></div></a></li><li><a href="/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Java&#x27;dan Kotlin Multiplatform&#x27;a: Sayı Biçimlendirme Tuzakları</b></div></a></li><li><a href="/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Elle Modellemeden 3B Maskot: Yalnızca Blender Betiğiyle</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

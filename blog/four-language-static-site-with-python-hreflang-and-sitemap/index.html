@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Four-Language Static Site in Python: hreflang and Sitemap</title>
+<meta name="description" content="How my small app website is built with plain Python: one command, a folder per language, hreflang links, structured data and an honest sitemap.">
+<link rel="canonical" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="A Four-Language Static Site in Python: hreflang and Sitemap">
+<meta property="og:description" content="How my small app website is built with plain Python: one command, a folder per language, hreflang links, structured data and an honest sitemap.">
+<meta property="og:url" content="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Four-Language Static Site in Python: hreflang and Sitemap">
+<meta name="twitter:description" content="How my small app website is built with plain Python: one command, a folder per language, hreflang links, structured data and an honest sitemap.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "A Four-Language Static Site in Python: hreflang and Sitemap", "description": "How my small app website is built with plain Python: one command, a folder per language, hreflang links, structured data and an honest sitemap.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Dev notes"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "A Four-Language Static Site in Python: hreflang and Sitemap", "item": "https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is hreflang for?", "acceptedAnswer": {"@type": "Answer", "text": "It tells search engines which addresses are the same page in other languages, so they can show the right one to each visitor."}}, {"@type": "Question", "name": "Should every language have its own address?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switching text with JavaScript on one address gives search engines only one version to index."}}, {"@type": "Question", "name": "When should the sitemap date change?", "acceptedAnswer": {"@type": "Answer", "text": "Only when the content of that page changes. A date that changes on every build tells a crawler nothing."}}, {"@type": "Question", "name": "Do I need a static site framework?", "acceptedAnswer": {"@type": "Answer", "text": "Not for a small site. A few scripts are enough if you are happy to write features yourself."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>A Four-Language Static Site in Python: hreflang and Sitemap</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-11-30</p>
+    <p class="tags"><a href="/blog/#devlog">#Dev notes</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">My website holds app pages, guides and articles in English, Turkish, Spanish and Portuguese. There is no site framework behind it, only Python scripts and static hosting. This is how the pieces fit together and which details mattered for search engines.</p>
+    <h2>One command builds everything</h2>
+    <p>A single script runs the others in a fixed order: the home page, the app detail pages, the guides, the blog, a small gift draw tool and finally the language splitter. If any step fails, the build stops there.</p>
+    <p>Before it starts, it deletes the generated language folders completely. That sounds drastic, but it guarantees that a renamed page does not leave a stale copy behind in one language. Everything in those folders can be produced again from the sources, so nothing of value is lost.</p>
+    <h2>Two ways of holding translations</h2>
+    <p>The older pages, the home page and the app pages, are first generated as one document that contains every language at once. Each translated element carries a language attribute. The splitter then makes one copy per language, removes the elements that belong to other languages and writes the result to its own address.</p>
+    <p>Articles and guides work the other way round. Each one is a Python dictionary with a block per language, and the generator writes each language straight to its own folder. This suits long text, because a translator sees one continuous article instead of paragraphs interleaved with three other languages.</p>
+    <p>Both end up in the same shape: English at the root and the other languages under their own folders. A page that exists in only one language, for example an app that is Turkish only, uses that language as its default.</p>
+    <h2>Addresses people can read</h2>
+    <p>Every language gets its own slug, written in that language. The Turkish article lives under a Turkish folder name with a Turkish address, not under an English one with a language code attached. The article module therefore stores four slugs, and the build refuses to guess them.</p>
+    <p>Internal links need care. A relative link that works on the English page can break one folder deeper. The splitter rewrites relative addresses into root based ones and, where a page exists in the same language, points the link there. A visitor reading Spanish stays in Spanish.</p>
+    <h2>What goes into the head of each page</h2>
+    <p>Search engines learn about the language versions from the page head. Each generated page carries:</p>
+    <ul><li>A canonical link to itself, so copies do not compete.</li><li>One alternate link per available language, including the current one.</li><li>A default alternate that points at English, or at the only language if there is no English.</li><li>Social preview tags with the matching locale and, when it exists, a localised preview image.</li><li>Structured data describing the article, its breadcrumbs and its questions and answers.</li></ul>
+    <p>Titles longer than about sixty characters are shortened at a natural break such as a colon, and descriptions are cut at the end of a sentence. The visible heading keeps the full title.</p>
+    <h2>A sitemap whose dates mean something</h2>
+    <p>The sitemap lists every address with its alternates. The detail I care about is the last modified date. If every build stamped today on every page, the date would carry no information at all.</p>
+    <p>So the generator keeps a small file with a content hash per address. The date changes only when the hash changes. Pages that no longer exist on disk are dropped from the registry, and pages marked to stay out of search are not listed. At the moment the file holds a little over five hundred addresses.</p>
+    <h2>Living with generated files in git</h2>
+    <p>The output is committed, because the host serves the repository as it is. On Windows this creates noise: many files show as changed only because of line endings. Before committing I list the files whose content really differs, ignoring carriage returns, and add just those.</p>
+    <p>The same habit protects against surprises. If an article change shows modifications in pages that should not have moved, something in the generator has a side effect, and it is much easier to notice with a short list.</p>
+    <h2>Tags and related articles without a database</h2>
+    <p>Each article may carry up to three tags. A tag is a short key, and its visible name in each language lives in one table. If an article uses a key that is not in the table, the build stops with the article name, so a typing mistake cannot produce an untranslated label.</p>
+    <p>The article list shows the tags as buttons. A few lines of JavaScript hide the entries that do not match, and the chosen tag stays in the address after the hash, so a filtered list can be shared. Without JavaScript the full list is simply shown.</p>
+    <p>At the end of each article the generator picks up to six others: those about the same app come first, then the most recently added ones. It is a simple sort, computed at build time, and it gives every new article incoming links from older pages.</p>
+    <h2>Videos that wait for their time</h2>
+    <p>Many English articles have a narrated video. The generator keeps a small record of video identifiers and publication times, and places a click to load box in the article, so no video player is downloaded until a reader asks for it.</p>
+    <p>Videos are often uploaded well before their release. For those the box is generated but hidden, and a short script reveals it once the release time has passed. I do not need to rebuild the site on the day, and a reader never sees a player for a video that is still private.</p>
+    <h2>Would I do it this way again</h2>
+    <p>For a site of this size, yes. Adding an article means writing one module and adding its name to a list. The scripts are plain enough that I can read them a month later, and there is no dependency tree to update.</p>
+    <p>The cost is that every feature, from tags to video embeds, is something I write. If several people edited the site, or if the content changed many times a day, I would look for a ready made generator first. For one person publishing a few pieces at a time, a handful of scripts is easier to understand than a framework I would only half learn.</p>
+    
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>What is hreflang for?</summary><p>It tells search engines which addresses are the same page in other languages, so they can show the right one to each visitor.</p></details><details><summary>Should every language have its own address?</summary><p>Yes. Switching text with JavaScript on one address gives search engines only one version to index.</p></details><details><summary>When should the sitemap date change?</summary><p>Only when the content of that page changes. A date that changes on every build tells a crawler nothing.</p></details><details><summary>Do I need a static site framework?</summary><p>Not for a small site. A few scripts are enough if you are happy to write features yourself.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>From Blender Renders to Compose: Sprite Atlas and Layers</b></div></a></li><li><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</b></div></a></li><li><a href="/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Browser Game Demos: Porting App Rules to JavaScript</b></div></a></li><li><a href="/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Crawl Status per Page and ThrottleHost</b></div></a></li><li><a href="/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Java to Kotlin Multiplatform: Number Formatting Traps</b></div></a></li><li><a href="/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>3D Mascots With Only Blender Python Scripts, No Modelling</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

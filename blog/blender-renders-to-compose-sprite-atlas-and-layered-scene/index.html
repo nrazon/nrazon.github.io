@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Blender Renders to Compose: Sprite Atlas and Layers</title>
+<meta name="description" content="How 3D renders become a 2D game scene in Compose: WebP sprite atlases, background layers for depth, a small layout file and a size budget.">
+<link rel="canonical" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="From Blender Renders to Compose: Sprite Atlas and Layers">
+<meta property="og:description" content="How 3D renders become a 2D game scene in Compose: WebP sprite atlases, background layers for depth, a small layout file and a size budget.">
+<meta property="og:url" content="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Blender Renders to Compose: Sprite Atlas and Layers">
+<meta name="twitter:description" content="How 3D renders become a 2D game scene in Compose: WebP sprite atlases, background layers for depth, a small layout file and a size budget.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "From Blender Renders to Compose: Sprite Atlas and Layers", "description": "How 3D renders become a 2D game scene in Compose: WebP sprite atlases, background layers for depth, a small layout file and a size budget.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Jetpack Compose, Game design, Android"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "From Blender Renders to Compose: Sprite Atlas and Layers", "item": "https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a sprite atlas?", "acceptedAnswer": {"@type": "Answer", "text": "One image that holds many animation frames in a grid. The game draws one rectangle of it at a time."}}, {"@type": "Question", "name": "Does a small file mean small memory use?", "acceptedAnswer": {"@type": "Answer", "text": "No. A decoded image uses memory according to its pixel size, usually four bytes per pixel."}}, {"@type": "Question", "name": "How do 2D layers create depth?", "acceptedAnswer": {"@type": "Answer", "text": "By moving the near layer more than the far one when the view shifts, and by drawing characters between layers."}}, {"@type": "Question", "name": "Why generate the layout file from the renderer?", "acceptedAnswer": {"@type": "Answer", "text": "So that positions stay correct when a scene is rendered again, without editing numbers in the app by hand."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>From Blender Renders to Compose: Sprite Atlas and Layers</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-11-30</p>
+    <p class="tags"><a href="/blog/#compose">#Jetpack Compose</a><a href="/blog/#game-design">#Game design</a><a href="/blog/#android">#Android</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">The walking game I am building looks three dimensional but draws only flat images. Blender renders the pieces, a Python script packs them and Compose puts them together. This is the path from a render to a frame on screen, with the numbers that shaped it.</p>
+    <h2>Two folders with different rules</h2>
+    <p>The raw renders stay outside git. Today that folder is close to four hundred megabytes of PNG files, and it can be produced again from the Blender scripts. The folder that ships with the app is in the repository: about twenty one megabytes in under five hundred files.</p>
+    <p>One Python script connects them. It deletes the output folder and builds it again from the raw renders, which keeps it honest: nothing stays in the app that no longer has a source. The price is that a full run takes around twenty minutes on my machine, so a stopped run has to be restored from git.</p>
+    <h2>Animation as an atlas</h2>
+    <p>Each companion has four animations: idle, walking seen from behind, joy and sleep. Every animation is twenty four rendered frames. The script resizes each frame to 420 pixels and pastes them into one image, six columns by four rows.</p>
+    <p>In the game, drawing a frame means choosing a rectangle inside that image. The column is the frame number modulo six and the row is the frame number divided by six. There is one file to load per animation instead of twenty four.</p>
+    <p>The memory cost is the part to watch. An atlas of that size is 2520 by 1680 pixels, which is about seventeen megabytes once decoded, however small the file is on disk. So screens that show several companions at once use a second, smaller atlas of 260 pixel frames, and lists use a single thumbnail.</p>
+    <h2>A scene in layers</h2>
+    <p>A viewpoint is rendered as three separate images: far, middle and front. Between them the game draws other things. The object found at a stop sits on the middle layer, the companion walks in front of it, and the front leaves are drawn last, so the character really is inside the landscape.</p>
+    <p>The same viewpoint exists for morning and evening. The companion is not rendered twice: in the evening a colour matrix warms it by reducing green and blue a little.</p>
+    <h2>Cheap depth</h2>
+    <p>Layers also give a sense of depth when the phone tilts. The far layer moves a few pixels, the middle layer stays still and the front layer moves the most. The moving layers are drawn slightly larger than the screen so that no edge opens up.</p>
+    <p>The front layer also sways by under half a degree on a slow sine wave. It is a very small effect, and it is what makes a still picture feel like a place with air in it.</p>
+    <h2>A layout file instead of guesses</h2>
+    <p>The renderer knows where things are, so it writes that down. A small text file records, for a design area of 1080 by 2340, the box of each object, the ground point of each companion, and for every viewpoint a list of points along the path with their depth.</p>
+    <p>The size of the companion on screen follows from that depth and the focal length of the camera. Nothing is placed by eye in the app code. When a viewpoint is rendered again, the numbers come with it.</p>
+    <h2>Cleaning renders before they ship</h2>
+    <p>Raw renders need small repairs, and doing them in the script means they are never done by hand twice:</p>
+    <ul><li>Very faint pixels left by the shadow catcher are removed, so objects have no grey haze around them.</li><li>Objects are cropped to their content, with one shared box for morning and evening so they do not jump.</li><li>The ground line of each companion is measured from the first idle frame.</li><li>Distant hills in the evening get a blue grey tint with a soft mask.</li><li>Stickers for the journal get a white outline and a soft shadow, drawn with image filters.</li></ul>
+    <h2>Timing and the ground under the feet</h2>
+    <p>Each animation has its own frame duration. Idle moves slowly, at 110 milliseconds a frame, walking and joy are quicker at 75, and sleep is the slowest at 160. The current frame is simply the elapsed time divided by that duration, wrapped around twenty four.</p>
+    <p>A rendered character has no contact shadow once it is cut out, so it can look as if it floats. The game draws a soft dark ellipse under the feet, a little under half as wide as the companion. It is one line of drawing code and it does more for the sense of weight than any extra frame.</p>
+    <p>The sky is not rendered at all. It is a vertical gradient drawn in code, with one pair of colours for the morning and another for the evening. A gradient costs almost nothing, while a rendered sky would be a large image for something with no detail.</p>
+    <h2>Adding a new region</h2>
+    <p>The game now has six regions. Each one has the same shape of data: three viewpoints in two times of day, three layers each, its own objects, a map and a few postcards. The path and the height of the ground are kept identical to the first region, so the layout numbers and the walking logic keep working.</p>
+    <p>That decision was the most useful one in the whole pipeline. A new region is mostly a new set of renders and an export step, not new code, and the tests complain if a picture or a text that a region needs is missing.</p>
+    <h2>What I would keep</h2>
+    <p>Everything is exported as WebP with transparency, with quality set per kind of image: a little lower for large backgrounds, higher for small objects that are looked at closely.</p>
+    <p>The approach suits a game where the camera never moves freely. It would be the wrong choice if players could rotate the world. Within that limit, a phone draws a handful of images per frame, and all the expensive lighting was paid for once, on my computer.</p>
+    
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>What is a sprite atlas?</summary><p>One image that holds many animation frames in a grid. The game draws one rectangle of it at a time.</p></details><details><summary>Does a small file mean small memory use?</summary><p>No. A decoded image uses memory according to its pixel size, usually four bytes per pixel.</p></details><details><summary>How do 2D layers create depth?</summary><p>By moving the near layer more than the far one when the view shifts, and by drawing characters between layers.</p></details><details><summary>Why generate the layout file from the renderer?</summary><p>So that positions stay correct when a scene is rendered again, without editing numbers in the app by hand.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Four-Language Static Site in Python: hreflang and Sitemap</b></div></a></li><li><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</b></div></a></li><li><a href="/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Browser Game Demos: Porting App Rules to JavaScript</b></div></a></li><li><a href="/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Bing GetUrlInfo: Crawl Status per Page and ThrottleHost</b></div></a></li><li><a href="/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Java to Kotlin Multiplatform: Number Formatting Traps</b></div></a></li><li><a href="/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>3D Mascots With Only Blender Python Scripts, No Modelling</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>
