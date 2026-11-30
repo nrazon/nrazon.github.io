@@ -9,7 +9,7 @@ POST = {"tags": ["devlog"],
         "sections": [
             {"h": "One command builds everything", "p": [
                 "A single script runs the others in a fixed order: the home page, the app detail pages, the guides, the blog, a small gift draw tool and finally the language splitter. If any step fails, the build stops there.",
-                "Before it starts, it deletes the generated language folders completely. That sounds drastic, but it guarantees that a renamed page does not leave a stale copy behind in one language. Everything in those folders can be produced again from the sources, so nothing of value is lost."]},
+                "Before it starts, it deletes the generated language folders completely. That sounds drastic, but it guarantees that a renamed page does not leave a stale copy behind in the translated folders. The English pages at the root are not cleared this way. Everything in those folders can be produced again from the sources, so nothing of value is lost."]},
             {"h": "Two ways of holding translations", "p": [
                 "The older pages, the home page and the app pages, are first generated as one document that contains every language at once. Each translated element carries a language attribute. The splitter then makes one copy per language, removes the elements that belong to other languages and writes the result to its own address.",
                 "Articles and guides work the other way round. Each one is a Python dictionary with a block per language, and the generator writes each language straight to its own folder. This suits long text, because a translator sees one continuous article instead of paragraphs interleaved with three other languages."],
@@ -57,7 +57,7 @@ POST = {"tags": ["devlog"],
         "sections": [
             {"h": "Her şeyi tek komut üretiyor", "p": [
                 "Tek bir betik diğerlerini sabit bir sırayla çalıştırıyor: ana sayfa, uygulama ayrıntı sayfaları, rehberler, yazılar, küçük bir çekiliş aracı ve en son dil ayırıcı. Adımlardan biri hata verirse üretim orada duruyor.",
-                "Başlamadan önce üretilmiş dil klasörlerini tamamen siliyor. Sert görünse de adı değişen bir sayfanın tek bir dilde eski kopya bırakmamasını garanti ediyor. O klasörlerdeki her şey kaynaklardan yeniden üretilebildiği için değerli bir şey kaybolmuyor."]},
+                "Başlamadan önce üretilmiş dil klasörlerini tamamen siliyor. Sert görünse de adı değişen bir sayfanın çeviri klasörlerinde eski kopya bırakmamasını garanti ediyor. Kökteki İngilizce sayfalar bu yolla temizlenmiyor. O klasörlerdeki her şey kaynaklardan yeniden üretilebildiği için değerli bir şey kaybolmuyor."]},
             {"h": "Çevirileri tutmanın iki yolu", "p": [
                 "Eski sayfalar, yani ana sayfa ve uygulama sayfaları, önce bütün dilleri bir arada içeren tek bir belge olarak üretiliyor. Çevrilen her öğe bir dil niteliği taşıyor. Ayırıcı sonra her dil için bir kopya alıyor, başka dillere ait öğeleri siliyor ve sonucu o dilin kendi adresine yazıyor.",
                 "Yazılar ve rehberler tersine çalışıyor. Her biri dil başına bir blok içeren bir Python sözlüğü ve üretici her dili doğrudan kendi klasörüne yazıyor. Bu uzun metne daha uygun; çeviren kişi üç dille iç içe geçmiş paragraflar yerine kesintisiz tek bir yazı görüyor."],
@@ -105,7 +105,7 @@ POST = {"tags": ["devlog"],
         "sections": [
             {"h": "Una sola orden lo construye todo", "p": [
                 "Un script ejecuta a los demás en un orden fijo: la página de inicio, las fichas de las apps, las guías, el blog, una pequeña herramienta de sorteo y por último el separador de idiomas. Si un paso falla, la construcción se detiene ahí.",
-                "Antes de empezar borra por completo las carpetas de idiomas generadas. Suena drástico, pero garantiza que una página renombrada no deje una copia antigua en un solo idioma. Todo lo que hay en esas carpetas puede volver a generarse desde las fuentes, así que no se pierde nada valioso."]},
+                "Antes de empezar borra por completo las carpetas de idiomas generadas. Suena drástico, pero garantiza que una página renombrada no deje una copia antigua en las carpetas traducidas. Las páginas en inglés de la raíz no se limpian así. Todo lo que hay en esas carpetas puede volver a generarse desde las fuentes, así que no se pierde nada valioso."]},
             {"h": "Dos formas de guardar las traducciones", "p": [
                 "Las páginas más antiguas, la de inicio y las de las apps, se generan primero como un único documento que contiene todos los idiomas a la vez. Cada elemento traducido lleva un atributo de idioma. El separador hace después una copia por idioma, elimina los elementos de los demás y guarda el resultado en su propia dirección.",
                 "Los artículos y las guías funcionan al revés. Cada uno es un diccionario de Python con un bloque por idioma, y el generador escribe cada idioma directamente en su carpeta. Va mejor para textos largos, porque quien traduce ve un artículo seguido y no párrafos mezclados con otros tres idiomas."],
@@ -153,7 +153,7 @@ POST = {"tags": ["devlog"],
         "sections": [
             {"h": "Um comando constrói tudo", "p": [
                 "Um script executa os outros numa ordem fixa: a página inicial, as páginas dos apps, os guias, o blog, uma pequena ferramenta de sorteio e por último o separador de idiomas. Se uma etapa falha, a construção para ali.",
-                "Antes de começar, ele apaga por completo as pastas de idiomas geradas. Parece radical, mas garante que uma página renomeada não deixe uma cópia antiga em um único idioma. Tudo o que está nessas pastas pode ser gerado de novo a partir das fontes, então nada de valor se perde."]},
+                "Antes de começar, ele apaga por completo as pastas de idiomas geradas. Parece radical, mas garante que uma página renomeada não deixe uma cópia antiga nas pastas traduzidas. As páginas em inglês na raiz não são limpas dessa forma. Tudo o que está nessas pastas pode ser gerado de novo a partir das fontes, então nada de valor se perde."]},
             {"h": "Duas formas de guardar traduções", "p": [
                 "As páginas mais antigas, a inicial e as dos apps, são geradas primeiro como um único documento que contém todos os idiomas ao mesmo tempo. Cada elemento traduzido leva um atributo de idioma. O separador faz então uma cópia por idioma, remove os elementos dos outros e grava o resultado no próprio endereço.",
                 "Artigos e guias funcionam ao contrário. Cada um é um dicionário em Python com um bloco por idioma, e o gerador grava cada idioma direto na sua pasta. Isso combina com textos longos, porque quem traduz vê um artigo corrido em vez de parágrafos intercalados com outros três idiomas."],

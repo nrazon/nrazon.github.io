@@ -3600,11 +3600,11 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/": {
-  "hash": "00d15954498d7ad2ffb28b3aea0db63c",
+  "hash": "d378ecd07165e458718d70345ba63288",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/": {
-  "hash": "59a190e7851c76f110ece8a774b14195",
+  "hash": "33ebe4825ccb01b1b42584d25af42993",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/": {
@@ -3616,7 +3616,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/": {
-  "hash": "bc4c42a71390d739ff596066ee912e6a",
+  "hash": "0a43dedb5f987ce260a849934edd3dce",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/": {
@@ -3624,11 +3624,11 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/": {
-  "hash": "a993ec4a967ae623688497c388575236",
+  "hash": "9e84963da640f275d596ca42451fc3cd",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/": {
-  "hash": "74e2b100dc59afbb7c467bac9785c64f",
+  "hash": "ad4c9f800d36ea0b1b02e3022e63b3de",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/": {
@@ -3636,7 +3636,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/": {
-  "hash": "0a32fdadd4cd6508184fa0703d3afd51",
+  "hash": "eabc1e9a51a13d912edc095fe383bfe7",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/": {
@@ -3644,11 +3644,11 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/": {
-  "hash": "3008b7b1c69e93232cd58e6e3b2998ec",
+  "hash": "6fe77210364dfc68caf43bd38731402a",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/": {
-  "hash": "a9078ccd494accb5ad7d2bad72580987",
+  "hash": "6271a71409e1c8072133b3bc63f51ab9",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/": {
@@ -3656,11 +3656,11 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/": {
-  "hash": "4aa74f977a2d571dd630151d5a924ca0",
+  "hash": "20c258d314076638e3abfebf722d252e",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/": {
-  "hash": "8459f598b5c828509fb86b2b35ec955a",
+  "hash": "6a10d296e569468249aae441d9a15acd",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/": {
@@ -3672,11 +3672,11 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/": {
-  "hash": "6e510d883fde9c6255f81051cc010304",
+  "hash": "b251a57ab34650e930b680ce74ee306f",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/": {
-  "hash": "17084bfc64892811c5b89e97ee35ae9d",
+  "hash": "84635384ca6afa19ebcd0b8bc1dd7ca7",
   "date": "2026-11-30"
  }
 }

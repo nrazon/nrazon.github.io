@@ -58,7 +58,7 @@
     <p>The same viewpoint exists for morning and evening. The companion is not rendered twice: in the evening a colour matrix warms it by reducing green and blue a little.</p>
     <h2>Cheap depth</h2>
     <p>Layers also give a sense of depth when the phone tilts. The far layer moves a few pixels, the middle layer stays still and the front layer moves the most. The moving layers are drawn slightly larger than the screen so that no edge opens up.</p>
-    <p>The front layer also sways by under half a degree on a slow sine wave. It is a very small effect, and it is what makes a still picture feel like a place with air in it.</p>
+    <p>The front layer also sways by under half a degree on a slow sine wave. It is a very small effect, and it is what makes a still picture feel like a place with air in it. To be honest about the tilt: on my own phone only the front layer visibly moves.</p>
     <h2>A layout file instead of guesses</h2>
     <p>The renderer knows where things are, so it writes that down. A small text file records, for a design area of 1080 by 2340, the box of each object, the ground point of each companion, and for every viewpoint a list of points along the path with their depth.</p>
     <p>The size of the companion on screen follows from that depth and the focal length of the camera. Nothing is placed by eye in the app code. When a viewpoint is rendered again, the numbers come with it.</p>

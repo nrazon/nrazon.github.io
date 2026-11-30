@@ -19,7 +19,7 @@ POST = {"tags": ["compose", "game-design", "android"],
                 "The same viewpoint exists for morning and evening. The companion is not rendered twice: in the evening a colour matrix warms it by reducing green and blue a little."]},
             {"h": "Cheap depth", "p": [
                 "Layers also give a sense of depth when the phone tilts. The far layer moves a few pixels, the middle layer stays still and the front layer moves the most. The moving layers are drawn slightly larger than the screen so that no edge opens up.",
-                "The front layer also sways by under half a degree on a slow sine wave. It is a very small effect, and it is what makes a still picture feel like a place with air in it."]},
+                "The front layer also sways by under half a degree on a slow sine wave. It is a very small effect, and it is what makes a still picture feel like a place with air in it. To be honest about the tilt: on my own phone only the front layer visibly moves."]},
             {"h": "A layout file instead of guesses", "p": [
                 "The renderer knows where things are, so it writes that down. A small text file records, for a design area of 1080 by 2340, the box of each object, the ground point of each companion, and for every viewpoint a list of points along the path with their depth.",
                 "The size of the companion on screen follows from that depth and the focal length of the camera. Nothing is placed by eye in the app code. When a viewpoint is rendered again, the numbers come with it."]},
@@ -67,7 +67,7 @@ POST = {"tags": ["compose", "game-design", "android"],
                 "Aynı görüş noktasının sabah ve akşam hali var. Yoldaş iki kez render edilmiyor: akşam bir renk matrisi yeşil ve maviyi biraz azaltarak onu sıcaklaştırıyor."]},
             {"h": "Ucuz derinlik", "p": [
                 "Katmanlar telefon eğilince derinlik duygusu da veriyor. Uzak katman birkaç piksel kayıyor, orta katman yerinde duruyor, ön katman en çok kayıyor. Hareket eden katmanlar kenar açılmasın diye ekrandan biraz büyük çiziliyor.",
-                "Ön katman ayrıca yavaş bir sinüs dalgasıyla yarım dereceden az salınıyor. Çok küçük bir etki, ama durağan bir resmi havası olan bir yer gibi hissettiren de bu."]},
+                "Ön katman ayrıca yavaş bir sinüs dalgasıyla yarım dereceden az salınıyor. Çok küçük bir etki, ama durağan bir resmi havası olan bir yer gibi hissettiren de bu. Eğme konusunda dürüst olmak gerekirse: kendi telefonumda gözle görülür biçimde yalnız ön katman kayıyor."]},
             {"h": "Tahmin yerine yerleşim dosyası", "p": [
                 "Render eden program nesnelerin nerede olduğunu biliyor, o halde bunu yazıyor. Küçük bir metin dosyası, 1080'e 2340'lık tasarım alanı için her nesnenin kutusunu, her yoldaşın zemin noktasını ve her görüş noktasında yol boyunca derinliğiyle birlikte bir nokta listesini tutuyor.",
                 "Yoldaşın ekrandaki boyu bu derinlikten ve kameranın odak uzaklığından çıkıyor. Uygulama kodunda hiçbir şey göz kararı yerleştirilmiyor. Bir görüş noktası yeniden render edildiğinde sayılar da onunla geliyor."]},
@@ -115,7 +115,7 @@ POST = {"tags": ["compose", "game-design", "android"],
                 "El mismo punto de vista existe de mañana y de tarde. El compañero no se renderiza dos veces: por la tarde una matriz de color lo entibia reduciendo un poco el verde y el azul."]},
             {"h": "Profundidad barata", "p": [
                 "Las capas dan además sensación de profundidad cuando se inclina el teléfono. La capa lejana se mueve unos píxeles, la intermedia se queda quieta y la delantera es la que más se mueve. Las capas móviles se dibujan algo más grandes que la pantalla para que no aparezca ningún borde.",
-                "La capa delantera además se balancea menos de medio grado siguiendo una onda lenta. Es un efecto muy pequeño y es lo que hace que una imagen fija parezca un lugar con aire."]},
+                "La capa delantera además se balancea menos de medio grado siguiendo una onda lenta. Es un efecto muy pequeño y es lo que hace que una imagen fija parezca un lugar con aire. Siendo sincero con la inclinación: en mi propio teléfono solo la capa delantera se mueve de forma visible."]},
             {"h": "Un archivo de disposición en vez de suposiciones", "p": [
                 "El programa que renderiza sabe dónde está cada cosa, así que lo apunta. Un pequeño archivo de texto guarda, para un área de diseño de 1080 por 2340, la caja de cada objeto, el punto de apoyo de cada compañero y, para cada punto de vista, una lista de puntos del camino con su profundidad.",
                 "El tamaño del compañero en pantalla sale de esa profundidad y de la distancia focal de la cámara. En el código de la app nada se coloca a ojo. Cuando se vuelve a renderizar un punto de vista, las cifras vienen con él."]},
@@ -163,7 +163,7 @@ POST = {"tags": ["compose", "game-design", "android"],
                 "O mesmo ponto de vista existe de manhã e à tarde. O companheiro não é renderizado duas vezes: à tarde uma matriz de cor o aquece reduzindo um pouco o verde e o azul."]},
             {"h": "Profundidade barata", "p": [
                 "As camadas também dão sensação de profundidade quando o telefone inclina. A camada distante se move alguns pixels, a intermediária fica parada e a frontal é a que mais se move. As camadas móveis são desenhadas um pouco maiores que a tela para que nenhuma borda apareça.",
-                "A camada frontal ainda balança menos de meio grau numa onda lenta. É um efeito bem pequeno, e é ele que faz uma imagem parada parecer um lugar com ar."]},
+                "A camada frontal ainda balança menos de meio grau numa onda lenta. É um efeito bem pequeno, e é ele que faz uma imagem parada parecer um lugar com ar. Para ser sincero sobre a inclinação: no meu próprio telefone, só a camada frontal se move de forma visível."]},
             {"h": "Um arquivo de layout em vez de palpites", "p": [
                 "O programa que renderiza sabe onde cada coisa está, então anota. Um pequeno arquivo de texto guarda, para uma área de desenho de 1080 por 2340, a caixa de cada objeto, o ponto de apoio de cada companheiro e, para cada ponto de vista, uma lista de pontos do caminho com a profundidade.",
                 "O tamanho do companheiro na tela vem dessa profundidade e da distância focal da câmera. No código do app nada é posicionado no olho. Quando um ponto de vista é renderizado de novo, os números vêm junto."]},

@@ -56,7 +56,7 @@
     <p>El mismo punto de vista existe de mañana y de tarde. El compañero no se renderiza dos veces: por la tarde una matriz de color lo entibia reduciendo un poco el verde y el azul.</p>
     <h2>Profundidad barata</h2>
     <p>Las capas dan además sensación de profundidad cuando se inclina el teléfono. La capa lejana se mueve unos píxeles, la intermedia se queda quieta y la delantera es la que más se mueve. Las capas móviles se dibujan algo más grandes que la pantalla para que no aparezca ningún borde.</p>
-    <p>La capa delantera además se balancea menos de medio grado siguiendo una onda lenta. Es un efecto muy pequeño y es lo que hace que una imagen fija parezca un lugar con aire.</p>
+    <p>La capa delantera además se balancea menos de medio grado siguiendo una onda lenta. Es un efecto muy pequeño y es lo que hace que una imagen fija parezca un lugar con aire. Siendo sincero con la inclinación: en mi propio teléfono solo la capa delantera se mueve de forma visible.</p>
     <h2>Un archivo de disposición en vez de suposiciones</h2>
     <p>El programa que renderiza sabe dónde está cada cosa, así que lo apunta. Un pequeño archivo de texto guarda, para un área de diseño de 1080 por 2340, la caja de cada objeto, el punto de apoyo de cada compañero y, para cada punto de vista, una lista de puntos del camino con su profundidad.</p>
     <p>El tamaño del compañero en pantalla sale de esa profundidad y de la distancia focal de la cámara. En el código de la app nada se coloca a ojo. Cuando se vuelve a renderizar un punto de vista, las cifras vienen con él.</p>

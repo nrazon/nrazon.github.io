@@ -71,7 +71,7 @@
     <p>The function is a suspending function, since reading shared resources is asynchronous. That is why the conversion happens in a coroutine and not while the screen is being composed.</p>
     <h2>Theme changes and recomposition</h2>
     <p>While the page is being prepared the screen draws nothing for a moment. Once the inlined text is ready, the full document is built from it and from the current colours. Both the content and the dark mode flag are keys of the remembered value, so switching the system theme rebuilds the document without reading the files again.</p>
-    <p>The views then compare the new string with what they already show. Without that comparison, any unrelated recomposition could reload the page and throw the reader back to the top, which is the sort of bug that only appears when someone is halfway down a long page.</p>
+    <p>The iOS view then compares the new string with the last one it loaded; the Android wrapper in this app has no such check. Without that comparison, any unrelated recomposition could reload the page and throw the reader back to the top, which is the sort of bug that only appears when someone is halfway down a long page.</p>
     <h2>Testing without a phone</h2>
     <p>My store screenshots are produced by a test that runs on the computer. There the page is rendered with a base element that points at the resource folder on disk, so the same page builder can be used without inlining. That works because the test knows the real path.</p>
     <p>That is exactly the difference between the two situations. When you control the file location, a base address is fine. Inside an installed app on two platforms, a self contained string removes a whole class of path problems.</p>
