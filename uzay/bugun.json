@@ -1,7 +1,16 @@
 {
- "uretim": "2026-11-29T14:15:44Z",
+ "uretim": "2026-11-30T16:55:27Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-11-30",
+   "baslik": "Supermoon Before Star Cluster",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "ozet_en": "Explanation: Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance.",
+   "kredi": "Zubuyer Kaolin",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-11-29",
    "baslik": "Barnard 68: Dark Molecular Cloud",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune/",
    "ozet_en": "Explanation: Cruising through the outer solar system, the Voyager 2 spacecraft made its closest approach to Neptune on August 25, 1989, the only spacecraft to visit the most distant ice giant planet.",
    "kredi": "Assembly/Processing - Rolf Olsen,Data - Voyager 2, NASA Planetary Data System",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-11-20",
-   "baslik": "V-G-R",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
-   "ozet_en": "Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory are read V-G-R.",
-   "kredi": "Apostolos Kyriazis",
    "nasa_kaynakli": false
   }
  ],
@@ -192,10 +192,24 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-11-29",
-   "2026-12-13"
+   "2026-11-30",
+   "2026-12-14"
   ],
   "liste": [
+   {
+    "ad": "(2026 WJ4)",
+    "tarih": "2026-Nov-30 02:22",
+    "mesafe_ay": 0.3,
+    "hiz_kms": 7.0,
+    "cap_m": 2
+   },
+   {
+    "ad": "(2026 WR4)",
+    "tarih": "2026-Nov-30 15:55",
+    "mesafe_ay": 14.1,
+    "hiz_kms": 7.5,
+    "cap_m": 19
+   },
    {
     "ad": "(2025 CP1)",
     "tarih": "2026-Nov-30 17:53",
@@ -204,11 +218,18 @@
     "cap_m": 6
    },
    {
+    "ad": "(2026 WK4)",
+    "tarih": "2026-Dec-01 18:05",
+    "mesafe_ay": 7.4,
+    "hiz_kms": 14.5,
+    "cap_m": 20
+   },
+   {
     "ad": "(2026 WK1)",
-    "tarih": "2026-Dec-03 12:44",
+    "tarih": "2026-Dec-03 12:43",
     "mesafe_ay": 5.3,
     "hiz_kms": 6.3,
-    "cap_m": 25
+    "cap_m": 24
    },
    {
     "ad": "(2019 XF2)",
@@ -216,6 +237,13 @@
     "mesafe_ay": 3.1,
     "hiz_kms": 10.2,
     "cap_m": 14
+   },
+   {
+    "ad": "(2026 WN4)",
+    "tarih": "2026-Dec-05 07:55",
+    "mesafe_ay": 6.6,
+    "hiz_kms": 6.5,
+    "cap_m": 13
    },
    {
     "ad": "(2023 XH3)",
@@ -246,25 +274,11 @@
     "cap_m": 379
    },
    {
-    "ad": "(2026 WB4)",
-    "tarih": "2026-Dec-11 17:02",
-    "mesafe_ay": 7.5,
-    "hiz_kms": 3.1,
-    "cap_m": 16
-   },
-   {
-    "ad": "(2010 VQ)",
-    "tarih": "2026-Dec-12 04:55",
-    "mesafe_ay": 4.6,
-    "hiz_kms": 4.3,
-    "cap_m": 10
-   },
-   {
-    "ad": "(2025 XN6)",
-    "tarih": "2026-Dec-12 22:26",
-    "mesafe_ay": 6.9,
-    "hiz_kms": 12.2,
-    "cap_m": 5
+    "ad": "(2026 WQ4)",
+    "tarih": "2026-Dec-10 01:54",
+    "mesafe_ay": 11.8,
+    "hiz_kms": 13.9,
+    "cap_m": 33
    }
   ],
   "kredi": "NASA/JPL CNEOS"
@@ -382,25 +396,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-11-28T21:05:16.896192",
-  "MEAN_MOTION": 15.49647047,
-  "ECCENTRICITY": 0.0007434,
-  "INCLINATION": 51.6313,
-  "RA_OF_ASC_NODE": 205.0615,
-  "ARG_OF_PERICENTER": 75.453,
-  "MEAN_ANOMALY": 284.7282,
+  "EPOCH": "2026-11-30T02:29:40.434144",
+  "MEAN_MOTION": 15.49657432,
+  "ECCENTRICITY": 0.00074348,
+  "INCLINATION": 51.6306,
+  "RA_OF_ASC_NODE": 198.9932,
+  "ARG_OF_PERICENTER": 79.6878,
+  "MEAN_ANOMALY": 280.4949,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 59728,
-  "BSTAR": 9.3977e-05,
-  "MEAN_MOTION_DOT": 4.847e-05,
+  "REV_AT_EPOCH": 59747,
+  "BSTAR": 8.8985723e-05,
+  "MEAN_MOTION_DOT": 4.567e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-11-28",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-11-28&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-11-29",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-11-29&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
