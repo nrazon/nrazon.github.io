@@ -113,6 +113,12 @@
    "tr": "/tr/rehber/snowlings-yilbasi-geri-sayimi-ve-kis-takvimi-kullanimi/",
    "es": "/es/guias/snowlings-cuenta-atras-ano-nuevo-y-calendario-de-invierno/",
    "pt": "/pt/guias/snowlings-contagem-regressiva-ano-novo-e-calendario-de-inverno/"
+  },
+  "lumisprigs": {
+   "en": "/guides/how-to-play-lumisprigs-merge-puzzle/",
+   "tr": "/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+   "es": "/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+   "pt": "/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
   }
  },
  "pages": [
@@ -1833,6 +1839,50 @@
    "hash": "f36b6868791f8e5c3f858c6b2aea96ba"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
+   },
+   "default": "en",
+   "hash": "ae192baf9aa19c73b96691cf85b6793f"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
+   },
+   "default": "en",
+   "hash": "1750d8407e671e68bf7dfb7c771787b2"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
+   },
+   "default": "en",
+   "hash": "059e47ddc3c8e8c72d65d812fd36b88d"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
+   },
+   "default": "en",
+   "hash": "b80ddc6779ed6c7c9071d3a0878be412"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -1841,7 +1891,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "11b006e4872b20a2abc31d558206485b"
+   "hash": "0597aa8ff94797726faefe9c6423797e"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -1852,7 +1902,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "583e4eca7824392ca8cc85afe98bebb7"
+   "hash": "267085fcf4908889117f3fbf56f5b4b0"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -1863,7 +1913,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "0b297f1dcaa0082abee1d85502cd85bc"
+   "hash": "6b7a4f101bab6c70e64a22f2785ec107"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -1874,7 +1924,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "ddc66bfc9a3d7fe37768edd1cc977388"
+   "hash": "5e0e5954077801ab6ed8189f2391e020"
   }
  ],
  "index": {

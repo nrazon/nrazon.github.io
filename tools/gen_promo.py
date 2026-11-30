@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('lumisprigs', 'Lumisprigs', 'com.lumisprigs.nesimapps', 'Lumisprigs'),
     ('flowlings', 'Flowlings', 'com.flowlings.nesimapps', 'Flowlings'),
     ('slinglings','Slinglings', 'com.slinglings.nesimapps', 'Slinglings'),
     ('snowlings', 'Snowlings', 'com.snowlings.nesimapps', 'Snowlings'),
@@ -27,6 +28,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'lumisprigs': ('Sevimli parçaları birleştir, zincir kur ve altı uçan adayı süsle.',
+                   'Merge cute pieces, chain big combos and decorate six floating islands.',
+                   'Une piezas adorables, encadena combos y decora seis islas flotantes.',
+                   'Junte peças fofas, faça combos em cadeia e decore seis ilhas flutuantes.'),
     'flowlings': ('Boru döşe, uykulu bitki dostlara enerji ulaştır, çiçek açışlarını izle.',
                   'Lay pipes, bring energy to sleepy plant pals and watch them bloom.',
                   'Tiende tuberías, lleva energía a plantitas dormidas y mira cómo florecen.',

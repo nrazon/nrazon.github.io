@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "lumisprigs",
+   "name": "Lumisprigs",
+   "pkg": "com.lumisprigs.nesimapps",
+   "icon": "icons/lumisprigs.png",
+   "tr": "Sevimli parçaları birleştir, zincir kur ve altı uçan adayı süsle.",
+   "en": "Merge cute pieces, chain big combos and decorate six floating islands.",
+   "es": "Une piezas adorables, encadena combos y decora seis islas flotantes.",
+   "pt": "Junte peças fofas, faça combos em cadeia e decore seis ilhas flutuantes."
+  },
+  {
    "key": "flowlings",
    "name": "Flowlings",
    "pkg": "com.flowlings.nesimapps",
