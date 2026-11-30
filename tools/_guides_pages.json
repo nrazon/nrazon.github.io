@@ -119,6 +119,12 @@
    "tr": "/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/",
    "es": "/es/guias/como-jugar-a-lumisprigs-puzle-de-fusion/",
    "pt": "/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/"
+  },
+  "flowlings": {
+   "en": "/guides/how-to-play-flowlings-pipe-puzzle/",
+   "tr": "/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+   "es": "/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+   "pt": "/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
   }
  },
  "pages": [
@@ -1883,6 +1889,50 @@
    "hash": "b80ddc6779ed6c7c9071d3a0878be412"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
+   },
+   "default": "en",
+   "hash": "db83b981e11f1375cec018b2434a237e"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
+   },
+   "default": "en",
+   "hash": "cc8bef5a1e16a5382ca669ba9334245c"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
+   },
+   "default": "en",
+   "hash": "737d5239f73599ceaaaa12e29621e584"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/",
+    "tr": "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
+   },
+   "default": "en",
+   "hash": "2cc8faa26191625601b38a0aa10aa6c6"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -1891,7 +1941,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "0597aa8ff94797726faefe9c6423797e"
+   "hash": "9708f3b723ff21f8f587c1dd92e4bad5"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -1902,7 +1952,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "267085fcf4908889117f3fbf56f5b4b0"
+   "hash": "373b450f88179cff0163806e3c4c8615"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -1913,7 +1963,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "6b7a4f101bab6c70e64a22f2785ec107"
+   "hash": "976f286e1a1fccc9859c686b97dae965"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -1924,7 +1974,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "5e0e5954077801ab6ed8189f2391e020"
+   "hash": "d83eb2e89b71d9d7e7f5470dd067c7ec"
   }
  ],
  "index": {

@@ -1648,7 +1648,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "6b7a4f101bab6c70e64a22f2785ec107",
+  "hash": "976f286e1a1fccc9859c686b97dae965",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1824,7 +1824,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "0597aa8ff94797726faefe9c6423797e",
+  "hash": "9708f3b723ff21f8f587c1dd92e4bad5",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2124,7 +2124,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "5e0e5954077801ab6ed8189f2391e020",
+  "hash": "d83eb2e89b71d9d7e7f5470dd067c7ec",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2368,7 +2368,7 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "267085fcf4908889117f3fbf56f5b4b0",
+  "hash": "373b450f88179cff0163806e3c4c8615",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -3444,19 +3444,19 @@
   "date": "2026-11-29"
  },
  "https://nesimapps.com/es/flowlings/": {
-  "hash": "829a7a571e6da4f6623cbc120e258a13",
+  "hash": "752fa6b7d9c931d17ea55916791ac5cb",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/flowlings/": {
-  "hash": "a9d0d510d0ea1811738093b4a11d2c68",
+  "hash": "e9d19d878a79a5bd0781773b767eeecc",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/pt/flowlings/": {
-  "hash": "f3740d29df52f7d22bb8cbf8d2c8260c",
+  "hash": "4ce82c8b99e8f98789edebbe9049da43",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/tr/flowlings/": {
-  "hash": "3aa3a41e3c494665eba9eb1f248a5d16",
+  "hash": "dc01c9eda4b8bcbda252059f8f2bdcab",
   "date": "2026-11-30"
  },
  "https://nesimapps.com/amigo-invisible/": {
@@ -3581,6 +3581,22 @@
  },
  "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/": {
   "hash": "1750d8407e671e68bf7dfb7c771787b2",
+  "date": "2026-11-30"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/": {
+  "hash": "737d5239f73599ceaaaa12e29621e584",
+  "date": "2026-11-30"
+ },
+ "https://nesimapps.com/guides/how-to-play-flowlings-pipe-puzzle/": {
+  "hash": "db83b981e11f1375cec018b2434a237e",
+  "date": "2026-11-30"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/": {
+  "hash": "2cc8faa26191625601b38a0aa10aa6c6",
+  "date": "2026-11-30"
+ },
+ "https://nesimapps.com/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/": {
+  "hash": "cc8bef5a1e16a5382ca669ba9334245c",
   "date": "2026-11-30"
  }
 }
