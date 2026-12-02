@@ -125,6 +125,12 @@
    "tr": "/tr/rehber/flowlings-nasil-oynanir-boru-bulmacasi/",
    "es": "/es/guias/como-jugar-a-flowlings-puzle-de-tuberias/",
    "pt": "/pt/guias/como-jogar-flowlings-quebra-cabeca-de-canos/"
+  },
+  "pathkins": {
+   "en": "/guides/how-to-play-pathkins-walking-game/",
+   "tr": "/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+   "es": "/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+   "pt": "/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
   }
  },
  "pages": [
@@ -1933,6 +1939,50 @@
    "hash": "2cc8faa26191625601b38a0aa10aa6c6"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
+   },
+   "default": "en",
+   "hash": "3dc3e1b1c383220bcd5ffc1b8bc5c28d"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
+   },
+   "default": "en",
+   "hash": "5e144305859f0a16d0142f96d1483369"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
+   },
+   "default": "en",
+   "hash": "fd64c0ab483d7743eca5b679db0eaff6"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
+   },
+   "default": "en",
+   "hash": "8c2c6748969c20bded2241887afe7307"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -1941,7 +1991,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "9708f3b723ff21f8f587c1dd92e4bad5"
+   "hash": "d06c600aa8a3595064981bd6ca17361d"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -1952,7 +2002,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "373b450f88179cff0163806e3c4c8615"
+   "hash": "ab5fbd9c751bfaec9a3b602d5268db4e"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -1963,7 +2013,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "976f286e1a1fccc9859c686b97dae965"
+   "hash": "51a491838b68011c0a6d957597bd9a9b"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -1974,7 +2024,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "d83eb2e89b71d9d7e7f5470dd067c7ec"
+   "hash": "54fd035dbb051d6f9830f64b6db6f707"
   }
  ],
  "index": {

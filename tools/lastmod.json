@@ -1648,8 +1648,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "976f286e1a1fccc9859c686b97dae965",
-  "date": "2026-11-30"
+  "hash": "51a491838b68011c0a6d957597bd9a9b",
+  "date": "2026-12-02"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "a9ee59b6fda175c7f9239205c4bfac1e",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "9708f3b723ff21f8f587c1dd92e4bad5",
-  "date": "2026-11-30"
+  "hash": "d06c600aa8a3595064981bd6ca17361d",
+  "date": "2026-12-02"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "7003c3b3b8161410e167118c98323574",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "d83eb2e89b71d9d7e7f5470dd067c7ec",
-  "date": "2026-11-30"
+  "hash": "54fd035dbb051d6f9830f64b6db6f707",
+  "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "b8468a435d88c3c30b4b4ef2e4795737",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "373b450f88179cff0163806e3c4c8615",
-  "date": "2026-11-30"
+  "hash": "ab5fbd9c751bfaec9a3b602d5268db4e",
+  "date": "2026-12-02"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "aed45ac07b5797dca47936641d1a4630",
@@ -3680,19 +3680,35 @@
   "date": "2026-11-30"
  },
  "https://nesimapps.com/es/pathkins/": {
-  "hash": "87b225a00ca6141fa974beebd128d818",
+  "hash": "4c77799b53d836d6a05f9aabda09b0b8",
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pathkins/": {
-  "hash": "478fe0e45cd80d9f4135b225f59731cb",
+  "hash": "c0c3e3c4c929a2e9db3e2871038fcbf5",
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/pathkins/": {
-  "hash": "da76dc5d0d86488141dc7831c1a6c2af",
+  "hash": "9d0da1942d55e68e124e4707a6a1c62f",
   "date": "2026-12-02"
  },
  "https://nesimapps.com/tr/pathkins/": {
-  "hash": "355bcf342308ee357090e793f55e652c",
+  "hash": "dd07abd0a7b43fc2599accfa4fbf72c5",
+  "date": "2026-12-02"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/": {
+  "hash": "fd64c0ab483d7743eca5b679db0eaff6",
+  "date": "2026-12-02"
+ },
+ "https://nesimapps.com/guides/how-to-play-pathkins-walking-game/": {
+  "hash": "3dc3e1b1c383220bcd5ffc1b8bc5c28d",
+  "date": "2026-12-02"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-pathkins-jogo-de-caminhada/": {
+  "hash": "8c2c6748969c20bded2241887afe7307",
+  "date": "2026-12-02"
+ },
+ "https://nesimapps.com/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/": {
+  "hash": "5e144305859f0a16d0142f96d1483369",
   "date": "2026-12-02"
  }
 }
