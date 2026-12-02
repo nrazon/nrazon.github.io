@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "pathkins",
+   "name": "Pathkins",
+   "pkg": "com.pathkins.nesimapps",
+   "icon": "icons/pathkins.png",
+   "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
+   "en": "Your real steps move a tiny explorer. Find things, hatch friends, build a camp.",
+   "es": "Tus pasos reales mueven a un pequeño explorador: descubre, haz amigos y acampa.",
+   "pt": "Seus passos reais movem um pequeno explorador: descubra, faça amigos e acampe."
+  },
+  {
    "key": "lumisprigs",
    "name": "Lumisprigs",
    "pkg": "com.lumisprigs.nesimapps",

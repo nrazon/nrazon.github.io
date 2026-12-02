@@ -39,14 +39,14 @@
   },
   "tint": "#3F8F4E",
   "pkg": "com.pathkins.nesimapps",
-  "new": "2027-01-31",
+  "new": "2027-01-02",
   "desc": {
    "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
    "en": "Your real steps move a tiny explorer. Find things, hatch friends, build a camp.",
    "es": "Tus pasos reales mueven a un pequeño explorador: descubre, haz amigos y acampa.",
    "pt": "Seus passos reais movem um pequeno explorador: descubra, faça amigos e acampe."
   },
-  "status": "soon",
+  "status": "live",
   "popular": false,
   "desc_live": {
    "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
