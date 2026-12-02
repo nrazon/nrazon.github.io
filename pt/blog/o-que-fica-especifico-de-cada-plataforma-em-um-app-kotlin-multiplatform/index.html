@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que fica específico de cada plataforma em um app KMP</title>
+<meta name="description" content="Depois de levar dois apps para Kotlin Multiplatform: o que fica no código compartilhado, o que fica em cada camada e o que deixei fora do primeiro iOS.">
+<link rel="canonical" href="https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="O que fica específico de cada plataforma em um app KMP">
+<meta property="og:description" content="Depois de levar dois apps para Kotlin Multiplatform: o que fica no código compartilhado, o que fica em cada camada e o que deixei fora do primeiro iOS.">
+<meta property="og:url" content="https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="O que fica específico de cada plataforma em um app KMP">
+<meta name="twitter:description" content="Depois de levar dois apps para Kotlin Multiplatform: o que fica no código compartilhado, o que fica em cada camada e o que deixei fora do primeiro iOS.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "O que fica específico de cada plataforma em um app KMP", "description": "Depois de levar dois apps para Kotlin Multiplatform: o que fica no código compartilhado, o que fica em cada camada e o que deixei fora do primeiro iOS.", "inLanguage": "pt", "mainEntityOfPage": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "O que fica específico de cada plataforma em um app KMP", "item": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que vai no módulo compartilhado de um app Kotlin Multiplatform?", "acceptedAnswer": {"@type": "Answer", "text": "A lógica de domínio, o conteúdo, os cálculos e, com o Compose Multiplatform, as telas. Tudo o que não precisa de uma API de plataforma."}}, {"@type": "Question", "name": "Como lidar com as diferenças entre plataformas?", "acceptedAnswer": {"@type": "Answer", "text": "Com um pequeno conjunto de interfaces no código compartilhado, implementadas por cada camada e entregues ao app compartilhado ao iniciar."}}, {"@type": "Question", "name": "Dá para compartilhar widgets entre Android e iOS?", "acceptedAnswer": {"@type": "Answer", "text": "Não diretamente. Widgets do Android e extensões de widget do iOS usam APIs diferentes, então cada um fica na sua camada."}}, {"@type": "Question", "name": "Por que deixar recursos fora da primeira versão do iOS?", "acceptedAnswer": {"@type": "Answer", "text": "Cada um exigia trabalho nativo novo. Lançar uma primeira versão que funciona e adicioná-los depois era o plano mais seguro."}}, {"@type": "Question", "name": "Quais testes vão para o módulo compartilhado?", "acceptedAnswer": {"@type": "Answer", "text": "Os que descrevem o produto, como os resultados dos cálculos, porque devem passar igual nas duas plataformas."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/" hreflang="pt" data-lang="pt" aria-current="page">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/pt/">Nesim Apps</a> › <a href="/pt/blog/">Blog</a></nav>
+    <h1>O que fica específico de cada plataforma em um app KMP</h1>
+    <p class="by">Por Nesim Razon, desenvolvedor mobile independente · 2026-12-07</p>
+    <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Quando levei dois apps pequenos para Kotlin Multiplatform, a maior parte do código foi para o módulo compartilhado e uma lista curta não. Essa lista é útil: mostra onde as plataformas realmente diferem e decidiu o que saiu na primeira versão do iOS. Este artigo percorre a estrutura, as peças que continuaram nativas e as razões para deixar três recursos fora do iOS no início.</p>
+    <h2>A estrutura: um módulo compartilhado e duas camadas finas</h2>
+    <p>Cada app passou a ter três partes. Um módulo compartilhado guarda o código Kotlin para as duas plataformas. Uma camada Android guarda o que só o Android pode fazer. Uma camada iOS, um pequeno projeto Swift gerado a partir de um arquivo de projeto, guarda o que só o iOS pode fazer e hospeda as telas compartilhadas.</p>
+    <p>No módulo compartilhado coloquei a lógica de domínio, o conteúdo e todas as telas. Em um app isso significa os cálculos astronômicos e de datas, o banco de textos com seu montador e uma pequena rotina de resumo em Kotlin puro, e todas as telas. Os arquivos de texto foram para os recursos compartilhados, então as duas plataformas leem os mesmos dados.</p>
+    <h2>A interface que carrega a diferença</h2>
+    <p>Em vez de espalhar verificações de plataforma pelo código, o módulo compartilhado declara um pequeno conjunto de interfaces: a própria plataforma, as preferências, as notificações, a compra de remover anúncios e os eventos de análise. Cada camada as implementa com suas próprias ferramentas e entrega a implementação ao app compartilhado ao iniciar.</p>
+    <p>Isso mantém as telas compartilhadas honestas. Uma tela chama notificações ou eventos sem saber como funcionam, e um recurso ausente pode ser fornecido com uma implementação vazia. A lista de interfaces também é o meu inventário de cada lugar em que as duas plataformas diferem.</p>
+    <h2>O que ficou na camada Android</h2>
+    <ul><li>Widgets de tela inicial, feitos com as classes de widget do próprio Android e, em um app, um alarme à meia-noite para atualizar uma contagem regressiva.</li><li>O aviso de atualização dentro do app, que depende do Google Play e não tem equivalente no iOS.</li><li>O faturamento da compra de remover anúncios no Android, atrás da interface de compra compartilhada.</li><li>O cartão de imagem para compartilhar, que usa a folha de compartilhamento própria do Android.</li></ul>
+    <h2>O que ficou na camada iOS</h2>
+    <ul><li>Os anúncios de banner e o formulário de consentimento, ligados em Swift.</li><li>A ponte que envia eventos de análise do código compartilhado para a biblioteca de análise do iOS.</li><li>O que é específico da App Store: identificadores de pacote, a etapa de envio de símbolos do relator de falhas e a própria página da loja.</li></ul>
+    <h2>Três recursos que deixei fora do primeiro iOS</h2>
+    <p>Três coisas existiam no Android e não na primeira versão do iOS: a compra de remover anúncios, os widgets de tela inicial e o cartão de imagem para compartilhar. Cada uma exigia trabalho nativo novo: um produto da loja com código de compra em Swift, uma extensão de widget e o compartilhamento de imagens pela folha de compartilhamento do iOS. Por enquanto o iOS compartilha texto simples em vez da imagem.</p>
+    <p>A decisão foi deliberada e a tomei com o dono, que por acaso sou eu. Uma primeira versão que funciona e foi revisada vale mais do que uma completa que fica esperando. A regra que sigo é que tudo o que é adiado é dito em voz alta e aprovado, não descartado em silêncio, e o botão oculto na tela de perfil do iOS faz parte disso.</p>
+    <h2>Testes e o que viaja com o código</h2>
+    <p>Os testes que verificam os resultados centrais, como os cálculos de datas e signos ou uma calculadora de folha de pagamento contra exemplos oficiais, foram para o módulo compartilhado e precisam passar sem alterações. São os testes que me dizem que o código Kotlin se comporta igual onde quer que rode.</p>
+    <p>Os testes que exercitam classes do Android, como o widget ou o verificador de atualizações, ficam na camada Android. Vale decidir cedo quais testes descrevem o produto e quais descrevem uma plataforma, porque o primeiro grupo vira sua rede de segurança para a migração.</p>
+    <h2>Uma regra curta para o próximo app</h2>
+    <ul><li>Comece escrevendo a lista de interfaces de plataforma; se um recurso não couber em nenhuma, ele pertence a uma camada.</li><li>Mova primeiro o conteúdo e os cálculos, depois as telas e por último as integrações de plataforma.</li><li>Decida antes da migração quais recursos o iOS ainda não terá e deixe por escrito.</li><li>Mantenha os testes exclusivos de uma plataforma na sua camada e os compartilhados no módulo compartilhado.</li></ul>
+    
+    <section class="faq"><h2>Perguntas frequentes</h2><details><summary>O que vai no módulo compartilhado de um app Kotlin Multiplatform?</summary><p>A lógica de domínio, o conteúdo, os cálculos e, com o Compose Multiplatform, as telas. Tudo o que não precisa de uma API de plataforma.</p></details><details><summary>Como lidar com as diferenças entre plataformas?</summary><p>Com um pequeno conjunto de interfaces no código compartilhado, implementadas por cada camada e entregues ao app compartilhado ao iniciar.</p></details><details><summary>Dá para compartilhar widgets entre Android e iOS?</summary><p>Não diretamente. Widgets do Android e extensões de widget do iOS usam APIs diferentes, então cada um fica na sua camada.</p></details><details><summary>Por que deixar recursos fora da primeira versão do iOS?</summary><p>Cada um exigia trabalho nativo novo. Lançar uma primeira versão que funciona e adicioná-los depois era o plano mais seguro.</p></details><details><summary>Quais testes vão para o módulo compartilhado?</summary><p>Os que descrevem o produto, como os resultados dos cálculos, porque devem passar igual nas duas plataformas.</p></details></section>
+    <section><h2>Mais do blog</h2><ul class="glist"><li><a href="/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Declarar dados de saúde de um jogo de caminhada no Play Console</b></div></a></li><li><a href="/pt/blog/blender-pela-linha-de-comando-cores-palidas-sombreamento-toon-e-ordem-booleana/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender pela linha de comando: cores pálidas e ordem booleana</b></div></a></li><li><a href="/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Play Games Saved Games: uma mesclagem que nunca volta atrás</b></div></a></li><li><a href="/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Do Blender ao Compose: atlas de sprites e camadas</b></div></a></li><li><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Um site estático em quatro idiomas com Python e hreflang</b></div></a></li><li><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Pré-verificação para iOS: poupar minutos de Mac na nuvem</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

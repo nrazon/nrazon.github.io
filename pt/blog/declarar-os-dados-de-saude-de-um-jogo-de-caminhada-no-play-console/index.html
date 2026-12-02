@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Declarar dados de saúde de um jogo de caminhada no Play Console</title>
+<meta name="description" content="O que preenchi no formulário de saúde do Play Console para um jogo que lê passos do Health Connect e como redigi a página sem alegações de saúde.">
+<link rel="canonical" href="https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Declarar dados de saúde de um jogo de caminhada no Play Console">
+<meta property="og:description" content="O que preenchi no formulário de saúde do Play Console para um jogo que lê passos do Health Connect e como redigi a página sem alegações de saúde.">
+<meta property="og:url" content="https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Declarar dados de saúde de um jogo de caminhada no Play Console">
+<meta name="twitter:description" content="O que preenchi no formulário de saúde do Play Console para um jogo que lê passos do Health Connect e como redigi a página sem alegações de saúde.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Declarar dados de saúde de um jogo de caminhada no Play Console", "description": "O que preenchi no formulário de saúde do Play Console para um jogo que lê passos do Health Connect e como redigi a página sem alegações de saúde.", "inLanguage": "pt", "mainEntityOfPage": "https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, Saúde"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Declarar dados de saúde de um jogo de caminhada no Play Console", "item": "https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Um jogo que lê passos precisa da declaração de apps de saúde?", "acceptedAnswer": {"@type": "Answer", "text": "No meu caso sim: um app que lê dados do Health Connect precisa declarar seus recursos de saúde e explicar cada tipo de dado."}}, {"@type": "Question", "name": "Qual categoria você escolheu?", "acceptedAnswer": {"@type": "Answer", "text": "Apenas atividade e fitness. As categorias médica e de pesquisa não descrevem um jogo de caminhada."}}, {"@type": "Question", "name": "O que acontece se os tipos de dados não forem declarados?", "acceptedAnswer": {"@type": "Answer", "text": "O jogador pode ver uma mensagem de que o app não consegue acessar o Health Connect quando tenta conectá-lo."}}, {"@type": "Question", "name": "Você coleta dados de saúde?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Os passos são lidos no dispositivo enquanto o jogo está aberto, não são enviados, e a análise nunca recebe dados de caminhada."}}, {"@type": "Question", "name": "Isto é aconselhamento jurídico ou de políticas?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É o registro de um desenvolvedor sobre o que preencheu. Confira o texto atual da política do Google antes de enviar."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/" hreflang="pt" data-lang="pt" aria-current="page">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/pt/">Nesim Apps</a> › <a href="/pt/blog/">Blog</a></nav>
+    <h1>Declarar dados de saúde de um jogo de caminhada no Play Console</h1>
+    <p class="by">Por Nesim Razon, desenvolvedor mobile independente · 2026-12-06</p>
+    <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#health">#Saúde</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Um jogo que lê passos não é um app médico, mas o Google Play ainda assim quer saber que ele toca em dados de saúde. Este artigo descreve o que preenchi para um jogo de caminhada que lê passos do Health Connect: as caixas que marquei, os motivos que escrevi para cada permissão e as frases que mantenho na página da loja. É o registro de um desenvolvedor, não aconselhamento jurídico, então confira sempre o texto atual da política do Google antes de enviar.</p>
+    <h2>Por que o formulário existe para um jogo</h2>
+    <p>O jogo lê passos, distância caminhada e sessões de caminhada do Health Connect, por isso o Play Console pede uma declaração de apps de saúde. O formulário não é só para software médico. Tudo o que lê dados de saúde precisa dizer o que lê e por quê, e as respostas são analisadas junto com o app.</p>
+    <p>Como a análise inclui esse formulário, eu o preencho por completo antes da primeira versão de teste. Se os tipos de dados não forem declarados, o jogador vê uma mensagem de que o app não consegue acessar o Health Connect quando tenta conectá-lo, o que estraga a primeira execução.</p>
+    <h2>As caixas que marquei</h2>
+    <p>Na primeira tela do formulário marquei uma única categoria: atividade e fitness. Não marquei as categorias médicas nem a de pesquisa, porque o jogo não diagnostica, não trata nem estuda nada. É um jogo que usa a caminhada como entrada.</p>
+    <p>Escolher a categoria honesta importa mais do que escolher a que parece mais segura. Prefiro descrever o app como o que ele é.</p>
+    <h2>Um motivo por permissão</h2>
+    <p>A segunda tela pede um motivo para cada tipo de dado do Health Connect. O jogo solicita três: passos, distância e sessões de exercício, e nada mais. Não há localização, rota, frequência cardíaca, sono nem leitura em segundo plano.</p>
+    <p>Para os passos escrevi em termos simples o que o jogo faz com eles: a contagem diária de passos leva o companheiro pela trilha, cada meta pessoal atingida acrescenta uma parada, e os passos também definem as metas do jogador, concedem medalhas e preenchem o seu próprio histórico semanal e mensal. Para a distância expliquei que ela é usada junto com as sessões de caminhada para reconhecer uma caminhada rápida. Para as sessões de exercício listei as medalhas de caminhadas mais longas e os números mostrados no histórico do próprio jogador.</p>
+    <p>Cada motivo termina com os mesmos dois fatos: os dados são lidos apenas enquanto o app está aberto e permanecem no dispositivo. Essas frases são verdadeiras, e o código foi feito para que continuem sendo.</p>
+    <h2>Três frases que ficam na página da loja</h2>
+    <ul><li>O Health Connect é necessário, para que o jogador saiba o que instalar antes de começar.</li><li>Os dados de passos ficam no telefone e nunca são enviados, vendidos nem usados para anúncios, e não há conta.</li><li>O app é um jogo, não um aparelho médico ou esportivo, e não dá conselhos de saúde.</li></ul>
+    <p>Essas três aparecem em todos os idiomas da página e eu não as apago quando encurto o texto. A política de privacidade também traz a declaração de uso limitado para os dados do Health Connect, e o formulário responde que o app não é um aparelho médico e que a descrição da loja tem um aviso de saúde.</p>
+    <h2>Uma redação que evita alegações de saúde</h2>
+    <p>O texto da loja fala de caminhada, de um companheiro, de regiões e de um acampamento. Não promete perda de peso, resultados de condicionamento nem qualquer benefício médico, e diz que dias de descanso não têm problema. No jogo, um dia parado não custa nada e o progresso nunca volta para trás.</p>
+    <p>Também evito um tom que pressione o jogador. Uma alegação de saúde não precisa ser explícita para parecer uma; palavras sobre culpa, fracasso ou perda de sequência podem soar como treinamento. Escolher um tom gentil é em parte uma decisão de design e em parte porque uma voz calma combina com o que o jogo realmente é.</p>
+    <h2>O que o código promete</h2>
+    <p>Uma declaração vale tanto quanto o código que a sustenta. O jogo lê o Health Connect enquanto está aberto e mantém os números no telefone. A análise e os relatórios de falhas nunca recebem nada derivado da caminhada, como contagem de passos, paradas, medalhas, metas ou histórico. Os poucos eventos enviados descrevem anúncios e os jogos do acampamento, não o corpo do jogador.</p>
+    <p>Essa regra não é negociável no meu projeto, porque o formulário de segurança de dados diz que nenhum dado de saúde é coletado. Se um recurso futuro exigir mudar isso, primeiro precisam mudar o formulário, a página de privacidade e o texto da loja.</p>
+    <h2>Uma lista antes de enviar</h2>
+    <ul><li>Solicite apenas as permissões do Health Connect de que o jogo realmente precisa e explique exatamente o motivo de cada uma.</li><li>Escolha a categoria que corresponde ao que o app realmente faz.</li><li>Mantenha as três frases de aviso em todos os idiomas da página.</li><li>Confirme que a análise e os registros não contêm nada derivado de dados de saúde.</li><li>Leia a política atual do Google antes de enviar, porque redações e categorias mudam.</li></ul>
+    
+    <section class="faq"><h2>Perguntas frequentes</h2><details><summary>Um jogo que lê passos precisa da declaração de apps de saúde?</summary><p>No meu caso sim: um app que lê dados do Health Connect precisa declarar seus recursos de saúde e explicar cada tipo de dado.</p></details><details><summary>Qual categoria você escolheu?</summary><p>Apenas atividade e fitness. As categorias médica e de pesquisa não descrevem um jogo de caminhada.</p></details><details><summary>O que acontece se os tipos de dados não forem declarados?</summary><p>O jogador pode ver uma mensagem de que o app não consegue acessar o Health Connect quando tenta conectá-lo.</p></details><details><summary>Você coleta dados de saúde?</summary><p>Não. Os passos são lidos no dispositivo enquanto o jogo está aberto, não são enviados, e a análise nunca recebe dados de caminhada.</p></details><details><summary>Isto é aconselhamento jurídico ou de políticas?</summary><p>Não. É o registro de um desenvolvedor sobre o que preencheu. Confira o texto atual da política do Google antes de enviar.</p></details></section>
+    <section><h2>Mais do blog</h2><ul class="glist"><li><a href="/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>O que fica específico de cada plataforma em um app KMP</b></div></a></li><li><a href="/pt/blog/blender-pela-linha-de-comando-cores-palidas-sombreamento-toon-e-ordem-booleana/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender pela linha de comando: cores pálidas e ordem booleana</b></div></a></li><li><a href="/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Play Games Saved Games: uma mesclagem que nunca volta atrás</b></div></a></li><li><a href="/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Do Blender ao Compose: atlas de sprites e camadas</b></div></a></li><li><a href="/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Um site estático em quatro idiomas com Python e hreflang</b></div></a></li><li><a href="/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Pré-verificação para iOS: poupar minutos de Mac na nuvem</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Stays Platform-Specific in a Kotlin Multiplatform App</title>
+<meta name="description" content="After moving two small apps to Kotlin Multiplatform: what lives in shared code, what stays in each platform shell, and what I left out of iOS 1.0.">
+<link rel="canonical" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="What Stays Platform-Specific in a Kotlin Multiplatform App">
+<meta property="og:description" content="After moving two small apps to Kotlin Multiplatform: what lives in shared code, what stays in each platform shell, and what I left out of iOS 1.0.">
+<meta property="og:url" content="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Stays Platform-Specific in a Kotlin Multiplatform App">
+<meta name="twitter:description" content="After moving two small apps to Kotlin Multiplatform: what lives in shared code, what stays in each platform shell, and what I left out of iOS 1.0.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "What Stays Platform-Specific in a Kotlin Multiplatform App", "description": "After moving two small apps to Kotlin Multiplatform: what lives in shared code, what stays in each platform shell, and what I left out of iOS 1.0.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "What Stays Platform-Specific in a Kotlin Multiplatform App", "item": "https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What goes in the shared module of a Kotlin Multiplatform app?", "acceptedAnswer": {"@type": "Answer", "text": "The domain logic, content, calculations and, with Compose Multiplatform, the screens. Anything that does not need a platform API."}}, {"@type": "Question", "name": "How do you handle platform differences?", "acceptedAnswer": {"@type": "Answer", "text": "A small set of interfaces in shared code, implemented by each platform shell and passed to the shared app at startup."}}, {"@type": "Question", "name": "Can widgets be shared between Android and iOS?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Android widgets and iOS widget extensions use different APIs, so each stays in its own shell."}}, {"@type": "Question", "name": "Why leave features out of the first iOS release?", "acceptedAnswer": {"@type": "Answer", "text": "Each needed new native work. Shipping a working first version and adding them later was the safer plan."}}, {"@type": "Question", "name": "Which tests move to the shared module?", "acceptedAnswer": {"@type": "Answer", "text": "The ones that describe the product, such as calculation results, because they must pass the same on both platforms."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>What Stays Platform-Specific in a Kotlin Multiplatform App</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-07</p>
+    <p class="tags"><a href="/blog/#android">#Android</a><a href="/blog/#ios">#iOS</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">When I moved two small apps to Kotlin Multiplatform, most of the code went to the shared module and a short list did not. The list is useful: it shows where the platforms really differ, and it decided what shipped in the first iOS version. This post walks through the structure, the pieces that stayed native and the reasons for leaving three features out of iOS at first.</p>
+    <h2>The structure: a shared module and two thin shells</h2>
+    <p>Each app became three parts. A shared module holds the Kotlin code for both platforms. An Android shell holds what only Android can do. An iOS shell, a small Swift project generated from a project file, holds what only iOS can do and hosts the shared screens.</p>
+    <p>In the shared module I put the domain logic, the content and all the screens. In one app that means the astronomy and date calculations, the text bank with its assembler and a small pure Kotlin hashing routine, and every screen. The text files moved into the shared resources, so both platforms read the same data.</p>
+    <h2>The one interface that carries the difference</h2>
+    <p>Instead of scattering platform checks through the code, the shared module declares a small set of interfaces: the platform itself, preferences, notifications, the remove-ads purchase and analytics events. Each shell implements them with its own tools and hands the implementation to the shared app when it starts.</p>
+    <p>This keeps the shared screens honest. A screen calls notifications or events without knowing how they work, and a missing feature can be provided as a no-op. The interface list is also my inventory of every place where the two platforms differ.</p>
+    <h2>What stayed in the Android shell</h2>
+    <ul><li>Home screen widgets, built with Android&#x27;s own widget classes and, in one app, a midnight alarm to refresh a countdown.</li><li>The in-app update prompt, which relies on Google Play and has no iOS counterpart.</li><li>Billing for the remove-ads purchase on Android, behind the shared purchase interface.</li><li>The image share card, which uses Android&#x27;s own share sheet.</li></ul>
+    <h2>What stayed in the iOS shell</h2>
+    <ul><li>The banner ads and the consent form, wired up in Swift.</li><li>The bridge that sends analytics events from the shared code to the iOS analytics library.</li><li>App Store specifics: bundle identifiers, the crash reporter&#x27;s symbol upload step and the store listing itself.</li></ul>
+    <h2>Three features I left out of the first iOS release</h2>
+    <p>Three things were available on Android and not in the first iOS version: the remove-ads purchase, the home screen widgets and the image share card. Each needed new native work: a store product with Swift purchase code, a widget extension, and image sharing through the iOS share sheet. iOS shares plain text instead of the picture for now.</p>
+    <p>The decision was deliberate and I made it with the owner, who also happens to be me. A first release that works and is reviewed is worth more than a complete one that waits. The rule I follow is that anything postponed is said out loud and approved, not silently dropped, and the hidden button in the iOS profile screen is part of that.</p>
+    <h2>Tests and what moves with the code</h2>
+    <p>Tests that check the core results, such as the date and sign calculations or a payroll style calculator against official examples, moved to the shared module and must pass unchanged. Those are the tests that tell me the Kotlin code behaves the same wherever it runs.</p>
+    <p>Tests that exercise Android classes, such as the widget or the update checker, stay with the Android shell. It is worth deciding early which tests describe the product and which describe a platform, because the first group becomes your safety net for the port.</p>
+    <h2>A short rule for the next app</h2>
+    <ul><li>Start by writing the list of platform interfaces; if a feature does not fit one, it belongs in a shell.</li><li>Move content and calculations first, screens second, platform integrations last.</li><li>Decide before the port which features iOS will not have yet, and write that down.</li><li>Keep platform-only tests with their shell and shared tests with the shared module.</li></ul>
+    
+    <section class="faq"><h2>Frequently asked questions</h2><details><summary>What goes in the shared module of a Kotlin Multiplatform app?</summary><p>The domain logic, content, calculations and, with Compose Multiplatform, the screens. Anything that does not need a platform API.</p></details><details><summary>How do you handle platform differences?</summary><p>A small set of interfaces in shared code, implemented by each platform shell and passed to the shared app at startup.</p></details><details><summary>Can widgets be shared between Android and iOS?</summary><p>Not directly. Android widgets and iOS widget extensions use different APIs, so each stays in its own shell.</p></details><details><summary>Why leave features out of the first iOS release?</summary><p>Each needed new native work. Shipping a working first version and adding them later was the safer plan.</p></details><details><summary>Which tests move to the shared module?</summary><p>The ones that describe the product, such as calculation results, because they must pass the same on both platforms.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Declaring a Walking Game&#x27;s Health Data in Play Console</b></div></a></li><li><a href="/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender From the Command Line: Pale Colours and Boolean Order</b></div></a></li><li><a href="/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Play Games Saved Games: A Merge That Never Goes Backwards</b></div></a></li><li><a href="/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>From Blender Renders to Compose: Sprite Atlas and Layers</b></div></a></li><li><a href="/blog/four-language-static-site-with-python-hreflang-and-sitemap/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Four-Language Static Site in Python: hreflang and Sitemap</b></div></a></li><li><a href="/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>A Preflight Script for iOS Builds: Save Cloud Mac Minutes</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yürüyüş Oyununun Sağlık Verisini Play Console&#x27;da Beyan Etmek</title>
+<meta name="description" content="Health Connect&#x27;ten adım okuyan yürüyüş oyunu için Play Console sağlık formuna ne girdim ve mağaza sayfasını sağlık iddiası olmadan nasıl yazdım.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Yürüyüş Oyununun Sağlık Verisini Play Console&#x27;da Beyan Etmek">
+<meta property="og:description" content="Health Connect&#x27;ten adım okuyan yürüyüş oyunu için Play Console sağlık formuna ne girdim ve mağaza sayfasını sağlık iddiası olmadan nasıl yazdım.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yürüyüş Oyununun Sağlık Verisini Play Console&#x27;da Beyan Etmek">
+<meta name="twitter:description" content="Health Connect&#x27;ten adım okuyan yürüyüş oyunu için Play Console sağlık formuna ne girdim ve mağaza sayfasını sağlık iddiası olmadan nasıl yazdım.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Yürüyüş Oyununun Sağlık Verisini Play Console'da Beyan Etmek", "description": "Health Connect'ten adım okuyan yürüyüş oyunu için Play Console sağlık formuna ne girdim ve mağaza sayfasını sağlık iddiası olmadan nasıl yazdım.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, Sağlık"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Yürüyüş Oyununun Sağlık Verisini Play Console'da Beyan Etmek", "item": "https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Adım okuyan bir oyun sağlık uygulaması beyanı gerektirir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Benim durumumda evet: Health Connect verisi okuyan bir uygulamadan sağlık özelliklerini beyan etmesi ve her veri türünü açıklaması istenir."}}, {"@type": "Question", "name": "Hangi kategoriyi seçtin?", "acceptedAnswer": {"@type": "Answer", "text": "Yalnız etkinlik ve spor. Tıbbi ve araştırma kategorileri bir yürüyüş oyununu anlatmaz."}}, {"@type": "Question", "name": "Veri türleri beyan edilmezse ne olur?", "acceptedAnswer": {"@type": "Answer", "text": "Oyuncu bağlamaya çalıştığında uygulamanın Health Connect'e erişemediğini söyleyen bir ileti görebilir."}}, {"@type": "Question", "name": "Sağlık verisi topluyor musun?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Adımlar cihazda, oyun açıkken okunur; yüklenmez ve analitiğe yürüyüş verisi gitmez."}}, {"@type": "Question", "name": "Bu hukuki ya da politika tavsiyesi mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Girilenlerin bir geliştiricinin kaydıdır. Göndermeden önce Google'ın güncel politika metnine bak."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Yürüyüş Oyununun Sağlık Verisini Play Console&#x27;da Beyan Etmek</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-12-06</p>
+    <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#health">#Sağlık</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">Adım okuyan bir oyun tıbbi uygulama değildir, ama Google Play yine de sağlık verisine dokunduğunu bilmek ister. Bu yazı, Health Connect&#x27;ten adım okuyan bir yürüyüş oyunu için neleri girdiğimi anlatıyor: işaretlediğim kutular, her izin için yazdığım gerekçeler ve mağaza sayfasında tuttuğum cümleler. Bir geliştiricinin kaydıdır, hukuki tavsiye değildir; göndermeden önce Google&#x27;ın güncel politika metnine mutlaka bak.</p>
+    <h2>Form bir oyun için neden var?</h2>
+    <p>Oyun, Health Connect&#x27;ten adım, yürüme mesafesi ve yürüyüş etkinliklerini okuduğu için Play Console sağlık uygulaması beyanı ister. Form yalnızca tıbbi yazılımlar için değildir. Sağlık verisi okuyan her şey neyi neden okuduğunu söylemelidir ve cevaplar uygulamayla birlikte incelenir.</p>
+    <p>İnceleme bu formu da kapsadığı için ilk test sürümünden önce formu eksiksiz dolduruyorum. Veri türleri beyan edilmezse oyuncu bağlanmaya çalıştığında uygulamanın Health Connect&#x27;e erişemediğini söyleyen bir ileti görür; bu da ilk açılışı bozar.</p>
+    <h2>İşaretlediğim kutular</h2>
+    <p>Formun ilk ekranında tek bir kategori işaretledim: etkinlik ve spor. Tıbbi kategorileri ya da araştırma kategorisini işaretlemedim, çünkü oyun hiçbir şeyi teşhis etmez, tedavi etmez, incelemez. Yürümeyi girdi olarak kullanan bir oyundur.</p>
+    <p>Dürüst kategoriyi seçmek, en güvenli görüneni seçmekten daha önemlidir. Uygulamayı olduğu şey olarak anlatmayı tercih ederim.</p>
+    <h2>Her izin için bir gerekçe</h2>
+    <p>İkinci ekran her Health Connect veri türü için bir gerekçe ister. Oyun üçünü istiyor: adım, mesafe ve egzersiz etkinlikleri; başka hiçbir şey yok. Konum, rota, nabız, uyku ya da arka planda okuma yoktur.</p>
+    <p>Adım için oyunun onunla ne yaptığını sade biçimde yazdım: günlük adım sayısı yoldaşı patikada ilerletir, ulaşılan her kişisel hedef bir durak ekler, adımlar ayrıca oyuncunun hedeflerini belirler, rozet kazandırır ve kendi haftalık ve aylık geçmişini doldurur. Mesafe için, yürüyüş etkinlikleriyle birlikte tempolu bir yürüyüşü tanımak için kullanıldığını açıkladım. Egzersiz etkinlikleri için daha uzun yürüyüşlerin rozetlerini ve oyuncunun kendi geçmişinde gösterilen sayıları yazdım.</p>
+    <p>Her gerekçe aynı iki gerçekle biter: veri yalnız uygulama açıkken okunur ve cihazda kalır. Bu cümleler doğru; kod da doğru kalmaları için öyle kurulmuş.</p>
+    <h2>Mağaza sayfasında kalan üç cümle</h2>
+    <ul><li>Health Connect gereklidir; oyuncu başlamadan önce neyi kuracağını bilir.</li><li>Adım verisi telefonda kalır; yüklenmez, satılmaz, reklam için kullanılmaz ve hesap yoktur.</li><li>Uygulama bir oyundur; tıbbi ya da spor ölçüm cihazı değildir ve sağlık tavsiyesi vermez.</li></ul>
+    <p>Bu üçü listenin her dilinde yer alıyor ve metni kısaltırken silmiyorum. Gizlilik politikası da Health Connect verisi için sınırlı kullanım ifadesini taşıyor; form, uygulamanın tıbbi cihaz olmadığını ve mağaza açıklamasında sağlık uyarısı bulunduğunu cevaplıyor.</p>
+    <h2>Sağlık iddiasından kaçınan dil</h2>
+    <p>Mağaza metni yürüyüşten, bir yoldaştan, bölgelerden ve bir kamptan söz ediyor. Kilo vermeyi, spor sonuçlarını ya da herhangi bir tıbbi yarar vaat etmiyor ve dinlenme günlerinin sorun olmadığını söylüyor. Oyunda hareketsiz bir gün hiçbir şeye mal olmaz ve ilerleme asla geriye gitmez.</p>
+    <p>Oyuncuya baskı yapan bir tondan da kaçınıyorum. Bir sağlık iddiasının açık olması gerekmez; suçluluk, başarısızlık ya da seri kaybı sözleri koçluk gibi okunabilir. Nazik bir ton seçmek kısmen bir tasarım kararı, kısmen de sakin bir sesin oyunun gerçekte ne olduğuna uyması.</p>
+    <h2>Kodun verdiği söz</h2>
+    <p>Bir beyan, arkasındaki kod kadar iyidir. Oyun Health Connect&#x27;i açıkken okur ve sayıları telefonda tutar. Analitik ve çökme raporları yürüyüşten türeyen hiçbir şey almaz: adım sayısı, durak, rozet, hedef ya da geçmiş. Gönderilen az sayıdaki olay reklamları ve kamp oyunlarını anlatır, oyuncunun bedenini değil.</p>
+    <p>Benim projemde bu kural pazarlığa kapalı, çünkü veri güvenliği formu sağlık verisi toplanmadığını söylüyor. İleride bir özellik bunun değişmesini gerektirirse önce form, gizlilik sayfası ve mağaza metni değişmeli.</p>
+    <h2>Göndermeden önce kontrol listesi</h2>
+    <ul><li>Yalnız oyunun gerçekten ihtiyaç duyduğu Health Connect izinlerini iste ve her biri için tam nedenini yaz.</li><li>Uygulamanın gerçekte yaptığıyla eşleşen kategoriyi seç.</li><li>Üç bildirim cümlesini listenin her dilinde tut.</li><li>Analitik ve günlüklerde sağlık verisinden türeyen hiçbir şey olmadığını doğrula.</li><li>Göndermeden önce Google&#x27;ın güncel politikasını oku; ifadeler ve kategoriler değişir.</li></ul>
+    
+    <section class="faq"><h2>Sık sorulan sorular</h2><details><summary>Adım okuyan bir oyun sağlık uygulaması beyanı gerektirir mi?</summary><p>Benim durumumda evet: Health Connect verisi okuyan bir uygulamadan sağlık özelliklerini beyan etmesi ve her veri türünü açıklaması istenir.</p></details><details><summary>Hangi kategoriyi seçtin?</summary><p>Yalnız etkinlik ve spor. Tıbbi ve araştırma kategorileri bir yürüyüş oyununu anlatmaz.</p></details><details><summary>Veri türleri beyan edilmezse ne olur?</summary><p>Oyuncu bağlamaya çalıştığında uygulamanın Health Connect&#x27;e erişemediğini söyleyen bir ileti görebilir.</p></details><details><summary>Sağlık verisi topluyor musun?</summary><p>Hayır. Adımlar cihazda, oyun açıkken okunur; yüklenmez ve analitiğe yürüyüş verisi gitmez.</p></details><details><summary>Bu hukuki ya da politika tavsiyesi mi?</summary><p>Hayır. Girilenlerin bir geliştiricinin kaydıdır. Göndermeden önce Google&#x27;ın güncel politika metnine bak.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır</b></div></a></li><li><a href="/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Komut Satırından Blender: Soluk Renkler ve Boolean Sırası</b></div></a></li><li><a href="/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Play Games Saved Games: İlerlemeyi Geri Götürmeyen Birleştirme</b></div></a></li><li><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender Render&#x27;ından Compose&#x27;a: Sprite Atlası ve Katmanlar</b></div></a></li><li><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</b></div></a></li><li><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>

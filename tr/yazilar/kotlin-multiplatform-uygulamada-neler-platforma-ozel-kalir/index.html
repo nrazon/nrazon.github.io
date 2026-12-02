@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır</title>
+<meta name="description" content="İki küçük uygulamayı Kotlin Multiplatform&#x27;a taşıdıktan sonra: ortak kodda, platform kabuklarında neler kaldı ve ilk iOS sürümünde nelerden vazgeçtim.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#7FB2FF">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır">
+<meta property="og:description" content="İki küçük uygulamayı Kotlin Multiplatform&#x27;a taşıdıktan sonra: ortak kodda, platform kabuklarında neler kaldı ve ilk iOS sürümünde nelerden vazgeçtim.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır">
+<meta name="twitter:description" content="İki küçük uygulamayı Kotlin Multiplatform&#x27;a taşıdıktan sonra: ortak kodda, platform kabuklarında neler kaldı ve ilk iOS sürümünde nelerden vazgeçtim.">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=7">
+<link rel="stylesheet" href="/guides.css?v=1">
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır", "description": "İki küçük uygulamayı Kotlin Multiplatform'a taşıdıktan sonra: ortak kodda, platform kabuklarında neler kaldı ve ilk iOS sürümünde nelerden vazgeçtim.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/", "image": "https://nesimapps.com/og-v3.png", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, iOS"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır", "item": "https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kotlin Multiplatform uygulamanın ortak modülüne ne konur?", "acceptedAnswer": {"@type": "Answer", "text": "Alan mantığı, içerik, hesaplar ve Compose Multiplatform ile ekranlar. Platform API'sine ihtiyaç duymayan her şey."}}, {"@type": "Question", "name": "Platform farklarını nasıl yönetiyorsun?", "acceptedAnswer": {"@type": "Answer", "text": "Ortak kodda küçük bir arayüz kümesi; her platform kabuğu gerçekleştirir ve başlangıçta ortak uygulamaya verir."}}, {"@type": "Question", "name": "Widget'lar Android ve iOS arasında paylaşılabilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Doğrudan hayır. Android widget'ları ve iOS widget uzantıları farklı API'ler kullanır; her biri kendi kabuğunda kalır."}}, {"@type": "Question", "name": "İlk iOS sürümünden neden özellik çıkarılır?", "acceptedAnswer": {"@type": "Answer", "text": "Her biri yeni yerel iş gerektiriyordu. Çalışan bir ilk sürümü çıkarıp sonra eklemek daha güvenli plandı."}}, {"@type": "Question", "name": "Hangi testler ortak modüle taşınır?", "acceptedAnswer": {"@type": "Answer", "text": "Ürünü anlatanlar, örneğin hesap sonuçları; çünkü iki platformda da aynen geçmeleri gerekir."}}]}]}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="back" href="/">← Nesim Apps</a>
+    <div class="lang" role="navigation" aria-label="Language"><a href="/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/" hreflang="pt" data-lang="pt">PT</a></div>
+  </header>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Kotlin Multiplatform Uygulamada Neler Platforma Özel Kalır</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-12-07</p>
+    <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a></p><style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>
+    <p class="lead">İki küçük uygulamayı Kotlin Multiplatform&#x27;a taşıdığımda kodun çoğu ortak modüle gitti, kısa bir liste gitmedi. Bu liste yararlı: platformların gerçekten nerede ayrıldığını gösteriyor ve ilk iOS sürümüne ne gireceğine karar verdi. Bu yazı yapıyı, yerli kalan parçaları ve üç özelliği önce iOS&#x27;tan çıkarma nedenlerimi anlatıyor.</p>
+    <h2>Yapı: bir ortak modül ve iki ince kabuk</h2>
+    <p>Her uygulama üç parçaya ayrıldı. Ortak modül iki platform için Kotlin kodunu tutar. Android kabuğu yalnızca Android&#x27;in yapabildiklerini tutar. iOS kabuğu, bir proje dosyasından üretilen küçük bir Swift projesidir; yalnızca iOS&#x27;un yapabildiklerini tutar ve ortak ekranları barındırır.</p>
+    <p>Ortak modüle alan mantığını, içeriği ve bütün ekranları koydum. Bir uygulamada bu, gökbilimi ve tarih hesaplarını, birleştiricisiyle birlikte metin bankasını, küçük bir saf Kotlin özet işlevini ve her ekranı demek. Metin dosyaları ortak kaynaklara taşındı; böylece iki platform aynı veriyi okuyor.</p>
+    <h2>Farkı taşıyan tek arayüz</h2>
+    <p>Platform denetimlerini kodun içine dağıtmak yerine ortak modül küçük bir arayüz kümesi bildiriyor: platformun kendisi, tercihler, bildirimler, reklamları kaldırma satın alması ve analitik olaylar. Her kabuk bunları kendi araçlarıyla gerçekleştiriyor ve başlangıçta ortak uygulamaya veriyor.</p>
+    <p>Bu, ortak ekranları dürüst tutar. Bir ekran, nasıl çalıştıklarını bilmeden bildirimleri ya da olayları çağırır; eksik bir özellik işlevsiz bir gerçekleştirmeyle sağlanabilir. Arayüz listesi, iki platformun ayrıldığı her yerin envanteridir de.</p>
+    <h2>Android kabuğunda kalanlar</h2>
+    <ul><li>Android&#x27;in kendi widget sınıflarıyla yapılan ana ekran widget&#x27;ları ve bir uygulamada geri sayımı yenilemek için gece yarısı alarmı.</li><li>Google Play&#x27;e dayanan, iOS karşılığı olmayan uygulama içi güncelleme istemi.</li><li>Android&#x27;de reklamları kaldırma satın alması için faturalama; ortak satın alma arayüzünün arkasında.</li><li>Android&#x27;in kendi paylaşım penceresini kullanan görsel paylaşım kartı.</li></ul>
+    <h2>iOS kabuğunda kalanlar</h2>
+    <ul><li>Swift ile bağlanan banner reklamlar ve onay formu.</li><li>Analitik olaylarını ortak koddan iOS analitik kitaplığına gönderen köprü.</li><li>App Store&#x27;a özgü şeyler: paket kimlikleri, çökme raporlayıcının sembol yükleme adımı ve mağaza kaydının kendisi.</li></ul>
+    <h2>İlk iOS sürümünde bıraktığım üç özellik</h2>
+    <p>Üç şey Android&#x27;de vardı ama ilk iOS sürümünde yoktu: reklamları kaldırma satın alması, ana ekran widget&#x27;ları ve görsel paylaşım kartı. Her biri yeni yerel iş gerektiriyordu: Swift satın alma koduyla bir mağaza ürünü, bir widget uzantısı ve iOS paylaşım penceresinden görsel paylaşımı. iOS şimdilik görsel yerine düz metin paylaşıyor.</p>
+    <p>Karar bilerek verildi ve sahibiyle, yani kendimle verdim. Çalışan ve incelenmiş bir ilk sürüm, beklemekte olan tam bir sürümden daha değerlidir. İzlediğim kural: ertelenen her şey açıkça söylenir ve onaylanır, sessizce bırakılmaz; iOS profil ekranındaki gizli düğme de bunun parçası.</p>
+    <h2>Testler ve kodla birlikte taşınanlar</h2>
+    <p>Çekirdek sonuçları denetleyen testler, örneğin tarih ve burç hesapları ya da resmî örneklere karşı bir bordro tarzı hesaplayıcı, ortak modüle taşındı ve aynen geçmek zorunda. Kotlin kodunun nerede çalışırsa çalışsın aynı davrandığını söyleyen testler bunlar.</p>
+    <p>Widget ya da güncelleme denetleyicisi gibi Android sınıflarını çalıştıran testler Android kabuğunda kalır. Hangi testlerin ürünü, hangilerinin bir platformu anlattığına erken karar vermeye değer; çünkü ilk grup taşımada güvenlik ağın olur.</p>
+    <h2>Sıradaki uygulama için kısa kural</h2>
+    <ul><li>Platform arayüzlerinin listesini yazarak başla; bir özellik hiçbirine uymuyorsa kabuğa aittir.</li><li>Önce içeriği ve hesapları, sonra ekranları, en son platform entegrasyonlarını taşı.</li><li>Taşımadan önce iOS&#x27;un henüz neye sahip olmayacağına karar ver ve yaz.</li><li>Yalnız platforma ait testleri kabuğunda, ortak testleri ortak modülde tut.</li></ul>
+    
+    <section class="faq"><h2>Sık sorulan sorular</h2><details><summary>Kotlin Multiplatform uygulamanın ortak modülüne ne konur?</summary><p>Alan mantığı, içerik, hesaplar ve Compose Multiplatform ile ekranlar. Platform API&#x27;sine ihtiyaç duymayan her şey.</p></details><details><summary>Platform farklarını nasıl yönetiyorsun?</summary><p>Ortak kodda küçük bir arayüz kümesi; her platform kabuğu gerçekleştirir ve başlangıçta ortak uygulamaya verir.</p></details><details><summary>Widget&#x27;lar Android ve iOS arasında paylaşılabilir mi?</summary><p>Doğrudan hayır. Android widget&#x27;ları ve iOS widget uzantıları farklı API&#x27;ler kullanır; her biri kendi kabuğunda kalır.</p></details><details><summary>İlk iOS sürümünden neden özellik çıkarılır?</summary><p>Her biri yeni yerel iş gerektiriyordu. Çalışan bir ilk sürümü çıkarıp sonra eklemek daha güvenli plandı.</p></details><details><summary>Hangi testler ortak modüle taşınır?</summary><p>Ürünü anlatanlar, örneğin hesap sonuçları; çünkü iki platformda da aynen geçmeleri gerekir.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Yürüyüş Oyununun Sağlık Verisini Play Console&#x27;da Beyan Etmek</b></div></a></li><li><a href="/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Komut Satırından Blender: Soluk Renkler ve Boolean Sırası</b></div></a></li><li><a href="/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Play Games Saved Games: İlerlemeyi Geri Götürmeyen Birleştirme</b></div></a></li><li><a href="/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Blender Render&#x27;ından Compose&#x27;a: Sprite Atlası ve Katmanlar</b></div></a></li><li><a href="/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Python ile Dört Dilli Statik Site: hreflang ve Site Haritası</b></div></a></li><li><a href="/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>iOS Derlemesi Öncesi Ön Kontrol: Bulut Mac Dakikasını Koru</b></div></a></li></ul></section>
+  </article>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+</body>
+</html>
