@@ -104,16 +104,16 @@ TILELINGS_CHIPS = {
 }
 SLINGLINGS_TAG = {"tr": "Uzayda sevimli postacılar fırlat!", "en": "Sling cute couriers through space!", "es": "¡Lanza carteros adorables por el espacio!", "pt": "Lance carteiros fofos pelo espaço!"}
 SLINGLINGS = {
-    "tr": "Yuvarlak, tüylü postacıları sapanla uzaya fırlat: geri çek, nişan al, bırak. Gezegenler çekimle atışı büker, sen de mektubu parlayan posta kutusuna ulaştırırsın. 12 rota, her biri kendi numarasına sahip 11 postacı ve her gün yeni bir Günün Mektubu. Süre ve can yok, internetsiz de oynanır.",
-    "en": "Sling fluffy mail couriers across space: pull back, aim and let go. Planets bend every shot with gravity, and you deliver the letter to the glowing mailbox. 12 routes, 11 couriers with their own tricks and a fresh Daily Letter every day. No timer, no lives, and it plays offline.",
-    "es": "Lanza mensajeros peludos por el espacio: tira hacia atrás, apunta y suelta. Los planetas curvan cada tiro con su gravedad y tú entregas la carta en el buzón brillante. 12 rutas, 11 mensajeros con sus propios trucos y una Carta del Día nueva cada día. Sin tiempo ni vidas, y funciona sin conexión.",
-    "pt": "Lance carteiros fofinhos pelo espaço: puxe para trás, mire e solte. Os planetas curvam cada tiro com a gravidade e você entrega a carta na caixa de correio brilhante. 12 rotas, 11 carteiros com truques próprios e uma Carta do Dia nova todo dia. Sem cronômetro nem vidas, e funciona offline.",
+    "tr": "Yuvarlak, tüylü postacıları sapanla uzaya fırlat: geri çek, nişan al, bırak. Gezegenler çekimle atışı büker, sen de mektubu parlayan posta kutusuna ulaştırırsın. 24 rota, her biri kendi numarasına sahip 11 postacı ve her gün yeni bir Günün Mektubu. Süre ve can yok, internetsiz de oynanır.",
+    "en": "Sling fluffy mail couriers across space: pull back, aim and let go. Planets bend every shot with gravity, and you deliver the letter to the glowing mailbox. 24 routes, 11 couriers with their own tricks and a fresh Daily Letter every day. No timer, no lives, and it plays offline.",
+    "es": "Lanza mensajeros peludos por el espacio: tira hacia atrás, apunta y suelta. Los planetas curvan cada tiro con su gravedad y tú entregas la carta en el buzón brillante. 24 rutas, 11 mensajeros con sus propios trucos y una Carta del Día nueva cada día. Sin tiempo ni vidas, y funciona sin conexión.",
+    "pt": "Lance carteiros fofinhos pelo espaço: puxe para trás, mire e solte. Os planetas curvam cada tiro com a gravidade e você entrega a carta na caixa de correio brilhante. 24 rotas, 11 carteiros com truques próprios e uma Carta do Dia nova todo dia. Sem cronômetro nem vidas, e funciona offline.",
 }
 SLINGLINGS_CHIPS = {
-    "tr": ["12 rota", "11 postacı", "Süre ve can yok", "Ücretsiz"],
-    "en": ["12 routes", "11 couriers", "No timer, no lives", "Free"],
-    "es": ["12 rutas", "11 mensajeros", "Sin tiempo ni vidas", "Gratis"],
-    "pt": ["12 rotas", "11 carteiros", "Sem cronômetro nem vidas", "Grátis"],
+    "tr": ["24 rota", "11 postacı", "Süre ve can yok", "Ücretsiz"],
+    "en": ["24 routes", "11 couriers", "No timer, no lives", "Free"],
+    "es": ["24 rutas", "11 mensajeros", "Sin tiempo ni vidas", "Gratis"],
+    "pt": ["24 rotas", "11 carteiros", "Sem cronômetro nem vidas", "Grátis"],
 }
 BEAMIES_TAG = {"tr": "Uzaylıları eve ışınla!", "en": "Beam the aliens home!", "es": "¡Lleva a los alienígenas a casa!", "pt": "Leve os alienígenas para casa!"}
 BEAMIES = {
