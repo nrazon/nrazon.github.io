@@ -49,6 +49,14 @@ P = {
     },
 }
 
+# iPhone: yukaridaki metin Google Play surumunu anlatir; iOS'ta farkli olanlar ayri bolumde (cocuklar basligindan once).
+IOS = {
+    "en": "On iPhone the game uses Apple's services instead of the Google Play ones described above, and it has no in-app purchases and no list of my other games. If you are signed in to Game Center, your best score on each table and the achievements you unlock are sent to Apple's Game Center. When iCloud is turned on, your progress (high scores and statistics) is also stored in your iCloud key-value storage, tied to your Apple Account, so it comes back on your other devices; I cannot see it. Ads (Google AdMob), usage statistics and crash reports work as described above.",
+    "tr": "iPhone'da oyun, yukarıda anlatılan Google Play hizmetleri yerine Apple'ın hizmetlerini kullanır; uygulama içi satın alma ve diğer oyunlarım listesi yoktur. Game Center'da oturum açıksa her masadaki en iyi skorun ve açtığın başarımlar Apple'ın Game Center'ına gönderilir. iCloud açıksa ilerlemen (rekorlar ve istatistikler) ayrıca Apple Kimliğine bağlı iCloud anahtar-değer deposunda saklanır, böylece diğer cihazlarında geri gelir; bunları ben göremem. Reklamlar (Google AdMob), kullanım istatistikleri ve çökme raporları yukarıda anlatıldığı gibi çalışır.",
+    "es": "En iPhone el juego usa los servicios de Apple en lugar de los de Google Play descritos arriba, y no tiene compras dentro de la app ni la lista de mis otros juegos. Si has iniciado sesión en Game Center, tu mejor puntuación en cada mesa y los logros que desbloqueas se envían a Game Center de Apple. Si iCloud está activado, tu progreso (récords y estadísticas) también se guarda en el almacenamiento clave-valor de iCloud, vinculado a tu cuenta de Apple, así vuelve en tus otros dispositivos; yo no puedo verlo. Los anuncios (Google AdMob), las estadísticas de uso y los informes de fallos funcionan como se describe arriba.",
+    "pt": "No iPhone o jogo usa os serviços da Apple em vez dos do Google Play descritos acima, e não tem compras no app nem a lista dos meus outros jogos. Se você estiver conectado ao Game Center, sua melhor pontuação em cada mesa e as conquistas desbloqueadas são enviadas ao Game Center da Apple. Com o iCloud ativado, seu progresso (recordes e estatísticas) também fica no armazenamento chave-valor do iCloud, vinculado à sua conta Apple, e volta nos seus outros aparelhos; eu não consigo vê-lo. Os anúncios (Google AdMob), as estatísticas de uso e os relatórios de falhas funcionam como descrito acima.",
+}
+
 
 def section(lang, body):
     t = P[lang]
@@ -65,7 +73,8 @@ def section(lang, body):
     head, n = re.subn(r"<p>(?!<).*?</p>", lambda m: "<p>" + t["intro"] + "</p>", head, count=1, flags=re.S)
     assert n == 1, lang
     more = "<h3>%s</h3>\n    <p>%s</p>\n    " % (t["more_h"], t["more"])
-    return "".join([head, para(progress, t["progress"]), para(ads, t["ads"]), para(pgs, t["pgs"]), buy, para(stats, t["stats"]), crash, more, kids, rights, contact])
+    iphone = "<h3>iPhone</h3>\n    <p>%s</p>\n    " % IOS[lang]
+    return "".join([head, para(progress, t["progress"]), para(ads, t["ads"]), para(pgs, t["pgs"]), buy, para(stats, t["stats"]), crash, more, iphone, kids, rights, contact])
 
 
 out = src.replace("--bg:#1B2540; --card:#27345A; --text:#F6F1E6; --dim:#D9DFF0; --accent:#FFD84D; --link:#9CC3FF;",
