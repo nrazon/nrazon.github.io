@@ -1420,8 +1420,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/": {
-  "hash": "6bf0f8bdfd6972dc9fafc045d04ca3c5",
-  "date": "2026-12-02"
+  "hash": "8258ce210efe48a865dbd14f02a87b82",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/": {
   "hash": "d7d7e305f0cf62c2d20d166e7157aa32",
@@ -1432,8 +1432,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/": {
-  "hash": "cade85751e0926fefdf431028619fa22",
-  "date": "2026-12-02"
+  "hash": "97f0f81cebfe2d19a717cf3ec0251a98",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/": {
   "hash": "d3583351b467257992fa7e3ecae025f1",
@@ -1444,20 +1444,20 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/": {
-  "hash": "5bbfefadc1b9a42b1f17fb4bde4f1e4c",
-  "date": "2026-12-02"
+  "hash": "470cef64ad4e8390973eb994385aa229",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/": {
-  "hash": "7498f767ff2e3ef3265ff3a2586ce727",
-  "date": "2026-12-02"
+  "hash": "f9cb1e487b907260ed92732af3bfefc3",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/": {
   "hash": "bd9ab4f9d1f270a73d05959500fce456",
   "date": "2026-12-02"
  },
  "https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/": {
-  "hash": "2dc246601a17e8eda39832fd9c743d66",
-  "date": "2026-12-02"
+  "hash": "a8d270ef9e7d5ac5a2bdeaa79244af2f",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/": {
   "hash": "972bda87e19a876f1503aa26297eaf80",
@@ -1524,8 +1524,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/": {
-  "hash": "093b92d9157e5a68ca5d8fa02d658d3b",
-  "date": "2026-12-02"
+  "hash": "8719ba0d2f28bfb5342294d950e81025",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/": {
   "hash": "e763113dd19b2d95e4d9bca907390a3a",
@@ -1560,16 +1560,16 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/": {
-  "hash": "0cdd0382d8536be991e52d4be1d0cd29",
-  "date": "2026-12-02"
+  "hash": "3070229d499b7929f8f4379813dcf40e",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/": {
   "hash": "b83f80ef309705e1f8523257b12dd640",
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/": {
-  "hash": "6796e5dbd964763e8eca98fe48b45a73",
-  "date": "2026-12-02"
+  "hash": "3c2460b2ac9a9ffca3c013a0a633dcf3",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/": {
   "hash": "51c73838a48dfd347b23a182ecf98c95",
@@ -1600,8 +1600,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/": {
-  "hash": "5e51d2fcb06119a5c596b57bc4fdd8d8",
-  "date": "2026-12-02"
+  "hash": "c4ab67058d01006ca401b875bf0022d6",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/": {
   "hash": "1b039ec4cfcee5aab33f520125f2540e",
@@ -2008,8 +2008,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/blog/como-garantimos-que-um-mahjong-paciencia-tenha-solucao/": {
-  "hash": "bba92f647e039c471a8277f15ae802cb",
-  "date": "2026-12-02"
+  "hash": "8fb21640a0f6385a4fcc8e05e76ca0b3",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/pt/blog/como-uma-cartela-de-tombala-e-gerada-seis-cartelas-noventa-numeros/": {
   "hash": "d546debdccdee25f51e98dd56bad49e3",
@@ -2044,12 +2044,12 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/blog/historia-dos-pentominos-golomb-doze-pecas/": {
-  "hash": "18f2a2c45046d789bd3b4c4c3b8f3025",
-  "date": "2026-12-02"
+  "hash": "9b99283201a88c9116783f814d1d2e03",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/pt/blog/historia-mahjong-paciencia-e-diferencas-para-o-mahjong/": {
-  "hash": "4f787072ab93ec5776223abec14dea2b",
-  "date": "2026-12-02"
+  "hash": "538d88534aca0fff0a172905b5b93e2b",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/pt/blog/lista-remota-sem-servidor-para-mais-jogos-um-arquivo-json-no-github-pages/": {
   "hash": "074f93a91abac508eace06d99c5edbeb",
@@ -2084,8 +2084,8 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/pt/blog/quebra-cabecas-de-pentominos-dancing-links-cobertura-exata/": {
-  "hash": "315debeeabc317a09af0b7d2f63a3bca",
-  "date": "2026-12-02"
+  "hash": "d46298eca8c684f57d6dc9989b78b253",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/pt/blog/reescrever-para-kotlin-multiplatform-sem-mudar-o-comportamento-o-codigo-antigo-como-oraculo-de-testes/": {
   "hash": "01b20789289325488f9eb2cd80eeeb16",
@@ -2592,12 +2592,12 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/": {
-  "hash": "ae348a294e9ec7405322eb5c81e716fd",
-  "date": "2026-12-02"
+  "hash": "e09cee95c2f1802f37fd8c4c12518d39",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/": {
-  "hash": "3852da7cc16e22954e2824daea40f0c4",
-  "date": "2026-12-02"
+  "hash": "1083b4cb12585bf64124ad97bea048c6",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/tr/yazilar/merkur-retrosu-nedir-gokyuzunde-gercekte-ne-oluyor/": {
   "hash": "b2a9eb39046705de14f0293b522c253b",
@@ -2608,12 +2608,12 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/": {
-  "hash": "878f5700c2b4c0ada27630abb3aa234f",
-  "date": "2026-12-02"
+  "hash": "f6c1a80f43ee0ca4a77bccaaee9f00b5",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/": {
-  "hash": "04d00494dfd748144d29d9005cba3925",
-  "date": "2026-12-02"
+  "hash": "e54541c4725479cff5936a5533f51d4e",
+  "date": "2026-12-04"
  },
  "https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/": {
   "hash": "858792169a3bdfcea17a7abefab60f4f",

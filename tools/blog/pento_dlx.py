@@ -7,7 +7,7 @@ POST = {"tags": ["algorithms", "generation"],
         "slug": "pentomino-puzzles-dancing-links-exact-cover",
         "title": "How We Build Pentomino Levels with Dancing Links",
         "desc": "A developer story: how exact cover and Knuth's Dancing Links solve and generate Pentolings levels, from 63 piece positions to unique puzzles and hints.",
-        "intro": "Every Fit level in Pentolings is a promise: there is a way to fill this shape with these pieces. To keep that promise in 150 levels, and to give you a hint at any moment, the game contains a small solver based on Donald Knuth's Dancing Links. Here is how it works, using a tiny example anyone can follow.",
+        "intro": "How do you build pentomino levels that are sure to have a solution? Drop the pieces next to each other to form the outline, so an answer exists by construction, then treat the shape as an exact cover problem and search it with Algorithm X and Donald Knuth's Dancing Links. That is how Pentolings builds and checks its 150 Fit levels and finds hints, shown here with a tiny example anyone can follow.",
         "sections": [
             {
                 "h": "A pentomino puzzle is an exact cover problem",
@@ -89,7 +89,7 @@ POST = {"tags": ["algorithms", "generation"],
         "slug": "pentomino-bulmacalari-dancing-links-tam-kapsama",
         "title": "Pentomino Bölümlerini Dancing Links ile Nasıl Üretiyoruz",
         "desc": "Geliştirici hikâyesi: tam kapsama ve Knuth'un Dancing Links yöntemi Pentolings bölümlerini nasıl çözüp üretiyor; 63 duruştan tek çözümlü bulmacalara.",
-        "intro": "Pentolings'teki her Döşe bölümü bir sözdür: bu şekli bu parçalarla doldurmanın bir yolu var. Bu sözü 150 bölümde tutmak ve istediğin an sana ipucu verebilmek için oyunun içinde Donald Knuth'un Dancing Links yöntemine dayanan küçük bir çözücü var. Herkesin izleyebileceği küçük bir örnekle nasıl çalıştığını anlatıyoruz.",
+        "intro": "Çözümü kesin olan pentomino bölümleri nasıl üretilir? Parçalar yan yana bırakılarak dış şekil oluşturulur, böylece çözüm baştan vardır; sonra şekil bir tam örtme problemi olarak yazılır ve Algorithm X ile Donald Knuth'un Dancing Links yöntemiyle aranır. Pentolings 150 Döşe bölümünü böyle üretip doğrular ve ipuçlarını böyle bulur; burada herkesin izleyebileceği küçük bir örnekle anlatıyoruz.",
         "sections": [
             {
                 "h": "Pentomino bulmacası bir tam kapsama problemidir",
@@ -171,7 +171,7 @@ POST = {"tags": ["algorithms", "generation"],
         "slug": "puzles-de-pentominos-dancing-links-cobertura-exacta",
         "title": "Cómo creamos niveles de pentominós con Dancing Links",
         "desc": "Una historia de desarrollo: cómo la cobertura exacta y los Dancing Links de Knuth resuelven y generan niveles de Pentolings, de 63 posiciones a puzles únicos.",
-        "intro": "Cada nivel de Encajar en Pentolings es una promesa: hay una manera de rellenar esta forma con estas piezas. Para cumplirla en 150 niveles, y para darte una pista en cualquier momento, el juego lleva dentro un pequeño resolutor basado en los Dancing Links de Donald Knuth. Aquí explicamos cómo funciona con un ejemplo diminuto que cualquiera puede seguir.",
+        "intro": "¿Cómo se crean niveles de pentominós que seguro tienen solución? Se colocan las piezas unas junto a otras para formar el contorno, de modo que la respuesta existe por construcción; luego la figura se trata como un problema de cobertura exacta y se explora con el Algoritmo X y los Dancing Links de Donald Knuth. Así crea y comprueba Pentolings sus 150 niveles de Encajar y encuentra las pistas, y aquí lo mostramos con un ejemplo diminuto.",
         "sections": [
             {
                 "h": "Un puzle de pentominós es un problema de cobertura exacta",
@@ -253,7 +253,7 @@ POST = {"tags": ["algorithms", "generation"],
         "slug": "quebra-cabecas-de-pentominos-dancing-links-cobertura-exata",
         "title": "Como criamos níveis de pentominós com Dancing Links",
         "desc": "Uma história de desenvolvimento: como a cobertura exata e os Dancing Links de Knuth resolvem e geram níveis do Pentolings, de 63 posições a desafios únicos.",
-        "intro": "Cada nível de Encaixar no Pentolings é uma promessa: existe um jeito de preencher esta forma com estas peças. Para cumpri-la em 150 níveis, e para dar uma dica a qualquer momento, o jogo traz dentro um pequeno resolvedor baseado nos Dancing Links de Donald Knuth. Aqui explicamos como ele funciona com um exemplo minúsculo que qualquer pessoa consegue acompanhar.",
+        "intro": "Como criar níveis de pentominós que com certeza têm solução? As peças são colocadas lado a lado para formar o contorno, de modo que a resposta existe por construção; depois a figura é tratada como um problema de cobertura exata e percorrida com o Algoritmo X e os Dancing Links de Donald Knuth. É assim que o Pentolings cria e verifica seus 150 níveis de Encaixar e encontra as dicas, e aqui mostramos com um exemplo minúsculo.",
         "sections": [
             {
                 "h": "Um quebra-cabeça de pentominós é um problema de cobertura exata",

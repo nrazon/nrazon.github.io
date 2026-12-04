@@ -7,7 +7,7 @@ POST = {"tags": ["history", "game-design"],
         "slug": "pentominoes-history-golomb-twelve-pieces",
         "title": "Pentominoes: The Story of the 12 Pieces and Golomb",
         "desc": "What a pentomino is, how Solomon Golomb named and studied them in the 1950s, how Martin Gardner made them famous and why a 6x10 board has 2339 solutions.",
-        "intro": "Take five squares and glue them edge to edge. You can do it in exactly twelve different ways, and those twelve shapes have kept mathematicians, puzzle makers and bored students busy for more than seventy years. This is the short story of the pentominoes.",
+        "intro": "How many pentominoes are there, and who named them? There are exactly 12 shapes made of five squares if you may turn and flip them, and the American mathematician Solomon W. Golomb gave them their name: he spoke about polyominoes at the Harvard Mathematics Club in 1953 and published a paper on them in 1954. This is the short story of the twelve pieces, from Golomb to Martin Gardner and the rectangle puzzles.",
         "sections": [
             {
                 "h": "What is a pentomino?",
@@ -89,7 +89,7 @@ POST = {"tags": ["history", "game-design"],
         "slug": "pentomino-tarihi-golomb-12-parca",
         "title": "Pentominolar: 12 Parçanın ve Golomb'un Hikâyesi",
         "desc": "Pentomino nedir, Solomon Golomb onları 1950'lerde nasıl adlandırıp inceledi, Martin Gardner nasıl ünlü etti ve 6x10 tahtanın neden 2339 çözümü var.",
-        "intro": "Beş kareyi kenarlarından yapıştır. Bunu tam on iki farklı biçimde yapabilirsin ve bu on iki şekil yetmiş yılı aşkın süredir matematikçileri, bulmaca yapımcılarını ve canı sıkılan öğrencileri meşgul ediyor. İşte pentominoların kısa hikâyesi.",
+        "intro": "Kaç pentomino vardır ve adlarını kim koydu? Döndürmek ve ters çevirmek serbestse beş kareden oluşan tam 12 şekil vardır; adlarını Amerikalı matematikçi Solomon W. Golomb koydu: 1953'te Harvard Matematik Kulübü'nde polyominoları anlattı ve 1954'te konuyla ilgili bir makale yayımladı. İşte Golomb'dan Martin Gardner'a ve dikdörtgen bulmacalarına, on iki parçanın kısa hikâyesi.",
         "sections": [
             {
                 "h": "Pentomino nedir?",
@@ -171,7 +171,7 @@ POST = {"tags": ["history", "game-design"],
         "slug": "historia-de-los-pentominos-golomb-doce-piezas",
         "title": "Pentominós: la historia de las 12 piezas y de Golomb",
         "desc": "Qué es un pentominó, cómo Solomon Golomb los nombró y estudió en los años 50, cómo Martin Gardner los hizo famosos y por qué un 6x10 tiene 2339 soluciones.",
-        "intro": "Toma cinco cuadrados y pégalos por los lados. Puedes hacerlo exactamente de doce maneras distintas, y esas doce formas llevan más de setenta años entreteniendo a matemáticos, fabricantes de puzles y estudiantes aburridos. Esta es la breve historia de los pentominós.",
+        "intro": "¿Cuántos pentominós hay y quién les puso nombre? Hay exactamente 12 figuras de cinco cuadrados si se permite girarlas y voltearlas, y el matemático estadounidense Solomon W. Golomb les dio su nombre: habló de los poliominós en el Club de Matemáticas de Harvard en 1953 y publicó un artículo sobre ellos en 1954. Esta es la breve historia de las doce piezas, de Golomb a Martin Gardner y los puzles de rectángulos.",
         "sections": [
             {
                 "h": "¿Qué es un pentominó?",
@@ -253,7 +253,7 @@ POST = {"tags": ["history", "game-design"],
         "slug": "historia-dos-pentominos-golomb-doze-pecas",
         "title": "Pentominós: a história das 12 peças e de Golomb",
         "desc": "O que é um pentominó, como Solomon Golomb os batizou nos anos 1950, como Martin Gardner os tornou famosos e por que um 6x10 tem 2339 soluções.",
-        "intro": "Pegue cinco quadrados e una-os pelos lados. Dá para fazer isso de exatamente doze maneiras diferentes, e essas doze formas ocupam matemáticos, fabricantes de quebra-cabeças e estudantes entediados há mais de setenta anos. Esta é a breve história dos pentominós.",
+        "intro": "Quantos pentominós existem e quem lhes deu o nome? São exatamente 12 figuras de cinco quadrados quando se pode girá-las e virá-las, e o matemático americano Solomon W. Golomb lhes deu o nome: ele falou sobre poliminós no Clube de Matemática de Harvard em 1953 e publicou um artigo sobre eles em 1954. Esta é a breve história das doze peças, de Golomb a Martin Gardner e aos quebra-cabeças de retângulos.",
         "sections": [
             {
                 "h": "O que é um pentominó?",
