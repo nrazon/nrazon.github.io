@@ -89,7 +89,7 @@ POST = {"tags": ["algorithms", "generation"],
         "slug": "pentomino-bulmacalari-dancing-links-tam-kapsama",
         "title": "Pentomino Bölümlerini Dancing Links ile Nasıl Üretiyoruz",
         "desc": "Geliştirici hikâyesi: tam kapsama ve Knuth'un Dancing Links yöntemi Pentolings bölümlerini nasıl çözüp üretiyor; 63 duruştan tek çözümlü bulmacalara.",
-        "intro": "Çözümü kesin olan pentomino bölümleri nasıl üretilir? Parçalar yan yana bırakılarak dış şekil oluşturulur, böylece çözüm baştan vardır; sonra şekil bir tam örtme problemi olarak yazılır ve Algorithm X ile Donald Knuth'un Dancing Links yöntemiyle aranır. Pentolings 150 Döşe bölümünü böyle üretip doğrular ve ipuçlarını böyle bulur; burada herkesin izleyebileceği küçük bir örnekle anlatıyoruz.",
+        "intro": "Çözümü kesin olan pentomino bölümleri nasıl üretilir? Parçalar yan yana bırakılarak dış şekil oluşturulur, böylece çözüm baştan vardır; sonra şekil bir tam kapsama problemi olarak yazılır ve Algorithm X ile Donald Knuth'un Dancing Links yöntemiyle aranır. Pentolings 150 Döşe bölümünü böyle üretip doğrular ve ipuçlarını böyle bulur; burada herkesin izleyebileceği küçük bir örnekle anlatıyoruz.",
         "sections": [
             {
                 "h": "Pentomino bulmacası bir tam kapsama problemidir",
