@@ -131,6 +131,12 @@
    "tr": "/tr/rehber/pathkins-nasil-oynanir-yuruyus-oyunu/",
    "es": "/es/guias/como-jugar-a-pathkins-juego-de-caminar/",
    "pt": "/pt/guias/como-jogar-pathkins-jogo-de-caminhada/"
+  },
+  "flipperlings": {
+   "en": "/guides/how-to-play-flipperlings-pinball/",
+   "tr": "/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+   "es": "/es/guias/como-jugar-a-flipperlings-pinball/",
+   "pt": "/pt/guias/como-jogar-flipperlings-pinball/"
   }
  },
  "pages": [
@@ -1983,6 +1989,50 @@
    "hash": "8c2c6748969c20bded2241887afe7307"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/",
+    "tr": "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/"
+   },
+   "default": "en",
+   "hash": "7fb820ef1dfbab4a2617b1d94d77f145"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/",
+    "tr": "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/"
+   },
+   "default": "en",
+   "hash": "607811ecba98899c2e7339d1acf20e4d"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/",
+    "tr": "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/"
+   },
+   "default": "en",
+   "hash": "58004993c9162e125f4947c1e46aef19"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/",
+    "tr": "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/"
+   },
+   "default": "en",
+   "hash": "d6d8a0229fe594578968985846e72a76"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -1991,7 +2041,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "8dc1aeb453759fcb57b01023f1e7ed8c"
+   "hash": "e761e7c2e4b36d10505db1273e54fddc"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2002,7 +2052,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "9c933b2f2954682c7873e42b20837af3"
+   "hash": "557ca8c1249987bdfd43f4f6cca5dd52"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2013,7 +2063,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "1616c3038530c6087d6201333fce8527"
+   "hash": "e7707fae657c8f501b5dc3a4ced53356"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2024,7 +2074,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "515623f557bbbb150c6edbdbd171cd3e"
+   "hash": "d50c15a1340611307405ff0b9d745295"
   }
  ],
  "index": {

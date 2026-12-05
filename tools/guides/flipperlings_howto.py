@@ -1,0 +1,241 @@
+# Rehber: Flipperlings (pinball), "nasil oynanir". Dayanak: Flipperlings/shared i18n/Dict.kt (Kurallar sayfalari, masa metinleri,
+# basarimlar), sim/Sim.kt (BALLS = 3, TILT, ek top), market_assets/listing.md (14 masa, reklam kurallari, Play Games).
+GUIDE = {
+    "id": "flipperlings-how-to-play", "app": "flipperlings", "date": "2026-12-05",
+    "en": {
+        "slug": "how-to-play-flipperlings-pinball",
+        "title": "How to Play Flipperlings: Flippers, Multiball and Tilt",
+        "desc": "Learn how to play Flipperlings: the flipper controls, launching, nudging without a tilt, collecting three goals, multiball, jackpots, ramps and extra balls.",
+        "intro": "Flipperlings is a pinball game with 14 tables, each with its own character and its own trick. The controls are simple, but a good score comes from knowing what each table wants from you. This guide covers the controls, the goals, multiball, the nudge and what makes every table different.",
+        "sections": [
+            {"h": "The controls: two halves of the screen", "p": [
+                "Touch the left half of the screen to lift the left flipper and the right half to lift the right one. You can hold a flipper up to keep a ball resting on it, or tap it for a quick flick. There are no extra buttons to learn.",
+                "To launch a ball, hold your finger on the right side and let go. The longer you hold, the faster the ball leaves the lane. A short hold gives a gentle launch and a long hold gives the fastest one, so you choose how the ball enters the table. Each game gives you three balls, and when the last one drains the game ends."]},
+            {"h": "The nudge and the tilt", "p": [
+                "If a ball is about to roll into a gap, you can swipe up quickly with one finger. The table shakes and the ball changes course. It is a rescue move, not a way to play: shake too often and a warning appears, and if you keep going you TILT. A tilt locks both flippers and that ball is lost.",
+                "The shaking meter cools down over time, so one careful nudge now and then is fine. The best habit is to use the nudge only when the ball is slow and close to the edge. Every table has a short Rules page, opened from the Rules button, that explains this again."]},
+            {"h": "Three goals, then the special part", "p": [
+                "Every table asks you to complete three goals. They are named after the table: on the first table they are three ingredients, on the Fun Fair they are three tickets, and on the others they are keys or modules. Each goal asks for something different, such as lighting all three top lanes, knocking down three jars or hitting all three targets on one side.",
+                "When all three are done, the special part of the table starts to glow. Shoot the ball into it and three balls come out at once. This is multiball, and it is where the biggest scores happen. The goals have to be collected again for the next multiball, so a good game is a loop of collecting, shooting and scoring."]},
+            {"h": "Multiball, jackpots, ramps and extra balls", "p": [
+                "During multiball, two places on the table pay a JACKPOT: the special part itself and the table's ramp. Keep as many balls alive as you can and aim at those two spots, because a jackpot is worth much more than a normal hit.",
+                "Ramps reward a hard shot. Hit one with a strong flick and the ball climbs up and comes down to a flipper. Hitting the ramp again within eight seconds makes the score grow, so a streak of ramps is one of the best ways to score outside multiball.",
+                "Lamps work towards an extra ball. On the first table every ramp and every monster bite lights a lamp, and six lights earn an extra ball, once per game. Other tables have their own lamps and their own ways to light them, and a few goals give a light as a bonus."]},
+            {"h": "What makes each table different", "ul": [
+                "Candy Factory: a hungry candy monster takes the ball and gives three back. Light lanes, jars and gummies to feed it.",
+                "Fun Fair: a clown cannon holds the ball and fires it at a roller coaster, a duck target or a bullseye.",
+                "Space Station: a roaming UFO catches the ball and drops it among the planets; a warp tunnel loops the ball back down.",
+                "Deep Sea: linked whirlpools shoot the ball out of the other one, and a big whirlpool under the octopus starts multiball.",
+                "Volcano Island: lava geysers erupt in turn, glowing red first, and launch a ball that sits on top of one.",
+                "Ancient Egypt: a spinning sun disc flings passing balls sideways, and every tablet you hit reverses its spin.",
+                "Halloween: a witch's magnet pulls in slow balls, holds them for a moment, then drops them to the left flipper.",
+                "Holiday Workshop: a gift box with a lid opens when the goals are done, and a sleigh ramp carries the ball down.",
+                "Dragon Castle: a sleepy dragon wakes when the gate targets fall and has to be hit several times before it sleeps again.",
+                "Beehive: the honey ramp makes the ball sticky for eight seconds, and a sticky ball in the hive fills the jar.",
+                "Cappadocia Balloons: the wind changes direction, and the jugs or the grapes give extra points depending on where it blows.",
+                "Dinosaur Valley: a swinging tail launches the ball when you hit it hard, and a waterfall ramp brings it back.",
+                "Polar Penguins: a penguin slides on the ice only when the ball hits it, so you steer it with your shots.",
+                "Pirate Island: a cannonball sits in a narrow lane. Your ball cannot enter, but a hard hit sends the cannonball into the chest."]},
+            {"h": "Your first game, step by step", "ul": [
+                "Open a table and read its Rules page once. It is short and tells you what the three goals are on that table.",
+                "Launch the ball by holding on the right side and letting go, then use both halves of the screen to keep it up.",
+                "Work on the goals one at a time. The table shows which ones are still missing, so you always know what to aim for.",
+                "When the special part glows, shoot the ball into it for multiball, then go for the jackpot spots.",
+                "Try the ramp with a hard flick whenever the ball comes your way, and keep an eye on the lamps for an extra ball."]},
+            {"h": "Habits that raise your score", "ul": [
+                "Finish the goals before you aim at the special part. A glowing target is worth the wait.",
+                "Hold the flipper up to catch a ball, then flick it with a plan instead of tapping at every ball.",
+                "Try different hold lengths when launching: a gentle launch and a fast one send the ball into play differently.",
+                "In multiball, protect the last ball. Losing one is fine, but losing all of them ends the round of jackpots.",
+                "Read the Rules page of a new table once. Each table has one trick, and knowing it early saves several games."]},
+            {"h": "Scores, achievements and settings", "p": [
+                "Flipperlings keeps a personal best for every table, with statistics for your games, your total points and your play time. There are 12 achievements, from your first launch to your first multiball, your first extra ball and a long marathon game. You can sign in with Google Play Games to get a leaderboard on every table, to see the achievements in Play Games and to keep your progress in the cloud, or you can play without an account.",
+                "Sound and vibration can each be turned off in Settings, and the game works offline. It is available in English, Turkish, Spanish and Portuguese.",
+                "Ads are kept light. There are no banners. A short ad can appear after you tap Play again, never in your first three games and never during a game, and when a game ends you can choose to watch a video for one last ball. One small purchase removes the ads for good."]},
+        ],
+        "faq": [
+            ["How do I launch the ball in Flipperlings?", "Hold your finger on the right side of the screen and let go. The longer you hold, the faster the ball leaves the lane."],
+            ["How many balls do I get?", "Each game starts with three balls. You can earn an extra ball by lighting the lamps on a table, once per game."],
+            ["What is a tilt?", "If you swipe up to shake the table too often, the game warns you and then tilts. Both flippers lock and that ball is lost."],
+            ["How do I start multiball?", "Complete the table's three goals so that its special part glows, then shoot the ball into it. Three balls come out."],
+            ["Do I need an account or an internet connection?", "No. The game works offline and you can play without an account. Google Play Games sign-in is optional and adds leaderboards, achievements and cloud save."],
+        ],
+    },
+    "tr": {
+        "slug": "flipperlings-nasil-oynanir-pinball",
+        "title": "Flipperlings Nasıl Oynanır: Paletler, Çoklu Top ve TILT",
+        "desc": "Flipperlings nasıl oynanır: palet kontrolleri, top fırlatma, TILT olmadan masayı sarsma, üç hedefi tamamlama, çoklu top, ikramiye, rampa ve ek top.",
+        "intro": "Flipperlings, her birinin kendi karakteri ve kendi numarası olan 14 masalı bir pinball (langırt) oyunudur. Kontroller basittir ama iyi puan, her masanın senden ne istediğini bilmekten gelir. Bu rehber kontrolleri, hedefleri, çoklu topu, masayı sarsmayı ve her masayı farklı kılan şeyleri anlatıyor.",
+        "sections": [
+            {"h": "Kontroller: ekranın iki yarısı", "p": [
+                "Sol palete kaldırmak için ekranın sol yarısına, sağ paleti kaldırmak için sağ yarısına dokun. Topu paletin üstünde bekletmek için paleti kaldırılmış tutabilir, hızlı bir vuruş için kısa dokunabilirsin. Öğrenilecek ek düğme yok.",
+                "Topu fırlatmak için parmağını ekranın sağ tarafında basılı tut ve bırak. Ne kadar uzun tutarsan top kanaldan o kadar hızlı çıkar. Kısa tutuş yumuşak, uzun tutuş en hızlı fırlatmayı verir; topun masaya nasıl gireceğini sen seçersin. Her oyun üç top verir; son top düşünce oyun biter."]},
+            {"h": "Masayı sarsma ve TILT", "p": [
+                "Top bir boşluğa yuvarlanmak üzereyse tek parmakla hızlıca yukarı kaydırabilirsin. Masa sarsılır ve top yön değiştirir. Bu bir kurtarma hamlesidir, oynama biçimi değil: çok sık sarsarsan bir uyarı çıkar, devam edersen TILT olursun. TILT iki paleti de kilitler ve o top kaybolur.",
+                "Sarsma göstergesi zamanla soğur, yani arada bir dikkatli sarsmak sorun olmaz. En iyi alışkanlık, sarsmayı yalnız top yavaşken ve kenara yakınken kullanmaktır. Her masada Kurallar düğmesinden açılan kısa bir kural sayfası bunu yeniden anlatır."]},
+            {"h": "Üç hedef, sonra özel parça", "p": [
+                "Her masa senden üç hedefi tamamlamanı ister. Hedefler masanın temasına göre adlandırılır: ilk masada üç malzeme, Lunapark'ta üç bilet, diğerlerinde anahtar ya da modüldür. Her hedef farklı bir şey ister: üstteki üç yolu da yakmak, üç kavanozu devirmek ya da bir taraftaki üç hedefi de vurmak gibi.",
+                "Üçü de bitince masanın özel parçası parlamaya başlar. Topu içine sok, sahaya aynı anda üç top çıkar. Buna çoklu top denir ve en büyük puanlar burada gelir. Sonraki çoklu top için hedefler yeniden toplanır; yani iyi bir oyun toplama, nişan alma ve puanlama döngüsüdür."]},
+            {"h": "Çoklu top, ikramiye, rampa ve ek top", "p": [
+                "Çoklu top sırasında masada iki yer BÜYÜK İKRAMİYE verir: özel parçanın kendisi ve masanın rampası. Elinden geldiğince çok topu oyunda tut ve bu iki noktayı hedefle, çünkü ikramiye normal bir vuruştan çok daha değerlidir.",
+                "Rampalar sert vuruşu ödüllendirir. Güçlü bir vuruşla rampaya girersen top tırmanır ve bir palete iner. Sekiz saniye içinde rampayı yeniden vurmak puanı büyütür; yani art arda rampalar çoklu top dışında puan toplamanın en iyi yollarından biridir.",
+                "Lambalar ek topa götürür. İlk masada her rampa ve her canavar ısırığı bir lamba yakar, altı ışık oyun başına bir kez ek top kazandırır. Diğer masaların kendi lambaları ve onları yakmanın kendi yolları vardır; bazı hedefler bonus olarak bir ışık da verir."]},
+            {"h": "Her masayı farklı kılan şey", "ul": [
+                "Şeker Fabrikası: aç bir şeker canavarı topu alır ve üç top geri verir. Onu doyurmak için yolları, kavanozları ve jelibonları yak.",
+                "Lunapark: palyaço topu topu tutar ve hız treni, ördek hedefi ya da nişan tahtasına atar.",
+                "Uzay İstasyonu: gezen bir UFO topu yakalayıp gezegenlerin arasına bırakır; ışınlanma tüneli topu yeniden aşağı indirir.",
+                "Derin Deniz: birbirine bağlı girdaplar topu ötekinden fırlatır, ahtapotun altındaki büyük girdap çoklu topu başlatır.",
+                "Volkanik Ada: lav bacaları sırayla patlar, önce kızarır ve üstündeki topu fırlatır.",
+                "Antik Mısır: dönen güneş taşı yanından geçen topu yana savurur, vurduğun her tablet dönüşünü tersine çevirir.",
+                "Cadılar Bayramı: cadı mıknatısı yavaş topları çeker, bir an tutar, sonra sol palete bırakır.",
+                "Yılbaşı Atölyesi: hedefler bitince kapaklı hediye kutusu açılır, kızak rampası topu aşağı taşır.",
+                "Ejderha Kalesi: uyuyan bir ejderha kale kapısı hedefleri düşünce uyanır ve yeniden uyumadan önce birkaç kez vurulmalıdır.",
+                "Arı Kovanı: bal rampası topu sekiz saniye yapışkan yapar, yapışkan top kovana girince kavanoz dolar.",
+                "Kapadokya Balonları: rüzgâr yön değiştirir; estiği tarafa göre testiler ya da üzümler ek puan verir.",
+                "Dinozor Vadisi: sallanan kuyruğa sert vurursan top fırlar, şelale rampası onu geri getirir.",
+                "Kutup Penguenleri: penguen yalnız top çarpınca buzda kayar, yani onu atışlarınla yönlendirirsin.",
+                "Korsan Adası: gülle dar bir kanalda durur. Topun içeri giremez ama sert bir vuruş güllenin sandığa fırlamasını sağlar."]},
+            {"h": "İlk oyun, adım adım", "ul": [
+                "Bir masa aç ve Kurallar sayfasını bir kez oku. Kısadır ve o masadaki üç hedefin ne olduğunu söyler.",
+                "Topu sağ tarafta basılı tutup bırakarak fırlat, sonra onu havada tutmak için ekranın iki yarısını da kullan.",
+                "Hedeflerle tek tek uğraş. Masa hangilerinin hâlâ eksik olduğunu gösterir, yani neye nişan alacağını hep bilirsin.",
+                "Özel parça parlayınca çoklu top için topu içine sok, sonra ikramiye noktalarının peşine düş.",
+                "Top sana doğru geldikçe rampayı sert bir vuruşla dene ve ek top için lambalara göz at."]},
+            {"h": "Puanını artıran alışkanlıklar", "ul": [
+                "Özel parçaya nişan almadan önce hedefleri bitir. Parlayan hedef beklemeye değer.",
+                "Topu yakalamak için paleti kaldırılmış tut, sonra her topa dokunmak yerine planlı bir vuruş yap.",
+                "Fırlatırken farklı tutuş sürelerini dene: yumuşak ve hızlı fırlatma topu oyuna farklı sokar.",
+                "Çoklu topta son topu koru. Birini kaybetmek sorun değil ama hepsini kaybetmek ikramiye turunu bitirir.",
+                "Yeni bir masanın Kurallar sayfasını bir kez oku. Her masanın bir numarası var ve onu erken bilmek birkaç oyun kazandırır."]},
+            {"h": "Puanlar, başarımlar ve ayarlar", "p": [
+                "Flipperlings her masa için kişisel rekor tutar; oyunların, toplam puanın ve oynama süren için istatistikler de vardır. İlk fırlatmadan ilk çoklu topa, ilk ek topa ve uzun bir maraton oyununa kadar 12 başarım var. Her masada sıralama, Play Games'te başarımlarını görmek ve ilerlemeni bulutta saklamak için Google Play Games ile giriş yapabilir ya da hesapsız oynayabilirsin.",
+                "Ses ve titreşim Ayarlar'dan ayrı ayrı kapatılabilir; oyun çevrimdışı çalışır. Türkçe, İngilizce, İspanyolca ve Portekizce olarak sunulur.",
+                "Reklamlar hafif tutulmuştur. Banner yok. \"Tekrar oyna\"ya bastıktan sonra kısa bir reklam çıkabilir: ilk üç oyunda asla, oyun sırasında hiç. Oyun bitince istersen bir video izleyip son bir top kazanabilirsin. Küçük bir alım reklamları kalıcı olarak kaldırır."]},
+        ],
+        "faq": [
+            ["Flipperlings'te topu nasıl fırlatırım?", "Parmağını ekranın sağ tarafında basılı tut ve bırak. Ne kadar uzun tutarsan top kanaldan o kadar hızlı çıkar."],
+            ["Kaç topum var?", "Her oyun üç topla başlar. Bir masadaki lambaları yakarak oyun başına bir kez ek top kazanabilirsin."],
+            ["TILT nedir?", "Masayı yukarı kaydırarak çok sık sarsarsan oyun önce uyarır, sonra TILT olur. İki palet de kilitlenir ve o top kaybolur."],
+            ["Çoklu topu nasıl başlatırım?", "Masanın üç hedefini tamamla ki özel parçası parlasın, sonra topu içine sok. Sahaya üç top çıkar."],
+            ["Hesap ya da internet gerekir mi?", "Hayır. Oyun çevrimdışı çalışır ve hesapsız oynanabilir. Google Play Games girişi isteğe bağlıdır; sıralama, başarım ve bulut kaydı ekler."],
+        ],
+    },
+    "es": {
+        "slug": "como-jugar-a-flipperlings-pinball",
+        "title": "Cómo jugar a Flipperlings: paletas, multibola y TILT",
+        "desc": "Aprende a jugar a Flipperlings: controles de las paletas, lanzamiento, cómo sacudir la mesa sin hacer TILT, tres objetivos, multibola, premios, rampas y bola extra.",
+        "intro": "Flipperlings es un juego de pinball con 14 mesas, cada una con su propio personaje y su propio truco. Los controles son sencillos, pero una buena puntuación depende de saber qué te pide cada mesa. Esta guía explica los controles, los objetivos, la multibola, la sacudida y lo que hace distinta a cada mesa.",
+        "sections": [
+            {"h": "Los controles: dos mitades de la pantalla", "p": [
+                "Toca la mitad izquierda de la pantalla para levantar la paleta izquierda y la mitad derecha para levantar la derecha. Puedes mantener una paleta arriba para que la bola descanse sobre ella, o tocarla rápido para un golpe seco. No hay botones extra que aprender.",
+                "Para lanzar la bola, mantén el dedo en el lado derecho y suelta. Cuanto más tiempo mantengas, más rápido sale la bola del carril. Un toque corto da un lanzamiento suave y uno largo da el más rápido, así que tú eliges cómo entra la bola en la mesa. Cada partida da tres bolas y termina cuando se pierde la última."]},
+            {"h": "La sacudida y el TILT", "p": [
+                "Si la bola va a caer por un hueco, puedes deslizar un dedo hacia arriba con rapidez. La mesa se sacude y la bola cambia de rumbo. Es un movimiento de rescate, no una forma de jugar: si sacudes demasiado aparece un aviso, y si sigues haces TILT. El TILT bloquea las dos paletas y esa bola se pierde.",
+                "El medidor de sacudidas se enfría con el tiempo, así que una sacudida cuidadosa de vez en cuando no es problema. El mejor hábito es usarla solo cuando la bola va lenta y cerca del borde. Cada mesa tiene una página corta de reglas, que se abre con el botón Reglas, y lo explica otra vez."]},
+            {"h": "Tres objetivos y después la pieza especial", "p": [
+                "Cada mesa te pide completar tres objetivos. Se llaman según el tema de la mesa: en la primera son tres ingredientes, en el Parque de Atracciones son tres boletos y en las demás son llaves o módulos. Cada objetivo pide algo distinto, como encender los tres carriles de arriba, derribar tres tarros o acertar los tres blancos de un lado.",
+                "Cuando los tres están hechos, la pieza especial de la mesa empieza a brillar. Mete la bola dentro y salen tres bolas a la vez. Eso es la multibola, y ahí llegan las puntuaciones más altas. Para la siguiente multibola hay que reunir los objetivos otra vez, así que una buena partida es un ciclo de reunir, apuntar y puntuar."]},
+            {"h": "Multibola, premios, rampas y bola extra", "p": [
+                "Durante la multibola, dos sitios de la mesa dan el PREMIO GORDO: la propia pieza especial y la rampa de la mesa. Mantén vivas todas las bolas que puedas y apunta a esos dos puntos, porque un premio vale mucho más que un golpe normal.",
+                "Las rampas premian el golpe fuerte. Si le das con decisión, la bola sube y baja hasta una paleta. Volver a acertar la rampa en menos de ocho segundos hace crecer la puntuación, así que una racha de rampas es una de las mejores formas de puntuar fuera de la multibola.",
+                "Las luces llevan a la bola extra. En la primera mesa cada rampa y cada mordisco del monstruo enciende una luz, y seis luces dan una bola extra, una vez por partida. Las demás mesas tienen sus propias luces y sus propias formas de encenderlas, y algunos objetivos dan una luz como bonificación."]},
+            {"h": "Lo que hace distinta a cada mesa", "ul": [
+                "Fábrica de Dulces: un monstruo de caramelo hambriento se traga la bola y devuelve tres. Enciende carriles, tarros y gomitas para alimentarlo.",
+                "Parque de Atracciones: un cañón de payaso retiene la bola y la dispara a una montaña rusa, a un blanco de patos o a una diana.",
+                "Estación Espacial: un OVNI viajero atrapa la bola y la suelta entre los planetas; un túnel de teletransporte la devuelve hacia abajo.",
+                "Mar Profundo: remolinos enlazados lanzan la bola por el otro, y un gran remolino bajo el pulpo inicia la multibola.",
+                "Isla Volcánica: géiseres de lava entran en erupción por turnos, primero se ponen rojos, y lanzan la bola que esté encima.",
+                "Antiguo Egipto: un disco solar giratorio lanza hacia un lado las bolas que pasan, y cada tablilla que aciertas invierte su giro.",
+                "Noche de Brujas: el imán de la bruja atrae las bolas lentas, las retiene un instante y las suelta hacia la paleta izquierda.",
+                "Taller Navideño: una caja de regalo con tapa se abre al terminar los objetivos, y una rampa de trineo baja la bola.",
+                "Castillo del Dragón: un dragón dormilón despierta cuando caen los blancos de la puerta y hay que golpearlo varias veces antes de que vuelva a dormir.",
+                "La Colmena: la rampa de miel deja la bola pegajosa durante ocho segundos, y una bola pegajosa en la colmena llena el tarro.",
+                "Globos de Capadocia: el viento cambia de dirección, y las jarras o las uvas dan puntos extra según hacia dónde sople.",
+                "Valle de Dinosaurios: una cola que se balancea lanza la bola si la golpeas fuerte, y una rampa de cascada la devuelve.",
+                "Pingüinos Polares: el pingüino solo resbala por el hielo cuando la bola lo golpea, así que lo diriges con tus tiros.",
+                "Isla Pirata: una bala de cañón espera en un carril estrecho. Tu bola no puede entrar, pero un golpe fuerte lanza la bala contra el cofre."]},
+            {"h": "Tu primera partida, paso a paso", "ul": [
+                "Abre una mesa y lee una vez su página de reglas. Es corta y te dice cuáles son los tres objetivos de esa mesa.",
+                "Lanza la bola manteniendo el dedo a la derecha y soltando, y usa las dos mitades de la pantalla para mantenerla en juego.",
+                "Ve por los objetivos de uno en uno. La mesa muestra cuáles faltan, así que siempre sabes a qué apuntar.",
+                "Cuando la pieza especial brille, mete la bola dentro para la multibola y después ve por los puntos de premio.",
+                "Prueba la rampa con un golpe fuerte cada vez que la bola venga hacia ti, y vigila las luces para la bola extra."]},
+            {"h": "Hábitos que suben tu puntuación", "ul": [
+                "Termina los objetivos antes de apuntar a la pieza especial. Merece la pena esperar a que brille.",
+                "Mantén la paleta arriba para atrapar la bola y golpéala con un plan, en lugar de tocar con cada bola.",
+                "Prueba distintas duraciones al lanzar: un lanzamiento suave y uno rápido meten la bola en juego de forma diferente.",
+                "En la multibola, protege la última bola. Perder una no importa, pero perder todas acaba la ronda de premios.",
+                "Lee una vez la página de reglas de cada mesa nueva. Cada mesa tiene un truco, y conocerlo pronto ahorra varias partidas."]},
+            {"h": "Puntuaciones, logros y ajustes", "p": [
+                "Flipperlings guarda un récord personal de cada mesa, con estadísticas de tus partidas, tus puntos totales y tu tiempo de juego. Hay 12 logros, desde tu primer lanzamiento hasta tu primera multibola, tu primera bola extra y una partida maratón. Puedes iniciar sesión con Google Play Games para tener una clasificación por mesa, ver los logros en Play Games y guardar tu progreso en la nube, o jugar sin cuenta.",
+                "El sonido y la vibración se pueden desactivar por separado en Ajustes, y el juego funciona sin conexión. Está disponible en inglés, turco, español y portugués.",
+                "Los anuncios son discretos. No hay banners. Puede aparecer un anuncio breve al tocar Jugar otra vez, nunca en tus tres primeras partidas y nunca durante una partida, y al terminar una partida puedes elegir ver un video para conseguir una última bola. Una pequeña compra quita los anuncios para siempre."]},
+        ],
+        "faq": [
+            ["¿Cómo lanzo la bola en Flipperlings?", "Mantén el dedo en el lado derecho de la pantalla y suelta. Cuanto más tiempo mantengas, más rápido sale la bola del carril."],
+            ["¿Cuántas bolas tengo?", "Cada partida empieza con tres bolas. Puedes ganar una bola extra encendiendo las luces de una mesa, una vez por partida."],
+            ["¿Qué es un TILT?", "Si sacudes la mesa deslizando hacia arriba demasiadas veces, el juego avisa y después hace TILT. Las dos paletas se bloquean y esa bola se pierde."],
+            ["¿Cómo empiezo la multibola?", "Completa los tres objetivos de la mesa para que su pieza especial brille y mete la bola dentro. Salen tres bolas."],
+            ["¿Necesito una cuenta o conexión a internet?", "No. El juego funciona sin conexión y se puede jugar sin cuenta. Iniciar sesión con Google Play Games es opcional y añade clasificaciones, logros y guardado en la nube."],
+        ],
+    },
+    "pt": {
+        "slug": "como-jogar-flipperlings-pinball",
+        "title": "Como jogar Flipperlings: palhetas, multibola e TILT",
+        "desc": "Aprenda a jogar Flipperlings: controles das palhetas, lançamento, como sacudir a mesa sem dar TILT, três objetivos, multibola, prêmios, rampas e bola extra.",
+        "intro": "Flipperlings é um jogo de pinball com 14 mesas, cada uma com seu próprio personagem e seu próprio truque. Os controles são simples, mas uma boa pontuação depende de saber o que cada mesa pede de você. Este guia explica os controles, os objetivos, a multibola, a sacudida e o que torna cada mesa diferente.",
+        "sections": [
+            {"h": "Os controles: duas metades da tela", "p": [
+                "Toque na metade esquerda da tela para levantar a palheta esquerda e na metade direita para levantar a direita. Você pode manter uma palheta levantada para a bola descansar nela, ou tocar rápido para uma batida seca. Não há botões extras para aprender.",
+                "Para lançar a bola, mantenha o dedo no lado direito e solte. Quanto mais tempo você segurar, mais rápido a bola sai do corredor. Um toque curto dá um lançamento suave e um toque longo dá o mais rápido, então você escolhe como a bola entra na mesa. Cada partida dá três bolas e termina quando a última se perde."]},
+            {"h": "A sacudida e o TILT", "p": [
+                "Se a bola está prestes a cair por um vão, você pode deslizar um dedo para cima com rapidez. A mesa sacode e a bola muda de rumo. É um movimento de resgate, não uma forma de jogar: se sacudir demais aparece um aviso, e se continuar você dá TILT. O TILT trava as duas palhetas e essa bola se perde.",
+                "O medidor de sacudidas esfria com o tempo, então uma sacudida cuidadosa de vez em quando não é problema. O melhor hábito é usá-la só quando a bola está lenta e perto da borda. Cada mesa tem uma página curta de regras, aberta pelo botão Regras, que explica isso de novo."]},
+            {"h": "Três objetivos e depois a peça especial", "p": [
+                "Cada mesa pede que você complete três objetivos. Eles têm o nome do tema da mesa: na primeira são três ingredientes, no Parque de Diversões são três ingressos e nas outras são chaves ou módulos. Cada objetivo pede algo diferente, como acender as três trilhas de cima, derrubar três potes ou acertar os três alvos de um lado.",
+                "Quando os três estão prontos, a peça especial da mesa começa a brilhar. Jogue a bola dentro e saem três bolas ao mesmo tempo. Isso é a multibola, e é onde acontecem as maiores pontuações. Para a próxima multibola é preciso juntar os objetivos de novo, então uma boa partida é um ciclo de juntar, mirar e pontuar."]},
+            {"h": "Multibola, prêmios, rampas e bola extra", "p": [
+                "Durante a multibola, dois lugares da mesa dão o PRÊMIO MÁXIMO: a própria peça especial e a rampa da mesa. Mantenha o máximo de bolas vivas e mire nesses dois pontos, porque um prêmio vale muito mais que uma batida comum.",
+                "As rampas recompensam a batida forte. Se acertar com firmeza, a bola sobe e desce até uma palheta. Acertar a rampa de novo em até oito segundos faz a pontuação crescer, então uma sequência de rampas é uma das melhores formas de pontuar fora da multibola.",
+                "As luzes levam à bola extra. Na primeira mesa cada rampa e cada mordida do monstro acende uma luz, e seis luzes dão uma bola extra, uma vez por partida. As outras mesas têm suas próprias luzes e suas próprias formas de acendê-las, e alguns objetivos dão uma luz de bônus."]},
+            {"h": "O que torna cada mesa diferente", "ul": [
+                "Fábrica de Doces: um monstro de doces faminto engole a bola e devolve três. Acenda trilhas, potes e balinhas para alimentá-lo.",
+                "Parque de Diversões: um canhão de palhaço segura a bola e a dispara em uma montanha-russa, em um alvo de patos ou em um alvo de tiro.",
+                "Estação Espacial: um OVNI viajante pega a bola e a solta entre os planetas; um túnel de teletransporte a leva de volta para baixo.",
+                "Mar Profundo: redemoinhos ligados lançam a bola pelo outro, e um grande redemoinho sob o polvo inicia a multibola.",
+                "Ilha Vulcânica: gêiseres de lava entram em erupção em turnos, primeiro ficam vermelhos, e lançam a bola que estiver em cima.",
+                "Antigo Egito: um disco solar giratório joga para o lado as bolas que passam, e cada tábua que você acerta inverte o giro.",
+                "Dia das Bruxas: o ímã da bruxa puxa as bolas lentas, segura por um instante e solta na palheta esquerda.",
+                "Oficina de Natal: uma caixa de presente com tampa abre quando os objetivos terminam, e uma rampa de trenó leva a bola para baixo.",
+                "Castelo do Dragão: um dragão sonolento acorda quando os alvos do portão caem e precisa ser atingido várias vezes antes de dormir de novo.",
+                "A Colmeia: a rampa de mel deixa a bola grudenta por oito segundos, e uma bola grudenta na colmeia enche o pote.",
+                "Balões da Capadócia: o vento muda de direção, e as jarras ou as uvas dão pontos extras conforme o lado para onde sopra.",
+                "Vale dos Dinossauros: uma cauda que balança lança a bola se você acertar forte, e uma rampa de cachoeira a traz de volta.",
+                "Pinguins Polares: o pinguim só desliza no gelo quando a bola o atinge, então você o conduz com suas jogadas.",
+                "Ilha Pirata: uma bala de canhão espera em um corredor estreito. Sua bola não entra, mas uma batida forte lança a bala contra o baú."]},
+            {"h": "Sua primeira partida, passo a passo", "ul": [
+                "Abra uma mesa e leia uma vez a página de regras. Ela é curta e diz quais são os três objetivos dessa mesa.",
+                "Lance a bola segurando no lado direito e soltando, e use as duas metades da tela para mantê-la em jogo.",
+                "Trabalhe os objetivos um de cada vez. A mesa mostra quais ainda faltam, então você sempre sabe em que mirar.",
+                "Quando a peça especial brilhar, jogue a bola dentro para a multibola e depois vá atrás dos pontos de prêmio.",
+                "Teste a rampa com uma batida forte sempre que a bola vier na sua direção, e fique de olho nas luzes da bola extra."]},
+            {"h": "Hábitos que aumentam sua pontuação", "ul": [
+                "Termine os objetivos antes de mirar na peça especial. Vale esperar o brilho.",
+                "Mantenha a palheta levantada para pegar a bola e bata com um plano, em vez de tocar a cada bola.",
+                "Teste durações diferentes ao lançar: um lançamento suave e um rápido colocam a bola em jogo de maneiras diferentes.",
+                "Na multibola, proteja a última bola. Perder uma não importa, mas perder todas encerra a rodada de prêmios.",
+                "Leia uma vez a página de regras de cada mesa nova. Cada mesa tem um truque, e conhecê-lo cedo poupa várias partidas."]},
+            {"h": "Pontuações, conquistas e ajustes", "p": [
+                "Flipperlings guarda um recorde pessoal de cada mesa, com estatísticas das suas partidas, dos seus pontos totais e do seu tempo de jogo. São 12 conquistas, do primeiro lançamento à primeira multibola, à primeira bola extra e a uma partida maratona. Você pode entrar com o Google Play Games para ter um ranking por mesa, ver as conquistas no Play Games e guardar seu progresso na nuvem, ou jogar sem conta.",
+                "Som e vibração podem ser desligados separadamente em Ajustes, e o jogo funciona offline. Está disponível em inglês, turco, espanhol e português.",
+                "Os anúncios são discretos. Não há banners. Um anúncio curto pode aparecer ao tocar em Jogar de novo, nunca nas suas três primeiras partidas e nunca durante uma partida, e quando a partida termina você pode escolher assistir a um vídeo para ganhar uma última bola. Uma pequena compra remove os anúncios para sempre."]},
+        ],
+        "faq": [
+            ["Como lanço a bola em Flipperlings?", "Mantenha o dedo no lado direito da tela e solte. Quanto mais tempo você segurar, mais rápido a bola sai do corredor."],
+            ["Quantas bolas eu tenho?", "Cada partida começa com três bolas. Você pode ganhar uma bola extra acendendo as luzes de uma mesa, uma vez por partida."],
+            ["O que é TILT?", "Se você sacudir a mesa deslizando para cima vezes demais, o jogo avisa e depois dá TILT. As duas palhetas travam e essa bola se perde."],
+            ["Como começo a multibola?", "Complete os três objetivos da mesa para a peça especial brilhar e jogue a bola dentro. Saem três bolas."],
+            ["Preciso de conta ou de internet?", "Não. O jogo funciona offline e dá para jogar sem conta. Entrar com o Google Play Games é opcional e adiciona rankings, conquistas e salvamento na nuvem."],
+        ],
+    },
+}

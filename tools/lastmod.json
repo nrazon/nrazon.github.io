@@ -1344,7 +1344,7 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "61ab5d32fe9b9d024ef2a3972b4a63f7",
+  "hash": "293259e08945c1125039e76fc132602b",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1500,7 +1500,7 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/es/": {
-  "hash": "e7cd9cc5252a23ae423d2dd221bfba21",
+  "hash": "078439ba1aeb90088e3c86e154624be9",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -1648,8 +1648,8 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "1616c3038530c6087d6201333fce8527",
-  "date": "2026-12-03"
+  "hash": "e7707fae657c8f501b5dc3a4ced53356",
+  "date": "2026-12-05"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "a9ee59b6fda175c7f9239205c4bfac1e",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "8dc1aeb453759fcb57b01023f1e7ed8c",
-  "date": "2026-12-03"
+  "hash": "e761e7c2e4b36d10505db1273e54fddc",
+  "date": "2026-12-05"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "7003c3b3b8161410e167118c98323574",
@@ -1976,7 +1976,7 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/pt/": {
-  "hash": "eae3d6a74aa8b5cb4f6d8acf161c050c",
+  "hash": "e74bfff0bc8ba8d4a161e9f99f46cff3",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -2124,8 +2124,8 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "515623f557bbbb150c6edbdbd171cd3e",
-  "date": "2026-12-03"
+  "hash": "d50c15a1340611307405ff0b9d745295",
+  "date": "2026-12-05"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "b8468a435d88c3c30b4b4ef2e4795737",
@@ -2312,7 +2312,7 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/tr/": {
-  "hash": "e8fa8cbcb1aff172b1a1e20686bb3377",
+  "hash": "30f4d8d06406de0357401181c8e95092",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -2368,8 +2368,8 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "9c933b2f2954682c7873e42b20837af3",
-  "date": "2026-12-03"
+  "hash": "557ca8c1249987bdfd43f4f6cca5dd52",
+  "date": "2026-12-05"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "aed45ac07b5797dca47936641d1a4630",
@@ -3792,19 +3792,35 @@
   "date": "2026-12-02"
  },
  "https://nesimapps.com/es/flipperlings/": {
-  "hash": "d3a3a9bd8fa6b7ecfb83338f22e522bc",
+  "hash": "97353bebd730f41da35bac3ab7b5d5bd",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/flipperlings/": {
-  "hash": "6e53e69afc6dae732a384a5b178a629f",
+  "hash": "662679634f0753355573661c08fe76e7",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/pt/flipperlings/": {
-  "hash": "3c9d9c776c6b5fbd1886a58337375956",
+  "hash": "90e0dca5b4809a670799c76a530a85fd",
   "date": "2026-12-05"
  },
  "https://nesimapps.com/tr/flipperlings/": {
-  "hash": "db18398f7c00eef96dc832931cc50293",
+  "hash": "8aec2f8ebe5e732b66ee08f203c1c902",
+  "date": "2026-12-05"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/": {
+  "hash": "58004993c9162e125f4947c1e46aef19",
+  "date": "2026-12-05"
+ },
+ "https://nesimapps.com/guides/how-to-play-flipperlings-pinball/": {
+  "hash": "7fb820ef1dfbab4a2617b1d94d77f145",
+  "date": "2026-12-05"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/": {
+  "hash": "d6d8a0229fe594578968985846e72a76",
+  "date": "2026-12-05"
+ },
+ "https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/": {
+  "hash": "607811ecba98899c2e7339d1acf20e4d",
   "date": "2026-12-05"
  }
 }

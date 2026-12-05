@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "61ab5d32fe9b9d024ef2a3972b4a63f7",
+  "hash": "293259e08945c1125039e76fc132602b",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "e8fa8cbcb1aff172b1a1e20686bb3377",
+  "hash": "30f4d8d06406de0357401181c8e95092",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "e7cd9cc5252a23ae423d2dd221bfba21",
+  "hash": "078439ba1aeb90088e3c86e154624be9",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "eae3d6a74aa8b5cb4f6d8acf161c050c",
+  "hash": "e74bfff0bc8ba8d4a161e9f99f46cff3",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -437,7 +437,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "6e53e69afc6dae732a384a5b178a629f",
+  "hash": "662679634f0753355573661c08fe76e7",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/tr/flipperlings/": {
@@ -450,7 +450,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "db18398f7c00eef96dc832931cc50293",
+  "hash": "8aec2f8ebe5e732b66ee08f203c1c902",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/es/flipperlings/": {
@@ -463,7 +463,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "d3a3a9bd8fa6b7ecfb83338f22e522bc",
+  "hash": "97353bebd730f41da35bac3ab7b5d5bd",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/pt/flipperlings/": {
@@ -476,7 +476,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "3c9d9c776c6b5fbd1886a58337375956",
+  "hash": "90e0dca5b4809a670799c76a530a85fd",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/flowlings/": {
