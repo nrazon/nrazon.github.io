@@ -236,7 +236,7 @@ def process_source(rel, plan, guides, registry, pagedata, lastmod, today, guides
                 ld["description"] = desc
                 ld["url"] = url
                 ld["inLanguage"] = lang
-                for cand in (f"{slug}/feature-{lang}.png", f"{slug}/feature-en.png", f"{slug}/shots/{lang}/01.jpg", f"{slug}/shots/en/01.jpg"):
+                for cand in (f"{slug}/feature-{lang}.png", f"{slug}/feature-en.png", f"{slug}/shots/{lang}/01.jpg", f"{slug}/shots/en/01.jpg", f"{slug}/icon.png"):
                     if os.path.exists(os.path.join(G, cand)):
                         ld["image"] = f"{BASE}/{cand}"
                         break

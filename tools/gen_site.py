@@ -19,7 +19,7 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = set()  # Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
+HIDDEN = {"plonklings"}  # Plonklings: Play iç testinde (5.12.2026), yayin gunu buradan SIL. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
 NO_PROMO = {"brassline"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
@@ -30,7 +30,7 @@ NO_CARD = set()  # ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: 
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos.json"), encoding="utf-8"))
 VIDEO_LABEL = {"tr": "Tanıtım videosu", "en": "Promo video", "es": "Vídeo de presentación", "pt": "Vídeo de apresentação"}
 VIDEO_PLAY = {"tr": "Tanıtım videosunu oynat", "en": "Play promo video", "es": "Reproducir el vídeo", "pt": "Reproduzir o vídeo"}
-PKG_FALLBACK = {"flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
+PKG_FALLBACK = {"plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
 REF = "&referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"
 
 # ------------------------------------------------------------------ ortak: göz takip betiği
@@ -652,6 +652,7 @@ LANDING_CSS += VIDEO_CSS
 
 # slug, klasör, ad(tr), ad(en), simge, tint, ekran görüntüsü kaynakları {dil: klasör}, yeni-rozet
 APPDEFS = [
+    ("plonklings", "Plonklings", "Plonklings", "Plonklings", "icon.png", "#5A4FD0", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("flipperlings", "Flipperlings", "Flipperlings", "Flipperlings", "icon.png", "#2A7F95", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-19"),
     ("pathkins", "Pathkins", "Pathkins", "Pathkins", "icon.png", "#3F8F4E", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2027-01-02"),
     ("lumisprigs", "Lumisprigs", "Lumisprigs", "Lumisprigs", "icon.png", "#E8665A", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-31"),
@@ -791,6 +792,8 @@ def shot_list(folder, srcdir):
     base = os.path.join(MD, folder, "market_assets")
     newer = sorted(glob.glob(os.path.join(base, "screenshots_[0-9]*", srcdir)))  # örn. screenshots_1.1.0: varsa en yenisi kullanılır
     d = newer[-1] if newer else os.path.join(base, "screenshots", srcdir)
+    if not os.path.isdir(d):  # henuz ekran goruntusu yok (yayin oncesi gizli sayfa)
+        return []
     return [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.lower().endswith((".png", ".jpg", ".jpeg"))]
 
 

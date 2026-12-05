@@ -1,5 +1,26 @@
 [
  {
+  "slug": "plonklings",
+  "cat": "games",
+  "icon": "plonklings/icon.png",
+  "names": {
+   "tr": "Plonklings",
+   "en": "Plonklings",
+   "es": "Plonklings",
+   "pt": "Plonklings"
+  },
+  "tint": "#5A4FD0",
+  "pkg": "com.plonklings.nesimapps",
+  "desc": {
+   "tr": "Topu zıplat, jöle tuğlaları patlat, her duvarın arkasındaki resmi ortaya çıkar!",
+   "en": "Bounce the ball, pop jelly bricks and reveal a painted picture in every wall!",
+   "es": "¡Rebota la bola, revienta ladrillos de gelatina y descubre una imagen pintada en cada muro!",
+   "pt": "Rebata a bola, estoure tijolos de gelatina e revele uma imagem pintada em cada muro!"
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "flipperlings",
   "cat": "games",
   "icon": "flipperlings/icon.png",
