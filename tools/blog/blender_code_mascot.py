@@ -1,4 +1,4 @@
-# Yazi: fareyle modellemeden 3B maskot. Kaynak: Fikirler/adimsayar/blender_companions.py + companions_webp.py (Pathkins yoldaslari),
+# Yazi: fareyle modellemeden 3B maskot. Kaynak: Pathkins/tools/blender/blender_companions.py + companions_webp.py (Pathkins yoldaslari),
 # Slinglings/tools/blender_couriers.py (11 kurye portresi), Pathkins/tools/make_art.py. Betikler yapay zeka ile yazildi (yazida acikca).
 POST = {"tags": ["devlog", "game-design"],
     "id": "blender-code-mascot", "app": None, "date": "2026-11-28",
