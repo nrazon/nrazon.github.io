@@ -1648,8 +1648,8 @@
   "date": "2026-12-06"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "e7707fae657c8f501b5dc3a4ced53356",
-  "date": "2026-12-05"
+  "hash": "86e1ba261c324a01d0cd12edc0384a6b",
+  "date": "2026-12-06"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "a9ee59b6fda175c7f9239205c4bfac1e",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-06"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "e761e7c2e4b36d10505db1273e54fddc",
-  "date": "2026-12-05"
+  "hash": "ff4e44c546ab7c583d959c92e14e19b6",
+  "date": "2026-12-06"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "7003c3b3b8161410e167118c98323574",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-06"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "d50c15a1340611307405ff0b9d745295",
-  "date": "2026-12-05"
+  "hash": "54725568267f3557fff57da27439de85",
+  "date": "2026-12-06"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "b8468a435d88c3c30b4b4ef2e4795737",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-06"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "557ca8c1249987bdfd43f4f6cca5dd52",
-  "date": "2026-12-05"
+  "hash": "4999dd1b091c98cd48cb63f7f4c6e73d",
+  "date": "2026-12-06"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "aed45ac07b5797dca47936641d1a4630",
@@ -3824,19 +3824,35 @@
   "date": "2026-12-05"
  },
  "https://nesimapps.com/es/plonklings/": {
-  "hash": "50b7d4b1ef081d54fbf21f454d5c119d",
+  "hash": "247512e018ecfca4f458810f2d5a9524",
   "date": "2026-12-06"
  },
  "https://nesimapps.com/plonklings/": {
-  "hash": "a2ba30520714e96f866b9b9df351688a",
+  "hash": "b2017bb579b37fe80a318f57efdf0058",
   "date": "2026-12-06"
  },
  "https://nesimapps.com/pt/plonklings/": {
-  "hash": "c69f696fb5c9c088bc399169f4dfac94",
+  "hash": "00f7501ed95f9b9455331113ef46b28a",
   "date": "2026-12-06"
  },
  "https://nesimapps.com/tr/plonklings/": {
-  "hash": "d037f4ad224d1a279b3ed3274183027d",
+  "hash": "9041c2d9ab49133b5e1f71e7b2e21169",
+  "date": "2026-12-06"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/": {
+  "hash": "eae5b79b6f3eb653ee5eeb0ea30c2d75",
+  "date": "2026-12-06"
+ },
+ "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/": {
+  "hash": "cdfd479dd690fd4c89ec12fa1864600b",
+  "date": "2026-12-06"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/": {
+  "hash": "befa48d44fa1aad421f988ce499f5f41",
+  "date": "2026-12-06"
+ },
+ "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/": {
+  "hash": "f1c827b85de5d8ddf1644f1300ec634b",
   "date": "2026-12-06"
  }
 }

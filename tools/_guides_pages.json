@@ -137,6 +137,12 @@
    "tr": "/tr/rehber/flipperlings-nasil-oynanir-pinball/",
    "es": "/es/guias/como-jugar-a-flipperlings-pinball/",
    "pt": "/pt/guias/como-jogar-flipperlings-pinball/"
+  },
+  "plonklings": {
+   "en": "/guides/how-to-play-plonklings-brick-breaker/",
+   "tr": "/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+   "es": "/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+   "pt": "/pt/guias/como-jogar-plonklings-quebra-tijolos/"
   }
  },
  "pages": [
@@ -2033,6 +2039,50 @@
    "hash": "d6d8a0229fe594578968985846e72a76"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/",
+    "tr": "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"
+   },
+   "default": "en",
+   "hash": "cdfd479dd690fd4c89ec12fa1864600b"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/",
+    "tr": "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"
+   },
+   "default": "en",
+   "hash": "f1c827b85de5d8ddf1644f1300ec634b"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/",
+    "tr": "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"
+   },
+   "default": "en",
+   "hash": "eae5b79b6f3eb653ee5eeb0ea30c2d75"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/",
+    "tr": "https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"
+   },
+   "default": "en",
+   "hash": "befa48d44fa1aad421f988ce499f5f41"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2041,7 +2091,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e761e7c2e4b36d10505db1273e54fddc"
+   "hash": "ff4e44c546ab7c583d959c92e14e19b6"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2052,7 +2102,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "557ca8c1249987bdfd43f4f6cca5dd52"
+   "hash": "4999dd1b091c98cd48cb63f7f4c6e73d"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2063,7 +2113,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e7707fae657c8f501b5dc3a4ced53356"
+   "hash": "86e1ba261c324a01d0cd12edc0384a6b"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2074,7 +2124,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "d50c15a1340611307405ff0b9d745295"
+   "hash": "54725568267f3557fff57da27439de85"
   }
  ],
  "index": {
