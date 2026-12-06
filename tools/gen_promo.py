@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('plonklings', 'Plonklings', 'com.plonklings.nesimapps', 'Plonklings'),
     ('flipperlings', 'Flipperlings', 'com.flipperlings.nesimapps', 'Flipperlings'),
     ('pathkins', 'Pathkins', 'com.pathkins.nesimapps', 'Pathkins'),
     ('lumisprigs', 'Lumisprigs', 'com.lumisprigs.nesimapps', 'Lumisprigs'),
@@ -30,6 +31,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'plonklings': ('Topu zıplat, jöle tuğlaları patlat, her duvarın arkasındaki resmi ortaya çıkar!',
+                   'Bounce the ball, pop jelly bricks and reveal a painted picture in every wall!',
+                   '¡Rebota la bola, revienta ladrillos de gelatina y descubre una imagen pintada en cada muro!',
+                   'Rebata a bola, estoure tijolos de gelatina e revele uma imagem pintada em cada muro!'),
     'flipperlings': ('Sevimli karakterlerle dolu 14 eğlenceli pinball masasında zıpla, puan topla!',
                      'Flip, bounce and score on 14 playful pinball tables full of cute characters!',
                      '¡Rebota y suma puntos en 14 mesas de pinball llenas de personajes simpáticos!',

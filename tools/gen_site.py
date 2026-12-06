@@ -19,7 +19,7 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = {"plonklings"}  # Plonklings: Play iç testinde (5.12.2026), yayin gunu buradan SIL. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
+HIDDEN = set()  # Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
 NO_PROMO = {"brassline"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
@@ -652,7 +652,7 @@ LANDING_CSS += VIDEO_CSS
 
 # slug, klasör, ad(tr), ad(en), simge, tint, ekran görüntüsü kaynakları {dil: klasör}, yeni-rozet
 APPDEFS = [
-    ("plonklings", "Plonklings", "Plonklings", "Plonklings", "icon.png", "#5A4FD0", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
+    ("plonklings", "Plonklings", "Plonklings", "Plonklings", "icon.png", "#5A4FD0", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-20"),
     ("flipperlings", "Flipperlings", "Flipperlings", "Flipperlings", "icon.png", "#2A7F95", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-19"),
     ("pathkins", "Pathkins", "Pathkins", "Pathkins", "icon.png", "#3F8F4E", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2027-01-02"),
     ("lumisprigs", "Lumisprigs", "Lumisprigs", "Lumisprigs", "icon.png", "#E8665A", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-31"),
