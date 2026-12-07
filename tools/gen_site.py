@@ -19,18 +19,18 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = set()  # Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
+HIDDEN = {"holelings"}  # Holelings: Play dahili testte (7.12.2026), yayin gunu buradan SIL. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
 NO_PROMO = {"brassline"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
-NO_STORE_LINK = set()
+NO_STORE_LINK = {"holelings"}  # Holelings: yayin gunu SIL
 SOON_BADGE = {"en": "Coming soon to Google Play", "tr": "Google Play'de çok yakında", "es": "Próximamente en Google Play", "pt": "Em breve no Google Play"}
 NO_CARD = set()  # ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 # Ana sayfada kartında data-pkg olmayan (henüz "yakında" kartı olan) uygulamaların paket adları.
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos.json"), encoding="utf-8"))
 VIDEO_LABEL = {"tr": "Tanıtım videosu", "en": "Promo video", "es": "Vídeo de presentación", "pt": "Vídeo de apresentação"}
 VIDEO_PLAY = {"tr": "Tanıtım videosunu oynat", "en": "Play promo video", "es": "Reproducir el vídeo", "pt": "Reproduzir o vídeo"}
-PKG_FALLBACK = {"plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
+PKG_FALLBACK = {"holelings": "com.holelings.nesimapps", "plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
 REF = "&referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"
 
 # ------------------------------------------------------------------ ortak: göz takip betiği
@@ -652,6 +652,7 @@ LANDING_CSS += VIDEO_CSS
 
 # slug, klasör, ad(tr), ad(en), simge, tint, ekran görüntüsü kaynakları {dil: klasör}, yeni-rozet
 APPDEFS = [
+    ("holelings", "Holelings", "Holelings", "Holelings", "icon.png", "#3FA34D", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("plonklings", "Plonklings", "Plonklings", "Plonklings", "icon.png", "#5A4FD0", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-20"),
     ("flipperlings", "Flipperlings", "Flipperlings", "Flipperlings", "icon.png", "#2A7F95", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-19"),
     ("pathkins", "Pathkins", "Pathkins", "Pathkins", "icon.png", "#3F8F4E", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2027-01-02"),
