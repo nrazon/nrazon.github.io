@@ -69,7 +69,7 @@
   .tools { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); }
   @media (min-width:700px) { .tools { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   @media (min-width:1000px) { .tools { grid-template-columns:repeat(3,minmax(0,1fr)); } }
-  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:var(--card); border-left:5px solid var(--tint,var(--accent)); border-radius:22px; padding:16px; box-shadow:var(--shadow); transition:transform .25s cubic-bezier(.3,1.6,.5,1); }
+  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:var(--card); border:2px solid color-mix(in srgb,var(--tint,var(--accent)) 55%,transparent); border-radius:22px; padding:16px; box-shadow:var(--shadow); transition:transform .25s cubic-bezier(.3,1.6,.5,1); }
   .tool:hover { transform:translateY(-5px); }
   .tool .icon { width:64px; height:64px; border-radius:16px; flex:none; box-shadow:0 3px 10px rgba(0,0,0,.25); }
   .tbody { min-width:0; flex:1; }
@@ -78,8 +78,8 @@
   .stretch::after { content:""; position:absolute; inset:0; border-radius:22px; }
   .tool p { margin:0 0 12px; color:var(--dim); font-size:14.5px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
   .badge { display:inline-block; background:#FFD166; color:#3A2A00; font-size:11px; font-weight:800; letter-spacing:.07em; padding:3px 10px; border-radius:999px; margin-left:8px; position:relative; top:-2px; }
-  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:3px 9px; border-radius:999px; margin-left:6px; position:relative; top:-1px; }
-  .chip.pop { background:var(--accent); color:#fff; }
+  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:11px; font-weight:800; letter-spacing:.06em; padding:3px 9px; border-radius:999px; margin-left:6px; position:relative; top:-1px; }
+  .chip.pop { background:#6A4AD4; color:#fff; }
   .demo-panel { margin-top:14px; background:var(--card); border-radius:22px; padding:22px; box-shadow:var(--shadow); }
   .demo-panel h3 { margin:0 0 14px; font-size:18px; }
   .tool:has(.qr[open]) { z-index:40; }

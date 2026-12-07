@@ -155,6 +155,7 @@ html[data-lang="fr"] [data-l]:not([data-l="fr"]) { display:none; }
 .qrpop p { margin:0; font-size:13px; font-weight:700; line-height:1.3; }
 .demo-wrap { background:var(--card); border-radius:22px; padding:22px; box-shadow:var(--shadow); }
 .demo-open { display:inline-flex; align-items:center; gap:10px; font:inherit; font-weight:800; font-size:16px; padding:13px 22px; border:2px solid var(--accent); border-radius:999px; background:var(--card); color:var(--accent); cursor:pointer; }
+:root:not([data-theme=light]) .demo-open { color:var(--text); border-color:var(--dim); }
 .demo-open:hover, .demo-open[aria-expanded=true] { background:var(--accent); color:#fff; }
 .demo-open + .demo-wrap { margin-top:16px; }
 '''
@@ -525,7 +526,7 @@ def page(cfg):
 <style>
 :root {{ --accent:{cfg['accent']}; --hero-a:{cfg['hero'][0]}; --hero-b:{white_safe(cfg['hero'][1])}; }}
 </style>
-<link rel="stylesheet" href="../landing.css?v=12">
+<link rel="stylesheet" href="../landing.css?v=13">
 {SC.THEME_JS}
 <script src="/analytics.js?v=5" defer></script>
 <script type="application/ld+json">{jsonld}</script>

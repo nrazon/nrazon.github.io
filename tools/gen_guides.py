@@ -65,6 +65,7 @@ def more_btn(label, n_hidden):
 IDX_CSS = """/* Rehber ve blog dizin sayfalarının başlık alanı (yalnız dizin sayfaları yükler) */
 .ph1 { margin:0 0 8px; padding:26px 24px 8px; background:radial-gradient(760px 340px at 88% 0%,var(--glow1) 0%,transparent 70%),radial-gradient(520px 300px at 0% 100%,var(--glow2) 0%,transparent 70%); border-radius:0 0 28px 28px; }
 .ph1 h1 { margin:8px 0 10px; font-size:clamp(38px,5.5vw,60px); font-weight:900; line-height:1.05; letter-spacing:-.025em; }
+.ph1 .crumbs, .ph1 .crumbs a { color:var(--hero-dim); }
 .ph1 .lead { font-size:18px; color:var(--hero-dim); max-width:60ch; margin:0 0 18px; }
 """
 
@@ -132,7 +133,7 @@ nav.crumbs a { color:var(--dim); }
 .gcards .cv { display:block; width:100%; height:auto; aspect-ratio:1200/630; background:var(--chip); }
 .gcards .gmeta { font-size:12.5px; font-weight:750; color:var(--dim); }
 .gcards li.newest { grid-column:1 / -1; }
-@media (min-width:760px) { .gcards li.newest .gc { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); height:auto; } .gcards li.newest .cv { width:100%; height:100%; aspect-ratio:1200/630; object-fit:cover; } .gcards li.newest .gb { padding:26px; justify-content:center; } .gcards li.newest b { font-size:clamp(24px,2.6vw,32px); line-height:1.18; } .gcards li.newest .gd { -webkit-line-clamp:5; font-size:16px; } }
+@media (min-width:760px) { .gcards li.newest .gc { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); height:auto; } .gcards li.newest .cv { width:100%; height:100%; aspect-ratio:1200/630; object-fit:cover; } .gcards li.newest .gb { padding:26px; justify-content:center; } .gcards li.newest b { font-size:clamp(24px,2.6vw,32px); line-height:1.3; } .gcards li.newest .gd { -webkit-line-clamp:5; font-size:16px; } }
 .gcards.js .is-off, .gcards.js .is-more { display:none; }
 .morebtn { display:block; margin:24px auto 0; min-height:48px; padding:0 28px; border-radius:999px; border:2px solid var(--link); background:transparent; color:var(--link); font:inherit; font-weight:800; cursor:pointer; }
 .morebtn[hidden] { display:none; }
@@ -214,8 +215,8 @@ def head(lang, title, desc, canon, alternates, og_image, ld, accent):
 {SC.THEME_HEAD}
 {SC.CHROME_CSS_LINK}
 <style>:root {{ --accent:{accent}; }}</style>
-<link rel="stylesheet" href="/landing.css?v=12">
-<link rel="stylesheet" href="/guides.css?v=10">
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
 {SC.THEME_JS}
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -249,8 +250,8 @@ def site_bar(lang, alternates, current=None):
     return SC.bar(nav, switcher(lang, alternates), SC.toggle("single", lang), nav_label=SC.MENU_LABEL[lang])
 
 
-IDX_LINK = ('<link rel="stylesheet" href="/guides.css?v=10">',
-            '<link rel="stylesheet" href="/guides.css?v=10">\n<link rel="stylesheet" href="/guides-index.css?v=1">')
+IDX_LINK = ('<link rel="stylesheet" href="/guides.css?v=11">',
+            '<link rel="stylesheet" href="/guides.css?v=11">\n<link rel="stylesheet" href="/guides-index.css?v=1">')
 
 
 def page_shell(lang, alternates, body, current=None):
