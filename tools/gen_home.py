@@ -303,9 +303,15 @@ CSS = r'''
   .btn.s { border:2px solid var(--dim); color:var(--text); }
   .cast { position:relative; height:400px; }
   .cast img { position:absolute; height:auto; filter:drop-shadow(0 18px 24px rgba(0,0,0,.4)); animation:bob 5s ease-in-out infinite; }
-  .cast .c1 { width:210px; left:2%; top:130px; } .cast .c2 { width:280px; left:26%; top:20px; z-index:3; } .cast .c3 { width:220px; left:56%; top:110px; z-index:2; animation-delay:-2s; }
-  .cast .c4 { width:180px; left:78%; top:10px; animation-delay:-3s; } .cast .c5 { width:190px; left:10%; top:230px; z-index:4; animation-delay:-4s; }
-  .cast .c6 { width:230px; left:46%; top:220px; z-index:4; animation-delay:-1.5s; } .cast .c7 { width:170px; left:76%; top:210px; animation-delay:-2.5s; }
+  .cast .c1 { width:150px; left:2%; top:8px; animation-delay:-1s; }
+  .cast .c2 { width:200px; left:34%; top:0; z-index:3; }
+  .cast .c3 { width:120px; left:80%; top:6px; animation-delay:-3s; }
+  .cast .c4 { width:140px; left:0; top:150px; z-index:3; animation-delay:-4s; }
+  .cast .c5 { width:140px; left:68%; top:125px; z-index:2; animation-delay:-2s; }
+  .cast .c6 { width:200px; left:29%; top:150px; z-index:4; animation-delay:-1.5s; }
+  .cast .c7 { width:150px; left:70%; top:262px; z-index:4; animation-delay:-2.5s; }
+  .cast .c8 { width:150px; left:44%; top:296px; z-index:5; animation-delay:-3.5s; }
+  .cast .c9 { width:115px; left:9%; top:288px; z-index:4; animation-delay:-0.5s; }
   @keyframes bob { 0%,100% { transform:translateY(0) rotate(-2deg); } 50% { transform:translateY(-14px) rotate(2deg); } }
   /* Kategori çipleri ve raflar */
   .cats { display:flex; gap:8px; flex-wrap:wrap; margin:26px 0 0; }
@@ -424,7 +430,7 @@ JS = r'''
 '''
 
 
-CAST = [("pip", 300), ("zip", 300), ("puff", 300), ("penguen", 640), ("gum", 300), ("karbaykusu", 640), ("semender", 640)]  # home/cast/*.webp: Slinglings kuryeleri + Pathkins yaratıkları (üstteki sahne)
+CAST = ["holelings_ball", "puff", "penguen", "plonklings_jelly", "karbaykusu", "flipperlings_monster", "nuzzlings_cat", "semender", "lumisprigs_pip"]  # home/cast/*.webp (c1..c9 konumlari CSS'te): her oyundan bir karakter; yeni kesitler tools/cast_cutout.py ile
 GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="#E8665A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13M5 13v8h14v-8M12 8C10 4 6 4 7 6.5 8 9 12 8 12 8zm0 0c2-4 6-4 5-1.5C16 9 12 8 12 8z"/></svg>'
 
 
@@ -450,7 +456,11 @@ def build(preview):
         f'<a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="#about">{L(T["nav_about"])}</a>',
         '<div class="lang" role="group" aria-label="Language / Dil">' + "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in LANGS) + '</div>',
         SC.toggle("lang"), brand_href="#top", logo_src="logo.svg", nav_label="Menu")
-    cast_html = "".join(f'<img class="c{i}" src="home/cast/{n}.webp" alt="" width="{w}" height="{w}">' for i, (n, w) in enumerate(CAST, 1))
+    def _dim(n):
+        from PIL import Image
+        with Image.open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "home", "cast", n + ".webp")) as im:
+            return im.size
+    cast_html = "".join(f'<img class="c{i}" src="home/cast/{n}.webp" alt="" width="{_dim(n)[0]}" height="{_dim(n)[1]}">' for i, n in enumerate(CAST, 1))
     newest = max((a for a in live if a.get("new") and a["cat"] == "games"), key=lambda a: a["new"], default=None)
     newest_cta = ""
     if newest:
