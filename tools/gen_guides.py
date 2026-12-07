@@ -126,7 +126,7 @@ nav.crumbs a { color:var(--dim); }
 .gcards .gtop img { width:38px; height:38px; border-radius:10px; }
 .gcards .gtop span { font-weight:800; font-size:13.5px; color:var(--dim); }
 .gcards .gb { display:flex; flex-direction:column; gap:6px; padding:10px 18px 18px; flex:1; }
-.gcards b { font-size:19px; line-height:1.28; font-weight:850; letter-spacing:-.01em; }
+.gcards b { font-size:19px; line-height:1.32; font-weight:850; letter-spacing:-.01em; }
 .gcards .gd { color:var(--dim); font-size:14.5px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
 .gcards .go { margin-top:auto; padding-top:6px; font-weight:800; font-size:14px; color:var(--link); }
 .gcards .cv { display:block; width:100%; height:auto; aspect-ratio:1200/630; background:var(--chip); }
@@ -215,7 +215,7 @@ def head(lang, title, desc, canon, alternates, og_image, ld, accent):
 {SC.CHROME_CSS_LINK}
 <style>:root {{ --accent:{accent}; }}</style>
 <link rel="stylesheet" href="/landing.css?v=12">
-<link rel="stylesheet" href="/guides.css?v=9">
+<link rel="stylesheet" href="/guides.css?v=10">
 {SC.THEME_JS}
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -249,8 +249,8 @@ def site_bar(lang, alternates, current=None):
     return SC.bar(nav, switcher(lang, alternates), SC.toggle("single", lang), nav_label=SC.MENU_LABEL[lang])
 
 
-IDX_LINK = ('<link rel="stylesheet" href="/guides.css?v=9">',
-            '<link rel="stylesheet" href="/guides.css?v=9">\n<link rel="stylesheet" href="/guides-index.css?v=1">')
+IDX_LINK = ('<link rel="stylesheet" href="/guides.css?v=10">',
+            '<link rel="stylesheet" href="/guides.css?v=10">\n<link rel="stylesheet" href="/guides-index.css?v=1">')
 
 
 def page_shell(lang, alternates, body, current=None):
