@@ -4,10 +4,13 @@
 # Ekran görüntüsü küçükleri <slug>/shots/ altına Chrome ile üretilir (yoksa); tools/thumbs_manifest.json boyutları tutar (commit edilir).
 import glob
 import os
+import sys as _sys0
 import re
 import json
 
 G = r"C:\@Development\PersonalAndroidApps\github-pages"
+_sys0.path.insert(0, os.path.join(G, "tools"))
+import site_chrome as SC
 # App Store'da yayinda olan uygulamalar (slug -> Apple ID): sayfada App Store rozeti + iOS QR. tools/ios_apps.json
 IOS = json.load(open(os.path.join(G, "tools", "ios_apps.json"), encoding="utf-8"))
 def apple_url(v):
@@ -69,15 +72,11 @@ EYES_JS = r'''/* Sevimli kartlar: gözler imleci (ya da parmağı) izler; imleç
 '''
 
 # ------------------------------------------------------------------ ortak CSS (landing sayfaları)
-LANDING_CSS = r'''/* Oyun tanıtım sayfaları. Koyu varsayılan, açık tema sistem tercihine göre. Her sayfa --accent ve --hero-a/--hero-b verir. */
-:root { --bg:#141829; --card:#1E2440; --text:#F3F4FA; --dim:#A9B0CF; --link:#7FB2FF; --chip:#252C4D; --line:#2C345A; --shadow:0 8px 24px rgba(0,0,0,.30); }
-@media (prefers-color-scheme: light) {
-  :root { --bg:#F4F5FB; --card:#FFFFFF; --text:#171A2B; --dim:#5B6280; --link:#2F5BD8; --chip:#E6E9F5; --line:#DCE0F0; --shadow:0 8px 22px rgba(30,40,90,.12); }
-}
+LANDING_CSS = r'''/* Oyun tanıtım sayfaları. Renkler (koyu varsayılan, açık tema) chrome.css'te; kullanıcı düğmeyle değiştirir. Her sayfa --accent ve --hero-a/--hero-b verir. */
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-main { max-width:1040px; margin:0 auto; padding:28px 16px 64px; }
+main { max-width:1180px; margin:0 auto; padding:24px 20px 64px; }
 a { color:var(--link); }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 .top { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:22px; }
@@ -127,9 +126,11 @@ h2.h { font-size:13px; font-weight:800; letter-spacing:.09em; text-transform:upp
 .faq summary { cursor:pointer; font-weight:700; padding:14px 0; }
 .faq details p { margin:0 0 14px; color:var(--dim); }
 /* Diğer oyunlar */
-.more { display:flex; flex-wrap:wrap; gap:10px; }
-.more a { display:flex; align-items:center; gap:10px; background:var(--card); color:var(--text); text-decoration:none; font-weight:700; padding:8px 16px 8px 8px; border-radius:16px; box-shadow:var(--shadow); }
-.more img { width:40px; height:40px; border-radius:10px; }
+.more { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+.more a { display:flex; align-items:center; gap:12px; background:var(--card); color:var(--text); text-decoration:none; font-weight:750; padding:10px 14px 10px 10px; border-radius:16px; border:1px solid var(--line); box-shadow:var(--shadow); line-height:1.25; }
+.more a:hover { background:var(--chip); }
+.more img { width:42px; height:42px; border-radius:11px; flex:none; }
+@media (max-width:640px) { .more { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .more a { padding:8px 10px 8px 8px; gap:8px; font-size:14px; } .more img { width:34px; height:34px; border-radius:9px; } }
 footer { color:var(--dim); font-size:14px; margin-top:44px; }
 /* Dil: data-l="tr|en|es|pt" olan her şey yalnız seçili dilde görünür. */
 html[data-lang="tr"] [data-l]:not([data-l="tr"]), html[data-lang="en"] [data-l]:not([data-l="en"]),
@@ -436,6 +437,18 @@ def page(cfg):
             dim = cfg.get("dims", {}).get(f)
             wh = f' width="{dim[0]}" height="{dim[1]}"' if dim else ' width="360"'
             shots += f'<figure data-l="{l}"><div class="phone"><img src="{f}" alt="{esc(cfg["name"])} screenshot {n}"{wh} loading="lazy"></div></figure>\n'
+    art_html = cfg["art"]()
+    if 'class="iconart"' in art_html and all(len(sf.get(l) or sf.get("en") or next(iter(sf.values()))) >= 5 for l in L):
+        # Simge + üç eğik telefon ekranı (her dilin kendi ekran görüntüleri)
+        parts = []
+        for l in L:
+            fl = sf.get(l) or sf.get("en") or next(iter(sf.values()))
+            ph = "".join(f'<div class="ph p{i}"><img src="{fl[n]}" alt="" width="360" height="640" loading="eager"></div>' for i, n in ((1, 2), (3, 4), (2, 1)))
+            parts.append(f'<div class="collage" data-l="{l}" aria-hidden="true">{ph}<img class="badge" src="{cfg["icon"].split("/", 1)[1]}" alt="" width="96" height="96"></div>')
+        art_html = "".join(parts)
+    _nv = [{l: SC.NAV[l][i] for l in L} for i in range(5)]
+    page_nav = (f'<a href="/#games">{multi(_nv[0], L)}</a><a href="/#apps">{multi(_nv[1], L)}</a>'
+                f'<a href="/guides/" data-guides-index>{multi(_nv[2], L)}</a><a href="/blog/" data-blog-index>{multi(_nv[3], L)}</a><a href="/#about">{multi(_nv[4], L)}</a>')
     langbtn = "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in L)
     more = "".join(f'<a href="{href}"><img src="../{icon}" alt="{esc(name)} icon" width="40" height="40">{name}</a>' for href, name, icon in OTHERS if name != cfg["name"])
     more_block = "" if cfg["slug"] in NO_PROMO else f'''  <section class="block" aria-labelledby="h-more">
@@ -475,7 +488,7 @@ def page(cfg):
     if ios_id:
         appstore_html = (f'<a class="play appstore" href="{apple_url(ios_id)}"><img src="../badges/app-store-tr.svg" alt="App Store\'dan indir" data-l="tr">'
                          + "".join(f'<img src="../badges/app-store-en.svg" alt="Download on the App Store" data-l="{l}">' for l in L if l != "tr") + '</a>')
-    demo_attr = {"tictactoe": ("data-ttt", "ttt.js?v=2"), "game2048": ("data-g2048", "g2048.js?v=1"), "calisan": ("data-calisan", "calisan.js?v=3"), "grumblings": ("data-grumblings", "grumblings.js?v=2")}.get(cfg["slug"])
+    demo_attr = {"tictactoe": ("data-ttt", "ttt.js?v=3"), "game2048": ("data-g2048", "g2048.js?v=2"), "calisan": ("data-calisan", "calisan.js?v=3"), "grumblings": ("data-grumblings", "grumblings.js?v=2")}.get(cfg["slug"])
     demo_block = (f'  <section class="block" aria-labelledby="h-demo">\n    <h2 class="h" id="h-demo">{multi(SEC["try"], L)}</h2>\n'
                   f'    <div class="demo-wrap"><div {demo_attr[0]} data-play="{play}"></div></div>\n  </section>\n\n') if demo_attr else ""
     ttt_script = f'\n<script src="../{demo_attr[1]}" defer></script>' if demo_attr else ""
@@ -499,7 +512,7 @@ def page(cfg):
 <meta name="description" content="{esc(cfg['desc'])}">
 <link rel="canonical" href="{url}">{noindex}
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
-<meta name="theme-color" content="{cfg['hero'][0]}">
+{SC.THEME_COLOR_META}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nesim Apps">
 <meta property="og:title" content="{esc(title_main)}">
@@ -507,19 +520,19 @@ def page(cfg):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/{f'{slug}/feature-en.png' if os.path.exists(os.path.join(G, slug, 'feature-en.png')) else 'og-v3.png'}">
 <meta name="twitter:card" content="summary_large_image">
+{SC.THEME_HEAD}
+{SC.CHROME_CSS_LINK}
 <style>
-:root {{ --accent:{cfg['accent']}; --hero-a:{cfg['hero'][0]}; --hero-b:{cfg['hero'][1]}; }}
+:root {{ --accent:{cfg['accent']}; --hero-a:{cfg['hero'][0]}; --hero-b:{white_safe(cfg['hero'][1])}; }}
 </style>
-<link rel="stylesheet" href="../landing.css?v=7">
+<link rel="stylesheet" href="../landing.css?v=12">
+{SC.THEME_JS}
 <script src="/analytics.js?v=5" defer></script>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body>
+{SC.bar(page_nav, ('<div class="lang" role="group" aria-label="Language">' + langbtn + '</div>') if len(L) > 1 else '', SC.toggle("data-l", langs=list(L)), nav_label="Menu")}
 <main>
-  <header class="top">
-    <a class="back" href="../">{SEC['back']['en']}</a>
-    {('<div class="lang" role="group" aria-label="Language">' + langbtn + '</div>') if len(L) > 1 else ''}
-  </header>
 
   <section class="lhero">
     <div class="copy">
@@ -536,7 +549,7 @@ def page(cfg):
         <a class="small" href="privacy.html#{ 'tr' if False else 'en'}" data-l-privacy>{multi(SEC['privacy'], L)}</a>
       </div>
     </div>
-    <div class="art">{cfg['art']()}</div>
+    <div class="art">{art_html}</div>
   </section>
 
 {demo_block}  <section class="block" aria-labelledby="h-shots">
@@ -627,8 +640,30 @@ CSS_EXTRA = '''
 .feat.b h3 { font-size:15.5px; font-weight:600; line-height:1.45; }
 .lhero h1.long { font-size:clamp(30px,5.4vw,50px); line-height:1.08; }
 .note { color:var(--dim); margin:16px 0 0; max-width:70ch; }
+.feat { border:1px solid var(--line); }
+.fgrid > .feat.b:first-child { grid-column:span 2; background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 24%,var(--card)),var(--card)); }
+.fgrid > .feat.b:first-child h3 { font-size:17.5px; font-weight:650; }
+@media (max-width:760px) { .fgrid > .feat.b:first-child { grid-column:auto; } }
+.note { background:var(--chip); border-radius:16px; padding:14px 18px; max-width:none; font-size:14.5px; }
+.guidecard { display:flex; gap:18px; align-items:center; flex-wrap:wrap; background:var(--card); border-radius:22px; padding:20px; box-shadow:var(--shadow); border:1px solid var(--line); }
+.guidecard img { width:64px; height:64px; border-radius:18px; flex:none; }
+.guidecard .gtx { flex:1 1 260px; }
+.guidecard h3 { margin:0 0 4px; font-size:20px; line-height:1.25; }
+.guidecard p { margin:0; color:var(--dim); font-size:15px; }
+.guidecard .gbtn { background:#FFD166; color:#3A2A00; min-height:44px; padding:0 22px; border-radius:999px; font-weight:800; display:inline-flex; align-items:center; text-decoration:none; }
 .iconart { display:flex; align-items:center; justify-content:center; padding:10px 0 26px; }
 .iconart img { width:min(46vw,200px); height:auto; border-radius:23%; box-shadow:0 14px 34px rgba(0,0,0,.35); }
+h2.h { font-size:clamp(24px,3vw,32px); font-weight:900; letter-spacing:-.015em; text-transform:none; color:var(--text); margin:0 0 16px; }
+.collage { position:relative; width:100%; max-width:520px; aspect-ratio:13/10; margin:0 auto; }
+.collage .ph { position:absolute; width:34%; border-radius:22px; border:4px solid #0b0d18; background:#000; box-shadow:0 20px 38px rgba(0,0,0,.45); overflow:hidden; animation:cbob 6s ease-in-out infinite; }
+.collage .ph img { display:block; width:100%; height:auto; }
+.collage .p1 { left:2%; top:62px; transform:rotate(-8deg); }
+.collage .p3 { left:64%; top:70px; transform:rotate(8deg); animation-delay:-4s; }
+.collage .p2 { left:33%; top:4px; width:38%; z-index:2; animation-delay:-2s; }
+.collage .badge { position:absolute; right:0; top:0; z-index:3; width:84px; height:84px; border-radius:22px; box-shadow:0 12px 26px rgba(0,0,0,.45); }
+@keyframes cbob { 0%,100% { translate:0 0; } 50% { translate:0 -10px; } }
+@media (prefers-reduced-motion: reduce) { .collage .ph { animation:none; } }
+@media (max-width:640px) { .collage .ph { border-radius:16px; } .collage .p1 { top:50px; } .collage .p3 { top:56px; } }
 '''
 VIDEO_CSS = r'''
 /* Mağaza videosu kutusu (ekran görüntüleri şeridinin ilki) ve modal */
@@ -773,6 +808,23 @@ def darken(hexc, f):
     return "#%02X%02X%02X" % (int(r * f), int(g * f), int(b * f))
 
 
+def _lum(h):
+    c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    c = [x / 12.92 if x <= .03928 else ((x + .055) / 1.055) ** 2.4 for x in c]
+    return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
+
+
+def white_safe(h, need=5.3):
+    """Beyaz yazı için en az WCAG AA kontrastı: gerekirse rengi biraz koyulaştırır."""
+    if not (isinstance(h, str) and len(h) == 7 and h[0] == "#"):
+        return h
+    for _ in range(40):
+        if 1.05 / (_lum(h) + .05) >= need:
+            break
+        h = "#" + "".join(f"{int(int(h[i:i + 2], 16) * .97):02X}" for i in (1, 3, 5))
+    return h
+
+
 def tick_icon(color):
     return (f'<svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="{color}" opacity=".18"/>'
             f'<path d="M8.5 15.5 L13 20 L21.5 10.5" fill="none" stroke="{color}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
@@ -862,6 +914,14 @@ NAME_EN = {c["slug"]: c["name"] for c in ALL}
 ICON = {c["slug"]: c["icon"] for c in ALL}
 VISIBLE = [c for c in ALL if c["slug"] not in HIDDEN]
 ORDER = [sl for sl in GAME_SLUGS + [c["slug"] for c in VISIBLE if c["slug"] not in GAME_SLUGS] if sl not in NO_PROMO]
+# "More from me" sırası = ana sayfadaki raf sırası (arcade, puzzle, cards, sonra uygulamalar; raf içinde home_data.json sırası)
+try:
+    _hd = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "home_data.json"), encoding="utf-8"))
+    _rk = {"arcade": 0, "puzzle": 1, "cards": 2}
+    _hs = [a["slug"] for a in sorted((a for a in _hd if a.get("cat") == "games" and a.get("shelf") in _rk), key=lambda a: _rk[a["shelf"]])] + [a["slug"] for a in _hd if a.get("cat") != "games" or a.get("shelf") not in _rk]
+    ORDER = sorted(ORDER, key=lambda s: (_hs.index(s) if s in _hs else len(_hs)))
+except OSError:
+    pass
 OTHERS = [(f"../{sl}/", NAME_EN[sl], ICON[sl]) for sl in ORDER]
 # i18n_split.py için sayfa verisi (dil başına başlık/slogan/giriş): anahtar kelimeli <title>/<meta description> buradan üretilir
 json.dump({c["slug"]: {"name": c["name"], "title": c.get("title", {}), "tagline": c.get("tagline", {}), "intro": c.get("intro", {})} for c in ALL},

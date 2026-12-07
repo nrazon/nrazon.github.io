@@ -109,7 +109,7 @@
   var COLORS = { 2: "#EEE4DA", 4: "#EDE0C8", 8: "#F2B179", 16: "#F59563", 32: "#F67C5F", 64: "#F65E3B", 128: "#EDCF72", 256: "#EDCC61", 512: "#EDC850", 1024: "#EDC53F", 2048: "#EDC22E" };
 
   var CSS = ".g48{--b-board:#BBADA0;--b-cell:#CDC1B4;--b-text:#776E65;--b-dim:#9A8F84;--b-btn:#8F7A66;--g:8px;color:var(--b-text);font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}" +
-    "@media (prefers-color-scheme:dark){.g48{--b-board:#3B3631;--b-cell:#4D4740;--b-text:#EDE4DA;--b-dim:#B3A99F}}" +
+    ":root:not([data-theme=light]) .g48{--b-board:#3B3631;--b-cell:#4D4740;--b-text:#EDE4DA;--b-dim:#B3A99F}" +
     ".g48 *{box-sizing:border-box}.g48-box{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:center;justify-content:center}" +
     ".g48-main{flex:0 1 330px;width:100%;max-width:330px}.g48-side{flex:1 1 200px;max-width:320px;display:flex;flex-direction:column;gap:12px}" +
     ".g48-board{position:relative;background:var(--b-board);border-radius:14px;padding:var(--g);touch-action:none;outline-offset:3px;user-select:none}" +

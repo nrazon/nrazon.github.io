@@ -12,6 +12,8 @@ import os
 import sys
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(G, "tools"))
+import site_chrome as SC
 LANGS = ("tr", "en", "es", "pt")
 DATA = json.load(open(os.path.join(G, "tools", "home_data.json"), encoding="utf-8"))
 NO_CARD = set()  # ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
@@ -57,6 +59,16 @@ T = {
                     "es": "Juegos para pausas cortas que no querrás soltar. Todos gratis.", "pt": "Jogos para pausas curtas que você não vai querer largar. Todos grátis."},
     "h_apps": {"tr": "Uygulamalar", "en": "Apps", "es": "Apps", "pt": "Apps"},
     "h_apps_sub": {"tr": "Gündelik işler için küçük yardımcılar.", "en": "Small helpers for everyday tasks.", "es": "Pequeños ayudantes para el día a día.", "pt": "Pequenos ajudantes para o dia a dia."},
+    "h_arcade": {"tr": "Arcade ve Sevimli", "en": "Arcade & Cozy", "es": "Arcade y acogedor", "pt": "Arcade e aconchegante"},
+    "h_arcade_sub": {"tr": "Büyük karakterli küçük dünyalar.", "en": "Little worlds with big characters.", "es": "Mundos pequeños con grandes personajes.", "pt": "Mundos pequenos com grandes personagens."},
+    "h_puzzle": {"tr": "Bulmaca ve Zeka", "en": "Puzzle & Brain", "es": "Puzles y mente", "pt": "Quebra-cabeças e mente"},
+    "h_puzzle_sub": {"tr": "Kaydır, birleştir, bağla, çöz.", "en": "Slide, merge, connect, solve.", "es": "Desliza, combina, conecta, resuelve.", "pt": "Deslize, combine, conecte, resolva."},
+    "h_cards": {"tr": "Kart ve Şans", "en": "Cards & Chance", "es": "Cartas y suerte", "pt": "Cartas e sorte"},
+    "h_cards_sub": {"tr": "Solitaire, tombala ve klasikler. Casino tarzı oyunlar 18+ ve yalnızca oyun jetonu kullanır.", "en": "Solitaire, bingo and classics. Casino-style games are 18+ and use play chips only.",
+                    "es": "Solitario, bingo y clásicos. Los juegos de casino son 18+ y solo usan fichas de juego.", "pt": "Paciência, bingo e clássicos. Jogos estilo cassino são 18+ e usam apenas fichas de jogo."},
+    "chip_tools": {"tr": "Web araçları", "en": "Web tools", "es": "Herramientas web", "pt": "Ferramentas web"},
+    "cta_browse": {"tr": "Oyunlara göz at", "en": "Browse games", "es": "Ver los juegos", "pt": "Ver os jogos"},
+    "cta_new": {"tr": "Yeni: {name}", "en": "New: {name}", "es": "Nuevo: {name}", "pt": "Novo: {name}"},
     "h_soon": {"tr": "Çok yakında", "en": "Coming soon", "es": "Próximamente", "pt": "Em breve"},
     "soonchip": {"tr": "YAKINDA", "en": "COMING SOON", "es": "PRÓXIMAMENTE", "pt": "EM BREVE"},
     "new": {"tr": "YENİ", "en": "NEW", "es": "NUEVO", "pt": "NOVO"},
@@ -266,130 +278,100 @@ def soon_card(a):
 
 
 CSS = r'''
-  :root { --bg:#141829; --card:#1E2440; --text:#F3F4FA; --dim:#A9B0CF; --link:#6EA8FF; --chip:#252C4D; --shadow:0 6px 20px rgba(0,0,0,.28); --accent:#8E6CF0; --line:rgba(255,255,255,.09); }
-  @media (prefers-color-scheme: light) {
-    :root { --bg:#F4F5FB; --card:#FFFFFF; --text:#171A2B; --dim:#5B6280; --link:#2F5BD8; --chip:#E6E9F5; --shadow:0 6px 18px rgba(30,40,90,.12); --accent:#6A45D8; --line:rgba(23,26,43,.1); }
-  }
+  :root { --accent:#8E6CF0; }
+  :root[data-theme="light"] { --accent:#6A45D8; }
   * { box-sizing: border-box; }
-  html { scroll-behavior:smooth; scroll-padding-top:16px; }
+  html { scroll-behavior:smooth; scroll-padding-top:76px; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:1040px; margin:0 auto; padding:24px 16px 56px; }
+  main { max-width:1180px; margin:0 auto; padding:0 20px 56px; }
   a { color:var(--link); }
-  a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  a:focus-visible, button:focus-visible { outline:3px solid var(--link); outline-offset:2px; }
   .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-  /* Üst çubuk */
-  .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px 16px; }
-  .brand { display:flex; gap:12px; align-items:center; min-width:0; text-decoration:none; color:var(--text); }
-  .logo { width:40px; height:40px; border-radius:10px; flex:none; }
-  .brand b { font-size:22px; font-weight:900; letter-spacing:-.01em; }
-  .topr { display:flex; flex-wrap:wrap; align-items:center; gap:4px 6px; }
-  .topr nav { display:flex; flex-wrap:wrap; gap:2px; }
-  .topr nav a { color:var(--dim); text-decoration:none; font-weight:600; font-size:15px; padding:8px 12px; border-radius:999px; }
-  .topr nav a:hover { color:var(--text); background:var(--chip); }
-  .lang { display:flex; background:var(--card); border-radius:999px; padding:4px; flex:none; box-shadow:var(--shadow); }
-  .lang button { border:0; background:none; color:var(--dim); font:inherit; font-weight:700; font-size:14px; padding:6px 14px; border-radius:999px; cursor:pointer; }
+  .lang { display:flex; background:var(--card); border-radius:999px; padding:3px; flex:none; box-shadow:var(--shadow); }
+  .lang button { border:0; background:none; color:var(--dim); font:inherit; font-weight:700; font-size:14px; min-height:40px; padding:0 14px; border-radius:999px; cursor:pointer; }
   .lang button[aria-pressed="true"] { background:var(--text); color:var(--bg); }
-  .lang a { color:var(--dim); font-weight:700; font-size:14px; padding:6px 14px; border-radius:999px; text-decoration:none; }
+  .lang a { color:var(--dim); font-weight:700; font-size:14px; min-height:40px; display:inline-flex; align-items:center; padding:0 14px; border-radius:999px; text-decoration:none; }
   .lang a[aria-current] { background:var(--text); color:var(--bg); }
-  /* Giriş */
-  .intro { padding:36px 4px 26px; }
-  .eyebrow { display:inline-block; background:var(--chip); color:var(--dim); font-weight:800; font-size:12px; letter-spacing:.09em; text-transform:uppercase; padding:6px 12px; border-radius:999px; margin:0 0 14px; }
-  h1 { font-size:clamp(32px,5.6vw,56px); line-height:1.06; letter-spacing:-.02em; margin:0; font-weight:900; }
-  .lead { color:var(--dim); margin:14px 0 0; font-size:18px; max-width:620px; }
-  .sec { margin:44px 0 6px; font-size:clamp(24px,3.4vw,32px); letter-spacing:-.01em; line-height:1.2; }
-  .sec + .sub { color:var(--dim); margin:0 0 18px; }
-  /* Öne çıkan (Cardles) */
-  .hero { background:var(--card); border-radius:24px; box-shadow:var(--shadow); margin:0 0 16px; } /* overflow görünür: QR penceresi taşabilsin; köşe yuvarlaması sanat alanında */
-  .hero .body { padding:20px 22px 24px; display:flex; flex-direction:column; }
-  .hero p { margin:0 0 14px; color:var(--dim); }
-  @media (min-width:700px) { .hero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; } .hero .body { padding:24px 28px; } .hero-art { border-radius:24px 0 0 24px; } }
-  .hero-art { border-radius:24px 24px 0 0; position:relative; background:linear-gradient(135deg,#0F6B52,#16A07F); color:#fff; padding:22px 18px 22px 26px; display:flex; flex-direction:column; justify-content:center; gap:6px; overflow:hidden; min-height:270px; }
-  .hero-art.beamies { background:linear-gradient(135deg,#1A2350,#4B2E8F); }
-  .hero-art.tilelings { background:linear-gradient(135deg,#1E2650,#3A4A8A); }
-  .hero-art.slinglings { background:linear-gradient(135deg,#151A44,#41307A); }
-  .hero-art .ha-text { display:flex; flex-direction:column; position:relative; z-index:1; }
-  .hero-art .ha-title { font-size:clamp(34px,4.6vw,46px); font-weight:900; line-height:1; letter-spacing:-.02em; }
-  .hero-art .ha-tag { font-weight:650; font-size:clamp(15px,2.6vw,19px); opacity:.95; margin-top:4px; }
-  .hero-art svg { width:100%; max-width:420px; height:auto; overflow:visible; align-self:flex-end; margin-top:-6px; }
-  @media (min-width:700px) { .hero-art svg { position:absolute; right:-6px; bottom:-6px; width:56%; max-width:none; margin:0; } .hero-art .ha-text { max-width:40%; } }
-  .tag, .badge { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:800; letter-spacing:.06em; padding:3px 10px; border-radius:999px; }
-  .tag { align-self:flex-start; margin-bottom:8px; } .badge { margin-left:6px; position:relative; top:-2px; padding:2px 8px; }
-  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none; }
-  .chips li { background:var(--chip); font-size:13px; font-weight:700; padding:3px 11px; border-radius:999px; }
-  .pcard { transition:transform .25s cubic-bezier(.3,1.6,.5,1); transform-box:fill-box; transform-origin:center; }
-  .pcard:hover { transform:translateY(-10px); }
-  .eye { transform-box:fill-box; transform-origin:center; animation:blink 6s infinite; animation-delay:var(--d,0s); }
-  @keyframes blink { 0%,93%,100% { transform:scaleY(1); } 96% { transform:scaleY(.08); } }
-  /* Oyun vitrini: Sliplines + Cubbles, gerçek ekran görüntüleriyle */
-  .showgrid { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); margin:0 0 16px; }
-  @media (min-width:760px) { .showgrid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  .show { position:relative; overflow:hidden; border-radius:24px; color:#fff; padding:22px 22px 0; background:linear-gradient(150deg,var(--a),var(--b)); box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px; min-height:420px; }
-  .show .icon { width:56px; height:56px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.35); }
-  .show h3 { margin:0; font-size:28px; line-height:1.15; font-weight:900; letter-spacing:-.01em; }
-  .show h3 a { color:#fff; text-decoration:none; }
-  .show .stag { margin:0; font-weight:700; opacity:.95; }
-  .show .sdesc { margin:0; color:rgba(255,255,255,.82); font-size:15px; line-height:1.5; max-width:430px; }
-  .show .links { margin-top:6px; position:relative; z-index:2; }
-  .show .small { color:#fff; opacity:.9; }
-  .show .badge { background:#fff; color:#222; }
-  .shots { display:flex; justify-content:center; gap:12px; margin:14px 0 -34px; }
-  .shot { width:min(42%,150px); height:auto; border-radius:18px; border:3px solid rgba(255,255,255,.2); box-shadow:0 12px 28px rgba(0,0,0,.4); background:#000; }
-  .shot:nth-child(odd) { transform:rotate(-3deg) translateY(6px); } .shot:nth-child(even) { transform:rotate(3deg); }
-  @media (min-width:520px) { .show .txt { padding-right:4%; } }
-  /* Kompakt kartlar (araçlar ve klasik oyunlar) */
-  .tools { display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); }
-  @media (min-width:760px) { .tools.two { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:linear-gradient(165deg,color-mix(in srgb,var(--tint,var(--card)) 14%,var(--card)) 0%,var(--card) 62%); border-radius:18px; padding:14px 16px; box-shadow:var(--shadow); transition:transform .15s ease; }
-  .tool:hover { transform:translateY(-2px); }
-  .tool .icon { width:56px; height:56px; border-radius:14px; flex:none; box-shadow:0 3px 10px rgba(0,0,0,.25); }
+  /* Sahne: karakterli giriş */
+  .stage { position:relative; overflow:hidden; background:radial-gradient(900px 520px at 78% 40%,var(--glow1) 0%,transparent 70%),radial-gradient(600px 400px at 8% 100%,var(--glow2) 0%,transparent 70%),var(--bg); }
+  .stagein { max-width:1180px; margin:0 auto; padding:44px 20px 28px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:20px; align-items:center; min-height:460px; }
+  .stage h1 { font-size:clamp(38px,5.8vw,68px); line-height:1.04; letter-spacing:-.025em; margin:0 0 16px; font-weight:900; color:var(--hero-text); }
+  .stage .lead { color:var(--hero-dim); font-size:19px; max-width:32ch; margin:0 0 24px; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 24px; border-radius:999px; font-weight:800; text-decoration:none; }
+  .btn.p { background:#FFD166; color:#3A2A00; }
+  .btn.s { border:2px solid var(--dim); color:var(--text); }
+  .cast { position:relative; height:400px; }
+  .cast img { position:absolute; height:auto; filter:drop-shadow(0 18px 24px rgba(0,0,0,.4)); animation:bob 5s ease-in-out infinite; }
+  .cast .c1 { width:210px; left:2%; top:130px; } .cast .c2 { width:280px; left:26%; top:20px; z-index:3; } .cast .c3 { width:220px; left:56%; top:110px; z-index:2; animation-delay:-2s; }
+  .cast .c4 { width:180px; left:78%; top:10px; animation-delay:-3s; } .cast .c5 { width:190px; left:10%; top:230px; z-index:4; animation-delay:-4s; }
+  .cast .c6 { width:230px; left:46%; top:220px; z-index:4; animation-delay:-1.5s; } .cast .c7 { width:170px; left:76%; top:210px; animation-delay:-2.5s; }
+  @keyframes bob { 0%,100% { transform:translateY(0) rotate(-2deg); } 50% { transform:translateY(-14px) rotate(2deg); } }
+  /* Kategori çipleri ve raflar */
+  .cats { display:flex; gap:8px; flex-wrap:wrap; margin:26px 0 0; }
+  .cats a { padding:0 18px; min-height:44px; display:inline-flex; align-items:center; border-radius:999px; background:var(--card); border:1px solid var(--line); color:var(--text); font-weight:750; font-size:15px; text-decoration:none; }
+  .cats a:hover { background:var(--chip); }
+  .shelf { margin-top:44px; scroll-margin-top:76px; }
+  .sec { margin:0; font-size:clamp(26px,3.2vw,36px); letter-spacing:-.015em; line-height:1.2; }
+  .sec + .sub { color:var(--dim); margin:4px 0 18px; }
+  .sub a { font-weight:700; }
+  /* Kartlar */
+  .tools { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); }
+  @media (min-width:700px) { .tools { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (min-width:1000px) { .tools { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:var(--card); border-left:5px solid var(--tint,var(--accent)); border-radius:22px; padding:16px; box-shadow:var(--shadow); transition:transform .25s cubic-bezier(.3,1.6,.5,1); }
+  .tool:hover { transform:translateY(-5px); }
+  .tool .icon { width:64px; height:64px; border-radius:16px; flex:none; box-shadow:0 3px 10px rgba(0,0,0,.25); }
   .tbody { min-width:0; flex:1; }
-  .tool h3 { margin:0 0 2px; font-size:17px; line-height:1.3; }
+  .tool h3 { margin:0 0 4px; font-size:19px; line-height:1.25; font-weight:850; letter-spacing:-.01em; }
   .stretch { color:var(--text); text-decoration:none; }
-  .stretch::after { content:""; position:absolute; inset:0; border-radius:18px; }
-  .show .stretch::after { border-radius:24px; z-index:1; }
-  .tool p { margin:0 0 8px; color:var(--dim); font-size:14px; line-height:1.45; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:2px 8px; border-radius:999px; margin-left:4px; position:relative; top:-1px; }
+  .stretch::after { content:""; position:absolute; inset:0; border-radius:22px; }
+  .tool p { margin:0 0 12px; color:var(--dim); font-size:14.5px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .badge { display:inline-block; background:#FFD166; color:#3A2A00; font-size:11px; font-weight:800; letter-spacing:.07em; padding:3px 10px; border-radius:999px; margin-left:8px; position:relative; top:-2px; }
+  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:3px 9px; border-radius:999px; margin-left:6px; position:relative; top:-1px; }
   .chip.pop { background:var(--accent); color:#fff; }
-  .demo-panel { margin-top:12px; background:var(--card); border-radius:18px; padding:22px; box-shadow:var(--shadow); }
+  .demo-panel { margin-top:14px; background:var(--card); border-radius:22px; padding:22px; box-shadow:var(--shadow); }
   .demo-panel h3 { margin:0 0 14px; font-size:18px; }
-  .gprow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   .tool:has(.qr[open]) { z-index:40; }
-  .gp { position:relative; z-index:2; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; color:var(--link); text-decoration:none; padding:5px 11px; border:1.5px solid var(--line); border-radius:999px; }
-  .gp:hover { background:var(--chip); }
+  .gprow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .gp { position:relative; z-index:2; display:inline-flex; align-items:center; gap:6px; min-height:36px; font:inherit; font-size:13.5px; font-weight:750; color:#fff; background:#0b0d18; text-decoration:none; padding:0 14px; border:1px solid rgba(255,255,255,.25); border-radius:999px; cursor:pointer; }
+  :root[data-theme="light"] .gp { border-color:transparent; }
+  .gp:hover { background:#1a1f3a; }
+  .gp.demo { background:var(--chip); color:var(--text); border-color:var(--line); }
   /* Google Play + App Store + QR üç sütunlu kartta tek satıra sığsın: simgesiz, dar hap, QR yalnız simge */
   .gprow.dual { gap:6px; }
-  .gprow.dual .gp { padding:5px 9px; font-size:12px; }
+  .gprow.dual .gp { padding:0 11px; font-size:12.5px; }
   .gprow.dual .gp svg { display:none; }
-  .gprow.dual .qr summary { padding:6px 9px; }
+  .gprow.dual .qr summary { padding:0 10px; }
   .gprow.dual .qr summary > span { display:none; }
-  .tool.soon { border:1.5px dashed var(--line); box-shadow:none; background:transparent; }
+  .tool.soon { border-style:dashed; border-left-style:solid; box-shadow:none; background:transparent; border-top:1.5px dashed var(--line); border-right:1.5px dashed var(--line); border-bottom:1.5px dashed var(--line); }
   .tool.soon:hover { transform:none; }
   .tool.soon .small { margin-right:10px; position:relative; z-index:2; }
   .links { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
-  .play img { height:44px; width:auto; display:block; }
   .small { color:var(--link); font-size:14px; }
   .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-
+  .toolicon { display:grid; place-items:center; background:var(--chip); }
+  .toolicon svg { width:34px; height:34px; }
   /* QR ile yükle: yalnız fare olan geniş ekranlarda (masaüstü); telefonda Play rozeti yeterli */
   .qr { display:none; position:relative; z-index:2; }
   @media (hover:hover) and (pointer:fine) and (min-width:900px) { .qr { display:inline-block; } }
-  .qr summary { list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; padding:6px 12px; border-radius:999px; border:1.5px solid color-mix(in srgb, currentColor 35%, transparent); color:inherit; user-select:none; }
+  .qr summary { list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; min-height:36px; font-size:13.5px; font-weight:750; padding:0 12px; border-radius:999px; background:var(--chip); color:var(--text); user-select:none; }
   .qr summary::-webkit-details-marker { display:none; }
   .qr summary svg { width:14px; height:14px; flex:none; }
-  .qr summary:hover, .qr[open] summary { background:color-mix(in srgb, currentColor 14%, transparent); }
+  .qr summary:hover, .qr[open] summary { background:var(--line); }
   .qrpop { position:absolute; left:0; bottom:calc(100% + 10px); z-index:30; width:211px; padding:14px 14px 10px; background:#fff; color:#171A2B; border-radius:16px; box-shadow:0 10px 32px rgba(0,0,0,.4); text-align:center; }
   .qrpop img { display:block; width:183px; height:183px; margin:0 auto 6px; }
-  .qrpop p { margin:0; font-size:13px; font-weight:700; line-height:1.3; }
+  .qrpop p { margin:0; font-size:13px; font-weight:700; line-height:1.3; color:#171A2B; }
   /* Hakkımda */
-  .about { margin-top:48px; display:flex; flex-wrap:wrap; gap:22px 28px; align-items:center; background:var(--card); border-radius:24px; padding:26px; box-shadow:var(--shadow); }
+  .about { margin-top:48px; display:flex; flex-wrap:wrap; gap:22px 28px; align-items:center; background:var(--card); border-radius:26px; padding:26px; box-shadow:var(--shadow); }
   .about img { width:96px; height:96px; border-radius:50%; flex:none; object-fit:cover; box-shadow:0 4px 14px rgba(0,0,0,.3); }
   .about .abody { flex:1 1 320px; min-width:0; }
   .about h2 { margin:0 0 8px; font-size:26px; line-height:1.2; }
   .about p { margin:0 0 16px; color:var(--dim); }
   .contacts { display:flex; flex-wrap:wrap; gap:8px; }
-  .contacts a { display:inline-block; text-decoration:none; font-weight:700; font-size:14px; padding:9px 16px; border-radius:999px; background:var(--chip); color:var(--text); }
-  .contacts a.main { background:var(--accent); color:#fff; }
-  .contacts a:hover { filter:brightness(1.1); }
+  .contacts a { display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-weight:700; font-size:14.5px; padding:0 16px; border-radius:999px; background:var(--chip); color:var(--text); }
+  .contacts a.main { background:#FFD166; color:#3A2A00; }
+  .contacts a:hover { filter:brightness(1.08); }
   /* Alt bilgi */
   footer { color:var(--dim); font-size:14px; margin-top:36px; }
   footer .row { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; }
@@ -399,8 +381,9 @@ CSS = r'''
   /* Dil: <html class="tr"> ya da "en"; diğer dildeki metinler gizlenir. */
   html.tr [lang]:not([lang="tr"]):not(html), html.en [lang]:not([lang="en"]):not(html), html.es [lang]:not([lang="es"]):not(html), html.pt [lang]:not([lang="pt"]):not(html) { display:none; }
   [hidden] { display:none !important; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .eye { animation:none; } .pcard, .tool { transition:none; } .tool:hover { transform:none; } }
-  @media (max-width:560px) { .intro { padding-top:24px; } .about { padding:20px; } .topr nav a { padding:8px 9px; font-size:14px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .cast img { animation:none; } .tool { transition:none; } .tool:hover { transform:none; } }
+  @media (max-width:900px) { .stagein { grid-template-columns:minmax(0,1fr); min-height:0; } .cast { width:700px; height:400px; transform:scale(.5); transform-origin:0 0; margin-bottom:-190px; } }
+  @media (max-width:560px) { .stagein { padding-top:28px; } .about { padding:20px; } }
 '''
 
 JS = r'''
@@ -441,6 +424,10 @@ JS = r'''
 '''
 
 
+CAST = [("pip", 300), ("zip", 300), ("puff", 300), ("penguen", 640), ("gum", 300), ("karbaykusu", 640), ("semender", 640)]  # home/cast/*.webp: Slinglings kuryeleri + Pathkins yaratıkları (üstteki sahne)
+GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="#E8665A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13M5 13v8h14v-8M12 8C10 4 6 4 7 6.5 8 9 12 8 12 8zm0 0c2-4 6-4 5-1.5C16 9 12 8 12 8z"/></svg>'
+
+
 def build(preview):
     by = {a["slug"]: a for a in DATA}
     live = [a for a in DATA if a["status"] == "live" and a["slug"] not in NO_CARD]
@@ -449,7 +436,7 @@ def build(preview):
     apps = [a for a in live if a["cat"] == "apps"]
     hero_app = by[HERO_SLUG]
     robots = '<meta name="robots" content="noindex">\n' if preview else ""
-    soon_html = f'''  <section id="soon">
+    soon_html = f'''  <section id="soon" class="shelf">
     <h2 class="sec">{L(T["h_soon"])}</h2>
     <div class="tools two" style="margin-top:14px">
 {chr(10).join(soon_card(a) for a in soon)}
@@ -459,23 +446,37 @@ def build(preview):
 ''' if soon else ""
     privacy_links = "".join(
         f'<li><a href="{a["slug"]}/privacy.html">{esc(a["names"]["en"])}</a></li>' for a in DATA)
-    chips = "".join(f'<ul class="chips" lang="{l}">' + "".join(f"<li>{esc(c)}</li>" for c in SLINGLINGS_CHIPS[l]) + "</ul>" for l in LANGS)
-    hero = f'''  <section class="hero" data-slug="slinglings" data-pkg="com.slinglings.nesimapps">
-    <h2 class="sr">Slinglings</h2>
-    <div class="hero-art slinglings">
-      <div class="ha-text">
-        <span class="ha-title">Slinglings</span>
-        <span class="ha-tag">{L(SLINGLINGS_TAG)}</span>
+    bar_html = SC.bar(
+        f'<a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="#about">{L(T["nav_about"])}</a>',
+        '<div class="lang" role="group" aria-label="Language / Dil">' + "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in LANGS) + '</div>',
+        SC.toggle("lang"), brand_href="#top", logo_src="logo.svg", nav_label="Menu")
+    cast_html = "".join(f'<img class="c{i}" src="home/cast/{n}.webp" alt="" width="{w}" height="{w}">' for i, (n, w) in enumerate(CAST, 1))
+    newest = max((a for a in live if a.get("new") and a["cat"] == "games"), key=lambda a: a["new"], default=None)
+    newest_cta = ""
+    if newest:
+        nm = newest["names"]["en"]
+        newest_cta = f'<a class="btn s" href="{newest["slug"]}/" data-new-until="{newest["new"]}">' + "".join(f'<span lang="{l}">{T["cta_new"][l].format(name=esc(nm))}</span>' for l in LANGS) + "</a>"
+    def shelf_html(key):
+        items = [a for a in live if a["cat"] == "games" and a.get("shelf") == key]
+        return (f'    <section class="shelf" id="{key}">\n      <h2 class="sec">{L(T["h_" + key])}</h2>\n      <p class="sub">{L(T["h_" + key + "_sub"])}</p>\n'
+                f'      <div class="tools">\n{chr(10).join(tool_card(a) for a in items)}\n      </div>\n{DEMO_PANELS_AFTER.get(key, "")}    </section>')
+    DEMO_PANELS_AFTER = {
+        "puzzle": f'''      <div class="demo-panel" id="grumblings-demo" hidden>
+        <h3>{L(T["demotitlegrumblings"])}</h3>
+        <div data-grumblings data-play="{play_url(by["grumblings"]["pkg"])}"></div>
       </div>
-      {HERO_SVG}
-    </div>
-    <div class="body">
-      <span class="tag" data-new-until="{hero_app["new"]}">{L(T["newgame"])}</span>
-      {L(SLINGLINGS, "p")}
-      {chips}
-      <div class="links">{badge("com.slinglings.nesimapps")}{qr_html("slinglings")}<a class="small" href="slinglings/">{more_about("Slinglings")}</a></div>
-    </div>
-  </section>'''
+      <div class="demo-panel" id="g2048-demo" hidden>
+        <h3>{L(T["demotitle2048"])}</h3>
+        <div data-g2048 data-play="{play_url(by["game2048"]["pkg"])}"></div>
+      </div>
+''',
+        "cards": f'''      <div class="demo-panel" id="ttt-demo" hidden>
+        <h3>{L(T["demotitle"])}</h3>
+        <div data-ttt data-play="{play_url(by["tictactoe"]["pkg"])}"></div>
+      </div>
+'''}
+    shelves_html = "\n".join(shelf_html(k) for k in ("arcade", "puzzle", "cards"))
+    cats_html = "".join(f'<a href="#{k}">{L(T["h_" + k])}</a>' for k in ("arcade", "puzzle", "cards")) + f'<a href="#apps">{L(T["h_apps"])}</a><a href="#webtools">{L(T["chip_tools"])}</a>'
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -486,8 +487,7 @@ def build(preview):
 <link rel="canonical" href="https://nesimapps.com/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#141829" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F5FB" media="(prefers-color-scheme: light)">
+{SC.THEME_COLOR_META}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nesim Apps">
 <meta property="og:title" content="Nesim Apps">
@@ -497,55 +497,31 @@ def build(preview):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+{SC.THEME_HEAD}
+{SC.CHROME_CSS_LINK}
 <style>{CSS}</style>
+{SC.THEME_JS}
 <script src="/analytics.js?v=5" defer></script>
 <script>{JS}</script>
 </head>
 <body>
-<main>
-  <div class="top">
-    <a class="brand" href="#top"><img class="logo" src="logo.svg" alt="Nesim Apps logo" width="40" height="40"><b>Nesim Apps</b></a>
-    <div class="topr">
-      <nav aria-label="Menu"><a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="#about">{L(T["nav_about"])}</a></nav>
-      <div class="lang" role="group" aria-label="Language / Dil">
-        <button type="button" data-lang="tr" onclick="setLang('tr')">TR</button>
-        <button type="button" data-lang="en" onclick="setLang('en')">EN</button>
-        <button type="button" data-lang="es" onclick="setLang('es')">ES</button>
-        <button type="button" data-lang="pt" onclick="setLang('pt')">PT</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="intro" id="top">
-    <p class="eyebrow">{L(T["eyebrow"])}</p>
+{bar_html}
+<section class="stage" id="top"><div class="stagein">
+  <div>
     <h1>{L(T["tagline"], "span")}</h1>
     <p class="lead">{L(T["lead"])}</p>
+    <div class="cta"><a class="btn p" href="#games">{L(T["cta_browse"])}</a>{newest_cta}</div>
+  </div>
+  <div class="cast" aria-hidden="true">{cast_html}</div>
+</div></section>
+<main>
+  <nav class="cats" aria-label="Categories">{cats_html}</nav>
+
+  <div id="games">
+{shelves_html}
   </div>
 
-  <section id="games">
-{hero}
-    <div class="showgrid">
-{show_card(by["sliplines"])}
-{show_card(by["cubbles"])}
-    </div>
-    <div class="tools two">
-{chr(10).join(tool_card(a) for a in games)}
-    </div>
-    <div class="demo-panel" id="ttt-demo" hidden>
-      <h3>{L(T["demotitle"])}</h3>
-      <div data-ttt data-play="{play_url(by["tictactoe"]["pkg"])}"></div>
-    </div>
-    <div class="demo-panel" id="grumblings-demo" hidden>
-      <h3>{L(T["demotitlegrumblings"])}</h3>
-      <div data-grumblings data-play="{play_url(by["grumblings"]["pkg"])}"></div>
-    </div>
-    <div class="demo-panel" id="g2048-demo" hidden>
-      <h3>{L(T["demotitle2048"])}</h3>
-      <div data-g2048 data-play="{play_url(by["game2048"]["pkg"])}"></div>
-    </div>
-  </section>
-
-  <section id="apps">
+  <section id="apps" class="shelf">
     <h2 class="sec">{L(T["h_apps"])}</h2>
     <p class="sub">{L(T["h_apps_sub"])}</p>
     <div class="tools">
@@ -557,9 +533,18 @@ def build(preview):
     </div>
   </section>
 
-  <section id="webtools">
+  <section id="webtools" class="shelf">
     <h2 class="sec">{L({"tr": "Ücretsiz web araçları", "en": "Free web tools", "es": "Herramientas web gratis", "pt": "Ferramentas web grátis"})}</h2>
-    <p class="sub">{L({"tr": '<a href="/cekilis/">Online yılbaşı çekilişi (gizli hediye arkadaşı)</a>', "en": '<a href="/secret-santa/">Online Secret Santa draw</a>', "es": '<a href="/amigo-invisible/">Sorteo online de amigo invisible</a>', "pt": '<a href="/amigo-secreto/">Sorteio online de amigo secreto</a>'})}:&#160;{L({"tr": "isimleri yaz, çekilişi yap, eşleşmeleri WhatsApp'tan kişiye özel gönder. Kayıt yok, veriler tarayıcında kalır.", "en": "add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.", "es": "escribe los nombres, haz el sorteo y envía cada pareja en privado por WhatsApp. Sin registro; los datos se quedan en tu navegador.", "pt": "escreva os nomes, faça o sorteio e envie cada par em privado pelo WhatsApp. Sem cadastro; os dados ficam no seu navegador."})}</p>
+    <p class="sub">{L({"tr": "Tarayıcıda çalışır, kayıt gerekmez.", "en": "Work right in your browser, no sign-up.", "es": "Funcionan en el navegador, sin registro.", "pt": "Funcionam no navegador, sem cadastro."})}</p>
+    <div class="tools">
+      <article class="tool" style="--tint:#E8665A">
+        <div class="icon toolicon" aria-hidden="true">{GIFT}</div>
+        <div class="tbody">
+          <h3>{L({"tr": '<a class="stretch" href="/cekilis/">Online yılbaşı çekilişi (gizli hediye arkadaşı)</a>', "en": '<a class="stretch" href="/secret-santa/">Online Secret Santa draw</a>', "es": '<a class="stretch" href="/amigo-invisible/">Sorteo online de amigo invisible</a>', "pt": '<a class="stretch" href="/amigo-secreto/">Sorteio online de amigo secreto</a>'})}</h3>
+          <p>{L({"tr": "İsimleri yaz, çekilişi yap, eşleşmeleri WhatsApp'tan kişiye özel gönder. Kayıt yok, veriler tarayıcında kalır.", "en": "Add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.", "es": "Escribe los nombres, haz el sorteo y envía cada pareja en privado por WhatsApp. Sin registro; los datos se quedan en tu navegador.", "pt": "Escreva os nomes, faça o sorteio e envie cada par em privado pelo WhatsApp. Sem cadastro; os dados ficam no seu navegador."})}</p>
+        </div>
+      </article>
+    </div>
   </section>
 
 {soon_html}  <section class="about" id="about">

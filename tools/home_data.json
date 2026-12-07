@@ -2,6 +2,7 @@
  {
   "slug": "holelings",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "holelings/icon.png",
   "names": {
    "tr": "Holelings",
@@ -24,6 +25,7 @@
  {
   "slug": "plonklings",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "plonklings/icon.png",
   "names": {
    "tr": "Plonklings",
@@ -52,6 +54,7 @@
  {
   "slug": "flipperlings",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "flipperlings/icon.png",
   "names": {
    "tr": "Flipperlings",
@@ -80,6 +83,7 @@
  {
   "slug": "lumisprigs",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "lumisprigs/icon.png",
   "names": {
    "tr": "Lumisprigs",
@@ -108,6 +112,7 @@
  {
   "slug": "pathkins",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "pathkins/icon.png",
   "names": {
    "tr": "Pathkins",
@@ -136,6 +141,7 @@
  {
   "slug": "flowlings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "flowlings/icon.png",
   "names": {
    "tr": "Flowlings",
@@ -164,6 +170,7 @@
  {
   "slug": "slinglings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "slinglings/icon.png",
   "names": {
    "tr": "Slinglings",
@@ -192,6 +199,7 @@
  {
   "slug": "snowlings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "snowlings/icon.png",
   "names": {
    "tr": "Snowlings",
@@ -220,6 +228,7 @@
  {
   "slug": "tombalings",
   "cat": "games",
+  "shelf": "cards",
   "icon": "tombalings/icon.png",
   "names": {
    "tr": "Tombalings",
@@ -248,6 +257,7 @@
  {
   "slug": "brassline",
   "cat": "games",
+  "shelf": "cards",
   "icon": "brassline/icon.png",
   "names": {
    "tr": "Brassline",
@@ -276,6 +286,7 @@
  {
   "slug": "nuzzlings",
   "cat": "games",
+  "shelf": "arcade",
   "icon": "nuzzlings/icon.png",
   "names": {
    "tr": "Nuzzlings",
@@ -304,6 +315,7 @@
  {
   "slug": "pentolings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "pentolings/icon.png",
   "names": {
    "tr": "Pentolings",
@@ -332,6 +344,7 @@
  {
   "slug": "nudgelings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "nudgelings/icon.png",
   "names": {
    "tr": "Nudgelings",
@@ -360,6 +373,7 @@
  {
   "slug": "grumblings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "grumblings/icon.png",
   "names": {
    "tr": "Grumblings",
@@ -388,6 +402,7 @@
  {
   "slug": "tilelings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "tilelings/icon.png",
   "names": {
    "tr": "Tilelings",
@@ -416,6 +431,7 @@
  {
   "slug": "logiclings",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "logiclings/icon.png",
   "names": {
    "tr": "Logiclings",
@@ -444,6 +460,7 @@
  {
   "slug": "cardles",
   "cat": "games",
+  "shelf": "cards",
   "icon": "cardles/icon.svg",
   "names": {
    "tr": "Cardles",
@@ -472,6 +489,7 @@
  {
   "slug": "beamies",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "beamies/icon.svg",
   "names": {
    "tr": "Beamies",
@@ -500,6 +518,7 @@
  {
   "slug": "cubbles",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "cubbles/icon.svg",
   "names": {
    "tr": "Cubbles",
@@ -522,6 +541,7 @@
  {
   "slug": "sliplines",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "sliplines/icon.png",
   "names": {
    "tr": "Sliplines",
@@ -544,6 +564,7 @@
  {
   "slug": "game2048",
   "cat": "games",
+  "shelf": "puzzle",
   "icon": "game2048/icon.svg",
   "names": {
    "tr": "2048",
@@ -566,6 +587,7 @@
  {
   "slug": "tictactoe",
   "cat": "games",
+  "shelf": "cards",
   "icon": "tictactoe/icon.svg",
   "names": {
    "tr": "Tic-Tac-Toe",

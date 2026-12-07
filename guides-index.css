@@ -1,0 +1,4 @@
+/* Rehber ve blog dizin sayfalarının başlık alanı (yalnız dizin sayfaları yükler) */
+.ph1 { margin:0 0 8px; padding:26px 24px 8px; background:radial-gradient(760px 340px at 88% 0%,var(--glow1) 0%,transparent 70%),radial-gradient(520px 300px at 0% 100%,var(--glow2) 0%,transparent 70%); border-radius:0 0 28px 28px; }
+.ph1 h1 { margin:8px 0 10px; font-size:clamp(38px,5.5vw,60px); font-weight:900; line-height:1.05; letter-spacing:-.025em; }
+.ph1 .lead { font-size:18px; color:var(--hero-dim); max-width:60ch; margin:0 0 18px; }

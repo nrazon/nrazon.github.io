@@ -9,8 +9,7 @@
 
 <link href="logo.svg" rel="icon" type="image/svg+xml"/>
 <link href="apple-touch-icon.png" rel="apple-touch-icon"/>
-<meta content="#141829" media="(prefers-color-scheme: dark)" name="theme-color"/>
-<meta content="#F4F5FB" media="(prefers-color-scheme: light)" name="theme-color"/>
+<meta content="#141829" name="theme-color"/>
 <meta content="website" property="og:type"/>
 <meta content="Nesim Apps" property="og:site_name"/>
 <meta content="Nesim Apps – Free Android Games &amp; Apps" property="og:title"/>
@@ -20,131 +19,103 @@
 <meta content="1200" property="og:image:width"/>
 <meta content="630" property="og:image:height"/>
 <meta content="summary_large_image" name="twitter:card"/>
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link href="/chrome.css?v=3" rel="stylesheet"/>
 <style>
-  :root { --bg:#141829; --card:#1E2440; --text:#F3F4FA; --dim:#A9B0CF; --link:#6EA8FF; --chip:#252C4D; --shadow:0 6px 20px rgba(0,0,0,.28); --accent:#8E6CF0; --line:rgba(255,255,255,.09); }
-  @media (prefers-color-scheme: light) {
-    :root { --bg:#F4F5FB; --card:#FFFFFF; --text:#171A2B; --dim:#5B6280; --link:#2F5BD8; --chip:#E6E9F5; --shadow:0 6px 18px rgba(30,40,90,.12); --accent:#6A45D8; --line:rgba(23,26,43,.1); }
-  }
+  :root { --accent:#8E6CF0; }
+  :root[data-theme="light"] { --accent:#6A45D8; }
   * { box-sizing: border-box; }
-  html { scroll-behavior:smooth; scroll-padding-top:16px; }
+  html { scroll-behavior:smooth; scroll-padding-top:76px; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:1040px; margin:0 auto; padding:24px 16px 56px; }
+  main { max-width:1180px; margin:0 auto; padding:0 20px 56px; }
   a { color:var(--link); }
-  a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  a:focus-visible, button:focus-visible { outline:3px solid var(--link); outline-offset:2px; }
   .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-  /* Üst çubuk */
-  .top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px 16px; }
-  .brand { display:flex; gap:12px; align-items:center; min-width:0; text-decoration:none; color:var(--text); }
-  .logo { width:40px; height:40px; border-radius:10px; flex:none; }
-  .brand b { font-size:22px; font-weight:900; letter-spacing:-.01em; }
-  .topr { display:flex; flex-wrap:wrap; align-items:center; gap:4px 6px; }
-  .topr nav { display:flex; flex-wrap:wrap; gap:2px; }
-  .topr nav a { color:var(--dim); text-decoration:none; font-weight:600; font-size:15px; padding:8px 12px; border-radius:999px; }
-  .topr nav a:hover { color:var(--text); background:var(--chip); }
-  .lang { display:flex; background:var(--card); border-radius:999px; padding:4px; flex:none; box-shadow:var(--shadow); }
-  .lang button { border:0; background:none; color:var(--dim); font:inherit; font-weight:700; font-size:14px; padding:6px 14px; border-radius:999px; cursor:pointer; }
+  .lang { display:flex; background:var(--card); border-radius:999px; padding:3px; flex:none; box-shadow:var(--shadow); }
+  .lang button { border:0; background:none; color:var(--dim); font:inherit; font-weight:700; font-size:14px; min-height:40px; padding:0 14px; border-radius:999px; cursor:pointer; }
   .lang button[aria-pressed="true"] { background:var(--text); color:var(--bg); }
-  .lang a { color:var(--dim); font-weight:700; font-size:14px; padding:6px 14px; border-radius:999px; text-decoration:none; }
+  .lang a { color:var(--dim); font-weight:700; font-size:14px; min-height:40px; display:inline-flex; align-items:center; padding:0 14px; border-radius:999px; text-decoration:none; }
   .lang a[aria-current] { background:var(--text); color:var(--bg); }
-  /* Giriş */
-  .intro { padding:36px 4px 26px; }
-  .eyebrow { display:inline-block; background:var(--chip); color:var(--dim); font-weight:800; font-size:12px; letter-spacing:.09em; text-transform:uppercase; padding:6px 12px; border-radius:999px; margin:0 0 14px; }
-  h1 { font-size:clamp(32px,5.6vw,56px); line-height:1.06; letter-spacing:-.02em; margin:0; font-weight:900; }
-  .lead { color:var(--dim); margin:14px 0 0; font-size:18px; max-width:620px; }
-  .sec { margin:44px 0 6px; font-size:clamp(24px,3.4vw,32px); letter-spacing:-.01em; line-height:1.2; }
-  .sec + .sub { color:var(--dim); margin:0 0 18px; }
-  /* Öne çıkan (Cardles) */
-  .hero { background:var(--card); border-radius:24px; box-shadow:var(--shadow); margin:0 0 16px; } /* overflow görünür: QR penceresi taşabilsin; köşe yuvarlaması sanat alanında */
-  .hero .body { padding:20px 22px 24px; display:flex; flex-direction:column; }
-  .hero p { margin:0 0 14px; color:var(--dim); }
-  @media (min-width:700px) { .hero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; } .hero .body { padding:24px 28px; } .hero-art { border-radius:24px 0 0 24px; } }
-  .hero-art { border-radius:24px 24px 0 0; position:relative; background:linear-gradient(135deg,#0F6B52,#16A07F); color:#fff; padding:22px 18px 22px 26px; display:flex; flex-direction:column; justify-content:center; gap:6px; overflow:hidden; min-height:270px; }
-  .hero-art.beamies { background:linear-gradient(135deg,#1A2350,#4B2E8F); }
-  .hero-art.tilelings { background:linear-gradient(135deg,#1E2650,#3A4A8A); }
-  .hero-art.slinglings { background:linear-gradient(135deg,#151A44,#41307A); }
-  .hero-art .ha-text { display:flex; flex-direction:column; position:relative; z-index:1; }
-  .hero-art .ha-title { font-size:clamp(34px,4.6vw,46px); font-weight:900; line-height:1; letter-spacing:-.02em; }
-  .hero-art .ha-tag { font-weight:650; font-size:clamp(15px,2.6vw,19px); opacity:.95; margin-top:4px; }
-  .hero-art svg { width:100%; max-width:420px; height:auto; overflow:visible; align-self:flex-end; margin-top:-6px; }
-  @media (min-width:700px) { .hero-art svg { position:absolute; right:-6px; bottom:-6px; width:56%; max-width:none; margin:0; } .hero-art .ha-text { max-width:40%; } }
-  .tag, .badge { display:inline-block; background:var(--accent); color:#fff; font-size:11px; font-weight:800; letter-spacing:.06em; padding:3px 10px; border-radius:999px; }
-  .tag { align-self:flex-start; margin-bottom:8px; } .badge { margin-left:6px; position:relative; top:-2px; padding:2px 8px; }
-  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; padding:0; list-style:none; }
-  .chips li { background:var(--chip); font-size:13px; font-weight:700; padding:3px 11px; border-radius:999px; }
-  .pcard { transition:transform .25s cubic-bezier(.3,1.6,.5,1); transform-box:fill-box; transform-origin:center; }
-  .pcard:hover { transform:translateY(-10px); }
-  .eye { transform-box:fill-box; transform-origin:center; animation:blink 6s infinite; animation-delay:var(--d,0s); }
-  @keyframes blink { 0%,93%,100% { transform:scaleY(1); } 96% { transform:scaleY(.08); } }
-  /* Oyun vitrini: Sliplines + Cubbles, gerçek ekran görüntüleriyle */
-  .showgrid { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); margin:0 0 16px; }
-  @media (min-width:760px) { .showgrid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  .show { position:relative; overflow:hidden; border-radius:24px; color:#fff; padding:22px 22px 0; background:linear-gradient(150deg,var(--a),var(--b)); box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px; min-height:420px; }
-  .show .icon { width:56px; height:56px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.35); }
-  .show h3 { margin:0; font-size:28px; line-height:1.15; font-weight:900; letter-spacing:-.01em; }
-  .show h3 a { color:#fff; text-decoration:none; }
-  .show .stag { margin:0; font-weight:700; opacity:.95; }
-  .show .sdesc { margin:0; color:rgba(255,255,255,.82); font-size:15px; line-height:1.5; max-width:430px; }
-  .show .links { margin-top:6px; position:relative; z-index:2; }
-  .show .small { color:#fff; opacity:.9; }
-  .show .badge { background:#fff; color:#222; }
-  .shots { display:flex; justify-content:center; gap:12px; margin:14px 0 -34px; }
-  .shot { width:min(42%,150px); height:auto; border-radius:18px; border:3px solid rgba(255,255,255,.2); box-shadow:0 12px 28px rgba(0,0,0,.4); background:#000; }
-  .shot:nth-child(odd) { transform:rotate(-3deg) translateY(6px); } .shot:nth-child(even) { transform:rotate(3deg); }
-  @media (min-width:520px) { .show .txt { padding-right:4%; } }
-  /* Kompakt kartlar (araçlar ve klasik oyunlar) */
-  .tools { display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); }
-  @media (min-width:760px) { .tools.two { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:linear-gradient(165deg,color-mix(in srgb,var(--tint,var(--card)) 14%,var(--card)) 0%,var(--card) 62%); border-radius:18px; padding:14px 16px; box-shadow:var(--shadow); transition:transform .15s ease; }
-  .tool:hover { transform:translateY(-2px); }
-  .tool .icon { width:56px; height:56px; border-radius:14px; flex:none; box-shadow:0 3px 10px rgba(0,0,0,.25); }
+  /* Sahne: karakterli giriş */
+  .stage { position:relative; overflow:hidden; background:radial-gradient(900px 520px at 78% 40%,var(--glow1) 0%,transparent 70%),radial-gradient(600px 400px at 8% 100%,var(--glow2) 0%,transparent 70%),var(--bg); }
+  .stagein { max-width:1180px; margin:0 auto; padding:44px 20px 28px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:20px; align-items:center; min-height:460px; }
+  .stage h1 { font-size:clamp(38px,5.8vw,68px); line-height:1.04; letter-spacing:-.025em; margin:0 0 16px; font-weight:900; color:var(--hero-text); }
+  .stage .lead { color:var(--hero-dim); font-size:19px; max-width:32ch; margin:0 0 24px; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 24px; border-radius:999px; font-weight:800; text-decoration:none; }
+  .btn.p { background:#FFD166; color:#3A2A00; }
+  .btn.s { border:2px solid var(--dim); color:var(--text); }
+  .cast { position:relative; height:400px; }
+  .cast img { position:absolute; height:auto; filter:drop-shadow(0 18px 24px rgba(0,0,0,.4)); animation:bob 5s ease-in-out infinite; }
+  .cast .c1 { width:210px; left:2%; top:130px; } .cast .c2 { width:280px; left:26%; top:20px; z-index:3; } .cast .c3 { width:220px; left:56%; top:110px; z-index:2; animation-delay:-2s; }
+  .cast .c4 { width:180px; left:78%; top:10px; animation-delay:-3s; } .cast .c5 { width:190px; left:10%; top:230px; z-index:4; animation-delay:-4s; }
+  .cast .c6 { width:230px; left:46%; top:220px; z-index:4; animation-delay:-1.5s; } .cast .c7 { width:170px; left:76%; top:210px; animation-delay:-2.5s; }
+  @keyframes bob { 0%,100% { transform:translateY(0) rotate(-2deg); } 50% { transform:translateY(-14px) rotate(2deg); } }
+  /* Kategori çipleri ve raflar */
+  .cats { display:flex; gap:8px; flex-wrap:wrap; margin:26px 0 0; }
+  .cats a { padding:0 18px; min-height:44px; display:inline-flex; align-items:center; border-radius:999px; background:var(--card); border:1px solid var(--line); color:var(--text); font-weight:750; font-size:15px; text-decoration:none; }
+  .cats a:hover { background:var(--chip); }
+  .shelf { margin-top:44px; scroll-margin-top:76px; }
+  .sec { margin:0; font-size:clamp(26px,3.2vw,36px); letter-spacing:-.015em; line-height:1.2; }
+  .sec + .sub { color:var(--dim); margin:4px 0 18px; }
+  .sub a { font-weight:700; }
+  /* Kartlar */
+  .tools { display:grid; gap:16px; grid-template-columns:minmax(0,1fr); }
+  @media (min-width:700px) { .tools { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (min-width:1000px) { .tools { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  .tool { position:relative; display:flex; gap:14px; align-items:flex-start; background:var(--card); border-left:5px solid var(--tint,var(--accent)); border-radius:22px; padding:16px; box-shadow:var(--shadow); transition:transform .25s cubic-bezier(.3,1.6,.5,1); }
+  .tool:hover { transform:translateY(-5px); }
+  .tool .icon { width:64px; height:64px; border-radius:16px; flex:none; box-shadow:0 3px 10px rgba(0,0,0,.25); }
   .tbody { min-width:0; flex:1; }
-  .tool h3 { margin:0 0 2px; font-size:17px; line-height:1.3; }
+  .tool h3 { margin:0 0 4px; font-size:19px; line-height:1.25; font-weight:850; letter-spacing:-.01em; }
   .stretch { color:var(--text); text-decoration:none; }
-  .stretch::after { content:""; position:absolute; inset:0; border-radius:18px; }
-  .show .stretch::after { border-radius:24px; z-index:1; }
-  .tool p { margin:0 0 8px; color:var(--dim); font-size:14px; line-height:1.45; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:2px 8px; border-radius:999px; margin-left:4px; position:relative; top:-1px; }
+  .stretch::after { content:""; position:absolute; inset:0; border-radius:22px; }
+  .tool p { margin:0 0 12px; color:var(--dim); font-size:14.5px; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .badge { display:inline-block; background:#FFD166; color:#3A2A00; font-size:11px; font-weight:800; letter-spacing:.07em; padding:3px 10px; border-radius:999px; margin-left:8px; position:relative; top:-2px; }
+  .chip { display:inline-block; vertical-align:middle; background:var(--chip); color:var(--dim); font-size:10.5px; font-weight:800; letter-spacing:.06em; padding:3px 9px; border-radius:999px; margin-left:6px; position:relative; top:-1px; }
   .chip.pop { background:var(--accent); color:#fff; }
-  .demo-panel { margin-top:12px; background:var(--card); border-radius:18px; padding:22px; box-shadow:var(--shadow); }
+  .demo-panel { margin-top:14px; background:var(--card); border-radius:22px; padding:22px; box-shadow:var(--shadow); }
   .demo-panel h3 { margin:0 0 14px; font-size:18px; }
-  .gprow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   .tool:has(.qr[open]) { z-index:40; }
-  .gp { position:relative; z-index:2; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; color:var(--link); text-decoration:none; padding:5px 11px; border:1.5px solid var(--line); border-radius:999px; }
-  .gp:hover { background:var(--chip); }
+  .gprow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .gp { position:relative; z-index:2; display:inline-flex; align-items:center; gap:6px; min-height:36px; font:inherit; font-size:13.5px; font-weight:750; color:#fff; background:#0b0d18; text-decoration:none; padding:0 14px; border:1px solid rgba(255,255,255,.25); border-radius:999px; cursor:pointer; }
+  :root[data-theme="light"] .gp { border-color:transparent; }
+  .gp:hover { background:#1a1f3a; }
+  .gp.demo { background:var(--chip); color:var(--text); border-color:var(--line); }
   /* Google Play + App Store + QR üç sütunlu kartta tek satıra sığsın: simgesiz, dar hap, QR yalnız simge */
   .gprow.dual { gap:6px; }
-  .gprow.dual .gp { padding:5px 9px; font-size:12px; }
+  .gprow.dual .gp { padding:0 11px; font-size:12.5px; }
   .gprow.dual .gp svg { display:none; }
-  .gprow.dual .qr summary { padding:6px 9px; }
+  .gprow.dual .qr summary { padding:0 10px; }
   .gprow.dual .qr summary > span { display:none; }
-  .tool.soon { border:1.5px dashed var(--line); box-shadow:none; background:transparent; }
+  .tool.soon { border-style:dashed; border-left-style:solid; box-shadow:none; background:transparent; border-top:1.5px dashed var(--line); border-right:1.5px dashed var(--line); border-bottom:1.5px dashed var(--line); }
   .tool.soon:hover { transform:none; }
   .tool.soon .small { margin-right:10px; position:relative; z-index:2; }
   .links { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
-  .play img { height:44px; width:auto; display:block; }
   .small { color:var(--link); font-size:14px; }
   .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-
+  .toolicon { display:grid; place-items:center; background:var(--chip); }
+  .toolicon svg { width:34px; height:34px; }
   /* QR ile yükle: yalnız fare olan geniş ekranlarda (masaüstü); telefonda Play rozeti yeterli */
   .qr { display:none; position:relative; z-index:2; }
   @media (hover:hover) and (pointer:fine) and (min-width:900px) { .qr { display:inline-block; } }
-  .qr summary { list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; padding:6px 12px; border-radius:999px; border:1.5px solid color-mix(in srgb, currentColor 35%, transparent); color:inherit; user-select:none; }
+  .qr summary { list-style:none; cursor:pointer; display:inline-flex; align-items:center; gap:6px; min-height:36px; font-size:13.5px; font-weight:750; padding:0 12px; border-radius:999px; background:var(--chip); color:var(--text); user-select:none; }
   .qr summary::-webkit-details-marker { display:none; }
   .qr summary svg { width:14px; height:14px; flex:none; }
-  .qr summary:hover, .qr[open] summary { background:color-mix(in srgb, currentColor 14%, transparent); }
+  .qr summary:hover, .qr[open] summary { background:var(--line); }
   .qrpop { position:absolute; left:0; bottom:calc(100% + 10px); z-index:30; width:211px; padding:14px 14px 10px; background:#fff; color:#171A2B; border-radius:16px; box-shadow:0 10px 32px rgba(0,0,0,.4); text-align:center; }
   .qrpop img { display:block; width:183px; height:183px; margin:0 auto 6px; }
-  .qrpop p { margin:0; font-size:13px; font-weight:700; line-height:1.3; }
+  .qrpop p { margin:0; font-size:13px; font-weight:700; line-height:1.3; color:#171A2B; }
   /* Hakkımda */
-  .about { margin-top:48px; display:flex; flex-wrap:wrap; gap:22px 28px; align-items:center; background:var(--card); border-radius:24px; padding:26px; box-shadow:var(--shadow); }
+  .about { margin-top:48px; display:flex; flex-wrap:wrap; gap:22px 28px; align-items:center; background:var(--card); border-radius:26px; padding:26px; box-shadow:var(--shadow); }
   .about img { width:96px; height:96px; border-radius:50%; flex:none; object-fit:cover; box-shadow:0 4px 14px rgba(0,0,0,.3); }
   .about .abody { flex:1 1 320px; min-width:0; }
   .about h2 { margin:0 0 8px; font-size:26px; line-height:1.2; }
   .about p { margin:0 0 16px; color:var(--dim); }
   .contacts { display:flex; flex-wrap:wrap; gap:8px; }
-  .contacts a { display:inline-block; text-decoration:none; font-weight:700; font-size:14px; padding:9px 16px; border-radius:999px; background:var(--chip); color:var(--text); }
-  .contacts a.main { background:var(--accent); color:#fff; }
-  .contacts a:hover { filter:brightness(1.1); }
+  .contacts a { display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-weight:700; font-size:14.5px; padding:0 16px; border-radius:999px; background:var(--chip); color:var(--text); }
+  .contacts a.main { background:#FFD166; color:#3A2A00; }
+  .contacts a:hover { filter:brightness(1.08); }
   /* Alt bilgi */
   footer { color:var(--dim); font-size:14px; margin-top:36px; }
   footer .row { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; }
@@ -154,9 +125,11 @@
   /* Dil: <html class="tr"> ya da "en"; diğer dildeki metinler gizlenir. */
   html.tr [lang]:not([lang="tr"]):not(html), html.en [lang]:not([lang="en"]):not(html), html.es [lang]:not([lang="es"]):not(html), html.pt [lang]:not([lang="pt"]):not(html) { display:none; }
   [hidden] { display:none !important; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .eye { animation:none; } .pcard, .tool { transition:none; } .tool:hover { transform:none; } }
-  @media (max-width:560px) { .intro { padding-top:24px; } .about { padding:20px; } .topr nav a { padding:8px 9px; font-size:14px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .cast img { animation:none; } .tool { transition:none; } .tool:hover { transform:none; } }
+  @media (max-width:900px) { .stagein { grid-template-columns:minmax(0,1fr); min-height:0; } .cast { width:700px; height:400px; transform:scale(.5); transform-origin:0 0; margin-bottom:-190px; } }
+  @media (max-width:560px) { .stagein { padding-top:28px; } .about { padding:20px; } }
 </style>
+<script defer="" src="/theme.js?v=1"></script>
 <script defer="" src="/analytics.js?v=5"></script>
 <script>
   // QR açılırken: dışarı tıklayınca ya da Esc ile kapanır (aynı anda yalnız biri açık).
@@ -183,76 +156,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://nesimapps.com/#site", "name": "Nesim Apps", "url": "https://nesimapps.com/", "inLanguage": "en", "publisher": {"@id": "https://nesimapps.com/#dev"}}, {"@type": "Person", "@id": "https://nesimapps.com/#dev", "name": "Nesim Razon", "url": "https://nesimapps.com/", "image": "https://nesimapps.com/nesim.jpg", "jobTitle": "Independent mobile developer", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965"]}, {"@type": "ItemList", "name": "Nesim Apps: Android and iPhone games and apps", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://nesimapps.com/holelings/", "name": "Holelings"}, {"@type": "ListItem", "position": 2, "url": "https://nesimapps.com/plonklings/", "name": "Plonklings"}, {"@type": "ListItem", "position": 3, "url": "https://nesimapps.com/flipperlings/", "name": "Flipperlings"}, {"@type": "ListItem", "position": 4, "url": "https://nesimapps.com/lumisprigs/", "name": "Lumisprigs"}, {"@type": "ListItem", "position": 5, "url": "https://nesimapps.com/pathkins/", "name": "Pathkins"}, {"@type": "ListItem", "position": 6, "url": "https://nesimapps.com/flowlings/", "name": "Flowlings"}, {"@type": "ListItem", "position": 7, "url": "https://nesimapps.com/slinglings/", "name": "Slinglings"}, {"@type": "ListItem", "position": 8, "url": "https://nesimapps.com/snowlings/", "name": "Snowlings"}, {"@type": "ListItem", "position": 9, "url": "https://nesimapps.com/tombalings/", "name": "Tombalings"}, {"@type": "ListItem", "position": 10, "url": "https://nesimapps.com/brassline/", "name": "Brassline"}, {"@type": "ListItem", "position": 11, "url": "https://nesimapps.com/nuzzlings/", "name": "Nuzzlings"}, {"@type": "ListItem", "position": 12, "url": "https://nesimapps.com/pentolings/", "name": "Pentolings"}, {"@type": "ListItem", "position": 13, "url": "https://nesimapps.com/nudgelings/", "name": "Nudgelings"}, {"@type": "ListItem", "position": 14, "url": "https://nesimapps.com/grumblings/", "name": "Grumblings"}, {"@type": "ListItem", "position": 15, "url": "https://nesimapps.com/tilelings/", "name": "Tilelings"}, {"@type": "ListItem", "position": 16, "url": "https://nesimapps.com/logiclings/", "name": "Logiclings"}, {"@type": "ListItem", "position": 17, "url": "https://nesimapps.com/cardles/", "name": "Cardles"}, {"@type": "ListItem", "position": 18, "url": "https://nesimapps.com/beamies/", "name": "Beamies"}, {"@type": "ListItem", "position": 19, "url": "https://nesimapps.com/cubbles/", "name": "Cubbles"}, {"@type": "ListItem", "position": 20, "url": "https://nesimapps.com/sliplines/", "name": "Sliplines"}, {"@type": "ListItem", "position": 21, "url": "https://nesimapps.com/game2048/", "name": "2048"}, {"@type": "ListItem", "position": 22, "url": "https://nesimapps.com/tictactoe/", "name": "Tic-Tac-Toe"}, {"@type": "ListItem", "position": 23, "url": "https://nesimapps.com/haftasonum/", "name": "Hafta Sonum"}, {"@type": "ListItem", "position": 24, "url": "https://nesimapps.com/calisan/", "name": "Çalışan Asistanı"}, {"@type": "ListItem", "position": 25, "url": "https://nesimapps.com/astrolings/", "name": "Astrolings"}, {"@type": "ListItem", "position": 26, "url": "https://nesimapps.com/uzaygunlugu/", "name": "Uzay Günlüğü"}, {"@type": "ListItem", "position": 27, "url": "https://nesimapps.com/pulselings/", "name": "Pulselings"}, {"@type": "ListItem", "position": 28, "url": "https://nesimapps.com/sansoyunlari/", "name": "Şans Oyunları"}, {"@type": "ListItem", "position": 29, "url": "https://nesimapps.com/whereami/", "name": "Where Am I?"}, {"@type": "ListItem", "position": 30, "url": "https://nesimapps.com/agecalculator/", "name": "Age Calculator"}, {"@type": "ListItem", "position": 31, "url": "https://nesimapps.com/sondepremler/", "name": "Son Depremler"}, {"@type": "ListItem", "position": 32, "url": "https://nesimapps.com/bmicalculator/", "name": "BMI Calculator"}, {"@type": "ListItem", "position": 33, "url": "https://nesimapps.com/anthemturkey/", "name": "National Anthem of Turkey"}, {"@type": "ListItem", "position": 34, "url": "https://nesimapps.com/anthemcanada/", "name": "National Anthem of Canada"}, {"@type": "ListItem", "position": 35, "url": "https://nesimapps.com/turksail/", "name": "TurkSail"}, {"@type": "ListItem", "position": 36, "url": "https://nesimapps.com/medyafobi/", "name": "MedyaFobi"}]}]}</script>
 <meta content="en_US" property="og:locale"/><meta content="tr_TR" property="og:locale:alternate"/><meta content="es_ES" property="og:locale:alternate"/><meta content="pt_BR" property="og:locale:alternate"/><meta content="Nesim Apps – Free Android Games &amp; Apps" name="twitter:title"/><meta content="Free Android games and apps: Tilelings Mahjong, Beamies, Cubbles, Cardles, Logiclings and more. Play in your browser or get them on Google Play." name="twitter:description"/></head>
 <body>
-<main>
-<div class="top">
-<a class="brand" href="/"><img alt="Nesim Apps logo" class="logo" height="40" src="logo.svg" width="40"/><b>Nesim Apps</b></a>
-<div class="topr">
-<nav aria-label="Menu"><a href="#games"><span lang="en">Games</span></a><a href="#apps"><span lang="en">Apps</span></a><a href="/guides/"><span lang="en">Guides</span></a><a href="/blog/"><span lang="en">Blog</span></a><a href="#about"><span lang="en">About</span></a></nav>
-<div aria-label="Language / Dil" class="lang" role="navigation"><a aria-current="page" data-lang="en" href="/" hreflang="en">EN</a><a data-lang="tr" href="/tr/" hreflang="tr">TR</a><a data-lang="es" href="/es/" hreflang="es">ES</a><a data-lang="pt" href="/pt/" hreflang="pt">PT</a></div>
-</div>
-</div>
-<div class="intro" id="top">
-<p class="eyebrow"><span lang="en">Independent mobile developer</span></p>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img alt="Nesim Apps" height="34" src="logo.svg" width="34"/><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="#games"><span lang="en">Games</span></a><a href="#apps"><span lang="en">Apps</span></a><a href="/guides/"><span lang="en">Guides</span></a><a href="/blog/"><span lang="en">Blog</span></a><a href="#about"><span lang="en">About</span></a></nav><div class="tools"><div aria-label="Language / Dil" class="lang" role="navigation"><a aria-current="page" data-lang="en" href="/" hreflang="en">EN</a><a data-lang="tr" href="/tr/" hreflang="tr">TR</a><a data-lang="es" href="/es/" hreflang="es">ES</a><a data-lang="pt" href="/pt/" hreflang="pt">PT</a></div><button class="themebtn" data-theme-toggle="" type="button"><svg aria-hidden="true" class="i-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><svg aria-hidden="true" class="i-moon" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"></path></svg><span class="vh" lang="en">Switch between light and dark theme</span></button></div></div></header>
+<section class="stage" id="top"><div class="stagein">
+<div>
 <h1><span lang="en">Games that make you smile,<br/>apps that get things done.</span></h1>
 <p class="lead"><span lang="en">Android and iPhone games and apps by Nesim Razon</span></p>
+<div class="cta"><a class="btn p" href="#games"><span lang="en">Browse games</span></a><a class="btn s" data-new-until="2027-01-10" href="snowlings/"><span lang="en">New: Snowlings</span></a></div>
 </div>
-<section id="games">
-<section class="hero" data-pkg="com.slinglings.nesimapps" data-slug="slinglings">
-<h2 class="sr">Slinglings</h2>
-<div class="hero-art slinglings">
-<div class="ha-text">
-<span class="ha-title">Slinglings</span>
-<span class="ha-tag"><span lang="en">Sling cute couriers through space!</span></span>
-</div>
-<svg aria-label="A fluffy mail courier slung across space past a ringed planet toward a red mailbox" role="img" viewbox="0 0 640 400">
-<style>
-  .slf { animation:slf 4.4s ease-in-out infinite; } .slf2 { animation-duration:5.6s; animation-delay:-1.2s; }
-  @keyframes slf { 0%,100% { translate:0 0; } 50% { translate:0 -8px; } }
-  .sls { animation:sls 3.4s ease-in-out infinite; } @keyframes sls { 0%,100% { opacity:.25; } 50% { opacity:1; } }
-  .sld { animation:sld 1.6s linear infinite; } @keyframes sld { to { stroke-dashoffset:-28; } }
-  @media (prefers-reduced-motion:reduce) { .slf,.sls,.sld { animation:none; } }
-</style>
-<defs><filter height="100%" id="slgold" width="100%" x="0" y="0"><feflood flood-color="#F7C548" result="c"></feflood><feblend in="SourceGraphic" in2="c" mode="multiply" result="m"></feblend><fecomposite in="m" in2="SourceGraphic" operator="in"></fecomposite></filter></defs>
-<path class="sls" d="M0,-9 Q1.62,-1.62 9,0 Q1.62,1.62 0,9 Q-1.62,1.62 -9,0 Q-1.62,-1.62 0,-9 Z" fill="#FFE9A8" style="animation-delay:0s" transform="translate(60 60)"></path><path class="sls" d="M0,-7 Q1.26,-1.26 7,0 Q1.26,1.26 0,7 Q-1.26,1.26 -7,0 Q-1.26,-1.26 0,-7 Z" fill="#FFE9A8" style="animation-delay:0.8s" transform="translate(590 200)"></path><path class="sls" d="M0,-6 Q1.08,-1.08 6,0 Q1.08,1.08 0,6 Q-1.08,1.08 -6,0 Q-1.08,-1.08 0,-6 Z" fill="#FFE9A8" style="animation-delay:1.6s" transform="translate(40 340)"></path><path class="sls" d="M0,-8 Q1.44,-1.44 8,0 Q1.44,1.44 0,8 Q-1.44,1.44 -8,0 Q-1.44,-1.44 0,-8 Z" fill="#FFE9A8" style="animation-delay:2.4s" transform="translate(610 350)"></path><path class="sls" d="M0,-6 Q1.08,-1.08 6,0 Q1.08,1.08 0,6 Q-1.08,1.08 -6,0 Q-1.08,-1.08 0,-6 Z" fill="#FFE9A8" style="animation-delay:3.0s" transform="translate(300 40)"></path><path class="sls" d="M0,-5 Q0.90,-0.90 5,0 Q0.90,0.90 0,5 Q-0.90,0.90 -5,0 Q-0.90,-0.90 0,-5 Z" fill="#FFE9A8" style="animation-delay:1.2s" transform="translate(430 380)"></path><path class="sls" d="M0,-5 Q0.90,-0.90 5,0 Q0.90,0.90 0,5 Q-0.90,0.90 -5,0 Q-0.90,-0.90 0,-5 Z" fill="#FFE9A8" style="animation-delay:2.0s" transform="translate(215 330)"></path>
-<path class="sld" d="M150,215 C190,60 420,10 508,92" fill="none" opacity=".9" stroke="#FFE9A8" stroke-dasharray="2 14" stroke-linecap="round" stroke-width="5"></path>
-<ellipse cx="340" cy="372" fill="#0B0F2A" opacity=".35" rx="200" ry="16"></ellipse>
-<g class="slf slf2"><image filter="url(#slgold)" height="250" href="/slinglings/hero/planet.webp" width="250" x="215" y="105"/>
-<g fill="#24324A"><circle cx="326" cy="228" fill="#fff" r="11"></circle><circle cx="360" cy="228" fill="#fff" r="11"></circle><circle cx="328" cy="230" r="6"></circle><circle cx="362" cy="230" r="6"></circle><circle cx="326" cy="227" fill="#fff" r="2"></circle><circle cx="360" cy="227" fill="#fff" r="2"></circle></g>
-<path d="M334,247 Q343,256 352,247" fill="none" stroke="#24324A" stroke-linecap="round" stroke-width="3.5"></path><circle cx="314" cy="244" fill="#F2A0A8" opacity=".8" r="6"></circle><circle cx="372" cy="244" fill="#F2A0A8" opacity=".8" r="6"></circle></g>
-<g class="slf"><image height="150" href="/slinglings/hero/mailbox.webp" width="150" x="468" y="14"/></g>
-<g class="slf"><image height="251" href="/slinglings/hero/pip.webp" width="188" x="6" y="148"/></g>
-</svg>
-</div>
-<div class="body">
-<span class="tag" data-new-until="2026-12-15"><span lang="en">NEW GAME</span></span>
-<p lang="en">Sling fluffy mail couriers across space: pull back, aim and let go. Planets bend every shot with gravity, and you deliver the letter to the glowing mailbox. 24 routes, 11 couriers with their own tricks and a fresh Daily Letter every day. No timer, no lives, and it plays offline.</p>
-<ul class="chips" lang="en"><li>24 routes</li><li>11 couriers</li><li>No timer, no lives</li><li>Free</li></ul>
-<div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.slinglings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><img alt="Get it on Google Play" lang="en" src="badges/google-play-en.svg"/></a><details class="qr" data-qr="slinglings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">Install via QR</span></summary><div class="qrpop"><img alt="QR code: install Slinglings" height="183" loading="lazy" src="qr/slinglings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details><a class="small" href="slinglings/"><b lang="en">Learn more<span class="vh"> about Slinglings</span></b></a></div>
-</div>
-</section>
-<div class="showgrid">
-<article class="show" data-pkg="com.sliplines.nesimapps" data-slug="sliplines" style="--a:#64391F;--b:#BB6B3A">
-<img alt="Sliplines icon" class="icon" height="64" loading="lazy" src="sliplines/icon.png" width="64"/>
-<div class="txt">
-<h3><a class="stretch" href="sliplines/">Sliplines</a> <span class="badge" data-new-until="2026-11-30"><span lang="en">NEW</span></span></h3>
-<p class="stag"><span lang="en">Slide the arrows out in order</span></p>
-<p class="sdesc" lang="en">An arrow puzzle game: slide the arrows out in the right order and clear the board. Hundreds of levels, a Daily Puzzle with a global leaderboard, and badges to collect.</p>
-<div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.sliplines.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><img alt="Get it on Google Play" lang="en" src="badges/google-play-en.svg"/></a><details class="qr" data-qr="sliplines"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">Install via QR</span></summary><div class="qrpop"><img alt="QR code: install Sliplines" height="183" loading="lazy" src="qr/sliplines.svg" width="183"/><p lang="en">Scan with your phone</p></div></details><a class="small" href="sliplines/"><b lang="en">Learn more<span class="vh"> about Sliplines</span></b></a></div>
-</div>
-<div aria-hidden="true" class="shots"><img alt="Sliplines screenshot 1" class="shot" height="267" lang="en" loading="lazy" src="sliplines/shots/en/01.jpg" width="150"/><img alt="Sliplines screenshot 2" class="shot" height="267" lang="en" loading="lazy" src="sliplines/shots/en/02.jpg" width="150"/></div>
-</article>
-<article class="show" data-pkg="com.cubbles.nesimapps" data-slug="cubbles" style="--a:#13416B;--b:#2478C6">
-<img alt="Cubbles icon" class="icon" height="64" loading="lazy" src="cubbles/icon.svg" width="64"/>
-<div class="txt">
-<h3><a class="stretch" href="cubbles/">Cubbles</a> <span class="badge" data-new-until="2026-11-30"><span lang="en">NEW</span></span></h3>
-<p class="stag"><span lang="en">A block puzzle with cute faces</span></p>
-<p class="sdesc" lang="en">A block puzzle with cute faces: drag blocks onto the board, fill rows and columns to clear them and chain combos. Daily challenge, quests and themes.</p>
-<div class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.cubbles.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><img alt="Get it on Google Play" lang="en" src="badges/google-play-en.svg"/></a><details class="qr" data-qr="cubbles"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">Install via QR</span></summary><div class="qrpop"><img alt="QR code: install Cubbles" height="183" loading="lazy" src="qr/cubbles.svg" width="183"/><p lang="en">Scan with your phone</p></div></details><a class="small" href="cubbles/"><b lang="en">Learn more<span class="vh"> about Cubbles</span></b></a></div>
-</div>
-<div aria-hidden="true" class="shots"><img alt="Cubbles screenshot 1" class="shot" height="267" lang="en" loading="lazy" src="cubbles/shots/en/01.png" width="150"/><img alt="Cubbles screenshot 2" class="shot" height="267" lang="en" loading="lazy" src="cubbles/shots/en/02.png" width="150"/></div>
-</article>
-</div>
-<div class="tools two">
+<div aria-hidden="true" class="cast"><img alt="Nesim Apps" class="c1" height="300" src="home/cast/pip.webp" width="300"/><img alt="Nesim Apps" class="c2" height="300" src="home/cast/zip.webp" width="300"/><img alt="Nesim Apps" class="c3" height="300" src="home/cast/puff.webp" width="300"/><img alt="Nesim Apps" class="c4" height="640" src="home/cast/penguen.webp" width="640"/><img alt="Nesim Apps" class="c5" height="300" src="home/cast/gum.webp" width="300"/><img alt="Nesim Apps" class="c6" height="640" src="home/cast/karbaykusu.webp" width="640"/><img alt="Nesim Apps" class="c7" height="640" src="home/cast/semender.webp" width="640"/></div>
+</div></section>
+<main>
+<nav aria-label="Categories" class="cats"><a href="#arcade"><span lang="en">Arcade &amp; Cozy</span></a><a href="#puzzle"><span lang="en">Puzzle &amp; Brain</span></a><a href="#cards"><span lang="en">Cards &amp; Chance</span></a><a href="#apps"><span lang="en">Apps</span></a><a href="#webtools"><span lang="en">Web tools</span></a></nav>
+<div id="games">
+<section class="shelf" id="arcade">
+<h2 class="sec"><span lang="en">Arcade &amp; Cozy</span></h2>
+<p class="sub"><span lang="en">Little worlds with big characters.</span></p>
+<div class="tools">
 <article class="tool" data-pkg="com.holelings.nesimapps" data-slug="holelings" style="--tint:#3FA34D">
 <img alt="Holelings icon" class="icon" height="64" loading="lazy" src="holelings/icon.png" width="64"/>
 <div class="tbody">
@@ -293,6 +212,20 @@
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.pathkins.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="pathkins"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Pathkins" height="183" loading="lazy" src="qr/pathkins.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
+<article class="tool" data-pkg="com.nuzzlingscat.nesimapps" data-slug="nuzzlings" style="--tint:#F4A15B">
+<img alt="Nuzzlings icon" class="icon" height="64" loading="lazy" src="nuzzlings/icon.png" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="nuzzlings/"><span lang="en">Nuzzlings</span></a> <span class="badge" data-new-until="2026-11-24"><span lang="en">NEW</span></span></h3>
+<p lang="en">Adopt a kitten, cuddle it, feed it and watch it grow up. Cozy and calm.</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.nuzzlingscat.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="nuzzlings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Nuzzlings" height="183" loading="lazy" src="qr/nuzzlings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
+</div>
+</section>
+<section class="shelf" id="puzzle">
+<h2 class="sec"><span lang="en">Puzzle &amp; Brain</span></h2>
+<p class="sub"><span lang="en">Slide, merge, connect, solve.</span></p>
+<div class="tools">
 <article class="tool" data-pkg="com.flowlings.nesimapps" data-slug="flowlings" style="--tint:#2E8F6B">
 <img alt="Flowlings icon" class="icon" height="64" loading="lazy" src="flowlings/icon.png" width="64"/>
 <div class="tbody">
@@ -301,36 +234,20 @@
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.flowlings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="flowlings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Flowlings" height="183" loading="lazy" src="qr/flowlings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
+<article class="tool" data-pkg="com.slinglings.nesimapps" data-slug="slinglings" style="--tint:#D84225">
+<img alt="Slinglings icon" class="icon" height="64" loading="lazy" src="slinglings/icon.png" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="slinglings/"><span lang="en">Slinglings</span></a> <span class="badge" data-new-until="2026-12-15"><span lang="en">NEW</span></span></h3>
+<p lang="en">Sling cute couriers through space, bend shots around planets, deliver the mail!</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.slinglings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="slinglings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Slinglings" height="183" loading="lazy" src="qr/slinglings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
 <article class="tool" data-pkg="com.snowlings.nesimapps" data-slug="snowlings" style="--tint:#2E6FBF">
 <img alt="Snowlings icon" class="icon" height="64" loading="lazy" src="snowlings/icon.png" width="64"/>
 <div class="tbody">
 <h3><a class="stretch" href="snowlings/"><span lang="en">Snowlings</span></a> <span class="badge" data-new-until="2027-01-10"><span lang="en">NEW</span></span></h3>
 <p lang="en">A winter calendar for December: a new door every day, 6 winter puzzle games, greeting cards and a New Year countdown.</p>
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.snowlings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="snowlings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Snowlings" height="183" loading="lazy" src="qr/snowlings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
-</div>
-</article>
-<article class="tool" data-pkg="com.tombalings.nesimapps" data-slug="tombalings" style="--tint:#C8372A">
-<img alt="Tombalings icon" class="icon" height="64" loading="lazy" src="tombalings/icon.png" width="64"/>
-<div class="tbody">
-<h3><a class="stretch" href="tombalings/"><span lang="en">Tombalings</span></a> <span class="badge" data-new-until="2026-11-26"><span lang="en">NEW</span></span></h3>
-<p lang="en">Tombala (90 balls) and Bingo (75 balls): a cheerful number race against cute rivals. No real money, free play.</p>
-<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.tombalings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="tombalings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Tombalings" height="183" loading="lazy" src="qr/tombalings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
-</div>
-</article>
-<article class="tool" data-pkg="com.brassline.nesimapps" data-slug="brassline" style="--tint:#C9A45C">
-<img alt="Brassline icon" class="icon" height="64" loading="lazy" src="brassline/icon.png" width="64"/>
-<div class="tbody">
-<h3><a class="stretch" href="brassline/"><span lang="en">Brassline</span></a> <span class="badge" data-new-until="2026-12-15"><span lang="en">NEW</span></span></h3>
-<p lang="en">Blackjack, European roulette and Texas Hold'em with play chips. 18+, no real money, entertainment only.</p>
-<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.brassline.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="brassline"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Brassline" height="183" loading="lazy" src="qr/brassline.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
-</div>
-</article>
-<article class="tool" data-pkg="com.nuzzlingscat.nesimapps" data-slug="nuzzlings" style="--tint:#F4A15B">
-<img alt="Nuzzlings icon" class="icon" height="64" loading="lazy" src="nuzzlings/icon.png" width="64"/>
-<div class="tbody">
-<h3><a class="stretch" href="nuzzlings/"><span lang="en">Nuzzlings</span></a> <span class="badge" data-new-until="2026-11-24"><span lang="en">NEW</span></span></h3>
-<p lang="en">Adopt a kitten, cuddle it, feed it and watch it grow up. Cozy and calm.</p>
-<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.nuzzlingscat.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="nuzzlings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Nuzzlings" height="183" loading="lazy" src="qr/nuzzlings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
 <article class="tool" data-pkg="com.pentolings.nesimapps" data-slug="pentolings" style="--tint:#12A594">
@@ -373,14 +290,6 @@
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.logiclings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="logiclings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Logiclings" height="183" loading="lazy" src="qr/logiclings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
-<article class="tool" data-pkg="com.cardles.nesimapps" data-slug="cardles" style="--tint:#2FA37F">
-<img alt="Cardles icon" class="icon" height="64" loading="lazy" src="cardles/icon.svg" width="64"/>
-<div class="tbody">
-<h3><a class="stretch" href="cardles/"><span lang="en">Cardles</span></a> <span class="badge" data-new-until="2026-12-15"><span lang="en">NEW</span></span></h3>
-<p lang="en">Klondike, Spider, FreeCell &amp; TriPeaks with cute faces. Daily challenge!</p>
-<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.cardles.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="cardles"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Cardles" height="183" loading="lazy" src="qr/cardles.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
-</div>
-</article>
 <article class="tool" data-pkg="com.beamies.nesimapps" data-slug="beamies" style="--tint:#F2C14E">
 <img alt="Beamies icon" class="icon" height="64" loading="lazy" src="beamies/icon.svg" width="64"/>
 <div class="tbody">
@@ -389,12 +298,66 @@
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.beamies.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="beamies"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Beamies" height="183" loading="lazy" src="qr/beamies.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
+<article class="tool" data-pkg="com.cubbles.nesimapps" data-slug="cubbles" style="--tint:#2F9BFF">
+<img alt="Cubbles icon" class="icon" height="64" loading="lazy" src="cubbles/icon.svg" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="cubbles/"><span lang="en">Cubbles</span></a> <span class="badge" data-new-until="2026-11-30"><span lang="en">NEW</span></span></h3>
+<p lang="en">A block puzzle with cute faces: drag blocks onto the board, fill rows and columns to clear them and chain combos. Daily challenge, quests and themes.</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.cubbles.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="cubbles"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Cubbles" height="183" loading="lazy" src="qr/cubbles.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
+<article class="tool" data-pkg="com.sliplines.nesimapps" data-slug="sliplines" style="--tint:#F08A4B">
+<img alt="Sliplines icon" class="icon" height="64" loading="lazy" src="sliplines/icon.png" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="sliplines/"><span lang="en">Sliplines</span></a> <span class="badge" data-new-until="2026-11-30"><span lang="en">NEW</span></span></h3>
+<p lang="en">An arrow puzzle game: slide the arrows out in the right order and clear the board. Hundreds of levels, a Daily Puzzle with a global leaderboard, and badges to collect.</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.sliplines.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="sliplines"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Sliplines" height="183" loading="lazy" src="qr/sliplines.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
 <article class="tool" data-pkg="com.game2048.nesimapps" data-slug="game2048" style="--tint:#EDC22E">
 <img alt="2048 icon" class="icon" height="64" loading="lazy" src="game2048/icon.svg" width="64"/>
 <div class="tbody">
 <h3><a class="stretch" href="game2048/"><span lang="en">2048</span></a></h3>
 <p lang="en">The classic number puzzle: swipe, merge matching numbers and reach the 2048 tile.</p>
 <div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.game2048.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="game2048"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install 2048" height="183" loading="lazy" src="qr/game2048.svg" width="183"/><p lang="en">Scan with your phone</p></div></details><button aria-controls="g2048-demo" aria-expanded="false" class="gp demo" data-demo-src="g2048.js?v=1" data-demo-toggle="game2048" type="button">▶ <span lang="en">Try it here</span></button></div>
+</div>
+</article>
+</div>
+<div class="demo-panel" hidden="" id="grumblings-demo">
+<h3><span lang="en">Grumblings: try it in your browser</span></h3>
+<div data-grumblings="" data-play="https://play.google.com/store/apps/details?id=com.grumblings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"></div>
+</div>
+<div class="demo-panel" hidden="" id="g2048-demo">
+<h3><span lang="en">2048: try it in your browser</span></h3>
+<div data-g2048="" data-play="https://play.google.com/store/apps/details?id=com.game2048.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"></div>
+</div>
+</section>
+<section class="shelf" id="cards">
+<h2 class="sec"><span lang="en">Cards &amp; Chance</span></h2>
+<p class="sub"><span lang="en">Solitaire, bingo and classics. Casino-style games are 18+ and use play chips only.</span></p>
+<div class="tools">
+<article class="tool" data-pkg="com.tombalings.nesimapps" data-slug="tombalings" style="--tint:#C8372A">
+<img alt="Tombalings icon" class="icon" height="64" loading="lazy" src="tombalings/icon.png" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="tombalings/"><span lang="en">Tombalings</span></a> <span class="badge" data-new-until="2026-11-26"><span lang="en">NEW</span></span></h3>
+<p lang="en">Tombala (90 balls) and Bingo (75 balls): a cheerful number race against cute rivals. No real money, free play.</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.tombalings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="tombalings"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Tombalings" height="183" loading="lazy" src="qr/tombalings.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
+<article class="tool" data-pkg="com.brassline.nesimapps" data-slug="brassline" style="--tint:#C9A45C">
+<img alt="Brassline icon" class="icon" height="64" loading="lazy" src="brassline/icon.png" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="brassline/"><span lang="en">Brassline</span></a> <span class="badge" data-new-until="2026-12-15"><span lang="en">NEW</span></span></h3>
+<p lang="en">Blackjack, European roulette and Texas Hold'em with play chips. 18+, no real money, entertainment only.</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.brassline.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="brassline"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Brassline" height="183" loading="lazy" src="qr/brassline.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
+</div>
+</article>
+<article class="tool" data-pkg="com.cardles.nesimapps" data-slug="cardles" style="--tint:#2FA37F">
+<img alt="Cardles icon" class="icon" height="64" loading="lazy" src="cardles/icon.svg" width="64"/>
+<div class="tbody">
+<h3><a class="stretch" href="cardles/"><span lang="en">Cardles</span></a> <span class="badge" data-new-until="2026-12-15"><span lang="en">NEW</span></span></h3>
+<p lang="en">Klondike, Spider, FreeCell &amp; TriPeaks with cute faces. Daily challenge!</p>
+<div class="gprow"><a class="gp" href="https://play.google.com/store/apps/details?id=com.cardles.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"><svg aria-hidden="true" height="14" viewbox="0 0 24 24" width="14"><path d="M5 3.5v17l15-8.5z" fill="currentColor"></path></svg>Google Play</a><details class="qr" data-qr="cardles"><summary aria-label="QR"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 3h8v8H3zm2 2v4h4V5zm8-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm10-2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2zm-4 2h2v2h-2z" fill="currentColor"></path></svg><span lang="en">QR</span></summary><div class="qrpop"><img alt="QR code: install Cardles" height="183" loading="lazy" src="qr/cardles.svg" width="183"/><p lang="en">Scan with your phone</p></div></details></div>
 </div>
 </article>
 <article class="tool" data-pkg="com.tictactoe.nesimapps" data-slug="tictactoe" style="--tint:#4CC9C0">
@@ -410,16 +373,9 @@
 <h3><span lang="en">Tic-Tac-Toe: try it in your browser</span></h3>
 <div data-play="https://play.google.com/store/apps/details?id=com.tictactoe.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb" data-ttt=""></div>
 </div>
-<div class="demo-panel" hidden="" id="grumblings-demo">
-<h3><span lang="en">Grumblings: try it in your browser</span></h3>
-<div data-grumblings="" data-play="https://play.google.com/store/apps/details?id=com.grumblings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"></div>
-</div>
-<div class="demo-panel" hidden="" id="g2048-demo">
-<h3><span lang="en">2048: try it in your browser</span></h3>
-<div data-g2048="" data-play="https://play.google.com/store/apps/details?id=com.game2048.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"></div>
-</div>
 </section>
-<section id="apps">
+</div>
+<section class="shelf" id="apps">
 <h2 class="sec"><span lang="en">Apps</span></h2>
 <p class="sub"><span lang="en">Small helpers for everyday tasks.</span></p>
 <div class="tools">
@@ -541,11 +497,20 @@
 <div data-calisan="" data-play="https://play.google.com/store/apps/details?id=com.calisanasistani.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"></div>
 </div>
 </section>
-<section id="webtools">
+<section class="shelf" id="webtools">
 <h2 class="sec"><span lang="en">Free web tools</span></h2>
-<p class="sub"><span lang="en"><a href="/secret-santa/">Online Secret Santa draw</a></span>: <span lang="en">add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.</span></p>
+<p class="sub"><span lang="en">Work right in your browser, no sign-up.</span></p>
+<div class="tools">
+<article class="tool" style="--tint:#E8665A">
+<div aria-hidden="true" class="icon toolicon"><svg fill="none" stroke="#E8665A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="5" rx="1" width="18" x="3" y="8"></rect><path d="M12 8v13M5 13v8h14v-8M12 8C10 4 6 4 7 6.5 8 9 12 8 12 8zm0 0c2-4 6-4 5-1.5C16 9 12 8 12 8z"></path></svg></div>
+<div class="tbody">
+<h3><span lang="en"><a class="stretch" href="/secret-santa/">Online Secret Santa draw</a></span></h3>
+<p><span lang="en">Add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.</span></p>
+</div>
+</article>
+</div>
 </section>
-<section id="soon">
+<section class="shelf" id="soon">
 <h2 class="sec"><span lang="en">Coming soon</span></h2>
 <div class="tools two" style="margin-top:14px">
 <article class="tool soon" data-slug="bellvault" style="--tint:#B8862E">

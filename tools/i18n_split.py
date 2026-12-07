@@ -48,6 +48,13 @@ HOWTO = {  # oyun detay sayfasına eklenen rehber bağlantısı bölümü
     "pt": ("Como jogar", "Leia o guia: como jogar {name}"),
     "fr": ("Comment jouer", "Lire le guide : comment jouer à {name}"),
 }
+HOWTO_SUB = {
+    "en": ("Tips, tricks and answers in one place.", "Open the guide"),
+    "tr": ("İpuçları, püf noktaları ve cevaplar tek yerde.", "Rehbere git"),
+    "es": ("Consejos, trucos y respuestas en un solo lugar.", "Abrir la guía"),
+    "pt": ("Dicas, truques e respostas em um só lugar.", "Abrir o guia"),
+    "fr": ("Astuces, conseils et réponses au même endroit.", "Ouvrir le guide"),
+}
 HOME = {
     "en": ("Nesim Apps – Free Android Games & Apps",
            "Free Android games and apps: Tilelings Mahjong, Beamies, Cubbles, Cardles, Logiclings and more. Play in your browser or get them on Google Play."),
@@ -329,10 +336,15 @@ def process_source(rel, plan, guides, registry, pagedata, lastmod, today, guides
         gl = guides.get(slug, {}).get(lang) if slug else None
         if gl:
             h, label = HOWTO[lang]
-            sec = BeautifulSoup(f'<section class="block howto"><h2 class="h">{h}</h2><p><a href="{gl}">{htmllib.escape(label.format(name=(pd.get("name") or slug)))}</a></p></section>', "html.parser")
-            foot = soup.find("footer")
-            if foot is not None:
-                foot.insert_before(sec)
+            sub, btn = HOWTO_SUB[lang]
+            ico = next((f"/{slug}/{n}" for n in ("icon.png", "icon.svg") if os.path.exists(os.path.join(G, slug, n))), "")
+            nm = htmllib.escape(pd.get("name") or slug)
+            img = f'<img src="{ico}" alt="" width="64" height="64">' if ico else ""
+            sec = BeautifulSoup(f'<section class="block howto"><h2 class="h">{h}</h2><div class="guidecard">{img}<div class="gtx"><h3>{htmllib.escape(label.format(name=(pd.get("name") or slug)))}</h3><p>{sub}</p></div><a class="gbtn" href="{gl}">{btn}</a></div></section>', "html.parser")
+            more = soup.find(id="h-more")
+            anchor = more.find_parent("section") if more is not None else soup.find("footer")
+            if anchor is not None:
+                anchor.insert_before(sec)
         # 8b) kök (varsayılan dil) sayfalarında: tarayıcı dili başka bir mevcut dilse küçük, kapatılabilir öneri çubuğu (otomatik yönlendirme YOK: arama motorları için güvenli)
         if lang == default and len(langs) > 1 and soup.find("body") is not None:
             alt_map = {l: alternates[l].replace(BASE, "") for l in langs if l != lang}

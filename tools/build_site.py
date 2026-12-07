@@ -21,6 +21,7 @@ run(os.path.join(T, "gen_home.py"), "--yayin")
 run(os.path.join(T, "gen_site.py"))
 if os.path.exists(os.path.join(T, "gen_guides.py")):
     run(os.path.join(T, "gen_guides.py"))
+run(os.path.join(T, "gen_covers.py"))  # blog kapakları (var olan atlanır; --force ile yenilenir)
 if os.path.exists(os.path.join(T, "gen_blog.py")):
     run(os.path.join(T, "gen_blog.py"))
 run(os.path.join(T, "gen_cekilis.py"))  # sitemap'ten önce

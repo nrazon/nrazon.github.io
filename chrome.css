@@ -1,0 +1,20 @@
+/* Ortak kabuk (tools/site_chrome.py yazar): tema renkleri (koyu varsayılan, açık [data-theme="light"]), üst çubuk, tema düğmesi. Her sayfa türü bunu ilk yükler. */
+:root { color-scheme:dark; --bg:#141829; --card:#1E2440; --text:#F3F4FA; --dim:#A9B0CF; --link:#8CB8FF; --chip:#252C4D; --line:rgba(255,255,255,.09); --shadow:0 8px 24px rgba(0,0,0,.30); --bar:rgba(20,24,41,.84); --glow1:#4B3A9E; --glow2:#1F5F7A; --hero-text:#F3F4FA; --hero-dim:#C9CFEA; }
+:root[data-theme="light"] { color-scheme:light; --bg:#F4F5FB; --card:#FFFFFF; --text:#171A2B; --dim:#4F5675; --link:#2F5BD8; --chip:#E6E9F5; --line:rgba(23,26,43,.12); --shadow:0 8px 22px rgba(30,40,90,.13); --bar:rgba(244,245,251,.88); --glow1:#CDBFFF; --glow2:#BFE7F3; --hero-text:#171A2B; --hero-dim:#454C6B; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.bar { position:sticky; top:0; z-index:60; background:var(--bar); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+.barin { max-width:1180px; margin:0 auto; padding:8px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap; }
+.bar .brand { display:flex; align-items:center; gap:10px; min-width:0; text-decoration:none; color:var(--text); font-weight:900; font-size:20px; letter-spacing:-.01em; }
+.bar .brand img { width:34px; height:34px; border-radius:9px; flex:none; }
+.bar nav { display:flex; flex-wrap:wrap; gap:2px; }
+.bar nav a { color:var(--dim); text-decoration:none; font-weight:650; font-size:15px; padding:10px 14px; border-radius:999px; }
+.bar nav a:hover, .bar nav a[aria-current] { color:var(--text); background:var(--chip); }
+.bar .tools { display:flex; align-items:center; gap:10px; }
+.themebtn { width:44px; height:44px; border-radius:50%; border:0; background:var(--card); color:var(--text); display:grid; place-items:center; cursor:pointer; box-shadow:var(--shadow); padding:0; }
+.themebtn:hover { background:var(--chip); }
+.themebtn svg { width:22px; height:22px; }
+:root[data-theme="light"] .themebtn .i-sun, :root:not([data-theme="light"]) .themebtn .i-moon { display:none; }
+.themebtn:focus-visible, .bar a:focus-visible { outline:3px solid var(--link); outline-offset:2px; }
+@media (max-width:760px) { .bar nav { order:3; width:100%; overflow-x:auto; flex-wrap:nowrap; } .bar nav a { white-space:nowrap; padding:9px 12px; } .barin { padding:8px 14px; } }
+@media (prefers-reduced-motion:no-preference) { body { transition:background .25s, color .25s; } }
+@media (max-width:480px) { .bar nav { gap:0; flex-wrap:wrap; overflow-x:visible; } .bar nav a { font-size:14px; padding:9px 8px; } }

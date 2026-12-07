@@ -1,12 +1,8 @@
-/* Oyun tanıtım sayfaları. Koyu varsayılan, açık tema sistem tercihine göre. Her sayfa --accent ve --hero-a/--hero-b verir. */
-:root { --bg:#141829; --card:#1E2440; --text:#F3F4FA; --dim:#A9B0CF; --link:#7FB2FF; --chip:#252C4D; --line:#2C345A; --shadow:0 8px 24px rgba(0,0,0,.30); }
-@media (prefers-color-scheme: light) {
-  :root { --bg:#F4F5FB; --card:#FFFFFF; --text:#171A2B; --dim:#5B6280; --link:#2F5BD8; --chip:#E6E9F5; --line:#DCE0F0; --shadow:0 8px 22px rgba(30,40,90,.12); }
-}
+/* Oyun tanıtım sayfaları. Renkler (koyu varsayılan, açık tema) chrome.css'te; kullanıcı düğmeyle değiştirir. Her sayfa --accent ve --hero-a/--hero-b verir. */
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-main { max-width:1040px; margin:0 auto; padding:28px 16px 64px; }
+main { max-width:1180px; margin:0 auto; padding:24px 20px 64px; }
 a { color:var(--link); }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 .top { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:22px; }
@@ -56,9 +52,11 @@ h2.h { font-size:13px; font-weight:800; letter-spacing:.09em; text-transform:upp
 .faq summary { cursor:pointer; font-weight:700; padding:14px 0; }
 .faq details p { margin:0 0 14px; color:var(--dim); }
 /* Diğer oyunlar */
-.more { display:flex; flex-wrap:wrap; gap:10px; }
-.more a { display:flex; align-items:center; gap:10px; background:var(--card); color:var(--text); text-decoration:none; font-weight:700; padding:8px 16px 8px 8px; border-radius:16px; box-shadow:var(--shadow); }
-.more img { width:40px; height:40px; border-radius:10px; }
+.more { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+.more a { display:flex; align-items:center; gap:12px; background:var(--card); color:var(--text); text-decoration:none; font-weight:750; padding:10px 14px 10px 10px; border-radius:16px; border:1px solid var(--line); box-shadow:var(--shadow); line-height:1.25; }
+.more a:hover { background:var(--chip); }
+.more img { width:42px; height:42px; border-radius:11px; flex:none; }
+@media (max-width:640px) { .more { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .more a { padding:8px 10px 8px 8px; gap:8px; font-size:14px; } .more img { width:34px; height:34px; border-radius:9px; } }
 footer { color:var(--dim); font-size:14px; margin-top:44px; }
 /* Dil: data-l="tr|en|es|pt" olan her şey yalnız seçili dilde görünür. */
 html[data-lang="tr"] [data-l]:not([data-l="tr"]), html[data-lang="en"] [data-l]:not([data-l="en"]),
@@ -91,8 +89,30 @@ html[data-lang="fr"] [data-l]:not([data-l="fr"]) { display:none; }
 .feat.b h3 { font-size:15.5px; font-weight:600; line-height:1.45; }
 .lhero h1.long { font-size:clamp(30px,5.4vw,50px); line-height:1.08; }
 .note { color:var(--dim); margin:16px 0 0; max-width:70ch; }
+.feat { border:1px solid var(--line); }
+.fgrid > .feat.b:first-child { grid-column:span 2; background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 24%,var(--card)),var(--card)); }
+.fgrid > .feat.b:first-child h3 { font-size:17.5px; font-weight:650; }
+@media (max-width:760px) { .fgrid > .feat.b:first-child { grid-column:auto; } }
+.note { background:var(--chip); border-radius:16px; padding:14px 18px; max-width:none; font-size:14.5px; }
+.guidecard { display:flex; gap:18px; align-items:center; flex-wrap:wrap; background:var(--card); border-radius:22px; padding:20px; box-shadow:var(--shadow); border:1px solid var(--line); }
+.guidecard img { width:64px; height:64px; border-radius:18px; flex:none; }
+.guidecard .gtx { flex:1 1 260px; }
+.guidecard h3 { margin:0 0 4px; font-size:20px; line-height:1.25; }
+.guidecard p { margin:0; color:var(--dim); font-size:15px; }
+.guidecard .gbtn { background:#FFD166; color:#3A2A00; min-height:44px; padding:0 22px; border-radius:999px; font-weight:800; display:inline-flex; align-items:center; text-decoration:none; }
 .iconart { display:flex; align-items:center; justify-content:center; padding:10px 0 26px; }
 .iconart img { width:min(46vw,200px); height:auto; border-radius:23%; box-shadow:0 14px 34px rgba(0,0,0,.35); }
+h2.h { font-size:clamp(24px,3vw,32px); font-weight:900; letter-spacing:-.015em; text-transform:none; color:var(--text); margin:0 0 16px; }
+.collage { position:relative; width:100%; max-width:520px; aspect-ratio:13/10; margin:0 auto; }
+.collage .ph { position:absolute; width:34%; border-radius:22px; border:4px solid #0b0d18; background:#000; box-shadow:0 20px 38px rgba(0,0,0,.45); overflow:hidden; animation:cbob 6s ease-in-out infinite; }
+.collage .ph img { display:block; width:100%; height:auto; }
+.collage .p1 { left:2%; top:62px; transform:rotate(-8deg); }
+.collage .p3 { left:64%; top:70px; transform:rotate(8deg); animation-delay:-4s; }
+.collage .p2 { left:33%; top:4px; width:38%; z-index:2; animation-delay:-2s; }
+.collage .badge { position:absolute; right:0; top:0; z-index:3; width:84px; height:84px; border-radius:22px; box-shadow:0 12px 26px rgba(0,0,0,.45); }
+@keyframes cbob { 0%,100% { translate:0 0; } 50% { translate:0 -10px; } }
+@media (prefers-reduced-motion: reduce) { .collage .ph { animation:none; } }
+@media (max-width:640px) { .collage .ph { border-radius:16px; } .collage .p1 { top:50px; } .collage .p3 { top:56px; } }
 
 /* Mağaza videosu kutusu (ekran görüntüleri şeridinin ilki) ve modal */
 .strip figure.vid { display:flex; align-items:center; }

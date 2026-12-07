@@ -16,6 +16,13 @@ _s.loader.exec_module(GG)
 
 G, BASE, LANGS, esc, head, page_shell, home_url, app_url = GG.G, GG.BASE, GG.LANGS, GG.esc, GG.head, GG.page_shell, GG.home_url, GG.app_url
 T = GG.T
+toc_html, count_html, more_btn = GG.toc_html, GG.count_html, GG.more_btn
+BUI = {
+    "en": {"one": "1 post", "other": "{n} posts", "more": "Show more ({n} left)"},
+    "tr": {"one": "1 yazı", "other": "{n} yazı", "more": "Daha fazla göster ({n} kaldı)"},
+    "es": {"one": "1 entrada", "other": "{n} entradas", "more": "Mostrar más (quedan {n})"},
+    "pt": {"one": "1 post", "other": "{n} posts", "more": "Mostrar mais (restam {n})"},
+}
 DIRS = {"en": "blog", "tr": "tr/yazilar", "es": "es/blog", "pt": "pt/blog"}
 # Yayın günü eklenenler (Pentolings yayına çıkınca): "pento_history", "pento_dlx"
 BLOG_MODULES = ["mahjong_solvable", "mahjong_history", "daily_seed", "generated_levels", "ttt_history",
@@ -59,12 +66,7 @@ TAGLABEL = {
     "tools": {"en": "Tools and calculators", "tr": "Araçlar ve hesaplayıcılar", "es": "Herramientas y calculadoras", "pt": "Ferramentas e calculadoras"},
 }
 TAGS_ALL = {"en": "All", "tr": "Tümü", "es": "Todas", "pt": "Todas"}
-TAG_CSS = ('<style>.tags{margin:.6rem 0 1rem}.tags a{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border:1px solid currentColor;'
-           'border-radius:999px;font-size:.85rem;opacity:.75;text-decoration:none}.tags a:hover,.tags a.on{opacity:1}.tags a.on{font-weight:700}</style>')
-TAG_JS = ('<script>(function(){var l=document.querySelectorAll(".glist li[data-tags]"),a=document.querySelectorAll(".tags a");'
-          'function f(){var h=decodeURIComponent(location.hash.slice(1));for(var i=0;i<l.length;i++){l[i].style.display=(!h||(" "+l[i].dataset.tags+" ").indexOf(" "+h+" ")>-1)?"":"none"}'
-          'for(var j=0;j<a.length;j++){a[j].classList.toggle("on",(a[j].dataset.tag||"")===h)}}'
-          'window.addEventListener("hashchange",f);f()})()</script>')
+TAG_CSS = ""  # etiket düğmesi stilleri guides.css içinde
 
 
 def tag_links(tags, lang, index_url):
@@ -113,7 +115,7 @@ def main():
             c, t, b = p[lang], T[lang], BT[lang]
             canon = alternates[lang]
             feat = os.path.join(G, p["app"], f"feature-{lang}.png") if app else ""
-            og_image = f"{BASE}/{p['app']}/feature-{lang}.png" if app and os.path.exists(feat) else f"{BASE}/og-v3.png"
+            og_image = f"{BASE}/blog/covers/{p['id']}.webp"
             art = {"@type": "BlogPosting", "headline": c["title"], "description": c["desc"], "inLanguage": lang, "mainEntityOfPage": canon, "image": og_image,
                    "datePublished": p["date"], "dateModified": p["date"],
                    "author": {"@type": "Person", "name": "Nesim Razon", "url": BASE + "/", "sameAs": GG.SOCIAL},
@@ -135,8 +137,10 @@ def main():
                 graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
             ld = {"@context": "https://schema.org", "@graph": graph}
             sec = []
-            for s in c["sections"]:
-                sec.append(f'<h2>{esc(s["h"])}</h2>')
+            toc_items = []
+            for si, s in enumerate(c["sections"], 1):
+                toc_items.append((f"s{si}", s["h"]))
+                sec.append(f'<h2 id="s{si}">{esc(s["h"])}</h2>')
                 for x in s.get("p", []):
                     sec.append(f"<p>{esc(x)}</p>")
                 if s.get("ul"):
@@ -152,15 +156,17 @@ def main():
                        f'<div class="tx"><b>{esc(t["cta"].format(name=name))}</b><span>{esc(t["cta_sub"])}</span></div>'
                        f'<a class="play" href="{esc(play)}"><img src="/badges/google-play-{badge}.svg" alt="Google Play" width="162" height="48"></a>'
                        f'<a class="small" href="{app_url(p["app"], lang)}">{esc(t["about"].format(name=name))}</a></aside>')
-            faqh = ('<section class="faq"><h2>' + esc(t["faq"]) + "</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq) + "</section>") if faq else ""
+            faqh = ('<section class="faq"><h2 id="faq">' + esc(t["faq"]) + "</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq) + "</section>") if faq else ""
             others = sorted([x for x in posts if x["id"] != p["id"] and lang in x], key=lambda x: (x.get("app") != p.get("app"), -posts.index(x)))[:6]  # aynı uygulamanınkiler önde, en çok 6
             more = ""
             if others:
                 more = ('<section><h2>' + esc(b["more"]) + '</h2><ul class="glist">' + "".join(
                     f'<li><a href="/{DIRS[lang]}/{o[lang]["slug"]}/"><img src="/{icon_of(o)}" alt="{alt_of(o)}" width="48" height="48"><div><b>{esc(o[lang]["title"])}</b></div></a></li>' for o in others) + "</ul></section>")
-            body = (f'  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › <a href="{index_urls[lang]}">{esc(b["crumb"])}</a></nav>\n'
-                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <p class="lead">{esc(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article>")
-            out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body)
+            if faq:
+                toc_items.append(("faq", t["faq"]))
+            body = (f'  <div class="artgrid">{toc_html(lang, toc_items)}\n  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › <a href="{index_urls[lang]}">{esc(b["crumb"])}</a></nav>\n'
+                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{esc(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
+            out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "blog")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
             pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
 
@@ -171,14 +177,26 @@ def main():
         canon = alternates[lang]
         used = [tg for tg in TAGLABEL if any(tg in q.get("tags", []) for q in posts if lang in q)]
         chips = ('<p class="tags"><a href="#" data-tag="">' + esc(TAGS_ALL[lang]) + "</a>" + "".join(
-            f'<a href="#{tg}" data-tag="{tg}">#{esc(TAGLABEL[tg][lang])}</a>' for tg in used) + "</p>" + TAG_CSS) if used else ""
-        items = "".join(
-            f'<li data-tags="{" ".join(q.get("tags", []))}"><a href="/{DIRS[lang]}/{q[lang]["slug"]}/"><img src="/{icon_of(q)}" alt="{alt_of(q)}" width="48" height="48"><div><b>{esc(q[lang]["title"])}</b><span>{esc(q[lang]["desc"])}</span></div></a></li>' for q in newest_first if lang in q)
+            f'<a href="#{tg}" data-tag="{tg}">#{esc(TAGLABEL[tg][lang])}</a>' for tg in used) + "</p>") if used else ""
+        shown = [q for q in newest_first if lang in q]
+        ui = BUI[lang]
+
+        def card(i, q):
+            tg = q.get("tags", [])
+            meta = " · ".join("#" + TAGLABEL[x][lang] for x in tg[:2])
+            cv = f'/blog/covers/{q["id"]}.webp' if i == 0 else f'/blog/covers/{q["id"]}-sm.webp'
+            dims = ('1200" height="630') if i == 0 else ('600" height="315')
+            return (f'<li data-k="{" ".join(tg)}"' + (' class="newest"' if i == 0 else "") + f'><a class="gc" href="/{DIRS[lang]}/{q[lang]["slug"]}/">'
+                    f'<img class="cv" src="{cv}" width="{dims}" alt="" loading="{"eager" if i == 0 else "lazy"}">'
+                    f'<span class="gb"><span class="gmeta">{esc(meta)}</span><b>{esc(q[lang]["title"])}</b><span class="gd">{esc(q[lang]["desc"])}</span><span class="go">{esc(b["read"])} →</span></span></a></li>')
+        items = "".join(card(i, q) for i, q in enumerate(shown))
         list_ld = {"@context": "https://schema.org", "@type": "Blog", "name": b["idx_h1"], "inLanguage": lang, "url": canon, "description": b["idx_desc"],
                    "blogPost": [{"@type": "BlogPosting", "headline": q[lang]["title"], "url": url(lang, q[lang]["slug"]), "datePublished": q["date"]} for q in newest_first if lang in q]}
-        body = (f'  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › {esc(b["crumb"])}</nav>\n'
-                f'    <h1>{esc(b["idx_h1"])}</h1>\n    <p class="lead">{esc(b["idx_intro"])}</p>\n    {chips}\n    <ul class="glist">{items}</ul>\n  </article>' + (TAG_JS if used else ""))
-        out = head(lang, b["idx_title"], b["idx_desc"], canon, alternates, f"{BASE}/og-v3.png", list_ld, "#7FB2FF").replace('content="article"', 'content="website"') + page_shell(lang, alternates, body)
+        body = (f'  <div class="idx">\n    <header class="ph1"><nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › {esc(b["crumb"])}</nav>\n'
+                f'    <h1>{esc(b["idx_h1"])}</h1>\n    <p class="lead">{esc(b["idx_intro"])}</p>{chips}</header>\n'
+                f'    <div class="listbar">{count_html(len(shown), ui["one"], ui["other"])}</div>\n'
+                f'    <ul class="gcards" data-list data-first="13" data-step="12">{items}</ul>\n    {more_btn(ui["more"], max(len(shown) - 13, 0))}\n  </div>')
+        out = head(lang, b["idx_title"], b["idx_desc"], canon, alternates, f"{BASE}/og-v3.png", list_ld, "#7FB2FF").replace('content="article"', 'content="website"').replace(*GG.IDX_LINK) + page_shell(lang, alternates, body, "blog")
         write(f"{DIRS[lang]}/index.html", out)
         pages.append({"url": canon, "loc": alternates, "default": "en", "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
 
