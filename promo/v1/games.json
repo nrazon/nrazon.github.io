@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "holelings",
+   "name": "Holelings",
+   "pkg": "com.holelings.nesimapps",
+   "icon": "icons/holelings.png",
+   "tr": "Geri çek, bırak, deliğe sok! 14 parkur, 126 delik, günlük delik; süre yok, can yok.",
+   "en": "Pull back, let go and sink it! 14 courses, 126 holes and a daily hole; no timer, no lives.",
+   "es": "¡Tira hacia atrás, suelta y mete la bola! 14 campos, 126 hoyos y un hoyo del día; sin tiempo ni vidas.",
+   "pt": "Puxe, solte e acerte o buraco! 14 campos, 126 buracos e um buraco do dia; sem tempo nem vidas."
+  },
+  {
    "key": "plonklings",
    "name": "Plonklings",
    "pkg": "com.plonklings.nesimapps",

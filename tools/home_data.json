@@ -17,8 +17,9 @@
    "es": "¡Tira hacia atrás, suelta y mete la bola! 14 campos, 126 hoyos y un hoyo del día; sin tiempo ni vidas.",
    "pt": "Puxe, solte e acerte o buraco! 14 campos, 126 buracos e um buraco do dia; sem tempo nem vidas."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2026-12-21"
  },
  {
   "slug": "plonklings",
