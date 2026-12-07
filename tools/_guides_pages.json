@@ -143,6 +143,12 @@
    "tr": "/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/",
    "es": "/es/guias/como-jugar-a-plonklings-rompeladrillos/",
    "pt": "/pt/guias/como-jogar-plonklings-quebra-tijolos/"
+  },
+  "holelings": {
+   "en": "/guides/how-to-play-holelings-mini-golf-tips/",
+   "tr": "/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+   "es": "/es/guias/como-jugar-holelings-minigolf-consejos/",
+   "pt": "/pt/guias/como-jogar-holelings-minigolfe-dicas/"
   }
  },
  "pages": [
@@ -2083,6 +2089,50 @@
    "hash": "befa48d44fa1aad421f988ce499f5f41"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/"
+   },
+   "default": "en",
+   "hash": "f107f550e7e9ed04583bf5087e15e3d1"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/"
+   },
+   "default": "en",
+   "hash": "44c01d91df5a7323ed514296eefee6b7"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/"
+   },
+   "default": "en",
+   "hash": "44309d2d51fa6c3f5a66e9680d0e4e3f"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/"
+   },
+   "default": "en",
+   "hash": "193e92ff186d4a5e8d91c2cdc69e0bcd"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2091,7 +2141,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "ff4e44c546ab7c583d959c92e14e19b6"
+   "hash": "782dcebacdc9cb7253857c383e8134b0"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2102,7 +2152,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "4999dd1b091c98cd48cb63f7f4c6e73d"
+   "hash": "1b898dde6712c72e33dd6b5b39eb0b1f"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2113,7 +2163,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "86e1ba261c324a01d0cd12edc0384a6b"
+   "hash": "d65d6df000de25f6bac8d461b24c8542"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2124,7 +2174,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "54725568267f3557fff57da27439de85"
+   "hash": "7dcb2483d9a19cf3fb5b0a0a42fcb200"
   }
  ],
  "index": {

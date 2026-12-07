@@ -1648,8 +1648,8 @@
   "date": "2026-12-07"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "86e1ba261c324a01d0cd12edc0384a6b",
-  "date": "2026-12-06"
+  "hash": "d65d6df000de25f6bac8d461b24c8542",
+  "date": "2026-12-07"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "a9ee59b6fda175c7f9239205c4bfac1e",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-07"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "ff4e44c546ab7c583d959c92e14e19b6",
-  "date": "2026-12-06"
+  "hash": "782dcebacdc9cb7253857c383e8134b0",
+  "date": "2026-12-07"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "7003c3b3b8161410e167118c98323574",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-07"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "54725568267f3557fff57da27439de85",
-  "date": "2026-12-06"
+  "hash": "7dcb2483d9a19cf3fb5b0a0a42fcb200",
+  "date": "2026-12-07"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "b8468a435d88c3c30b4b4ef2e4795737",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-07"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "4999dd1b091c98cd48cb63f7f4c6e73d",
-  "date": "2026-12-06"
+  "hash": "1b898dde6712c72e33dd6b5b39eb0b1f",
+  "date": "2026-12-07"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "aed45ac07b5797dca47936641d1a4630",
@@ -3856,19 +3856,35 @@
   "date": "2026-12-06"
  },
  "https://nesimapps.com/es/holelings/": {
-  "hash": "59933d2daa7a694446270a90ca8954aa",
+  "hash": "bb2eb6387ec9f55e93796065242d0d08",
   "date": "2026-12-07"
  },
  "https://nesimapps.com/holelings/": {
-  "hash": "99dc4ba7dae1ac019b96f01cc33d0119",
+  "hash": "fc14cbe0a9cee2aeb96d9b243874be57",
   "date": "2026-12-07"
  },
  "https://nesimapps.com/pt/holelings/": {
-  "hash": "40baac9c0130e76b6776ae63777f8713",
+  "hash": "7cf84afa2a5ae73b1d5681d48f11451c",
   "date": "2026-12-07"
  },
  "https://nesimapps.com/tr/holelings/": {
-  "hash": "85b229524330d153e6c8db05c98bc3f2",
+  "hash": "1a1777c50f16badd463bbfd01e4c5dae",
+  "date": "2026-12-07"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/": {
+  "hash": "44309d2d51fa6c3f5a66e9680d0e4e3f",
+  "date": "2026-12-07"
+ },
+ "https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/": {
+  "hash": "f107f550e7e9ed04583bf5087e15e3d1",
+  "date": "2026-12-07"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/": {
+  "hash": "193e92ff186d4a5e8d91c2cdc69e0bcd",
+  "date": "2026-12-07"
+ },
+ "https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/": {
+  "hash": "44c01d91df5a7323ed514296eefee6b7",
   "date": "2026-12-07"
  }
 }
