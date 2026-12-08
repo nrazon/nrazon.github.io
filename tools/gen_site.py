@@ -22,18 +22,19 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = set()  # Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
+HIDDEN = {"cuelings"}  # Cuelings: ilk AAB yuklendi 8.12.2026, Play yayin gunu buradan SIL (+ NO_STORE_LINK).
+# eski not: Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
 NO_PROMO = {"brassline", "bellvault"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
-NO_STORE_LINK = set()  # Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
+NO_STORE_LINK = {"cuelings"}  # Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
 SOON_BADGE = {"en": "Coming soon to Google Play", "tr": "Google Play'de çok yakında", "es": "Próximamente en Google Play", "pt": "Em breve no Google Play"}
 NO_CARD = set()  # ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 # Ana sayfada kartında data-pkg olmayan (henüz "yakında" kartı olan) uygulamaların paket adları.
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos.json"), encoding="utf-8"))
 VIDEO_LABEL = {"tr": "Tanıtım videosu", "en": "Promo video", "es": "Vídeo de presentación", "pt": "Vídeo de apresentação"}
 VIDEO_PLAY = {"tr": "Tanıtım videosunu oynat", "en": "Play promo video", "es": "Reproducir el vídeo", "pt": "Reproduzir o vídeo"}
-PKG_FALLBACK = {"holelings": "com.holelings.nesimapps", "bellvault": "com.bellvault.nesimapps", "plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
+PKG_FALLBACK = {"cuelings": "com.cuelings.nesimapps", "holelings": "com.holelings.nesimapps", "bellvault": "com.bellvault.nesimapps", "plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
 REF = "&referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"
 
 # ------------------------------------------------------------------ ortak: göz takip betiği
@@ -688,6 +689,7 @@ LANDING_CSS += VIDEO_CSS
 
 # slug, klasör, ad(tr), ad(en), simge, tint, ekran görüntüsü kaynakları {dil: klasör}, yeni-rozet
 APPDEFS = [
+    ("cuelings", "Cuelings", "Cuelings", "Cuelings", "icon.png", "#2E7D5B", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("holelings", "Holelings", "Holelings", "Holelings", "icon.png", "#3FA34D", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("bellvault", "Bellvault", "Bellvault", "Bellvault", "icon.png", "#B8862E", {"en": ".", "tr": ".", "es": ".", "pt": "."}, None),
     ("plonklings", "Plonklings", "Plonklings", "Plonklings", "icon.png", "#5A4FD0", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, "2026-12-20"),
@@ -831,6 +833,11 @@ def tick_icon(color):
             f'<path d="M8.5 15.5 L13 20 L21.5 10.5" fill="none" stroke="{color}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
+def _home_pkg():
+    d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "home_data.json"), encoding="utf-8"))
+    return {a["slug"]: a["pkg"] for a in d if a.get("pkg")}
+
+
 def index_pkgs():
     s = open(os.path.join(G, "index.html"), encoding="utf-8").read()
     out = {}
@@ -859,7 +866,7 @@ def build_apps():
         lst = parse_listing(folder)
         langs = list(shotsrc.keys())
         langs = [l for l in (["tr", "en", "es", "pt", "fr"]) if l in langs]
-        cfg = dict(slug=slug, name=nen, names={"tr": ntr, "en": nen, "es": nen, "pt": nen, "fr": nen}, pkg=(PKG_FALLBACK.get(slug) or pk[slug]), icon=f"{slug}/{icon}", tint=tint,
+        cfg = dict(slug=slug, name=nen, names={"tr": ntr, "en": nen, "es": nen, "pt": nen, "fr": nen}, pkg=(PKG_FALLBACK.get(slug) or pk.get(slug) or _home_pkg()[slug]), icon=f"{slug}/{icon}", tint=tint,
                    hero=(darken(tint, .38), darken(tint, .72)), accent=darken(tint, .66), langs=langs, new_until=new,
                    title={}, tagline={}, intro={}, chips=[], bullets=[], note=None,
                    art=(lambda s=slug, i=icon, nen=nen: f'<div class="iconart"><img src="{i}" alt="{nen} icon" width="200" height="200"></div>'))
