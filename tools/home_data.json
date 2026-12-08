@@ -948,6 +948,7 @@
  {
   "slug": "bellvault",
   "cat": "games",
+  "shelf": "cards",
   "icon": "bellvault/icon.png",
   "names": {
    "tr": "Bellvault",
@@ -957,14 +958,14 @@
   },
   "tint": "#B8862E",
   "pkg": "com.bellvault.nesimapps",
-  "new": "2027-01-31",
+  "new": "2026-12-22",
   "desc": {
    "tr": "Altın çanlı slot makinesi: yalnız oyun jetonuyla, gerçek para yok. 18+.",
    "en": "A golden-bell slot machine with play tokens only, no real money. 18+.",
    "es": "Una tragaperras de campanas doradas solo con fichas de juego, sin dinero real. +18.",
    "pt": "Um caça-níquel de sinos dourados só com fichas de jogo, sem dinheiro real. 18+."
   },
-  "status": "soon",
+  "status": "live",
   "popular": false,
   "desc_live": {
    "tr": "Altın çanlı slot makinesi: yalnız oyun jetonuyla, gerçek para yok. 18+.",

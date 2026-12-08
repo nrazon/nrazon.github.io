@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "63f79f2bc336d03aa8f51f701abd5518",
+  "hash": "efb67b661e144066dd78e03b67bebfb6",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "cf6da23332aa9de35962706e84d7b734",
+  "hash": "9d83b51b40d8eb764031c46e8266729c",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "28f750b37e3dec4730ba1e4d8502d4b2",
+  "hash": "307776d8934df68dea60dea936b736f3",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "d8bcc3a644023c86076ec38e257dd7a0",
+  "hash": "b2cd839f6c9a59d605cd22a1a858b54d",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -208,6 +208,58 @@
   "default": "en",
   "hash": "907111ef2960fb5f9b9dedb83f56051d",
   "slug": "beamies"
+ },
+ "https://nesimapps.com/bellvault/": {
+  "url": "https://nesimapps.com/bellvault/",
+  "loc": {
+   "en": "https://nesimapps.com/bellvault/",
+   "tr": "https://nesimapps.com/tr/bellvault/",
+   "es": "https://nesimapps.com/es/bellvault/",
+   "pt": "https://nesimapps.com/pt/bellvault/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "7302e23e46a2568302994badb2ec35b6",
+  "slug": "bellvault"
+ },
+ "https://nesimapps.com/tr/bellvault/": {
+  "url": "https://nesimapps.com/tr/bellvault/",
+  "loc": {
+   "en": "https://nesimapps.com/bellvault/",
+   "tr": "https://nesimapps.com/tr/bellvault/",
+   "es": "https://nesimapps.com/es/bellvault/",
+   "pt": "https://nesimapps.com/pt/bellvault/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "d1ed5061810663180334d8390962cc6e",
+  "slug": "bellvault"
+ },
+ "https://nesimapps.com/es/bellvault/": {
+  "url": "https://nesimapps.com/es/bellvault/",
+  "loc": {
+   "en": "https://nesimapps.com/bellvault/",
+   "tr": "https://nesimapps.com/tr/bellvault/",
+   "es": "https://nesimapps.com/es/bellvault/",
+   "pt": "https://nesimapps.com/pt/bellvault/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "88bba5be5afff93d0194a68cfea2fedc",
+  "slug": "bellvault"
+ },
+ "https://nesimapps.com/pt/bellvault/": {
+  "url": "https://nesimapps.com/pt/bellvault/",
+  "loc": {
+   "en": "https://nesimapps.com/bellvault/",
+   "tr": "https://nesimapps.com/tr/bellvault/",
+   "es": "https://nesimapps.com/es/bellvault/",
+   "pt": "https://nesimapps.com/pt/bellvault/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "a1fb21db95f91ccd5d4c554f5e158c13",
+  "slug": "bellvault"
  },
  "https://nesimapps.com/bmicalculator/": {
   "url": "https://nesimapps.com/bmicalculator/",

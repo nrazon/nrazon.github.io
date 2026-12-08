@@ -64,6 +64,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/beamies/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/bellvault/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/bellvault/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
@@ -912,6 +921,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/beamies/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/beamies/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/beamies/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/bellvault/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/bellvault/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/</loc>
@@ -2882,6 +2900,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/beamies/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/bellvault/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/bellvault/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
@@ -4401,6 +4428,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/beamies/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/beamies/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/beamies/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/bellvault/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/bellvault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/bellvault/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/bmicalculator/</loc>

@@ -1344,7 +1344,7 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "63f79f2bc336d03aa8f51f701abd5518",
+  "hash": "efb67b661e144066dd78e03b67bebfb6",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1500,7 +1500,7 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/": {
-  "hash": "28f750b37e3dec4730ba1e4d8502d4b2",
+  "hash": "307776d8934df68dea60dea936b736f3",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -1976,7 +1976,7 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/pt/": {
-  "hash": "d8bcc3a644023c86076ec38e257dd7a0",
+  "hash": "b2cd839f6c9a59d605cd22a1a858b54d",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -2312,7 +2312,7 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/tr/": {
-  "hash": "cf6da23332aa9de35962706e84d7b734",
+  "hash": "9d83b51b40d8eb764031c46e8266729c",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -3973,6 +3973,22 @@
  },
  "https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/": {
   "hash": "13e8e88fbdd4fd8ca2538f478ece8420",
+  "date": "2026-12-08"
+ },
+ "https://nesimapps.com/bellvault/": {
+  "hash": "7302e23e46a2568302994badb2ec35b6",
+  "date": "2026-12-08"
+ },
+ "https://nesimapps.com/es/bellvault/": {
+  "hash": "88bba5be5afff93d0194a68cfea2fedc",
+  "date": "2026-12-08"
+ },
+ "https://nesimapps.com/pt/bellvault/": {
+  "hash": "a1fb21db95f91ccd5d4c554f5e158c13",
+  "date": "2026-12-08"
+ },
+ "https://nesimapps.com/tr/bellvault/": {
+  "hash": "d1ed5061810663180334d8390962cc6e",
   "date": "2026-12-08"
  }
 }
