@@ -226,6 +226,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
@@ -296,6 +305,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/</loc>
@@ -469,6 +487,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/"/>
@@ -566,6 +593,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/os-relatorios-em-massa-do-play-console-mostram-0-dispositivos-ativos-no-ultimo-dia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/</loc>
@@ -710,6 +746,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-jogo-da-velha-e-variantes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/</loc>
@@ -1148,6 +1193,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/bmi-common-mistakes-and-limits/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
@@ -1337,6 +1391,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
@@ -1380,6 +1443,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/sair-do-github-pages-para-o-seu-proprio-dominio-sem-perder-seo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/</loc>
@@ -1488,6 +1569,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/quem-ve-o-ano-novo-primeiro-e-por-ultimo-fusos-horarios-de-utc-mais-14-a-utc-menos-12/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/</loc>
@@ -3242,6 +3332,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/migrar-um-app-android-para-kotlin-multiplatform-com-agp-9-sete-armadilhas/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
@@ -3303,6 +3402,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/os-relatorios-em-massa-do-play-console-mostram-0-dispositivos-ativos-no-ultimo-dia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/</loc>
@@ -3386,6 +3503,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/reescrever-para-kotlin-multiplatform-sem-mudar-o-comportamento-o-codigo-antigo-como-oraculo-de-testes/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
@@ -3465,6 +3591,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/testar-um-app-de-camera-em-varios-celulares-potencia-do-flash-versoes-do-android-posicao-da-lente/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/</loc>
@@ -5201,6 +5336,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
@@ -5253,6 +5406,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/depurar-um-iphone-no-windows-por-usb-capturas-de-tela-e-logs-com-python/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/</loc>
@@ -5448,6 +5610,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
@@ -5590,6 +5761,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/mascotes-3d-so-com-scripts-python-no-blender-sem-modelagem-manual/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/</loc>
