@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('cuelings', 'Cuelings', 'com.cuelings.nesimapps', 'Cuelings'),
     ('holelings', 'Holelings', 'com.holelings.nesimapps', 'Holelings'),
     ('plonklings', 'Plonklings', 'com.plonklings.nesimapps', 'Plonklings'),
     ('flipperlings', 'Flipperlings', 'com.flipperlings.nesimapps', 'Flipperlings'),
@@ -32,6 +33,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'cuelings': ('Sevimli bilardo topları: altı salonda 18 maç kazan, günlük bulmaca masasını en az vuruşta temizle.',
+                 'Cute pool-ball characters: win 18 matches across six salons and clear the daily puzzle table in as few shots as you can.',
+                 'Bolas de billar adorables: gana 18 partidas en seis salones y limpia la mesa-puzle diaria con los menos tiros.',
+                 'Bolinhas de sinuca fofas: vença 18 partidas em seis salões e limpe a mesa-quebra-cabeça diária com poucas tacadas.'),
     'holelings': ('Geri çek, bırak, deliğe sok! 14 parkur, 126 delik, günlük delik; süre yok, can yok.',
                   'Pull back, let go and sink it! 14 courses, 126 holes and a daily hole; no timer, no lives.',
                   '¡Tira hacia atrás, suelta y mete la bola! 14 campos, 126 hoyos y un hoyo del día; sin tiempo ni vidas.',

@@ -13,13 +13,14 @@
   "tint": "#2E7D5B",
   "pkg": "com.cuelings.nesimapps",
   "desc": {
-   "tr": "Sevimli bilardo topları: rakipleri yen, günlük bulmaca masasını en az vuruşta temizle. Google Play'de çok yakında.",
-   "en": "Cute pool-ball characters: beat rivals and clear the daily puzzle table in as few shots as you can. Coming soon to Google Play.",
-   "es": "Bolas de billar adorables: vence a rivales y limpia la mesa-puzle diaria con los menos tiros. Próximamente en Google Play.",
-   "pt": "Bolinhas de sinuca fofas: vença rivais e limpe a mesa-quebra-cabeça diária com poucas tacadas. Em breve no Google Play."
+   "tr": "Sevimli bilardo topları: altı salonda 18 maç kazan, günlük bulmaca masasını en az vuruşta temizle.",
+   "en": "Cute pool-ball characters: win 18 matches across six salons and clear the daily puzzle table in as few shots as you can.",
+   "es": "Bolas de billar adorables: gana 18 partidas en seis salones y limpia la mesa-puzle diaria con los menos tiros.",
+   "pt": "Bolinhas de sinuca fofas: vença 18 partidas em seis salões e limpe a mesa-quebra-cabeça diária com poucas tacadas."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2026-12-23"
  },
  {
   "slug": "holelings",
