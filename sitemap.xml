@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/"/>
@@ -83,12 +83,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-selector-de-fotos-para-android-e-ios-sin-pedir-permiso/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/um-seletor-de-fotos-para-android-e-ios-sem-pedir-permissao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bagimsiz-android-oyun-lansmani-rakamlarla-play-da-ilk-hafta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lanzamiento-de-un-juego-android-en-solitario-en-cifras-la-primera-semana-en-play/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/lancamento-de-um-jogo-android-solo-em-numeros-a-primeira-semana-no-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/</loc>
@@ -128,7 +137,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/beamies-cozucu-zorluk-olcumu-ve-400-bolumluk-egri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/beamies-como-un-solucionador-mide-y-sube-la-dificultad/"/>
@@ -173,7 +182,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/bmi-common-mistakes-and-limits/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bmi-common-mistakes-and-limits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-yanilgilari-ve-sinirlari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/errores-comunes-y-limites-del-imc/"/>
@@ -227,7 +236,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-ve-ios-te-bulut-kaydi-ilerlemeyi-asla-kaybetmeyen-birlestirme-kurali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guardado-en-la-nube-en-android-e-ios-la-regla-de-fusion-que-nunca-pierde-progreso/"/>
@@ -263,7 +272,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-buyuklugu-ve-siddeti-arasindaki-fark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/magnitud-e-intensidad-de-un-terremoto/"/>
@@ -272,7 +281,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/earthquake-preparedness-what-to-do/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-preparedness-what-to-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-oncesi-sirasinda-sonrasinda-ne-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/terremoto-que-hacer-antes-durante-despues/"/>
@@ -299,7 +308,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/"/>
@@ -308,7 +317,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/"/>
@@ -317,7 +326,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
@@ -326,7 +335,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tombala-karti-nasil-uretilir-alti-kart-doksan-sayi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/"/>
@@ -335,7 +344,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-advent-takvimi-uygulamasi-bugun-hangi-kapinin-acilacagina-nasil-karar-verir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-decide-una-app-de-calendario-de-adviento-que-puerta-se-abre-hoy/"/>
@@ -362,7 +371,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-to-calculate-exact-age-years-months-days/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-calculate-exact-age-years-months-days/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yas-hesaplama-yil-ay-gun-nasil-hesaplanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-calcular-la-edad-exacta-anos-meses-dias/"/>
@@ -371,7 +380,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/evde-tombala-gecesi-nasil-duzenlenir-organizator-rehberi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/"/>
@@ -380,7 +389,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-hacer-un-sorteo-de-amigo-invisible-online-gratis-sin-registro/"/>
@@ -389,7 +398,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/"/>
@@ -407,7 +416,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/"/>
@@ -443,7 +452,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/"/>
@@ -452,7 +461,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
@@ -497,7 +506,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
@@ -515,7 +524,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/new-years-eve-games-at-home-for-the-whole-family-no-special-equipment/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/new-years-eve-games-at-home-for-the-whole-family-no-special-equipment/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yilbasi-gecesi-evde-tum-aileye-uygun-oyunlar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/"/>
@@ -524,7 +533,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/"/>
@@ -560,7 +569,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/"/>
@@ -569,7 +578,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
@@ -587,7 +596,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-billing-8-cokmesi-this-stopwatch-is-already-running-ve-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/"/>
@@ -632,7 +641,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gomulu-61-gorseli-compose-resources-ile-iki-platformda-okumak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-61-imagenes-incluidas-con-compose-resources-en-android-e-ios/"/>
@@ -641,7 +650,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/reading-a-pulse-from-a-phone-camera-filter-peaks-and-refusing-to-guess/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-a-pulse-from-a-phone-camera-filter-peaks-and-refusing-to-guess/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-el-pulso-con-la-camara-del-movil-filtro-picos-y-no-adivinar/"/>
@@ -668,7 +677,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/acik-kaynak-bir-astronomi-kutuphanesini-tek-yama-betigiyle-android-ve-ios-ta-calistirmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ejecutar-una-biblioteca-de-astronomia-de-codigo-abierto-en-android-e-ios-con-un-script-de-parches/"/>
@@ -677,7 +686,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-ayni-tohum-android-ve-iosta-ayni-bolum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/misma-semilla-mismo-nivel-en-android-e-ios-con-kotlin-multiplatform/"/>
@@ -722,7 +731,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/"/>
@@ -731,7 +740,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/"/>
@@ -740,7 +749,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-kamera-uygulamasini-birkac-telefonda-test-etmek-flas-gucu-android-surumu-lens-konumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/"/>
@@ -749,7 +758,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/tic-tac-toe-history-and-variants/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
@@ -767,7 +776,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/canavarli-labirent-300-bolum-cevrimdisi-uretim-ve-cozucu-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/"/>
@@ -776,7 +785,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/"/>
@@ -785,7 +794,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/"/>
@@ -794,7 +803,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-nedir-nasil-hesaplanir-yorumlanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/"/>
@@ -821,7 +830,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/where-earthquake-data-comes-from/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/where-earthquake-data-comes-from/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-donde-vienen-los-datos-de-terremotos/"/>
@@ -830,7 +839,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yeni-yili-kim-ilk-kim-son-gorur-utc-arti-14ten-utc-eksi-12ye-saat-dilimleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/"/>
@@ -933,7 +942,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/"/>
@@ -969,7 +978,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/beamies-como-un-solucionador-mide-y-sube-la-dificultad/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/beamies-cozucu-zorluk-olcumu-ve-400-bolumluk-egri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/beamies-como-un-solucionador-mide-y-sube-la-dificultad/"/>
@@ -996,7 +1005,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/"/>
@@ -1023,7 +1032,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-calcular-la-edad-exacta-anos-meses-dias/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-calculate-exact-age-years-months-days/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yas-hesaplama-yil-ay-gun-nasil-hesaplanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-calcular-la-edad-exacta-anos-meses-dias/"/>
@@ -1032,7 +1041,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-decide-una-app-de-calendario-de-adviento-que-puerta-se-abre-hoy/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-advent-takvimi-uygulamasi-bugun-hangi-kapinin-acilacagina-nasil-karar-verir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-decide-una-app-de-calendario-de-adviento-que-puerta-se-abre-hoy/"/>
@@ -1041,7 +1050,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/"/>
@@ -1050,7 +1059,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-hacer-un-sorteo-de-amigo-invisible-online-gratis-sin-registro/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-hacer-un-sorteo-de-amigo-invisible-online-gratis-sin-registro/"/>
@@ -1059,7 +1068,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/evde-tombala-gecesi-nasil-duzenlenir-organizator-rehberi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/"/>
@@ -1068,7 +1077,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tombala-karti-nasil-uretilir-alti-kart-doksan-sayi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/"/>
@@ -1104,7 +1113,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/"/>
@@ -1113,7 +1122,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/de-donde-vienen-los-datos-de-terremotos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/where-earthquake-data-comes-from/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-donde-vienen-los-datos-de-terremotos/"/>
@@ -1122,7 +1131,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/"/>
@@ -1185,7 +1194,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/ejecutar-una-biblioteca-de-astronomia-de-codigo-abierto-en-android-e-ios-con-un-script-de-parches/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/acik-kaynak-bir-astronomi-kutuphanesini-tek-yama-betigiyle-android-ve-ios-ta-calistirmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ejecutar-una-biblioteca-de-astronomia-de-codigo-abierto-en-android-e-ios-con-un-script-de-parches/"/>
@@ -1203,7 +1212,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/errores-comunes-y-limites-del-imc/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bmi-common-mistakes-and-limits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-yanilgilari-ve-sinirlari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/errores-comunes-y-limites-del-imc/"/>
@@ -1221,7 +1230,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-billing-8-cokmesi-this-stopwatch-is-already-running-ve-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/"/>
@@ -1239,7 +1248,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/guardado-en-la-nube-en-android-e-ios-la-regla-de-fusion-que-nunca-pierde-progreso/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-ve-ios-te-bulut-kaydi-ilerlemeyi-asla-kaybetmeyen-birlestirme-kurali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guardado-en-la-nube-en-android-e-ios-la-regla-de-fusion-que-nunca-pierde-progreso/"/>
@@ -1257,7 +1266,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
@@ -1266,7 +1275,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
@@ -1275,7 +1284,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
@@ -1284,7 +1293,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/new-years-eve-games-at-home-for-the-whole-family-no-special-equipment/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yilbasi-gecesi-evde-tum-aileye-uygun-oyunlar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/"/>
@@ -1320,7 +1329,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/canavarli-labirent-300-bolum-cevrimdisi-uretim-ve-cozucu-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/"/>
@@ -1328,8 +1337,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/lanzamiento-de-un-juego-android-en-solitario-en-cifras-la-primera-semana-en-play/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bagimsiz-android-oyun-lansmani-rakamlarla-play-da-ilk-hafta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lanzamiento-de-un-juego-android-en-solitario-en-cifras-la-primera-semana-en-play/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/lancamento-de-um-jogo-android-solo-em-numeros-a-primeira-semana-no-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/leer-61-imagenes-incluidas-con-compose-resources-en-android-e-ios/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gomulu-61-gorseli-compose-resources-ile-iki-platformda-okumak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-61-imagenes-incluidas-con-compose-resources-en-android-e-ios/"/>
@@ -1347,7 +1365,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/leer-el-pulso-con-la-camara-del-movil-filtro-picos-y-no-adivinar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-a-pulse-from-a-phone-camera-filter-peaks-and-refusing-to-guess/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-el-pulso-con-la-camara-del-movil-filtro-picos-y-no-adivinar/"/>
@@ -1374,7 +1392,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/magnitud-e-intensidad-de-un-terremoto/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-buyuklugu-ve-siddeti-arasindaki-fark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/magnitud-e-intensidad-de-un-terremoto/"/>
@@ -1410,7 +1428,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
@@ -1428,7 +1446,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/misma-semilla-mismo-nivel-en-android-e-ios-con-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-ayni-tohum-android-ve-iosta-ayni-bolum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/misma-semilla-mismo-nivel-en-android-e-ios-con-kotlin-multiplatform/"/>
@@ -1437,7 +1455,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/"/>
@@ -1446,7 +1464,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/"/>
@@ -1464,7 +1482,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
@@ -1500,7 +1518,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-kamera-uygulamasini-birkac-telefonda-test-etmek-flas-gucu-android-surumu-lens-konumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/"/>
@@ -1545,7 +1563,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/"/>
@@ -1554,7 +1572,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/"/>
@@ -1563,7 +1581,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-nedir-nasil-hesaplanir-yorumlanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/"/>
@@ -1581,7 +1599,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yeni-yili-kim-ilk-kim-son-gorur-utc-arti-14ten-utc-eksi-12ye-saat-dilimleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/"/>
@@ -1608,7 +1626,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/"/>
@@ -1626,7 +1644,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/"/>
@@ -1644,7 +1662,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/terremoto-que-hacer-antes-durante-despues/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-preparedness-what-to-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-oncesi-sirasinda-sonrasinda-ne-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/terremoto-que-hacer-antes-durante-despues/"/>
@@ -1662,7 +1680,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/"/>
@@ -1680,7 +1698,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/un-selector-de-fotos-para-android-e-ios-sin-pedir-permiso/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-selector-de-fotos-para-android-e-ios-sin-pedir-permiso/"/>
@@ -2910,7 +2928,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/"/>
@@ -2946,7 +2964,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/aniversario-29-de-fevereiro-como-contar-a-idade/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/"/>
@@ -2991,7 +3009,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/beamies-como-um-solucionador-mede-e-aumenta-a-dificuldade/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/beamies-cozucu-zorluk-olcumu-ve-400-bolumluk-egri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/beamies-como-un-solucionador-mide-y-sube-la-dificultad/"/>
@@ -3018,7 +3036,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/brincadeiras-de-reveillon-em-casa-para-a-familia-toda/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/new-years-eve-games-at-home-for-the-whole-family-no-special-equipment/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yilbasi-gecesi-evde-tum-aileye-uygun-oyunlar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/"/>
@@ -3027,7 +3045,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/busca-de-caminhos-com-duas-curvas-em-puzzles-connect-de-mahjong/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/"/>
@@ -3054,7 +3072,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-calcular-idade-exata-anos-meses-dias/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-calculate-exact-age-years-months-days/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yas-hesaplama-yil-ay-gun-nasil-hesaplanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-calcular-la-edad-exacta-anos-meses-dias/"/>
@@ -3072,7 +3090,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-fazer-um-sorteio-de-amigo-secreto-online-gratis-sem-cadastro/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-hacer-un-sorteo-de-amigo-invisible-online-gratis-sin-registro/"/>
@@ -3081,7 +3099,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-garantimos-que-um-mahjong-paciencia-tenha-solucao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/"/>
@@ -3090,7 +3108,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-organizar-uma-noite-de-tombala-em-casa-guia-do-organizador/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/evde-tombala-gecesi-nasil-duzenlenir-organizator-rehberi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/"/>
@@ -3099,7 +3117,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-um-app-de-calendario-do-advento-decide-qual-porta-abre-hoje/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-advent-takvimi-uygulamasi-bugun-hangi-kapinin-acilacagina-nasil-karar-verir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-decide-una-app-de-calendario-de-adviento-que-puerta-se-abre-hoy/"/>
@@ -3108,7 +3126,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-uma-cartela-de-tombala-e-gerada-seis-cartelas-noventa-numeros/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tombala-karti-nasil-uretilir-alti-kart-doksan-sayi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/"/>
@@ -3117,7 +3135,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/"/>
@@ -3126,7 +3144,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/de-onde-vem-os-dados-de-terremotos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/where-earthquake-data-comes-from/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-donde-vienen-los-datos-de-terremotos/"/>
@@ -3198,7 +3216,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/erros-comuns-e-limites-do-imc/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bmi-common-mistakes-and-limits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-yanilgilari-ve-sinirlari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/errores-comunes-y-limites-del-imc/"/>
@@ -3207,7 +3225,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/falha-do-play-billing-8-this-stopwatch-is-already-running-e-a-correcao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-billing-8-cokmesi-this-stopwatch-is-already-running-ve-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/"/>
@@ -3216,7 +3234,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/"/>
@@ -3225,7 +3243,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/historia-do-jogo-da-velha-e-variantes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
@@ -3234,7 +3252,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/historia-dos-pentominos-golomb-doze-pecas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
@@ -3243,7 +3261,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/historia-mahjong-paciencia-e-diferencas-para-o-mahjong/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
@@ -3270,7 +3288,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/labirinto-com-monstros-300-fases-geradas-e-verificadas-por-um-solucionador/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/canavarli-labirent-300-bolum-cevrimdisi-uretim-ve-cozucu-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/"/>
@@ -3278,8 +3296,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/lancamento-de-um-jogo-android-solo-em-numeros-a-primeira-semana-no-play/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bagimsiz-android-oyun-lansmani-rakamlarla-play-da-ilk-hafta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lanzamiento-de-un-juego-android-en-solitario-en-cifras-la-primera-semana-en-play/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/lancamento-de-um-jogo-android-solo-em-numeros-a-primeira-semana-no-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/ler-61-imagens-embutidas-com-compose-resources-no-android-e-ios/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gomulu-61-gorseli-compose-resources-ile-iki-platformda-okumak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-61-imagenes-incluidas-con-compose-resources-en-android-e-ios/"/>
@@ -3288,7 +3315,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/ler-a-pulsacao-pela-camera-do-celular-filtro-picos-e-nao-adivinhar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-a-pulse-from-a-phone-camera-filter-peaks-and-refusing-to-guess/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-el-pulso-con-la-camara-del-movil-filtro-picos-y-no-adivinar/"/>
@@ -3315,7 +3342,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/magnitude-e-intensidade-de-um-terremoto/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-buyuklugu-ve-siddeti-arasindaki-fark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/magnitud-e-intensidad-de-un-terremoto/"/>
@@ -3351,7 +3378,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/mesma-semente-mesmo-nivel-no-android-e-ios-com-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-ayni-tohum-android-ve-iosta-ayni-bolum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/misma-semilla-mismo-nivel-en-android-e-ios-con-kotlin-multiplatform/"/>
@@ -3360,7 +3387,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
@@ -3378,7 +3405,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/mostrar-html-local-com-imagens-no-android-e-ios-com-data-uri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/"/>
@@ -3387,7 +3414,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/nonograma-solucao-unica-resolvedor-de-linhas-sem-chute/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/"/>
@@ -3405,7 +3432,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/o-que-e-imc-como-calcular-e-interpretar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-nedir-nasil-hesaplanir-yorumlanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/"/>
@@ -3432,7 +3459,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/passos-do-health-connect-por-fonte-em-vez-do-total-diario/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
@@ -3504,7 +3531,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/quebra-cabecas-de-gelo-resolver-com-bfs-e-gerar-fases/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/"/>
@@ -3513,7 +3540,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/quebra-cabecas-de-pentominos-dancing-links-cobertura-exata/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/"/>
@@ -3522,7 +3549,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/quem-ve-o-ano-novo-primeiro-e-por-ultimo-fusos-horarios-de-utc-mais-14-a-utc-menos-12/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yeni-yili-kim-ilk-kim-son-gorur-utc-arti-14ten-utc-eksi-12ye-saat-dilimleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/"/>
@@ -3549,7 +3576,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/"/>
@@ -3558,7 +3585,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/rodando-uma-biblioteca-de-astronomia-de-codigo-aberto-no-android-e-ios-com-um-script-de-patches/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/acik-kaynak-bir-astronomi-kutuphanesini-tek-yama-betigiyle-android-ve-ios-ta-calistirmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ejecutar-una-biblioteca-de-astronomia-de-codigo-abierto-en-android-e-ios-con-un-script-de-parches/"/>
@@ -3576,7 +3603,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/salvamento-na-nuvem-no-android-e-ios-a-regra-de-mesclagem-que-nunca-perde-progresso/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-ve-ios-te-bulut-kaydi-ilerlemeyi-asla-kaybetmeyen-birlestirme-kurali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guardado-en-la-nube-en-android-e-ios-la-regla-de-fusion-que-nunca-pierde-progreso/"/>
@@ -3603,7 +3630,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/terremoto-o-que-fazer-antes-durante-depois/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-preparedness-what-to-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-oncesi-sirasinda-sonrasinda-ne-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/terremoto-que-hacer-antes-durante-despues/"/>
@@ -3612,7 +3639,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/testar-um-app-de-camera-em-varios-celulares-potencia-do-flash-versoes-do-android-posicao-da-lente/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-kamera-uygulamasini-birkac-telefonda-test-etmek-flas-gucu-android-surumu-lens-konumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/"/>
@@ -3630,7 +3657,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/"/>
@@ -3648,7 +3675,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/um-seletor-de-fotos-para-android-e-ios-sem-pedir-permissao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-selector-de-fotos-para-android-e-ios-sin-pedir-permiso/"/>
@@ -5077,7 +5104,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/"/>
@@ -5086,7 +5113,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/"/>
@@ -5095,7 +5122,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/acik-kaynak-bir-astronomi-kutuphanesini-tek-yama-betigiyle-android-ve-ios-ta-calistirmak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/running-an-open-source-astronomy-library-on-android-and-ios-with-one-patch-script/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/acik-kaynak-bir-astronomi-kutuphanesini-tek-yama-betigiyle-android-ve-ios-ta-calistirmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ejecutar-una-biblioteca-de-astronomia-de-codigo-abierto-en-android-e-ios-con-un-script-de-parches/"/>
@@ -5122,7 +5149,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/android-ve-ios-te-bulut-kaydi-ilerlemeyi-asla-kaybetmeyen-birlestirme-kurali/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-save-on-android-and-ios-the-merge-rule-that-never-loses-progress/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-ve-ios-te-bulut-kaydi-ilerlemeyi-asla-kaybetmeyen-birlestirme-kurali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guardado-en-la-nube-en-android-e-ios-la-regla-de-fusion-que-nunca-pierde-progreso/"/>
@@ -5158,11 +5185,20 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ay-evreleri-neden-29-5-gunde-doner-yeniay-dolunay/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/bagimsiz-android-oyun-lansmani-rakamlarla-play-da-ilk-hafta/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bagimsiz-android-oyun-lansmani-rakamlarla-play-da-ilk-hafta/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lanzamiento-de-un-juego-android-en-solitario-en-cifras-la-primera-semana-en-play/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/lancamento-de-um-jogo-android-solo-em-numeros-a-primeira-semana-no-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/beamies-cozucu-zorluk-olcumu-ve-400-bolumluk-egri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/beamies-cozucu-zorluk-olcumu-ve-400-bolumluk-egri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/beamies-como-un-solucionador-mide-y-sube-la-dificultad/"/>
@@ -5189,7 +5225,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bir-advent-takvimi-uygulamasi-bugun-hangi-kapinin-acilacagina-nasil-karar-verir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-advent-takvimi-uygulamasi-bugun-hangi-kapinin-acilacagina-nasil-karar-verir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-decide-una-app-de-calendario-de-adviento-que-puerta-se-abre-hoy/"/>
@@ -5198,7 +5234,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bir-kamera-uygulamasini-birkac-telefonda-test-etmek-flas-gucu-android-surumu-lens-konumu/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bir-kamera-uygulamasini-birkac-telefonda-test-etmek-flas-gucu-android-surumu-lens-konumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/"/>
@@ -5216,7 +5252,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bmi-nedir-nasil-hesaplanir-yorumlanir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-nedir-nasil-hesaplanir-yorumlanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/"/>
@@ -5225,7 +5261,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bmi-yanilgilari-ve-sinirlari/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bmi-common-mistakes-and-limits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bmi-yanilgilari-ve-sinirlari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/errores-comunes-y-limites-del-imc/"/>
@@ -5252,11 +5288,11 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/burclar-takimyildizlardan-neden-kaydi-13-burc-yilanci/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/"/>
@@ -5265,7 +5301,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/canavarli-labirent-300-bolum-cevrimdisi-uretim-ve-cozucu-kapisi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/canavarli-labirent-300-bolum-cevrimdisi-uretim-ve-cozucu-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/"/>
@@ -5292,7 +5328,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/deprem-buyuklugu-ve-siddeti-arasindaki-fark/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-buyuklugu-ve-siddeti-arasindaki-fark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/magnitud-e-intensidad-de-un-terremoto/"/>
@@ -5301,7 +5337,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/deprem-oncesi-sirasinda-sonrasinda-ne-yapilir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-preparedness-what-to-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/deprem-oncesi-sirasinda-sonrasinda-ne-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/terremoto-que-hacer-antes-durante-despues/"/>
@@ -5328,7 +5364,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/evde-tombala-gecesi-nasil-duzenlenir-organizator-rehberi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/evde-tombala-gecesi-nasil-duzenlenir-organizator-rehberi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/"/>
@@ -5364,7 +5400,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/gomulu-61-gorseli-compose-resources-ile-iki-platformda-okumak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-61-bundled-images-with-compose-resources-on-android-and-ios/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gomulu-61-gorseli-compose-resources-ile-iki-platformda-okumak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-61-imagenes-incluidas-con-compose-resources-en-android-e-ios/"/>
@@ -5382,7 +5418,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasos-de-health-connect-por-fuente-en-lugar-del-total-diario/"/>
@@ -5445,7 +5481,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/my-hint-test-passed-but-the-screen-showed-a-wrong-hint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ipucu-testi-geciyordu-ama-ekrandaki-ipucu-yanlisti/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/"/>
@@ -5454,7 +5490,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/izin-istemeden-android-ve-ios-icin-fotograf-secici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-selector-de-fotos-para-android-e-ios-sin-pedir-permiso/"/>
@@ -5463,7 +5499,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/"/>
@@ -5499,7 +5535,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-ayni-tohum-android-ve-iosta-ayni-bolum/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-ayni-tohum-android-ve-iosta-ayni-bolum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/misma-semilla-mismo-nivel-en-android-e-ios-con-kotlin-multiplatform/"/>
@@ -5544,7 +5580,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/"/>
@@ -5553,7 +5589,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tahtasi-cozulebilir-nasil-garanti-ederiz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-garantizamos-que-un-mahjong-solitario-tenga-solucion/"/>
@@ -5562,7 +5598,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mahjong-solitaire-tarihi-ve-klasik-mahjong-farki/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
@@ -5571,11 +5607,11 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/merkur-retrosu-nedir-gokyuzunde-gercekte-ne-oluyor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/"/>
@@ -5584,7 +5620,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-hacer-un-sorteo-de-amigo-invisible-online-gratis-sin-registro/"/>
@@ -5593,7 +5629,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/"/>
@@ -5602,7 +5638,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/"/>
@@ -5611,7 +5647,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
@@ -5629,7 +5665,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/play-billing-8-cokmesi-this-stopwatch-is-already-running-ve-cozum/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-billing-8-cokmesi-this-stopwatch-is-already-running-ve-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/fallo-de-play-billing-8-this-stopwatch-is-already-running-y-la-solucion/"/>
@@ -5674,7 +5710,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mostrar-html-local-con-imagenes-en-android-e-ios-con-data-uri/"/>
@@ -5683,7 +5719,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/where-earthquake-data-comes-from/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/son-deprem-verileri-nereden-geliyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-donde-vienen-los-datos-de-terremotos/"/>
@@ -5719,7 +5755,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-a-pulse-from-a-phone-camera-filter-peaks-and-refusing-to-guess/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-el-pulso-con-la-camara-del-movil-filtro-picos-y-no-adivinar/"/>
@@ -5737,7 +5773,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/tombala-karti-nasil-uretilir-alti-kart-doksan-sayi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tombala-karti-nasil-uretilir-alti-kart-doksan-sayi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/"/>
@@ -5755,7 +5791,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/"/>
@@ -5782,7 +5818,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
@@ -5818,7 +5854,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yas-hesaplama-yil-ay-gun-nasil-hesaplanir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-calculate-exact-age-years-months-days/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yas-hesaplama-yil-ay-gun-nasil-hesaplanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-calcular-la-edad-exacta-anos-meses-dias/"/>
@@ -5827,7 +5863,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yeni-yili-kim-ilk-kim-son-gorur-utc-arti-14ten-utc-eksi-12ye-saat-dilimleri/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yeni-yili-kim-ilk-kim-son-gorur-utc-arti-14ten-utc-eksi-12ye-saat-dilimleri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/quien-ve-primero-y-ultimo-el-ano-nuevo-husos-horarios-de-utc-mas-14-a-utc-menos-12/"/>
@@ -5836,7 +5872,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/gravity-slingshot-puzzle-solver-and-reliable-hints/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/"/>
@@ -5845,7 +5881,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yilbasi-gecesi-evde-tum-aileye-uygun-oyunlar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/new-years-eve-games-at-home-for-the-whole-family-no-special-equipment/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yilbasi-gecesi-evde-tum-aileye-uygun-oyunlar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/"/>
