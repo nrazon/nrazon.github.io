@@ -159,6 +159,11 @@
   "id": "VYzDaTyR7MA",
   "sec": 177
  },
+ "golf_par_bot_126_holes": {
+  "at": "2027-01-02T15:00:00Z",
+  "id": "aHOam_5kWwk",
+  "sec": 239
+ },
  "gravity_puzzle_solver_hints": {
   "at": "2026-12-16T17:00:00Z",
   "id": "XXS-IHpZil4",
@@ -274,6 +279,11 @@
   "id": "Rj0acFiN3Zg",
   "sec": 270
  },
+ "merge_puzzle_redesign_playtest": {
+  "at": "2027-01-03T15:00:00Z",
+  "id": "ZP34NjF5pLE",
+  "sec": 217
+ },
  "narrated_videos_tts_python": {
   "at": "2026-12-11T15:00:00Z",
   "id": "MbIFeEkvKlk",
@@ -334,6 +344,16 @@
   "id": "MfipRQBJ1KM",
   "sec": 151
  },
+ "prerelease_static_audit": {
+  "at": "2027-01-02T17:00:00Z",
+  "id": "XrZ99E_OHPo",
+  "sec": 194
+ },
+ "pull_back_throw_control": {
+  "at": "2027-01-01T15:00:00Z",
+  "id": "oJCo3Ae4tb0",
+  "sec": 227
+ },
  "remote_promo_list": {
   "at": "2026-12-03T15:00:00Z",
   "id": "ZOf7UnDmiIM",
@@ -393,6 +413,11 @@
   "at": "2026-12-17T15:00:00Z",
   "id": "ZE0q8upPB-Q",
   "sec": 233
+ },
+ "ump_consent_offline_retry": {
+  "at": "2027-01-01T17:00:00Z",
+  "id": "TQWuykduKns",
+  "sec": 194
  },
  "url_inspection_sitemap_audit": {
   "at": "2026-12-07T17:00:00Z",
