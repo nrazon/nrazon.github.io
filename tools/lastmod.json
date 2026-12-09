@@ -1648,8 +1648,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "3375132acbcbde564d523294577d6930",
-  "date": "2026-12-08"
+  "hash": "97c6c4b617b1a543db02ae25c2266031",
+  "date": "2026-12-09"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "48860c0c38bb8f7dafd8445567b94f9c",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "db0c28daa4041f6be487938c587353eb",
-  "date": "2026-12-08"
+  "hash": "63dc787d88ca2b2a754533e1793524fd",
+  "date": "2026-12-09"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "1ea1dcb1466400bddadeed0c2138b2cb",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "cac6e698cb4768b02b0ee3745c98768c",
-  "date": "2026-12-08"
+  "hash": "2bebbb9893c900bd713e6bac6f16df82",
+  "date": "2026-12-09"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "fd7d00c5aab251bb64e183f4852187a1",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "8d604d40db37f526e6202692ac0373e7",
-  "date": "2026-12-08"
+  "hash": "9db30c5a0e86cc0a551965e966ecc4db",
+  "date": "2026-12-09"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "dbd48c7e01e9a6a08516fbe83281f4d8",
@@ -4008,19 +4008,35 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/cuelings/": {
-  "hash": "14375e62c7cf473c392cb18ce0b2a900",
+  "hash": "c99db1abb2481593eb9def68d48516a9",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/cuelings/": {
-  "hash": "bca482dbbe31fe5080808a59de1d1191",
+  "hash": "2679a3e13451aac6bbf66a208d0adff3",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/pt/cuelings/": {
-  "hash": "1b1f8787efb6a69a942056478fec0e8d",
+  "hash": "da2f81cf332b25202adebeec89b25520",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/tr/cuelings/": {
-  "hash": "48d96135b6d9df197acc0939f6993efb",
+  "hash": "7554a379e2be900d47c408b02bd42244",
+  "date": "2026-12-09"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/": {
+  "hash": "36858aaeb3cdd63b3c2d7d678ae0102b",
+  "date": "2026-12-09"
+ },
+ "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/": {
+  "hash": "d4f7dd14c437141ccb6248c4b9d506e1",
+  "date": "2026-12-09"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/": {
+  "hash": "3d2c0f0bb00326d490055e6be8b73640",
+  "date": "2026-12-09"
+ },
+ "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/": {
+  "hash": "5c02e59413d80b3a75105ef18b0e626a",
   "date": "2026-12-09"
  }
 }

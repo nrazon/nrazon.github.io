@@ -149,6 +149,12 @@
    "tr": "/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/",
    "es": "/es/guias/como-jugar-holelings-minigolf-consejos/",
    "pt": "/pt/guias/como-jogar-holelings-minigolfe-dicas/"
+  },
+  "cuelings": {
+   "en": "/guides/how-to-play-cuelings-pool-game-rules-tips/",
+   "tr": "/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+   "es": "/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+   "pt": "/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/"
   }
  },
  "pages": [
@@ -2133,6 +2139,50 @@
    "hash": "fdf0cad93c59bb442b23d1bf77282719"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/"
+   },
+   "default": "en",
+   "hash": "d4f7dd14c437141ccb6248c4b9d506e1"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/"
+   },
+   "default": "en",
+   "hash": "5c02e59413d80b3a75105ef18b0e626a"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/"
+   },
+   "default": "en",
+   "hash": "36858aaeb3cdd63b3c2d7d678ae0102b"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/cuelings-nasil-oynanir-bilardo-kurallari-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-cuelings-regras-sinuca-dicas/"
+   },
+   "default": "en",
+   "hash": "3d2c0f0bb00326d490055e6be8b73640"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2141,7 +2191,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "db0c28daa4041f6be487938c587353eb"
+   "hash": "63dc787d88ca2b2a754533e1793524fd"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2152,7 +2202,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "8d604d40db37f526e6202692ac0373e7"
+   "hash": "9db30c5a0e86cc0a551965e966ecc4db"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2163,7 +2213,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3375132acbcbde564d523294577d6930"
+   "hash": "97c6c4b617b1a543db02ae25c2266031"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2174,7 +2224,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "cac6e698cb4768b02b0ee3745c98768c"
+   "hash": "2bebbb9893c900bd713e6bac6f16df82"
   }
  ],
  "index": {
