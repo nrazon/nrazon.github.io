@@ -100,8 +100,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-reklamlar-ortak-arayuz-platform-kabugu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/anuncios-en-kotlin-multiplatform-interfaz-compartida-y-capa-por-plataforma/"/>
@@ -110,7 +119,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/analytics-region-gate-on-ios-when-the-sim-country-is-unreadable/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/analytics-region-gate-on-ios-when-the-sim-country-is-unreadable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-te-sim-ulkesi-okunamayinca-analytics-bolge-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puerta-de-region-para-analytics-en-ios-cuando-no-se-lee-el-pais-de-la-sim/"/>
@@ -119,7 +128,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-inceleme-kurali-2-1-bilgi-gerekli-ne-gonderdim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guia-2-1-de-app-store-informacion-necesaria-lo-que-envie/"/>
@@ -128,7 +137,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefonsuz-app-store-ekran-goruntuleri-robolectric-sahte-gorsel-yukleyici-ve-basliksiz-tarayici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/"/>
@@ -146,7 +155,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/bing-geturlinfo-estado-de-rastreo-por-pagina-y-la-trampa-throttlehost/"/>
@@ -155,7 +164,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-webmaster-api-pano-veri-gosterirken-bos-listeler-donduruyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-api-de-bing-webmaster-devuelve-listas-vacias-mientras-el-panel-muestra-datos/"/>
@@ -164,7 +173,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/blender-desde-la-linea-de-comandos-colores-palidos-sombreado-toon-y-orden-booleano/"/>
@@ -173,7 +182,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/"/>
@@ -191,7 +200,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/"/>
@@ -200,7 +209,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-takilan-gecis-reklamini-olay-kayitlariyla-yakalamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/detectar-anuncio-intersticial-bloqueado-android-eventos/"/>
@@ -209,7 +218,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/url-inspection-api-ile-google-hangi-sayfalari-dizine-eklemis-kontrol-et/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/comprueba-que-paginas-ha-indexado-google-con-la-api-de-inspeccion-de-urls/"/>
@@ -218,7 +227,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/clarity-ai-gorunurluk-kucuk-bir-site-icin-konu-icgoruleri-ilk-sonuclar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/clarity-ai-visibility-topic-insights-para-un-sitio-pequeno-primeros-resultados/"/>
@@ -227,7 +236,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulutta-ios-imzalama-her-derlemede-yeni-sertifika-ve-kalici-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/"/>
@@ -245,7 +254,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
@@ -254,7 +263,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iphone-u-windows-tan-usb-ile-ayiklamak-python-ile-ekran-goruntusu-ve-gunluk/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/"/>
@@ -263,7 +272,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/"/>
@@ -290,7 +299,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/"/>
@@ -299,7 +308,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/"/>
@@ -334,6 +343,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-un-bot-demuestra-el-par-de-126-hoyos-de-minigolf/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
@@ -353,7 +371,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-daily-puzzles-work-without-a-server/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-daily-puzzles-work-without-a-server/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/"/>
@@ -362,7 +380,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulmaca-bolumleri-nasil-uretilir-ve-dogrulanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-generan-y-verifican-los-niveles-de-un-puzle/"/>
@@ -407,7 +425,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/ios-build-number-stuck-at-one-three-failed-fixes-and-one-that-worked/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-build-number-stuck-at-one-three-failed-fixes-and-one-that-worked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derleme-numarasi-1-de-takildi-isleyen-bir-cozum-ve-uc-islemeyen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/el-numero-de-compilacion-de-ios-que-se-quedo-en-1-tres-arreglos-fallidos-y-uno-que-funciono/"/>
@@ -425,7 +443,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mantener-dos-docenas-de-apps-android-siendo-un-solo-desarrollador/"/>
@@ -434,7 +452,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/kotlin-multiplatform-platform-capabilities-nullable-interface/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-multiplatform-platform-capabilities-nullable-interface/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-platform-yetenegi-null-olabilen-arayuz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-multiplatform-capacidades-de-plataforma-con-interfaz-nula/"/>
@@ -443,7 +461,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/kotlin-native-swift-different-argument-labels-error-and-the-fix/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-native-swift-different-argument-labels-error-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-native-swift-argument-labels-hatasi-nedeni-ve-cozumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-native-y-swift-error-different-argument-labels-causa-y-solucion/"/>
@@ -470,7 +488,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/"/>
@@ -479,7 +497,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/"/>
@@ -488,7 +506,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulamasini-kotlin-multiplatforma-tasimak-agp-9-yedi-tuzak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/"/>
@@ -497,7 +515,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-pages-adresinden-kendi-alan-adina-gecis-seo-kaybetmeden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/"/>
@@ -515,7 +533,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ucretsiz-metinden-sese-ve-python-ile-anlatimli-blog-videolari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/"/>
@@ -542,7 +560,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/trampas-al-formatear-numeros-al-pasar-de-java-a-kotlin-multiplatform/"/>
@@ -551,7 +569,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/one-qr-code-for-two-app-stores-a-tiny-redirect-page/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-qr-code-for-two-app-stores-a-tiny-redirect-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iki-magaza-icin-tek-qr-kodu-kucuk-bir-yonlendirme-sayfasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-codigo-qr-para-dos-tiendas-de-apps-una-pequena-pagina-de-redireccion/"/>
@@ -587,7 +605,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/api-play-age-signals-y-ab-1043-de-california-que-debe-hacer-un-desarrollador-pequeno/"/>
@@ -614,7 +632,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
@@ -623,7 +641,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
@@ -632,7 +650,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/"/>
@@ -659,7 +677,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/reading-crashlytics-from-an-ai-coding-assistant-the-project-folder-trap/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-crashlytics-from-an-ai-coding-assistant-the-project-folder-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-crashlytics-desde-un-asistente-de-codigo-con-ia-la-trampa-de-la-carpeta-del-proyecto/"/>
@@ -668,7 +686,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/"/>
@@ -695,7 +713,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/scheduling-36-youtube-community-posts-when-there-is-no-api/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/scheduling-36-youtube-community-posts-when-there-is-no-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/api-yokken-36-youtube-topluluk-gonderisini-zamanlamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/programar-36-publicaciones-de-la-comunidad-de-youtube-cuando-no-hay-api/"/>
@@ -704,7 +722,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/"/>
@@ -713,7 +731,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/diger-oyunlarim-icin-sunucusuz-uzak-liste-github-pages-uzerinde-tek-json-dosyasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/"/>
@@ -722,7 +740,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mac-olmadan-iphone-uygulamasi-yayinlamak-kotlin-multiplatform-bulut-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/publicar-una-app-de-iphone-sin-mac-kotlin-multiplatform-mac-en-la-nube-testflight/"/>
@@ -748,6 +766,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
@@ -767,12 +794,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/</loc>
@@ -812,7 +848,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/"/>
@@ -821,7 +857,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/"/>
@@ -848,12 +884,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-baglantim-neden-404-verdi-ve-sayfa-2018-ekran-goruntulerini-gosterdi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-link-da-app-store-deu-404-e-a-pagina-mostrava-capturas-de-2018/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/bmicalculator/</loc>
@@ -960,7 +1005,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/"/>
@@ -969,7 +1014,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/anuncios-en-kotlin-multiplatform-interfaz-compartida-y-capa-por-plataforma/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-reklamlar-ortak-arayuz-platform-kabugu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/anuncios-en-kotlin-multiplatform-interfaz-compartida-y-capa-por-plataforma/"/>
@@ -978,7 +1023,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/api-play-age-signals-y-ab-1043-de-california-que-debe-hacer-un-desarrollador-pequeno/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/api-play-age-signals-y-ab-1043-de-california-que-debe-hacer-un-desarrollador-pequeno/"/>
@@ -996,7 +1041,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/bing-geturlinfo-estado-de-rastreo-por-pagina-y-la-trampa-throttlehost/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/bing-geturlinfo-estado-de-rastreo-por-pagina-y-la-trampa-throttlehost/"/>
@@ -1005,7 +1050,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/blender-desde-la-linea-de-comandos-colores-palidos-sombreado-toon-y-orden-booleano/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/blender-desde-la-linea-de-comandos-colores-palidos-sombreado-toon-y-orden-booleano/"/>
@@ -1023,7 +1068,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefonsuz-app-store-ekran-goruntuleri-robolectric-sahte-gorsel-yukleyici-ve-basliksiz-tarayici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/"/>
@@ -1032,7 +1077,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/clarity-ai-visibility-topic-insights-para-un-sitio-pequeno-primeros-resultados/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/clarity-ai-gorunurluk-kucuk-bir-site-icin-konu-icgoruleri-ilk-sonuclar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/clarity-ai-visibility-topic-insights-para-un-sitio-pequeno-primeros-resultados/"/>
@@ -1095,7 +1140,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/como-se-generan-y-verifican-los-niveles-de-un-puzle/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulmaca-bolumleri-nasil-uretilir-ve-dogrulanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-generan-y-verifican-los-niveles-de-un-puzle/"/>
@@ -1103,8 +1148,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/como-un-bot-demuestra-el-par-de-126-hoyos-de-minigolf/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-un-bot-demuestra-el-par-de-126-hoyos-de-minigolf/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/comprueba-que-paginas-ha-indexado-google-con-la-api-de-inspeccion-de-urls/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/url-inspection-api-ile-google-hangi-sayfalari-dizine-eklemis-kontrol-et/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/comprueba-que-paginas-ha-indexado-google-con-la-api-de-inspeccion-de-urls/"/>
@@ -1112,8 +1166,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/"/>
@@ -1149,7 +1212,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/"/>
@@ -1158,7 +1221,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/"/>
@@ -1167,7 +1230,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/"/>
@@ -1176,7 +1239,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iphone-u-windows-tan-usb-ile-ayiklamak-python-ile-ekran-goruntusu-ve-gunluk/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/"/>
@@ -1184,8 +1247,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/detectar-anuncio-intersticial-bloqueado-android-eventos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-takilan-gecis-reklamini-olay-kayitlariyla-yakalamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/detectar-anuncio-intersticial-bloqueado-android-eventos/"/>
@@ -1194,7 +1266,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/"/>
@@ -1212,7 +1284,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/el-numero-de-compilacion-de-ios-que-se-quedo-en-1-tres-arreglos-fallidos-y-uno-que-funciono/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-build-number-stuck-at-one-three-failed-fixes-and-one-that-worked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derleme-numarasi-1-de-takildi-isleyen-bir-cozum-ve-uc-islemeyen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/el-numero-de-compilacion-de-ios-que-se-quedo-en-1-tres-arreglos-fallidos-y-uno-que-funciono/"/>
@@ -1230,7 +1302,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
@@ -1248,7 +1320,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulutta-ios-imzalama-her-derlemede-yeni-sertifika-ve-kalici-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/"/>
@@ -1266,7 +1338,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/guia-2-1-de-app-store-informacion-necesaria-lo-que-envie/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-inceleme-kurali-2-1-bilgi-gerekli-ne-gonderdim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guia-2-1-de-app-store-informacion-necesaria-lo-que-envie/"/>
@@ -1311,7 +1383,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/kotlin-multiplatform-capacidades-de-plataforma-con-interfaz-nula/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-multiplatform-platform-capabilities-nullable-interface/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-platform-yetenegi-null-olabilen-arayuz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-multiplatform-capacidades-de-plataforma-con-interfaz-nula/"/>
@@ -1320,7 +1392,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/kotlin-native-y-swift-error-different-argument-labels-causa-y-solucion/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-native-swift-different-argument-labels-error-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-native-swift-argument-labels-hatasi-nedeni-ve-cozumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-native-y-swift-error-different-argument-labels-causa-y-solucion/"/>
@@ -1329,12 +1401,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/la-api-de-bing-webmaster-devuelve-listas-vacias-mientras-el-panel-muestra-datos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-webmaster-api-pano-veri-gosterirken-bos-listeler-donduruyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-api-de-bing-webmaster-devuelve-listas-vacias-mientras-el-panel-muestra-datos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/a-api-do-bing-webmaster-devolve-listas-vazias-enquanto-o-painel-mostra-dados/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/laberinto-con-monstruos-300-niveles-generados-y-verificados-con-solucionador/</loc>
@@ -1365,7 +1446,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/leer-crashlytics-desde-un-asistente-de-codigo-con-ia-la-trampa-de-la-carpeta-del-proyecto/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-crashlytics-from-an-ai-coding-assistant-the-project-folder-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-crashlytics-desde-un-asistente-de-codigo-con-ia-la-trampa-de-la-carpeta-del-proyecto/"/>
@@ -1383,7 +1464,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/diger-oyunlarim-icin-sunucusuz-uzak-liste-github-pages-uzerinde-tek-json-dosyasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/"/>
@@ -1392,7 +1473,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-console-toplu-raporlari-son-gunde-sifir-aktif-cihaz-gosteriyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
@@ -1410,7 +1491,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/mantener-dos-docenas-de-apps-android-siendo-un-solo-desarrollador/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mantener-dos-docenas-de-apps-android-siendo-un-solo-desarrollador/"/>
@@ -1419,7 +1500,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/"/>
@@ -1428,7 +1509,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/"/>
@@ -1446,7 +1527,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulamasini-kotlin-multiplatforma-tasimak-agp-9-yedi-tuzak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/"/>
@@ -1482,7 +1563,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-pages-adresinden-kendi-alan-adina-gecis-seo-kaybetmeden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/"/>
@@ -1500,7 +1581,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
@@ -1509,7 +1590,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
@@ -1518,12 +1599,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-baglantim-neden-404-verdi-ve-sayfa-2018-ekran-goruntulerini-gosterdi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-link-da-app-store-deu-404-e-a-pagina-mostrava-capturas-de-2018/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/probar-una-app-de-camara-en-varios-moviles-potencia-del-flash-versiones-de-android-posicion-del-objetivo/</loc>
@@ -1536,7 +1626,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/programar-36-publicaciones-de-la-comunidad-de-youtube-cuando-no-hay-api/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/scheduling-36-youtube-community-posts-when-there-is-no-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/api-yokken-36-youtube-topluluk-gonderisini-zamanlamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/programar-36-publicaciones-de-la-comunidad-de-youtube-cuando-no-hay-api/"/>
@@ -1545,7 +1635,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/publicar-una-app-de-iphone-sin-mac-kotlin-multiplatform-mac-en-la-nube-testflight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mac-olmadan-iphone-uygulamasi-yayinlamak-kotlin-multiplatform-bulut-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/publicar-una-app-de-iphone-sin-mac-kotlin-multiplatform-mac-en-la-nube-testflight/"/>
@@ -1554,7 +1644,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/puerta-de-region-para-analytics-en-ios-cuando-no-se-lee-el-pais-de-la-sim/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/analytics-region-gate-on-ios-when-the-sim-country-is-unreadable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-te-sim-ulkesi-okunamayinca-analytics-bolge-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puerta-de-region-para-analytics-en-ios-cuando-no-se-lee-el-pais-de-la-sim/"/>
@@ -1563,7 +1653,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-daily-puzzles-work-without-a-server/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/"/>
@@ -1599,7 +1689,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/"/>
@@ -1617,7 +1707,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
@@ -1626,7 +1716,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/"/>
@@ -1644,7 +1734,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/"/>
@@ -1662,7 +1752,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/"/>
@@ -1680,7 +1770,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/trampas-al-formatear-numeros-al-pasar-de-java-a-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/trampas-al-formatear-numeros-al-pasar-de-java-a-kotlin-multiplatform/"/>
@@ -1698,7 +1788,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/un-codigo-qr-para-dos-tiendas-de-apps-una-pequena-pagina-de-redireccion/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-qr-code-for-two-app-stores-a-tiny-redirect-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iki-magaza-icin-tek-qr-kodu-kucuk-bir-yonlendirme-sayfasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-codigo-qr-para-dos-tiendas-de-apps-una-pequena-pagina-de-redireccion/"/>
@@ -1716,7 +1806,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
@@ -1725,7 +1815,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ucretsiz-metinden-sese-ve-python-ile-anlatimli-blog-videolari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/"/>
@@ -3009,7 +3099,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/a-api-do-bing-webmaster-devolve-listas-vazias-enquanto-o-painel-mostra-dados/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-webmaster-api-pano-veri-gosterirken-bos-listeler-donduruyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-api-de-bing-webmaster-devuelve-listas-vacias-mientras-el-panel-muestra-datos/"/>
@@ -3018,7 +3108,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/agendar-36-posts-da-comunidade-do-youtube-quando-nao-ha-api/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/scheduling-36-youtube-community-posts-when-there-is-no-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/api-yokken-36-youtube-topluluk-gonderisini-zamanlamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/programar-36-publicaciones-de-la-comunidad-de-youtube-cuando-no-hay-api/"/>
@@ -3027,7 +3117,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/algoritmo-amigo-secreto-ninguem-tira-a-si-mesmo-um-unico-ciclo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/"/>
@@ -3045,7 +3135,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/anuncios-no-kotlin-multiplatform-interface-compartilhada-e-camada-por-plataforma/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-reklamlar-ortak-arayuz-platform-kabugu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/anuncios-en-kotlin-multiplatform-interfaz-compartida-y-capa-por-plataforma/"/>
@@ -3054,7 +3144,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/api-play-age-signals-e-ab-1043-da-california-o-que-um-desenvolvedor-pequeno-deve-fazer/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/api-play-age-signals-y-ab-1043-de-california-que-debe-hacer-un-desarrollador-pequeno/"/>
@@ -3062,8 +3152,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/armadilhas-ao-formatar-numeros-na-mudanca-de-java-para-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/trampas-al-formatear-numeros-al-pasar-de-java-a-kotlin-multiplatform/"/>
@@ -3072,7 +3171,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/assinatura-ios-na-nuvem-um-certificado-novo-a-cada-build-e-a-solucao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulutta-ios-imzalama-her-derlemede-yeni-sertifika-ve-kalici-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/"/>
@@ -3090,7 +3189,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/bing-geturlinfo-status-de-rastreamento-por-pagina-e-a-armadilha-throttlehost/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/bing-geturlinfo-estado-de-rastreo-por-pagina-y-la-trampa-throttlehost/"/>
@@ -3099,7 +3198,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/blender-pela-linha-de-comando-cores-palidas-sombreamento-toon-e-ordem-booleana/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/blender-desde-la-linea-de-comandos-colores-palidos-sombreado-toon-y-orden-booleano/"/>
@@ -3126,7 +3225,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/capturas-de-tela-da-app-store-sem-celular-robolectric-um-carregador-de-imagens-falso-e-um-navegador-sem-interface/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefonsuz-app-store-ekran-goruntuleri-robolectric-sahte-gorsel-yukleyici-ve-basliksiz-tarayici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/"/>
@@ -3135,7 +3234,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/clarity-ai-visibility-topic-insights-para-um-site-pequeno-primeiros-resultados/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/clarity-ai-gorunurluk-kucuk-bir-site-icin-konu-icgoruleri-ilk-sonuclar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/clarity-ai-visibility-topic-insights-para-un-sitio-pequeno-primeros-resultados/"/>
@@ -3153,7 +3252,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/como-fases-de-quebra-cabeca-sao-geradas-e-verificadas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulmaca-bolumleri-nasil-uretilir-ve-dogrulanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-generan-y-verifican-los-niveles-de-un-puzle/"/>
@@ -3197,6 +3296,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-un-bot-demuestra-el-par-de-126-hoyos-de-minigolf/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/como-uma-cartela-de-tombala-e-gerada-seis-cartelas-noventa-numeros/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
@@ -3225,7 +3333,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/de-renders-do-blender-ao-compose-atlas-de-sprites-e-camadas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/"/>
@@ -3234,7 +3342,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/declarar-os-dados-de-saude-de-um-jogo-de-caminhada-no-play-console/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/"/>
@@ -3243,7 +3351,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/demos-de-jogos-no-navegador-levando-as-regras-do-app-para-javascript/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/"/>
@@ -3252,7 +3360,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/depurar-um-iphone-no-windows-por-usb-capturas-de-tela-e-logs-com-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iphone-u-windows-tan-usb-ile-ayiklamak-python-ile-ekran-goruntusu-ve-gunluk/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/"/>
@@ -3260,8 +3368,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/detectar-anuncio-intersticial-travado-android-eventos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-takilan-gecis-reklamini-olay-kayitlariyla-yakalamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/detectar-anuncio-intersticial-bloqueado-android-eventos/"/>
@@ -3270,7 +3387,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/diretriz-2-1-da-app-store-informacao-necessaria-o-que-enviei/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-inceleme-kurali-2-1-bilgi-gerekli-ne-gonderdim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guia-2-1-de-app-store-informacion-necesaria-lo-que-envie/"/>
@@ -3279,7 +3396,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/edge-to-edge-e-navegacao-de-3-botoes-corrigindo-a-interface-cortada/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/"/>
@@ -3342,7 +3459,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/kotlin-multiplatform-capacidades-da-plataforma-com-interface-anulavel/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-multiplatform-platform-capabilities-nullable-interface/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-platform-yetenegi-null-olabilen-arayuz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-multiplatform-capacidades-de-plataforma-con-interfaz-nula/"/>
@@ -3351,7 +3468,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/kotlin-native-e-swift-erro-different-argument-labels-causa-e-solucao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-native-swift-different-argument-labels-error-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-native-swift-argument-labels-hatasi-nedeni-ve-cozumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-native-y-swift-error-different-argument-labels-causa-y-solucion/"/>
@@ -3396,7 +3513,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/ler-o-crashlytics-com-um-assistente-de-codigo-com-ia-a-armadilha-da-pasta-do-projeto/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-crashlytics-from-an-ai-coding-assistant-the-project-folder-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-crashlytics-desde-un-asistente-de-codigo-con-ia-la-trampa-de-la-carpeta-del-proyecto/"/>
@@ -3405,7 +3522,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/lista-remota-sem-servidor-para-mais-jogos-um-arquivo-json-no-github-pages/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/diger-oyunlarim-icin-sunucusuz-uzak-liste-github-pages-uzerinde-tek-json-dosyasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/"/>
@@ -3423,7 +3540,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/manter-duas-duzias-de-apps-android-sendo-um-unico-desenvolvedor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mantener-dos-docenas-de-apps-android-siendo-un-solo-desarrollador/"/>
@@ -3432,7 +3549,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/mascotes-3d-so-com-scripts-python-no-blender-sem-modelagem-manual/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/"/>
@@ -3441,7 +3558,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/medir-instalacoes-no-play-com-links-utm-e-experimentos-de-pagina/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/"/>
@@ -3468,7 +3585,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/migrar-um-app-android-para-kotlin-multiplatform-com-agp-9-sete-armadilhas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulamasini-kotlin-multiplatforma-tasimak-agp-9-yedi-tuzak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/"/>
@@ -3495,7 +3612,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/o-numero-de-build-do-ios-que-ficou-em-1-tres-correcoes-que-falharam-e-uma-que-funcionou/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-build-number-stuck-at-one-three-failed-fixes-and-one-that-worked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derleme-numarasi-1-de-takildi-isleyen-bir-cozum-ve-uc-islemeyen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/el-numero-de-compilacion-de-ios-que-se-quedo-en-1-tres-arreglos-fallidos-y-uno-que-funciono/"/>
@@ -3513,7 +3630,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/"/>
@@ -3522,7 +3639,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/os-relatorios-em-massa-do-play-console-mostram-0-dispositivos-ativos-no-ultimo-dia/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-console-toplu-raporlari-son-gunde-sifir-aktif-cihaz-gosteriyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
@@ -3540,7 +3657,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
@@ -3549,7 +3666,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
@@ -3558,7 +3675,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/por-que-meu-link-da-app-store-deu-404-e-a-pagina-mostrava-capturas-de-2018/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-baglantim-neden-404-verdi-ve-sayfa-2018-ekran-goruntulerini-gosterdi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/"/>
@@ -3566,8 +3683,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/porta-de-regiao-do-analytics-no-ios-quando-o-pais-do-chip-nao-pode-ser-lido/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/analytics-region-gate-on-ios-when-the-sim-country-is-unreadable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-te-sim-ulkesi-okunamayinca-analytics-bolge-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puerta-de-region-para-analytics-en-ios-cuando-no-se-lee-el-pais-de-la-sim/"/>
@@ -3576,7 +3702,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/publicar-um-app-de-iphone-sem-mac-kotlin-multiplatform-mac-na-nuvem-testflight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mac-olmadan-iphone-uygulamasi-yayinlamak-kotlin-multiplatform-bulut-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/publicar-una-app-de-iphone-sin-mac-kotlin-multiplatform-mac-en-la-nube-testflight/"/>
@@ -3585,7 +3711,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/"/>
@@ -3594,7 +3720,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-daily-puzzles-work-without-a-server/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/"/>
@@ -3630,7 +3756,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
@@ -3639,7 +3765,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/reescrever-para-kotlin-multiplatform-sem-mudar-o-comportamento-o-codigo-antigo-como-oraculo-de-testes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/"/>
@@ -3666,7 +3792,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/sair-do-github-pages-para-o-seu-proprio-dominio-sem-perder-seo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-pages-adresinden-kendi-alan-adina-gecis-seo-kaybetmeden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/"/>
@@ -3684,7 +3810,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/"/>
@@ -3693,7 +3819,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/"/>
@@ -3719,8 +3845,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
@@ -3738,7 +3873,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/um-codigo-qr-para-duas-lojas-de-apps-uma-pequena-pagina-de-redirecionamento/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-qr-code-for-two-app-stores-a-tiny-redirect-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iki-magaza-icin-tek-qr-kodu-kucuk-bir-yonlendirme-sayfasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-codigo-qr-para-dos-tiendas-de-apps-una-pequena-pagina-de-redireccion/"/>
@@ -3756,7 +3891,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/um-utm-por-link-um-esquema-de-nomes-para-um-desenvolvedor-independente/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
@@ -3765,7 +3900,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/verifique-quais-paginas-o-google-indexou-com-a-api-de-inspecao-de-url/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/url-inspection-api-ile-google-hangi-sayfalari-dizine-eklemis-kontrol-et/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/comprueba-que-paginas-ha-indexado-google-con-la-api-de-inspeccion-de-urls/"/>
@@ -3774,7 +3909,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/videos-de-blog-narrados-com-texto-para-fala-gratuito-e-python/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ucretsiz-metinden-sese-ve-python-ile-anlatimli-blog-videolari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/"/>
@@ -5256,6 +5391,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-un-bot-demuestra-el-par-de-126-hoyos-de-minigolf/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/29-subat-dogum-gunu-yas-nasil-sayilir/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
@@ -5275,7 +5419,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/android-takilan-gecis-reklamini-olay-kayitlariyla-yakalamak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-takilan-gecis-reklamini-olay-kayitlariyla-yakalamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/detectar-anuncio-intersticial-bloqueado-android-eventos/"/>
@@ -5283,8 +5427,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/catch-stuck-interstitial-ad-android-lifecycle-logging/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/android-uygulamasini-kotlin-multiplatforma-tasimak-agp-9-yedi-tuzak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-an-android-app-to-kotlin-multiplatform-with-agp-9-seven-traps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/android-uygulamasini-kotlin-multiplatforma-tasimak-agp-9-yedi-tuzak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/migrar-una-app-android-a-kotlin-multiplatform-con-agp-9-siete-trampas/"/>
@@ -5302,7 +5455,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/api-yokken-36-youtube-topluluk-gonderisini-zamanlamak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/scheduling-36-youtube-community-posts-when-there-is-no-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/api-yokken-36-youtube-topluluk-gonderisini-zamanlamak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/programar-36-publicaciones-de-la-comunidad-de-youtube-cuando-no-hay-api/"/>
@@ -5311,7 +5464,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/app-store-baglantim-neden-404-verdi-ve-sayfa-2018-ekran-goruntulerini-gosterdi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-baglantim-neden-404-verdi-ve-sayfa-2018-ekran-goruntulerini-gosterdi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/"/>
@@ -5320,7 +5473,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/app-store-inceleme-kurali-2-1-bilgi-gerekli-ne-gonderdim/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/app-store-inceleme-kurali-2-1-bilgi-gerekli-ne-gonderdim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/guia-2-1-de-app-store-informacion-necesaria-lo-que-envie/"/>
@@ -5351,7 +5504,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-geturlinfo-crawl-status-per-page-and-the-throttlehost-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-geturlinfo-sayfa-basina-tarama-durumu-ve-throttlehost-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/bing-geturlinfo-estado-de-rastreo-por-pagina-y-la-trampa-throttlehost/"/>
@@ -5360,7 +5513,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bing-webmaster-api-pano-veri-gosterirken-bos-listeler-donduruyor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/bing-webmaster-api-returns-empty-lists-while-the-dashboard-shows-data/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bing-webmaster-api-pano-veri-gosterirken-bos-listeler-donduruyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/la-api-de-bing-webmaster-devuelve-listas-vacias-mientras-el-panel-muestra-datos/"/>
@@ -5386,8 +5539,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/testing-a-camera-app-on-several-phones-flash-strength-android-versions-lens-position/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-renders-to-compose-sprite-atlas-and-layered-scene/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/blender-renderindan-compose-a-sprite-atlasi-ve-katmanli-sahne/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-renders-de-blender-a-compose-atlas-de-sprites-y-capas/"/>
@@ -5414,7 +5576,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bulmaca-bolumleri-nasil-uretilir-ve-dogrulanir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulmaca-bolumleri-nasil-uretilir-ve-dogrulanir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-se-generan-y-verifican-los-niveles-de-un-puzle/"/>
@@ -5423,7 +5585,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/bulutta-ios-imzalama-her-derlemede-yeni-sertifika-ve-kalici-cozum/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/bulutta-ios-imzalama-her-derlemede-yeni-sertifika-ve-kalici-cozum/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/"/>
@@ -5454,7 +5616,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/clarity-ai-gorunurluk-kucuk-bir-site-icin-konu-icgoruleri-ilk-sonuclar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/clarity-ai-gorunurluk-kucuk-bir-site-icin-konu-icgoruleri-ilk-sonuclar/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/clarity-ai-visibility-topic-insights-para-un-sitio-pequeno-primeros-resultados/"/>
@@ -5463,7 +5625,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/reescribir-para-kotlin-multiplatform-sin-cambiar-el-comportamiento-el-codigo-antiguo-como-oraculo-de-pruebas/"/>
@@ -5490,7 +5652,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/diger-oyunlarim-icin-sunucusuz-uzak-liste-github-pages-uzerinde-tek-json-dosyasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/diger-oyunlarim-icin-sunucusuz-uzak-liste-github-pages-uzerinde-tek-json-dosyasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/lista-remota-sin-servidor-para-mas-juegos-un-archivo-json-en-github-pages/"/>
@@ -5499,7 +5661,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/"/>
@@ -5517,7 +5679,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/"/>
@@ -5526,7 +5688,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/github-pages-adresinden-kendi-alan-adina-gecis-seo-kaybetmeden/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/moving-from-github-pages-to-your-own-domain-without-losing-seo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/github-pages-adresinden-kendi-alan-adina-gecis-seo-kaybetmeden/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pasar-de-github-pages-a-tu-propio-dominio-sin-perder-seo/"/>
@@ -5535,7 +5697,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/"/>
@@ -5553,7 +5715,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
@@ -5571,7 +5733,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
@@ -5580,7 +5742,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/iki-magaza-icin-tek-qr-kodu-kucuk-bir-yonlendirme-sayfasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-qr-code-for-two-app-stores-a-tiny-redirect-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iki-magaza-icin-tek-qr-kodu-kucuk-bir-yonlendirme-sayfasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-codigo-qr-para-dos-tiendas-de-apps-una-pequena-pagina-de-redireccion/"/>
@@ -5589,7 +5751,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ios-derleme-numarasi-1-de-takildi-isleyen-bir-cozum-ve-uc-islemeyen/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-build-number-stuck-at-one-three-failed-fixes-and-one-that-worked/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derleme-numarasi-1-de-takildi-isleyen-bir-cozum-ve-uc-islemeyen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/el-numero-de-compilacion-de-ios-que-se-quedo-en-1-tres-arreglos-fallidos-y-uno-que-funciono/"/>
@@ -5598,7 +5760,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/"/>
@@ -5607,7 +5769,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ios-te-sim-ulkesi-okunamayinca-analytics-bolge-kapisi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/analytics-region-gate-on-ios-when-the-sim-country-is-unreadable/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ios-te-sim-ulkesi-okunamayinca-analytics-bolge-kapisi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puerta-de-region-para-analytics-en-ios-cuando-no-se-lee-el-pais-de-la-sim/"/>
@@ -5616,7 +5778,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/iphone-u-windows-tan-usb-ile-ayiklamak-python-ile-ekran-goruntusu-ve-gunluk/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/debugging-an-iphone-from-windows-over-usb-screenshots-and-logs-with-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/iphone-u-windows-tan-usb-ile-ayiklamak-python-ile-ekran-goruntusu-ve-gunluk/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/depurar-un-iphone-desde-windows-por-usb-capturas-y-registros-con-python/"/>
@@ -5652,7 +5814,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/javadan-kotlin-multiplatforma-gecerken-sayi-bicimlendirme-tuzaklari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/trampas-al-formatear-numeros-al-pasar-de-java-a-kotlin-multiplatform/"/>
@@ -5660,8 +5822,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/blender-from-the-command-line-pale-colours-toon-shading-and-boolean-order/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/blender-desde-la-linea-de-comandos-colores-palidos-sombreado-toon-y-orden-booleano/"/>
@@ -5670,7 +5841,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-stays-platform-specific-in-a-kotlin-multiplatform-app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/"/>
@@ -5688,7 +5859,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-platform-yetenegi-null-olabilen-arayuz/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-multiplatform-platform-capabilities-nullable-interface/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-platform-yetenegi-null-olabilen-arayuz/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-multiplatform-capacidades-de-plataforma-con-interfaz-nula/"/>
@@ -5697,7 +5868,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-reklamlar-ortak-arayuz-platform-kabugu/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-multiplatformda-reklamlar-ortak-arayuz-platform-kabugu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/anuncios-en-kotlin-multiplatform-interfaz-compartida-y-capa-por-plataforma/"/>
@@ -5706,7 +5877,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/kotlin-native-swift-argument-labels-hatasi-nedeni-ve-cozumu/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/kotlin-native-swift-different-argument-labels-error-and-the-fix/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kotlin-native-swift-argument-labels-hatasi-nedeni-ve-cozumu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/kotlin-native-y-swift-error-different-argument-labels-causa-y-solucion/"/>
@@ -5715,7 +5886,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/mac-olmadan-iphone-uygulamasi-yayinlamak-kotlin-multiplatform-bulut-mac-testflight/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/mac-olmadan-iphone-uygulamasi-yayinlamak-kotlin-multiplatform-bulut-mac-testflight/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/publicar-una-app-de-iphone-sin-mac-kotlin-multiplatform-mac-en-la-nube-testflight/"/>
@@ -5800,7 +5971,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/api-play-age-signals-y-ab-1043-de-california-que-debe-hacer-un-desarrollador-pequeno/"/>
@@ -5818,7 +5989,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/play-console-toplu-raporlari-son-gunde-sifir-aktif-cihaz-gosteriyor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-console-toplu-raporlari-son-gunde-sifir-aktif-cihaz-gosteriyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
@@ -5827,7 +5998,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-developer-error-paket-adi-ve-sertifika-parmak-izi-eslesmiyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/"/>
@@ -5836,7 +6007,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-games-saved-games-ilerlemeyi-geriye-goturmeyen-birlestirme/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
@@ -5845,7 +6016,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/python-ile-dort-dilli-statik-site-hreflang-ve-site-haritasi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/"/>
@@ -5872,7 +6043,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-daily-puzzles-work-without-a-server/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/"/>
@@ -5881,7 +6052,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tarayicida-oyun-demolari-uygulama-kurallarini-javascripte-tasimak-ve-testler/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/"/>
@@ -5890,12 +6061,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mantener-dos-docenas-de-apps-android-siendo-un-solo-desarrollador/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/manter-duas-duzias-de-apps-android-sendo-um-unico-desenvolvedor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/turn-a-repeated-android-bug-into-a-pre-release-audit-rule/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/telefon-kamerasindan-nabiz-okumak-filtre-tepeler-ve-tahmin-etmemek/</loc>
@@ -5908,7 +6088,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/telefonsuz-app-store-ekran-goruntuleri-robolectric-sahte-gorsel-yukleyici-ve-basliksiz-tarayici/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/telefonsuz-app-store-ekran-goruntuleri-robolectric-sahte-gorsel-yukleyici-ve-basliksiz-tarayici/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/"/>
@@ -5926,7 +6106,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/ucretsiz-metinden-sese-ve-python-ile-anlatimli-blog-videolari/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/ucretsiz-metinden-sese-ve-python-ile-anlatimli-blog-videolari/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/"/>
@@ -5944,7 +6124,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/url-inspection-api-ile-google-hangi-sayfalari-dizine-eklemis-kontrol-et/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/check-which-pages-google-has-indexed-with-the-url-inspection-api/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/url-inspection-api-ile-google-hangi-sayfalari-dizine-eklemis-kontrol-et/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/comprueba-que-paginas-ha-indexado-google-con-la-api-de-inspeccion-de-urls/"/>
@@ -5953,7 +6133,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/"/>
@@ -5971,7 +6151,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/making-3d-mascots-with-only-blender-python-scripts-no-manual-modelling/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-blender-python-betigiyle-3b-maskot-elle-modelleme-yok/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/mascotas-3d-solo-con-scripts-de-python-en-blender-sin-modelar-a-mano/"/>
@@ -5980,7 +6160,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/"/>
@@ -5989,7 +6169,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/reading-crashlytics-from-an-ai-coding-assistant-the-project-folder-trap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yapay-zeka-kod-asistaniyla-crashlytics-okumak-proje-klasoru-tuzagi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/leer-crashlytics-desde-un-asistente-de-codigo-con-ia-la-trampa-de-la-carpeta-del-proyecto/"/>
@@ -6034,7 +6214,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yuruyus-oyununun-saglik-verisini-play-consolede-beyan-etmek/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/declarar-los-datos-de-salud-de-un-juego-de-caminar-en-play-console/"/>
