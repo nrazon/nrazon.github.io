@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/amigo-invisible/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/secret-santa/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/cekilis/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/amigo-invisible/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/amigo-secreto/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/secret-santa/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/cekilis/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/amigo-invisible/"/>
@@ -560,7 +560,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/her-baglantiya-bir-utm-bagimsiz-gelistirici-icin-adlandirma-duzeni/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
@@ -605,7 +605,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-console-bulk-reports-show-zero-active-devices-on-the-latest-day/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/play-console-toplu-raporlari-son-gunde-sifir-aktif-cihaz-gosteriyor/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/los-informes-masivos-de-play-console-muestran-0-dispositivos-activos-el-ultimo-dia/"/>
@@ -888,7 +888,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/cekilis/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/secret-santa/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/cekilis/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/amigo-invisible/"/>
@@ -1904,6 +1904,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pathkins-walking-game/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
@@ -2300,6 +2309,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pentolings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/pinlings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pinlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/plonklings/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/plonklings/"/>
@@ -2640,6 +2658,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pathkins-walking-game/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
@@ -2916,6 +2943,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pentolings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pentolings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pentolings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pinlings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pinlings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/plonklings/</loc>
@@ -4016,6 +4052,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pathkins-walking-game/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
@@ -4313,6 +4358,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pentolings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/pinlings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pinlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/plonklings/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/plonklings/"/>
@@ -4408,7 +4462,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/secret-santa/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/secret-santa/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/cekilis/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/amigo-invisible/"/>
@@ -4662,6 +4716,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pentolings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pentolings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pentolings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/pinlings/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pinlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pinlings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/plonklings/</loc>
@@ -4968,6 +5031,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-resolver-puzles-de-pentominos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-resolver-quebra-cabecas-de-pentominos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-solve-pentomino-puzzles/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/plonklings-nasil-oynanir-tugla-kirma/</loc>

@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('pinlings', 'Pinlings', 'com.pinlings.nesimapps', 'Pinlings'),
     ('cuelings', 'Cuelings', 'com.cuelings.nesimapps', 'Cuelings'),
     ('holelings', 'Holelings', 'com.holelings.nesimapps', 'Holelings'),
     ('plonklings', 'Plonklings', 'com.plonklings.nesimapps', 'Plonklings'),
@@ -33,6 +34,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'pinlings': ('Sevimli lobut karakterleriyle neon bowling: üç salonda rakipleri yen, günlük bulmacayı çöz.',
+                 'Neon bowling with cute pin characters: beat rivals across three lanes and solve the daily puzzle.',
+                 'Bolos de neón con adorables bolos con carita: vence a rivales en tres salones y resuelve el puzle diario.',
+                 'Boliche neon com pinos fofos: vença rivais em três salões e resolva o quebra-cabeça diário.'),
     'cuelings': ('Sevimli bilardo topları: altı salonda 18 maç kazan, günlük bulmaca masasını en az vuruşta temizle.',
                  'Cute pool-ball characters: win 18 matches across six salons and clear the daily puzzle table in as few shots as you can.',
                  'Bolas de billar adorables: gana 18 partidas en seis salones y limpia la mesa-puzle diaria con los menos tiros.',
