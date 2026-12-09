@@ -45,12 +45,16 @@
 <section aria-labelledby="h-shots" class="block">
 <h2 class="h" id="h-shots"><span data-l="tr">Ekran görüntüleri</span></h2>
 <div class="strip">
+<figure class="vid" data-l="tr"><button aria-label="Tanıtım videosunu oynat" class="vidbtn" data-app="pinlings" data-yt="v55anMXDqKg" type="button"><img alt="Pinlings video" height="360" loading="lazy" src="/pinlings/shots/tr/video.jpg" width="640"/><span class="pl"><i></i></span><span class="vl">Tanıtım videosu</span></button></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 1" height="780" loading="lazy" src="/pinlings/shots/tr/01.jpg" width="360"/></div></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 2" height="780" loading="lazy" src="/pinlings/shots/tr/02.jpg" width="360"/></div></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 3" height="780" loading="lazy" src="/pinlings/shots/tr/03.jpg" width="360"/></div></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 4" height="780" loading="lazy" src="/pinlings/shots/tr/04.jpg" width="360"/></div></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 5" height="780" loading="lazy" src="/pinlings/shots/tr/05.jpg" width="360"/></div></figure>
 <figure data-l="tr"><div class="phone"><img alt="Pinlings screenshot 6" height="780" loading="lazy" src="/pinlings/shots/tr/06.jpg" width="360"/></div></figure>
+
+
+
 
 
 
@@ -89,6 +93,8 @@
 </section>
 <footer><span data-l="tr">İletişim</span>: <a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/pinlings/privacy.html"><span data-l="tr">Gizlilik Politikası</span></a> · <a href="/site-privacy.html"><span data-l="tr">Site gizliliği</span></a></footer>
 </main>
+<dialog aria-label="Video" class="vmodal" id="vmodal"><div class="vframe" id="vframe"></div><button aria-label="Close" class="vclose" type="button">✕</button></dialog>
+<script>(function(){var d=document.getElementById("vmodal");if(!d||!d.showModal)return;var f=document.getElementById("vframe");document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".vidbtn");if(b){f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.getAttribute("data-yt")+'?autoplay=1&rel=0&playsinline=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';d.showModal();return;}if(e.target===d||(e.target.classList&&e.target.classList.contains("vclose")))d.close();});d.addEventListener("close",function(){f.innerHTML="";});})();</script>
 <script>
   (function () {
     var today = new Date().toISOString().slice(0, 10);
