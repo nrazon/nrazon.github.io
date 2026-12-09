@@ -1,5 +1,27 @@
 [
  {
+  "slug": "pinlings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "pinlings/icon.png",
+  "names": {
+   "tr": "Pinlings",
+   "en": "Pinlings",
+   "es": "Pinlings",
+   "pt": "Pinlings"
+  },
+  "tint": "#7C3AED",
+  "pkg": "com.pinlings.nesimapps",
+  "desc": {
+   "tr": "Sevimli lobut karakterleriyle neon bowling: üç salonda rakipleri yen, günlük bulmacayı çöz. Google Play'de çok yakında.",
+   "en": "Neon bowling with cute pin characters: beat rivals across three lanes and solve the daily puzzle. Coming soon to Google Play.",
+   "es": "Bolos de neón con adorables bolos con carita: vence a rivales en tres salones y resuelve el puzle diario. Próximamente en Google Play.",
+   "pt": "Boliche neon com pinos fofos: vença rivais em três salões e resolva o quebra-cabeça diário. Em breve no Google Play."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "cuelings",
   "cat": "games",
   "shelf": "arcade",
