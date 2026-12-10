@@ -25,7 +25,7 @@
       "auroracabin_001_t.webp",
       "auroracabin_001.json"
      ],
-     "bytes": 301827
+     "bytes": 301705
     },
     {
      "id": "partyroom_001",
@@ -41,7 +41,7 @@
       "partyroom_001_t.webp",
       "partyroom_001.json"
      ],
-     "bytes": 263453
+     "bytes": 263346
     },
     {
      "id": "skatingpond_001",
@@ -57,7 +57,7 @@
       "skatingpond_001_t.webp",
       "skatingpond_001.json"
      ],
-     "bytes": 243560
+     "bytes": 243453
     },
     {
      "id": "xmasmarket_001",
@@ -73,7 +73,7 @@
       "xmasmarket_001_t.webp",
       "xmasmarket_001.json"
      ],
-     "bytes": 401981
+     "bytes": 401874
     }
    ]
   }
