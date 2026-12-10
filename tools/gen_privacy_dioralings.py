@@ -1,0 +1,81 @@
+# -*- coding: utf-8 -*-
+"""Dioralings gizlilik sayfasini (dioralings/privacy.html) uretir; ortak bolumler (satin alma, cokme, cocuklar, haklar, iletisim)
+ve stil pinlings/privacy.html'den alinir (once o sayfa uretilmis olmali). Oyuna ozgu bolumler asagida
+(koddan dogrulandi 10.12.2026: Analytics.kt, AdMobAds.kt, PlayBilling.kt, MoreGames.kt, AndroidManifest.xml; Play Games / Saved Games YOK).
+Calistir: py -3 -X utf8 tools/gen_privacy_dioralings.py   Yururluk tarihi yayin gununde guncellenir."""
+import io, os, re
+
+G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+src = io.open(os.path.join(G, "pinlings", "privacy.html"), encoding="utf-8").read()
+
+DATE = {"en": "10 December 2026", "tr": "10 Aralık 2026", "es": "10 de diciembre de 2026", "pt": "10 de dezembro de 2026"}
+
+P = {
+    "en": {
+        "intro": 'Dioralings ("the game") has two relaxing games in one, Spot the Difference and Jigsaw Puzzle, played on a collection of cozy miniature scenes. It is made by Nesim Razon, an individual developer ("I", "me"). The game has no accounts; I do not sell any data and I do not operate servers for the game.',
+        "progress": "Your stars, best times, the scenes you have finished, hints you have used or earned, ads-removed status and your settings (sound, vibration) are stored on your phone only; I cannot see them. If Android backup is turned on, Android may include your data in your device backup to your Google account. \"Reset progress\" in Settings erases the progress on the phone. Uninstalling the game or clearing its data deletes the data on your phone.",
+        "ads": 'The game is free and shows ads provided by Google AdMob: an occasional ad between scenes (never while you are playing) and an optional ad you can choose to watch to get an extra hint. To serve and measure ads and to prevent fraud, Google may collect and process information such as your device\'s advertising ID, IP address, approximate location derived from the IP address, device and app information, and how you interact with ads. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. In the European Economic Area, the United Kingdom and Switzerland the game asks for your consent first (Google\'s consent form); you can change your choice in the game under <strong>Settings → Privacy options (shown where consent is required)</strong>.',
+        "stats": "The game sends anonymous events to Google Analytics for Firebase, such as \"scene started\" and \"scene completed\" with the game (spot the difference or puzzle), the scene, the time taken and the stars, and \"hint used\" (free or from an ad). It also records taps on my other games and technical ad events (for example that an ad was shown or failed to load) to help fix ad problems. They are linked to a random installation ID, not to you, and the advertising ID is not collected for analytics.",
+        "more_h": "My other games",
+        "more": "The game downloads the list of my other games and their icons from my website, nesimapps.com. As with any web request, the hosting provider receives your IP address. Tapping a game opens its Google Play page.",
+    },
+    "tr": {
+        "intro": 'Dioralings ("oyun"), sevimli minyatür sahnelerden oluşan bir koleksiyonda oynanan iki rahatlatıcı oyunu, Farkı Bul ve Yapboz\'u, bir arada sunar. Bağımsız geliştirici Nesim Razon ("ben") tarafından yapılmıştır. Oyunda hesap yoktur; hiçbir veriyi satmam ve oyun için sunucu işletmem.',
+        "progress": "Yıldızların, en iyi sürelerin, bitirdiğin sahneler, kullandığın veya kazandığın ipuçları, reklamların kaldırılmış olup olmadığı ve ayarların (ses, titreşim) yalnızca telefonunda saklanır; ben göremem. Android yedekleme açıksa Android verilerini Google hesabına cihaz yedeğinin içine alabilir. Ayarlar'daki \"İlerlemeyi sıfırla\" ilerlemeni telefonda siler. Oyunu kaldırmak veya verilerini temizlemek telefondaki verileri siler.",
+        "ads": 'Oyun ücretsizdir ve Google AdMob reklamları gösterir: sahneler arasında ara sıra bir reklam (oynarken asla) ve ekstra ipucu kazanmak için izlemeyi seçebileceğin isteğe bağlı bir reklam. Reklamları göstermek, ölçmek ve sahtekârlığı önlemek için Google cihazının reklam kimliği, IP adresi, IP adresinden türetilen yaklaşık konum, cihaz ve uygulama bilgileri ve reklamlarla etkileşimin gibi bilgileri toplayıp işleyebilir. Ayrıntılar için <a href="https://policies.google.com/technologies/partner-sites">Google, hizmetlerini kullanan sitelerden veya uygulamalardan elde edilen bilgileri nasıl kullanır</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre\'de oyun önce onayını ister (Google\'ın onay formu); seçimini oyunda <strong>Ayarlar → Gizlilik seçenekleri (onay gereken yerlerde görünür)</strong> bölümünden değiştirebilirsin.',
+        "stats": "Oyun Google Analytics for Firebase'e, hangi oyunda (farkı bul ya da yapboz), hangi sahnede, ne kadar sürede ve kaç yıldızla olduğunu içeren \"sahne başladı\" ve \"sahne tamamlandı\" ile \"ipucu kullanıldı\" (ücretsiz ya da reklamdan) gibi anonim olaylar gönderir. Ayrıca diğer oyunlarıma yapılan dokunuşları ve reklam sorunlarını çözmeye yardım eden teknik reklam olaylarını (örneğin bir reklamın gösterildiğini ya da yüklenemediğini) kaydeder. Bunlar sana değil, rastgele bir kurulum kimliğine bağlıdır ve reklam kimliği analiz için toplanmaz.",
+        "more_h": "Diğer oyunlarım",
+        "more": "Oyun, diğer oyunlarımın listesini ve simgelerini sitem nesimapps.com'dan indirir. Her web isteğinde olduğu gibi barındırma sağlayıcısı IP adresini alır. Bir oyuna dokunmak onun Google Play sayfasını açar.",
+    },
+    "es": {
+        "intro": "Dioralings («el juego») reúne dos juegos relajantes, Encuentra las diferencias y Puzle, que se juegan en una colección de acogedoras escenas en miniatura. Lo ha creado Nesim Razon, desarrollador independiente. El juego no tiene cuentas; no vendo ningún dato y no gestiono servidores para el juego.",
+        "progress": "Tus estrellas, tus mejores tiempos, las escenas que has terminado, las pistas que has usado o ganado, si has quitado los anuncios y tus ajustes (sonido, vibración) se guardan solo en tu teléfono; yo no puedo verlos. Si la copia de seguridad de Android está activada, Android puede incluir tus datos en la copia de tu dispositivo en tu cuenta de Google. «Restablecer progreso» en Ajustes borra el progreso del teléfono. Desinstalar el juego o borrar sus datos elimina los datos del teléfono.",
+        "ads": 'El juego es gratuito y muestra anuncios de Google AdMob: un anuncio ocasional entre escenas (nunca mientras juegas) y un anuncio opcional que puedes decidir ver para conseguir una pista extra. Para mostrar y medir anuncios y prevenir el fraude, Google puede recopilar y procesar información como el ID de publicidad de tu dispositivo, la dirección IP, la ubicación aproximada derivada de la IP, información del dispositivo y de la app y cómo interactúas con los anuncios. Más información en <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google la información de sitios o apps que usan sus servicios</a> y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. En el Espacio Económico Europeo, el Reino Unido y Suiza el juego pide tu consentimiento primero (formulario de consentimiento de Google); puedes cambiar tu elección en el juego en <strong>Ajustes → Opciones de privacidad (visible donde se requiere consentimiento)</strong>.',
+        "stats": "El juego envía eventos anónimos a Google Analytics para Firebase, como «escena iniciada» y «escena completada» con el juego (encuentra las diferencias o puzle), la escena, el tiempo empleado y las estrellas, y «pista usada» (gratuita o de un anuncio). También registra los toques en mis otros juegos y eventos técnicos de anuncios (por ejemplo, que un anuncio se mostró o no se pudo cargar) para ayudar a resolver problemas con los anuncios. Están vinculados a un ID de instalación aleatorio, no a ti, y el ID de publicidad no se recopila para analítica.",
+        "more_h": "Mis otros juegos",
+        "more": "El juego descarga la lista de mis otros juegos y sus iconos desde mi sitio web, nesimapps.com. Como en cualquier petición web, el proveedor de alojamiento recibe tu dirección IP. Al tocar un juego se abre su página de Google Play.",
+    },
+    "pt": {
+        "intro": 'Dioralings ("o jogo") reúne dois jogos relaxantes, Encontre as diferenças e Quebra-cabeça, jogados em uma coleção de cenas em miniatura aconchegantes. Foi criado por Nesim Razon, desenvolvedor independente. O jogo não tem contas; eu não vendo nenhum dado e não opero servidores para o jogo.',
+        "progress": "Suas estrelas, seus melhores tempos, as cenas que você terminou, as dicas que você usou ou ganhou, se os anúncios foram removidos e suas configurações (som, vibração) ficam apenas no seu celular; eu não consigo ver. Se o backup do Android estiver ativado, o Android pode incluir seus dados no backup do dispositivo na sua conta Google. \"Redefinir progresso\" nas Configurações apaga o progresso no celular. Desinstalar o jogo ou limpar seus dados apaga os dados do celular.",
+        "ads": 'O jogo é gratuito e mostra anúncios do Google AdMob: um anúncio ocasional entre as cenas (nunca enquanto você joga) e um anúncio opcional que você pode escolher assistir para ganhar uma dica extra. Para exibir e medir anúncios e prevenir fraudes, o Google pode coletar e processar informações como o ID de publicidade do seu dispositivo, endereço IP, localização aproximada derivada do IP, informações do dispositivo e do app e como você interage com os anúncios. Saiba mais em <a href="https://policies.google.com/technologies/partner-sites">Como o Google usa informações de sites ou apps que usam seus serviços</a> e na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. No Espaço Econômico Europeu, no Reino Unido e na Suíça o jogo pede seu consentimento primeiro (formulário de consentimento do Google); você pode mudar sua escolha no jogo em <strong>Configurações → Opções de privacidade (exibido onde o consentimento é exigido)</strong>.',
+        "stats": "O jogo envia eventos anônimos ao Google Analytics para Firebase, como \"cena iniciada\" e \"cena concluída\" com o jogo (encontre as diferenças ou quebra-cabeça), a cena, o tempo gasto e as estrelas, e \"dica usada\" (grátis ou de um anúncio). Também registra toques nos meus outros jogos e eventos técnicos de anúncios (por exemplo, que um anúncio foi exibido ou falhou ao carregar) para ajudar a resolver problemas com anúncios. Eles são vinculados a um ID de instalação aleatório, não a você, e o ID de publicidade não é coletado para análise.",
+        "more_h": "Meus outros jogos",
+        "more": "O jogo baixa a lista dos meus outros jogos e seus ícones do meu site, nesimapps.com. Como em qualquer pedido na web, o provedor de hospedagem recebe seu endereço IP. Tocar em um jogo abre a página dele no Google Play.",
+    },
+}
+
+
+def section(lang, body):
+    t = P[lang]
+    body = body.replace("Pinlings", "Dioralings")
+    body = re.sub(r'(<p class="meta">[^:<]+: )[^<]+', lambda m: m.group(1) + DATE[lang], body, count=1)
+    # parcalar: giris, ilerleme, reklam, Play Games, satin alma, istatistik, cokme, diger oyunlar, iPhone, cocuklar, haklar, iletisim
+    parts = re.split(r"(?=<h3>)", body)
+    assert len(parts) == 12, (lang, len(parts))
+    head, progress, ads, pgs, buy, stats, crash, more, iphone, kids, rights, contact = parts
+
+    def para(block, text):
+        return re.sub(r"(</h3>\s*<p>).*?(</p>)", lambda m: m.group(1) + text + m.group(2), block, count=1, flags=re.S)
+
+    head, n = re.subn(r"<p>(?!<).*?</p>", lambda m: "<p>" + t["intro"] + "</p>", head, count=1, flags=re.S)
+    assert n == 1, lang
+    assert "Play Games" in pgs and "iPhone" in iphone, lang
+    return "".join([head, para(progress, t["progress"]), para(ads, t["ads"]), buy, para(stats, t["stats"]), crash, para(more, t["more"]), kids, rights, contact])
+
+
+out = src.replace("--bg:#150C3C; --card:#241659; --text:#F4F0FF; --dim:#CFC6F0; --accent:#3CE6F5; --link:#7FD8FF;",
+                  "--bg:#2A1608; --card:#3D2310; --text:#FFF4E8; --dim:#E8D3BE; --accent:#FF8A3D; --link:#FFC38F;")
+for lang in ("en", "tr", "es", "pt"):
+    a = out.index('<section id="%s"' % lang)
+    b = out.index("</section>", a)
+    out = out[:a] + section(lang, out[a:b]) + out[b:]
+out = out.replace("Pinlings", "Dioralings")
+for bad in ("bowling", "bolo", "boliche", "lobut", "pin ", "neon", "Game Center", "iCloud", "Play Games"):
+    for m in re.finditer(bad, out, flags=re.I):
+        print("UYARI: kalan ifade:", out[max(0, m.start() - 60):m.end() + 60].replace("\n", " "))
+
+dst = os.path.join(G, "dioralings")
+os.makedirs(dst, exist_ok=True)
+io.open(os.path.join(dst, "privacy.html"), "w", encoding="utf-8", newline="\n").write(out)
+print("ok", os.path.join(dst, "privacy.html"))

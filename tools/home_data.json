@@ -1,5 +1,27 @@
 [
  {
+  "slug": "dioralings",
+  "cat": "games",
+  "shelf": "puzzle",
+  "icon": "dioralings/icon.png",
+  "names": {
+   "tr": "Dioralings",
+   "en": "Dioralings",
+   "es": "Dioralings",
+   "pt": "Dioralings"
+  },
+  "tint": "#FF8A3D",
+  "pkg": "com.dioralings.nesimapps",
+  "desc": {
+   "tr": "Minik sevimli dünyalarda gizli farkları bul ya da yapbozu tamamla.",
+   "en": "Cozy miniature worlds: spot the hidden differences or build the puzzle.",
+   "es": "Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma el puzle.",
+   "pt": "Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte o quebra-cabeça."
+  },
+  "status": "live",
+  "popular": false
+ },
+ {
   "slug": "pinlings",
   "cat": "games",
   "shelf": "arcade",

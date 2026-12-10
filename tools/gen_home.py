@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(G, "tools"))
 import site_chrome as SC
 LANGS = ("tr", "en", "es", "pt")
 DATA = json.load(open(os.path.join(G, "tools", "home_data.json"), encoding="utf-8"))
-NO_CARD = set()  # ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
+NO_CARD = {"dioralings"}  # Dioralings yayin gunu cikarilir; status live ama kart yok. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 for _a in DATA:  # yayına çıkınca (status: live) 'çok yakında' içermeyen metin kullanılır
     if _a.get("status") == "live" and _a.get("desc_live"):
         _a["desc"] = _a["desc_live"]
@@ -451,7 +451,7 @@ def build(preview):
 
 ''' if soon else ""
     privacy_links = "".join(
-        f'<li><a href="{a["slug"]}/privacy.html">{esc(a["names"]["en"])}</a></li>' for a in DATA)
+        f'<li><a href="{a["slug"]}/privacy.html">{esc(a["names"]["en"])}</a></li>' for a in DATA if a["slug"] not in NO_CARD)
     bar_html = SC.bar(
         f'<a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="#about">{L(T["nav_about"])}</a>',
         '<div class="lang" role="group" aria-label="Language / Dil">' + "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in LANGS) + '</div>',
