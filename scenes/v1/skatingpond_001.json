@@ -1,0 +1,108 @@
+{
+ "id": "skatingpond_001",
+ "theme": "skatingpond",
+ "title": "Buz pateni göleti",
+ "seed": 1,
+ "w": 1280,
+ "h": 960,
+ "diffs": [
+  {
+   "kind": "recolor",
+   "obj": "center skater hat",
+   "cx": 0.4727,
+   "cy": 0.6464,
+   "r": 0.0435
+  },
+  {
+   "kind": "recolor",
+   "obj": "right skater hat",
+   "cx": 0.6938,
+   "cy": 0.6313,
+   "r": 0.0481
+  },
+  {
+   "kind": "recolor",
+   "obj": "kiosk awning",
+   "cx": 0.2141,
+   "cy": 0.3781,
+   "r": 0.0996
+  },
+  {
+   "kind": "recolor",
+   "obj": "bench blanket",
+   "cx": 0.8559,
+   "cy": 0.5458,
+   "r": 0.0624
+  },
+  {
+   "kind": "remove",
+   "obj": "kiosk snowman",
+   "cx": 0.2908,
+   "cy": 0.5512,
+   "r": 0.04
+  },
+  {
+   "kind": "recolor",
+   "obj": "left bench blanket",
+   "cx": 0.1609,
+   "cy": 0.5625,
+   "r": 0.04
+  }
+ ],
+ "gate": {
+  "ok": true,
+  "diffs": [
+   {
+    "i": 0,
+    "kind": "recolor",
+    "obj": "center skater hat",
+    "px": 5545,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 1,
+    "kind": "recolor",
+    "obj": "right skater hat",
+    "px": 4156,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 2,
+    "kind": "recolor",
+    "obj": "kiosk awning",
+    "px": 17356,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 3,
+    "kind": "recolor",
+    "obj": "bench blanket",
+    "px": 12526,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 4,
+    "kind": "remove",
+    "obj": "kiosk snowman",
+    "px": 4529,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 5,
+    "kind": "recolor",
+    "obj": "left bench blanket",
+    "px": 4385,
+    "need": 60,
+    "ok": true
+   }
+  ],
+  "unexplained_frac": 0.0,
+  "unexplained_ok": true,
+  "count_ok": true
+ }
+}

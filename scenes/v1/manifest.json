@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "pack_winter",
+   "title": {
+    "en": "Winter lights",
+    "tr": "Kış ışıkları",
+    "es": "Luces de invierno",
+    "pt": "Luzes de inverno"
+   },
+   "version": 1,
+   "scenes": [
+    {
+     "id": "auroracabin_001",
+     "title": {
+      "en": "Northern lights cabin",
+      "tr": "Kutup ışıkları kulübesi",
+      "es": "Cabaña de la aurora boreal",
+      "pt": "Cabana da aurora boreal"
+     },
+     "files": [
+      "auroracabin_001_a.webp",
+      "auroracabin_001_b.webp",
+      "auroracabin_001_t.webp",
+      "auroracabin_001.json"
+     ],
+     "bytes": 301827
+    },
+    {
+     "id": "partyroom_001",
+     "title": {
+      "en": "New Year's party room",
+      "tr": "Yılbaşı salonu",
+      "es": "Salón de fiesta de Año Nuevo",
+      "pt": "Salão da festa de Ano Novo"
+     },
+     "files": [
+      "partyroom_001_a.webp",
+      "partyroom_001_b.webp",
+      "partyroom_001_t.webp",
+      "partyroom_001.json"
+     ],
+     "bytes": 263453
+    },
+    {
+     "id": "skatingpond_001",
+     "title": {
+      "en": "Ice skating pond",
+      "tr": "Buz pateni göleti",
+      "es": "Estanque de patinaje sobre hielo",
+      "pt": "Lago de patinação no gelo"
+     },
+     "files": [
+      "skatingpond_001_a.webp",
+      "skatingpond_001_b.webp",
+      "skatingpond_001_t.webp",
+      "skatingpond_001.json"
+     ],
+     "bytes": 243560
+    },
+    {
+     "id": "xmasmarket_001",
+     "title": {
+      "en": "Christmas market",
+      "tr": "Noel pazarı",
+      "es": "Mercado navideño",
+      "pt": "Mercado de Natal"
+     },
+     "files": [
+      "xmasmarket_001_a.webp",
+      "xmasmarket_001_b.webp",
+      "xmasmarket_001_t.webp",
+      "xmasmarket_001.json"
+     ],
+     "bytes": 401981
+    }
+   ]
+  }
+ ]
+}

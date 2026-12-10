@@ -1,0 +1,108 @@
+{
+ "id": "partyroom_001",
+ "theme": "partyroom",
+ "title": "Yılbaşı salonu",
+ "seed": 1,
+ "w": 1280,
+ "h": 960,
+ "diffs": [
+  {
+   "kind": "recolor",
+   "obj": "left hat",
+   "cx": 0.2067,
+   "cy": 0.6073,
+   "r": 0.0492
+  },
+  {
+   "kind": "recolor",
+   "obj": "front hat",
+   "cx": 0.334,
+   "cy": 0.6589,
+   "r": 0.0553
+  },
+  {
+   "kind": "recolor",
+   "obj": "right hat",
+   "cx": 0.6207,
+   "cy": 0.7177,
+   "r": 0.0671
+  },
+  {
+   "kind": "recolor",
+   "obj": "cake",
+   "cx": 0.5332,
+   "cy": 0.5271,
+   "r": 0.062
+  },
+  {
+   "kind": "recolor",
+   "obj": "far right creature",
+   "cx": 0.8711,
+   "cy": 0.6953,
+   "r": 0.0544
+  },
+  {
+   "kind": "remove",
+   "obj": "disco ball",
+   "cx": 0.5023,
+   "cy": 0.1068,
+   "r": 0.0544
+  }
+ ],
+ "gate": {
+  "ok": true,
+  "diffs": [
+   {
+    "i": 0,
+    "kind": "recolor",
+    "obj": "left hat",
+    "px": 5272,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 1,
+    "kind": "recolor",
+    "obj": "front hat",
+    "px": 4478,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 2,
+    "kind": "recolor",
+    "obj": "right hat",
+    "px": 6700,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 3,
+    "kind": "recolor",
+    "obj": "cake",
+    "px": 6412,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 4,
+    "kind": "recolor",
+    "obj": "far right creature",
+    "px": 5598,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 5,
+    "kind": "remove",
+    "obj": "disco ball",
+    "px": 6976,
+    "need": 60,
+    "ok": true
+   }
+  ],
+  "unexplained_frac": 0.0,
+  "unexplained_ok": true,
+  "count_ok": true
+ }
+}

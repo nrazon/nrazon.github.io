@@ -1,0 +1,108 @@
+{
+ "id": "xmasmarket_001",
+ "theme": "xmasmarket",
+ "title": "Noel pazarı",
+ "seed": 1,
+ "w": 1280,
+ "h": 960,
+ "diffs": [
+  {
+   "kind": "recolor",
+   "obj": "left hat",
+   "cx": 0.332,
+   "cy": 0.6823,
+   "r": 0.0599
+  },
+  {
+   "kind": "recolor",
+   "obj": "right small hat",
+   "cx": 0.6477,
+   "cy": 0.6781,
+   "r": 0.0751
+  },
+  {
+   "kind": "recolor",
+   "obj": "right awning",
+   "cx": 0.8637,
+   "cy": 0.3469,
+   "r": 0.1236
+  },
+  {
+   "kind": "recolor",
+   "obj": "tree star",
+   "cx": 0.5105,
+   "cy": 0.1396,
+   "r": 0.04
+  },
+  {
+   "kind": "recolor",
+   "obj": "gift box",
+   "cx": 0.2559,
+   "cy": 0.8484,
+   "r": 0.0485
+  },
+  {
+   "kind": "recolor",
+   "obj": "wreath",
+   "cx": 0.0691,
+   "cy": 0.488,
+   "r": 0.0645
+  }
+ ],
+ "gate": {
+  "ok": true,
+  "diffs": [
+   {
+    "i": 0,
+    "kind": "recolor",
+    "obj": "left hat",
+    "px": 9377,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 1,
+    "kind": "recolor",
+    "obj": "right small hat",
+    "px": 13271,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 2,
+    "kind": "recolor",
+    "obj": "right awning",
+    "px": 46714,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 3,
+    "kind": "recolor",
+    "obj": "tree star",
+    "px": 5095,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 4,
+    "kind": "recolor",
+    "obj": "gift box",
+    "px": 4924,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 5,
+    "kind": "recolor",
+    "obj": "wreath",
+    "px": 14026,
+    "need": 60,
+    "ok": true
+   }
+  ],
+  "unexplained_frac": 0.0,
+  "unexplained_ok": true,
+  "count_ok": true
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "auroracabin_001",
+ "theme": "auroracabin",
+ "title": "Kutup ışıkları kulübesi",
+ "seed": 1,
+ "w": 1280,
+ "h": 960,
+ "diffs": [
+  {
+   "kind": "recolor",
+   "obj": "left hat",
+   "cx": 0.3635,
+   "cy": 0.6661,
+   "r": 0.0468
+  },
+  {
+   "kind": "recolor",
+   "obj": "right hat",
+   "cx": 0.6141,
+   "cy": 0.6557,
+   "r": 0.0507
+  },
+  {
+   "kind": "remove",
+   "obj": "sled gifts",
+   "cx": 0.1754,
+   "cy": 0.6917,
+   "r": 0.062
+  },
+  {
+   "kind": "recolor",
+   "obj": "sauna door",
+   "cx": 0.7406,
+   "cy": 0.5875,
+   "r": 0.092
+  },
+  {
+   "kind": "recolor",
+   "obj": "chimney",
+   "cx": 0.5812,
+   "cy": 0.326,
+   "r": 0.0464
+  },
+  {
+   "kind": "recolor",
+   "obj": "left husky",
+   "cx": 0.2951,
+   "cy": 0.7297,
+   "r": 0.0479
+  },
+  {
+   "kind": "recolor",
+   "obj": "bonfire logs",
+   "cx": 0.5121,
+   "cy": 0.7974,
+   "r": 0.0612
+  }
+ ],
+ "gate": {
+  "ok": true,
+  "diffs": [
+   {
+    "i": 0,
+    "kind": "recolor",
+    "obj": "left hat",
+    "px": 7483,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 1,
+    "kind": "recolor",
+    "obj": "right hat",
+    "px": 8670,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 2,
+    "kind": "remove",
+    "obj": "sled gifts",
+    "px": 7699,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 3,
+    "kind": "recolor",
+    "obj": "sauna door",
+    "px": 35347,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 4,
+    "kind": "recolor",
+    "obj": "chimney",
+    "px": 5783,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 5,
+    "kind": "recolor",
+    "obj": "left husky",
+    "px": 9480,
+    "need": 60,
+    "ok": true
+   },
+   {
+    "i": 6,
+    "kind": "recolor",
+    "obj": "bonfire logs",
+    "px": 8970,
+    "need": 60,
+    "ok": true
+   }
+  ],
+  "unexplained_frac": 0.0,
+  "unexplained_ok": true,
+  "count_ok": true
+ }
+}
