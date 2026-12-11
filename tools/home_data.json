@@ -13,13 +13,19 @@
   "tint": "#7B5CD6",
   "pkg": "com.knotlings.nesimapps",
   "desc": {
+   "tr": "Sevimli Knotling'leri sürükle, ipleri çöz: 20 dünyada 300 rahatlatıcı bulmaca. Google Play'de çok yakında.",
+   "en": "Drag the cute Knotlings and untangle the ropes: 300 relaxing puzzles in 20 worlds. Coming soon to Google Play.",
+   "es": "Arrastra a los adorables Knotlings y desenreda las cuerdas: 300 puzles relajantes en 20 mundos. Próximamente en Google Play.",
+   "pt": "Arraste os Knotlings fofos e desembarace as cordas: 300 quebra-cabeças relaxantes em 20 mundos. Em breve no Google Play."
+  },
+  "status": "soon",
+  "popular": false,
+  "desc_live": {
    "tr": "Sevimli Knotling'leri sürükle, ipleri çöz: 20 dünyada 300 rahatlatıcı bulmaca.",
    "en": "Drag the cute Knotlings and untangle the ropes: 300 relaxing puzzles in 20 worlds.",
    "es": "Arrastra a los adorables Knotlings y desenreda las cuerdas: 300 puzles relajantes en 20 mundos.",
    "pt": "Arraste os Knotlings fofos e desembarace as cordas: 300 quebra-cabeças relaxantes em 20 mundos."
-  },
-  "status": "live",
-  "popular": false
+  }
  },
  {
   "slug": "dioralings",
