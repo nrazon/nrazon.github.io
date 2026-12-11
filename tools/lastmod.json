@@ -1344,28 +1344,28 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "ad9bb36c1072d3c1a462a09ee4cc9372",
-  "date": "2026-12-09"
+  "hash": "82550cfc72c072299f008e645f11891b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/agecalculator/": {
-  "hash": "b577fbb3412667accdc79f067b1d6792",
-  "date": "2026-12-09"
+  "hash": "fbc2049d1d24df48488e4a3ba5bc06bd",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/anthemcanada/": {
-  "hash": "92cca46ba41829b570e9881ea01e226a",
-  "date": "2026-12-09"
+  "hash": "93728ab67b19c9e9d913530a9ff5ba9b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/anthemturkey/": {
-  "hash": "3be4d679048d07835e5676bebcf1b084",
-  "date": "2026-12-09"
+  "hash": "dc05f697e308d479ffaf5c6ef841b454",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/astrolings/": {
-  "hash": "dbfaae5c15df4480954f9cec5c99e247",
-  "date": "2026-12-09"
+  "hash": "420b1bea3dbea71a8af37b2907e567e4",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/beamies/": {
-  "hash": "739dbc84c232ef40c832d6a1c7d4371b",
-  "date": "2026-12-09"
+  "hash": "a8d9dfb5df68e021410cb2ab4fe1ebe8",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/blog/": {
   "hash": "e1c98acc84e612febe3524700495c98b",
@@ -1452,8 +1452,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/": {
-  "hash": "1a4f70ff247125b8f6ab93406d63e763",
-  "date": "2026-12-09"
+  "hash": "14a5502970d16e10f3e9a187f9d5a94b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/blog/serverless-remote-list-for-more-games-one-json-file-on-github-pages/": {
   "hash": "97ea7bc76b4f0a7ba7b7b58480c128e7",
@@ -1480,36 +1480,36 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/bmicalculator/": {
-  "hash": "9437bae0e295cb8a64cf323862235360",
-  "date": "2026-12-09"
+  "hash": "d8b05ef15b1e6994aca7b45950e44e7b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/brassline/": {
   "hash": "4970c151064c7232aeb1038ab0c0c795",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/calisan/": {
-  "hash": "c3fb91c7cca51491cc6114fc7a331e3b",
-  "date": "2026-12-09"
+  "hash": "a1979a399452718db59460cb3fb549b7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/cardles/": {
-  "hash": "a48a29ad27df134408638fe7172c9ddd",
-  "date": "2026-12-09"
+  "hash": "18cddb8d372d031e8f61d102856a87c7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/cubbles/": {
-  "hash": "9679f1dcd674906bf728f6e5fd28bd83",
-  "date": "2026-12-09"
+  "hash": "9299f6cafdf961a868d8a27adba839c8",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/": {
-  "hash": "1b8dd3eac828a078e370a6cef56b4ace",
-  "date": "2026-12-09"
+  "hash": "fa775966f5403d99c2b9185b71d60aa5",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/agecalculator/": {
-  "hash": "ceb5b8240b11afd8877acca03a1d162a",
-  "date": "2026-12-09"
+  "hash": "6d413b4e04332899cfa4f3c885210b66",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/beamies/": {
-  "hash": "1ba58e3d9b6d9bfa3a70c7b10a348290",
-  "date": "2026-12-09"
+  "hash": "6ba6a5f08e2692992ca81d312ff3422e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/blog/": {
   "hash": "40f43d0e0cf383fa0934d16eced0554e",
@@ -1624,28 +1624,28 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/bmicalculator/": {
-  "hash": "ac79d4eaf53b00f293558eaa2b609b85",
-  "date": "2026-12-09"
+  "hash": "9d2aede337f60abfefa79adaacd9261f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/brassline/": {
   "hash": "dde61c57bb81161c203084be44c2c726",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/cardles/": {
-  "hash": "209c2165bd0a53fd8608019a8b07c9f4",
-  "date": "2026-12-09"
+  "hash": "82f98b64b7c4cf6023472431419e9106",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/cubbles/": {
-  "hash": "f4184a07ece53b2d51213fcea8ae28e9",
-  "date": "2026-12-09"
+  "hash": "487e5cd827744027e89ed91aa3c57d81",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/game2048/": {
-  "hash": "1690e0b4ac8c861025e37c08e0274c54",
-  "date": "2026-12-09"
+  "hash": "0b4491167c0906790978606290924c26",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/grumblings/": {
-  "hash": "d677949359a276a2a7cd0563c7de43b7",
-  "date": "2026-12-09"
+  "hash": "8b1d19ebb04bf33d104f78990ee271ac",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/": {
   "hash": "82c4d2aacde720582e150a3899a4b640",
@@ -1776,52 +1776,52 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/logiclings/": {
-  "hash": "afa70a0df8c43d2364920e8d9b71e67a",
-  "date": "2026-12-09"
+  "hash": "7cc96de3172c03b37110024bd9427843",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/nudgelings/": {
-  "hash": "8d24c64b04353ca46300a06b0fcc4006",
-  "date": "2026-12-09"
+  "hash": "a9ad381977b3e76f865d65013f84d09c",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/nuzzlings/": {
-  "hash": "0247d34004c5dd865992b6d4634bf6e1",
-  "date": "2026-12-09"
+  "hash": "49ac9ea654a706029f7f37227d845222",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/pentolings/": {
-  "hash": "cb31564a45eec12afb67764c544d0a29",
-  "date": "2026-12-09"
+  "hash": "67f9bfe6194f51d066a0363bcc6ba564",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/sliplines/": {
-  "hash": "4595003ccf17139403320e31a928b082",
-  "date": "2026-12-09"
+  "hash": "6c41974a6aa2bdbcddcd88bef69ee66e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/tictactoe/": {
-  "hash": "7087be52c7a42c68851ae883fb21fa95",
-  "date": "2026-12-09"
+  "hash": "3e5111e96c4d7b520beaf83c81eefed7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/tilelings/": {
-  "hash": "bba61ebce88e4d42090b15472f95b606",
-  "date": "2026-12-09"
+  "hash": "a4ba2178ea40652cef2f2f6028324f65",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/tombalings/": {
-  "hash": "83306493b68ef45f689c580e59382a07",
-  "date": "2026-12-09"
+  "hash": "9e257cbd5666e2108a221981b31cef0f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/whereami/": {
-  "hash": "a0ff4efa3e1e4bdf86ad5fd0d0f07545",
-  "date": "2026-12-09"
+  "hash": "0e639eca57b8459f0b2dfe5d2ae34449",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/fr/anthemcanada/": {
-  "hash": "8d52f81ef1781f4a6419edb11da958af",
-  "date": "2026-12-09"
+  "hash": "25e99b9a8df88f5baac88f21eda4cd1c",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/game2048/": {
-  "hash": "1a22435e50fe0740e245d8defdabfd00",
-  "date": "2026-12-09"
+  "hash": "ef4ad86f383a3f0a07d3823daece3bb7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/grumblings/": {
-  "hash": "4fe78d989a9c6f97eadc8f498d537aad",
-  "date": "2026-12-09"
+  "hash": "5e9fdb94d5718eb780ac94ffd81fc320",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/guides/": {
   "hash": "51b05661bc3aeecb70fa76fea47ea73f",
@@ -1952,40 +1952,40 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/haftasonum/": {
-  "hash": "a2590773cf3a6725abfdc50b5531b6dd",
-  "date": "2026-12-09"
+  "hash": "f87304b436166694dba9f71371328e56",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/logiclings/": {
-  "hash": "090f36f0fec787c80de3ddd43315e69d",
-  "date": "2026-12-09"
+  "hash": "2731c7e187113477d7cc517767d12545",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/medyafobi/": {
-  "hash": "e50f65ae374dfa17801bbc899e5f1347",
-  "date": "2026-12-09"
+  "hash": "8a516fa78e8c3220067e381210d53d37",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/nudgelings/": {
-  "hash": "fa94131cf19fad861b085d6a4f91b4ab",
-  "date": "2026-12-09"
+  "hash": "043cb53c44af143b955ffc0d6db8e1c6",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/nuzzlings/": {
-  "hash": "a0923d31f0c369d51924428b5ebc125f",
-  "date": "2026-12-09"
+  "hash": "49c3e99f66358589037969b9f33cd83e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pentolings/": {
-  "hash": "d0f7bfd2eab4894a30c1609fde0bf9fb",
-  "date": "2026-12-09"
+  "hash": "dbad1b54f447b4571b31a489f37ff8a7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/": {
-  "hash": "948dfa30587d56179652fe1bf5af52c4",
-  "date": "2026-12-09"
+  "hash": "08aa656a2b5d19de0605b8f871409d9b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/agecalculator/": {
-  "hash": "84e772fabfe20a7dae9859529b23b429",
-  "date": "2026-12-09"
+  "hash": "72e5eac535b8c536bdc7a9c9af19d90f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/beamies/": {
-  "hash": "bb60215d22e762ff18de2e81aae02e9c",
-  "date": "2026-12-09"
+  "hash": "e0f4ec6f35ac34303af6f9e026f810df",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/blog/": {
   "hash": "76d6446652ca8d01b6f063633b14c171",
@@ -2100,28 +2100,28 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/pt/bmicalculator/": {
-  "hash": "3c95e23573f8f9fa915e6a9230d8156f",
-  "date": "2026-12-09"
+  "hash": "f8940ad67482a17d466e304fb9ae6916",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/brassline/": {
   "hash": "8c3ae667c7116ab0e64e5dbe469e12cd",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/pt/cardles/": {
-  "hash": "d070a36f79e3d7326cda533cc1eadbdc",
-  "date": "2026-12-09"
+  "hash": "034cca68ed777ea99c215710bd9de89f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/cubbles/": {
-  "hash": "c5ab95c19a95f940ec2b99a385516feb",
-  "date": "2026-12-09"
+  "hash": "aff78a11829d56c161eb1c48b1bbf511",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/game2048/": {
-  "hash": "fb5999c5e6fd6a4fad23363afaf2c57a",
-  "date": "2026-12-09"
+  "hash": "d0ccc866be3aef9192c41b3e230e8df0",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/grumblings/": {
-  "hash": "a8e0b5ae44369dc5695805d5af963ba5",
-  "date": "2026-12-09"
+  "hash": "c7e9c70d2b922fb1b770a6350ebac1ba",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/guias/": {
   "hash": "3bf3046c6353b8f874cccda1ed683480",
@@ -2252,120 +2252,120 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/pt/logiclings/": {
-  "hash": "7c79c37f49fddd69f713be53bd170813",
-  "date": "2026-12-09"
+  "hash": "9cf1883161e571efa5d1dc059c3c9f7f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/nudgelings/": {
-  "hash": "d2eb278f01448bf5a3eaf1f34c113399",
-  "date": "2026-12-09"
+  "hash": "b157a711db7d8dd9d15220af0f161e65",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/nuzzlings/": {
-  "hash": "8dd34beba9ff376d5c70d94692d44ea6",
-  "date": "2026-12-09"
+  "hash": "bce6191aebdb8063847fdf54f9ed47a9",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/pentolings/": {
-  "hash": "b370fda30576355dacdd429f227bece8",
-  "date": "2026-12-09"
+  "hash": "5fab5b1fd68744564c93bdfd4383fbb5",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/sliplines/": {
-  "hash": "006c0a9a9814c9aa4e8d05d376118a3c",
-  "date": "2026-12-09"
+  "hash": "ca40b543178add394898f1e099826340",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/tictactoe/": {
-  "hash": "81d983a80d4c64de429633632ef8fd42",
-  "date": "2026-12-09"
+  "hash": "bf350b4a8cc62af96534b87607d5b1fc",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/tilelings/": {
-  "hash": "2e54523bf41328667ea6eb324ca64cca",
-  "date": "2026-12-09"
+  "hash": "26bb84c5956fac3b3bb9d502d0fffc8e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/tombalings/": {
-  "hash": "1c8d8b9b4838f51e337bfe3e0e153c66",
-  "date": "2026-12-09"
+  "hash": "276cce6f07012fb6f8c878966ad92ac3",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/whereami/": {
-  "hash": "1cd6669f38d48fa11417a97f90f2a7fa",
-  "date": "2026-12-09"
+  "hash": "55548b56b0384bafa2711f0969912bba",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/sansoyunlari/": {
-  "hash": "3572583efd3ae49f576b84d4132a30a9",
-  "date": "2026-12-09"
+  "hash": "82da4bd3d49fae631a7597529c1a5f92",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/sliplines/": {
-  "hash": "1d0ee48758eccb69a7a7c81c5b85550e",
-  "date": "2026-12-09"
+  "hash": "9b7f439c4574ae89363185b6edeb6a33",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/sondepremler/": {
-  "hash": "897f17d1f5a9e8cdd5a3f6af0c3ba615",
-  "date": "2026-12-09"
+  "hash": "c0ea40cfc90d2c8121e85710d66dc063",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tictactoe/": {
-  "hash": "13d2dfabb0c221ee615890d64e1e7592",
-  "date": "2026-12-09"
+  "hash": "903364e586394719b12f6dc456d23d6d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tilelings/": {
-  "hash": "c5f8d15ac389ee21aee4be395921b92e",
-  "date": "2026-12-09"
+  "hash": "3d97a3b4eb62e59f8f87a2ba9468373d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tombalings/": {
-  "hash": "740a0658fb7c6126ed6423e41446044c",
-  "date": "2026-12-09"
+  "hash": "621f56121e6b87624f70541b78c40fbf",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/": {
-  "hash": "70fe87e2d115ffd8ffa1c80c02361af1",
-  "date": "2026-12-09"
+  "hash": "a9292bf78fca4e4f4781a86dc00b9e59",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/agecalculator/": {
-  "hash": "c853723aacb515683388cf4e519e6d61",
-  "date": "2026-12-09"
+  "hash": "74dc6c36745ff03b1fbe001f4be75e9e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/anthemturkey/": {
-  "hash": "7c7b1e75fd2e0ac3f0f614106c238524",
-  "date": "2026-12-09"
+  "hash": "5513d526c81453426c529d0c890c9624",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/beamies/": {
-  "hash": "d41d945025d922aa5c5d8902fcc8e3d6",
-  "date": "2026-12-09"
+  "hash": "9d14a1879726da4b64558ab68bf97d95",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/bmicalculator/": {
-  "hash": "c09f6cda380e0ca84551e994916e6639",
-  "date": "2026-12-09"
+  "hash": "4dfe84ae403337a5302245a21209dc1d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/brassline/": {
   "hash": "2a3b2a2dd5e08bf2f8ad48aa50522325",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/tr/cardles/": {
-  "hash": "ec9f2ac5aad7c3eec10d8033d13025bf",
-  "date": "2026-12-09"
+  "hash": "0152c2b6b76b626aa5ad3c7cb70f6f85",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/cubbles/": {
-  "hash": "145b97fef36ba01730c24c9f527fd79c",
-  "date": "2026-12-09"
+  "hash": "311e6c3a63d504f43dcdea05f8ce3a9a",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/game2048/": {
-  "hash": "22dc7e4220feac31c70748d81ebfe61c",
-  "date": "2026-12-09"
+  "hash": "8a873c6d682729372f262e95f61c7fef",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/grumblings/": {
-  "hash": "d5aac99463cf418c8d5377eef71e2fc2",
-  "date": "2026-12-09"
+  "hash": "e36fecc69416552700afa98506c484ad",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/logiclings/": {
-  "hash": "170bc4bf4fe96e8d27fa674bbd067c8f",
-  "date": "2026-12-09"
+  "hash": "fef6f9af707b79c2f8c81400b34cab82",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/nudgelings/": {
-  "hash": "bd3b81d59ed17283d0a4e35b739ebee4",
-  "date": "2026-12-09"
+  "hash": "6803eb0e777145e2c7471ebe11234ea0",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/nuzzlings/": {
-  "hash": "26097c61e871ece37ea402b65d89d100",
-  "date": "2026-12-09"
+  "hash": "f342e4020e328296c5bd8c58b4fa38b5",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/pentolings/": {
-  "hash": "7414ba02e021bdaf48c8b07327141282",
-  "date": "2026-12-09"
+  "hash": "f306010915d943b2641cb0867c710a5d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/rehber/": {
   "hash": "fd053703dc8d3195666800c544c3d479",
@@ -2496,28 +2496,28 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/tr/sliplines/": {
-  "hash": "af6d86e8ddf892fcfa7b4b74c626c33e",
-  "date": "2026-12-09"
+  "hash": "8b021a1e7e36e4e78c168e8ac467052e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/sondepremler/": {
-  "hash": "2358c8a76f2367f9c4a13772410fce57",
-  "date": "2026-12-09"
+  "hash": "9728ee64e27cbb5321c30fcd0790fbc1",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/tictactoe/": {
-  "hash": "fd540e32eaebd57c1f486e6dfecb6126",
-  "date": "2026-12-09"
+  "hash": "270f252f016d2883e31ba89213c6cddc",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/tilelings/": {
-  "hash": "ba4a089196a86fc1aa73ff486bbb3c85",
-  "date": "2026-12-09"
+  "hash": "8e0c05f95f0ff751c919722f039483ef",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/tombalings/": {
-  "hash": "9fae8d0292a7a8fa0e10c1418c2a25e8",
-  "date": "2026-12-09"
+  "hash": "e5caaf1d1227e74e1413f783ed8ea5f9",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/whereami/": {
-  "hash": "5983d636cd8adcbfb4330b40563e9906",
-  "date": "2026-12-09"
+  "hash": "31f03a48efc2f4b7b02e80019e6f35bd",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/yazilar/": {
   "hash": "6268c1ac35ebf32cd4414f61ce5e8207",
@@ -2644,52 +2644,52 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/turksail/": {
-  "hash": "bc755bfe13e0b7f2c08b16d220b5eddb",
-  "date": "2026-12-09"
+  "hash": "695c942f7a513386300ccbfae09a88af",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/uzaygunlugu/": {
-  "hash": "7aba4763e76e2a5642df1881fe792f90",
-  "date": "2026-12-09"
+  "hash": "8f9de639b61e9aeb4e56552e20bc0302",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/whereami/": {
-  "hash": "dce42bbcec207568d7f09bb35d08454d",
-  "date": "2026-12-09"
+  "hash": "614cadf059f5f86fbb79911acaffedd7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/cekilis/": {
   "hash": "adbb17391c21523328ee6676d1a52d16",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/pulselings/": {
-  "hash": "86bb400134f9050ab4875b7fa77c231a",
-  "date": "2026-12-09"
+  "hash": "6c4a9c572e3d220224ed9c2275d4d81f",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/pulselings/": {
-  "hash": "69b6e6c9517e0e63692848b3ac56bbb9",
-  "date": "2026-12-09"
+  "hash": "3ff2d1efc961f7ccf7b5022240f29f55",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pulselings/": {
-  "hash": "f7a9ab01f55a7d3b58cf07545ff642ed",
-  "date": "2026-12-09"
+  "hash": "0d6397e1a5e0aa15b1c413e9fcc0938a",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/pulselings/": {
-  "hash": "ee64ff3ffef408cef9e12406a509609d",
-  "date": "2026-12-09"
+  "hash": "838656a0c8a3f056d2ed563c2bc41dc3",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/snowlings/": {
-  "hash": "f49ed81af122441feec1ad8ef5627c42",
-  "date": "2026-12-09"
+  "hash": "06ebb9e44d15a6f8044631aa23d2459e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/snowlings/": {
-  "hash": "fc0f3bdde3a8b8b9aff1e302d919b83d",
-  "date": "2026-12-09"
+  "hash": "b9d86c2239f164c47c533b61679017d7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/snowlings/": {
-  "hash": "949a72c44bc56bd8853b5cbf6575a8c4",
-  "date": "2026-12-09"
+  "hash": "986fe23e59b123a71e1444ca2bf4bdc6",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/snowlings/": {
-  "hash": "39371571f86b0f54b22bb9bf2ec82eba",
-  "date": "2026-12-09"
+  "hash": "899cb563ee2387006b93cbf4b24ca656",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/yazilar/online-yilbasi-cekilisi-nasil-yapilir-gizli-hediye-arkadasi/": {
   "hash": "0a953616af0e57426f3c31c23aaf9cfa",
@@ -2876,8 +2876,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/": {
-  "hash": "679bf7fa1180acf9db82736562138931",
-  "date": "2026-12-09"
+  "hash": "5972156ca0c8cb7d818f11c5fe4a3eb9",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/blog/narrated-blog-videos-with-free-text-to-speech-and-python/": {
   "hash": "3649966d6bc07682a86f86956cd98595",
@@ -2888,8 +2888,8 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/": {
-  "hash": "a510e23c6d6af3eae99933074169818e",
-  "date": "2026-12-09"
+  "hash": "726b36edbd9e3961a03c3e47e579b191",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/": {
   "hash": "8b371c47ce3f74cbfd96f49e5bdcfd9c",
@@ -3028,20 +3028,20 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/slinglings/": {
-  "hash": "3973fc0c52e133746f4721427848d9c1",
-  "date": "2026-12-09"
+  "hash": "206793cf43de6d688dddb97424c4fc78",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/slinglings/": {
-  "hash": "da61d23aaaff829dde580f003a1095da",
-  "date": "2026-12-09"
+  "hash": "193e32c4a2692a22b4694b18eb7c25d2",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/slinglings/": {
-  "hash": "6d93c48fa0ae1e036654cd326a4ea991",
-  "date": "2026-12-09"
+  "hash": "0ae79c3d6532491a5f3a71b9cbaa4332",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/slinglings/": {
-  "hash": "a3873f0f07621cf7f3bb6fd1ec773ddf",
-  "date": "2026-12-09"
+  "hash": "3c429d98aec5f85c95ca3330dff01a82",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/blog/ads-in-kotlin-multiplatform-shared-interface-platform-shell/": {
   "hash": "ae38f50f6d31a850c30a9645045e8c4f",
@@ -3444,20 +3444,20 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/flowlings/": {
-  "hash": "50dfbff83c6756c15335ae87d04e26af",
-  "date": "2026-12-09"
+  "hash": "47388fbd14d161939672d24f44c82c3c",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/flowlings/": {
-  "hash": "25fa996954d45f58cda6a521ff797db4",
-  "date": "2026-12-09"
+  "hash": "763d53b64dcb882af10a80ecfea245d1",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/flowlings/": {
-  "hash": "8217d5980a23889fe4a2d7bffe1c1afc",
-  "date": "2026-12-09"
+  "hash": "e5bd4819b9885e23550c29bf66e8a77e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/flowlings/": {
-  "hash": "e6b9267683500c42508f54076a3eea18",
-  "date": "2026-12-09"
+  "hash": "5fb31bba8f3033490ed61f763eba4876",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/amigo-invisible/": {
   "hash": "e877c8fc0f0b86b7c3ff3f219dc6c147",
@@ -3556,28 +3556,28 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/lumisprigs/": {
-  "hash": "d56e58e944548c76b680c5aad776cb25",
-  "date": "2026-12-09"
+  "hash": "bfe8e2d4cebdfa68093d4e2dc23f22d5",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/guides/how-to-play-lumisprigs-merge-puzzle/": {
   "hash": "8952e88476a47288341f2c4b2be3a0ee",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/lumisprigs/": {
-  "hash": "1d2be94279a6d8694e4f38518e8d6250",
-  "date": "2026-12-09"
+  "hash": "70f5508e28939902b9982942f3a74170",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/guias/como-jogar-lumisprigs-quebra-cabeca-de-fusao/": {
   "hash": "998e496d75a9415232f3e6fbd420b6b7",
   "date": "2026-12-08"
  },
  "https://nesimapps.com/pt/lumisprigs/": {
-  "hash": "6d642d32c0366fc6be7d0c275f7e28e4",
-  "date": "2026-12-09"
+  "hash": "1d6d55a40272ec44638ae9af5ae7a52b",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/lumisprigs/": {
-  "hash": "27b0edee12acaefb9019962a3fa31dd7",
-  "date": "2026-12-09"
+  "hash": "3d476b8eff2d55492d2d9047b4ed5895",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/rehber/lumisprigs-nasil-oynanir-birlestirme-bulmacasi/": {
   "hash": "0acfb9a162764294501db88052975516",
@@ -3680,20 +3680,20 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/pathkins/": {
-  "hash": "8c3c3a38344b86d64c7dda7431dd853b",
-  "date": "2026-12-09"
+  "hash": "8634f9f78107473110c68b6d12058849",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pathkins/": {
-  "hash": "6284c8fa4be1779c0ae4ad871c879665",
-  "date": "2026-12-09"
+  "hash": "79ebf9104ec34d5b9125701e299ce1de",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/pathkins/": {
-  "hash": "d1f9332327342b819475af88919c1ddf",
-  "date": "2026-12-09"
+  "hash": "dc0779618b1417f7067ed2429bcd5a90",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/pathkins/": {
-  "hash": "29ee3b53bc1f2d994e1ae5425efcc3df",
-  "date": "2026-12-09"
+  "hash": "59e928d87974c3ebbca007ae16d77d86",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/como-jugar-a-pathkins-juego-de-caminar/": {
   "hash": "05f9b886c34be99d161f631be75519b7",
@@ -3792,20 +3792,20 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/flipperlings/": {
-  "hash": "54cee08b90df3b4bfbd752448215644d",
-  "date": "2026-12-09"
+  "hash": "3b00856003549dfd63cfc8748b92b785",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/flipperlings/": {
-  "hash": "a4e9abc59802a848e130c8199eadd833",
-  "date": "2026-12-09"
+  "hash": "5659fffae93e291c6e4314f2fbe3c61d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/flipperlings/": {
-  "hash": "2a673f38cc923e070ea52a7eba00a5c4",
-  "date": "2026-12-09"
+  "hash": "1a427f7bb5fc771255b8203d5e8bf46a",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/flipperlings/": {
-  "hash": "07880731d699542621460cb28da39a09",
-  "date": "2026-12-09"
+  "hash": "11ec61c97beef025a437432d7f86b8ba",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/como-jugar-a-flipperlings-pinball/": {
   "hash": "bd255f177244686f5350bb70df33465e",
@@ -3824,20 +3824,20 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/plonklings/": {
-  "hash": "c8bce231f1dc44dcfdf241f891ad7326",
-  "date": "2026-12-09"
+  "hash": "9726cf1a9c558074aa8fd97b85630b0e",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/plonklings/": {
-  "hash": "8e501163fc310e7116dcad1e927b2107",
-  "date": "2026-12-09"
+  "hash": "9575e8375d5e4375068cdabd13388894",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/plonklings/": {
-  "hash": "c15df9492ea5816892e9dfa7da159649",
-  "date": "2026-12-09"
+  "hash": "fc65141d473d910d9d5a6fde252f53d9",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/plonklings/": {
-  "hash": "11c83090b6c40359c0dc8daf0de6d8f5",
-  "date": "2026-12-09"
+  "hash": "a98a8ce5b933c3cf23c20edd057f796d",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/": {
   "hash": "914fbeb4d33a362395cd229661718ee6",
@@ -3856,20 +3856,20 @@
   "date": "2026-12-08"
  },
  "https://nesimapps.com/es/holelings/": {
-  "hash": "a27606e46cf2ff090a66459439d2f5ca",
-  "date": "2026-12-09"
+  "hash": "07fe047729eb1eeee8c142bb9c42840a",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/holelings/": {
-  "hash": "8338945e80d250b9e2644fec0382fc67",
-  "date": "2026-12-09"
+  "hash": "6df7c8bb3ba80aa4073aa5aba06c74c3",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/holelings/": {
-  "hash": "25fff9f0c670d8490170ce7433dce9d0",
-  "date": "2026-12-09"
+  "hash": "71189d3f9b312bf2e4477a8eaf882b53",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/holelings/": {
-  "hash": "e32eed32eaa8d32984e3fb56b30c7287",
-  "date": "2026-12-09"
+  "hash": "d4f6c168e16ef319d508b43a76de0d45",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/": {
   "hash": "9b99efb7931ce8b2f509306df4ac36d4",
@@ -4008,20 +4008,20 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/cuelings/": {
-  "hash": "37e55aaacf1a5fe8c8822a2cab6ba9c6",
-  "date": "2026-12-09"
+  "hash": "66b285a1b9660978d1ac76ae5f87a5e6",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/cuelings/": {
-  "hash": "c7c4568e2b59a81fc94673833b41764c",
-  "date": "2026-12-09"
+  "hash": "6c0412f496a98006377aa757af13d8a2",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/cuelings/": {
-  "hash": "9b100e59f3036bde66e41f7f9542d317",
-  "date": "2026-12-09"
+  "hash": "526f13334ce0586fdd1f8b42e52005c0",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/cuelings/": {
-  "hash": "9a2981223c4806b7374915abda8cc851",
-  "date": "2026-12-09"
+  "hash": "bb5d2fd838a21da70e6089aefdc98d93",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/como-jugar-cuelings-reglas-billar-consejos/": {
   "hash": "36858aaeb3cdd63b3c2d7d678ae0102b",
@@ -4044,28 +4044,28 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/es/pinlings/": {
-  "hash": "a57355717a5b4442889e13b1110d26ba",
-  "date": "2026-12-09"
+  "hash": "1648b26c5d4752c1e7abdba2a45c6853",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/guides/how-to-play-pinlings-bowling-rules-throws-tips/": {
   "hash": "636b027c883c1349561b2067ee858be6",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/pinlings/": {
-  "hash": "7e3daa0a8157c7fab04817e288465098",
-  "date": "2026-12-09"
+  "hash": "ab4037c5df12579df7b8c4a741792384",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/": {
   "hash": "f27a65b6c339b30a8233cbc04379cef7",
   "date": "2026-12-09"
  },
  "https://nesimapps.com/pt/pinlings/": {
-  "hash": "6c6218557ca2c0431aa8a15b46092613",
-  "date": "2026-12-09"
+  "hash": "23053e50fc739f001f036f0b637223aa",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/pinlings/": {
-  "hash": "fea753447250c9112b5022d1c6593ea4",
-  "date": "2026-12-09"
+  "hash": "f30aef9d914b5a66b86f6ec19a6b8ac5",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/": {
   "hash": "b02e4b8698d4b00d22256898dc996109",
@@ -4150,5 +4150,21 @@
  "https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/": {
   "hash": "accbcdf73a55021541d4ebbb8cf801e7",
   "date": "2026-12-09"
+ },
+ "https://nesimapps.com/dioralings/": {
+  "hash": "8af4ec3a9dafd43a8375481a15ccd637",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/es/dioralings/": {
+  "hash": "046bf48b55aef51ca0be13d2cec4f492",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/pt/dioralings/": {
+  "hash": "a3263a9e013de1ff02b6bef703c12903",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/tr/dioralings/": {
+  "hash": "11ae7dcb529426fc3d82192ca59f78bb",
+  "date": "2026-12-11"
  }
 }

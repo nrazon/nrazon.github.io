@@ -13,13 +13,14 @@
   "tint": "#FF8A3D",
   "pkg": "com.dioralings.nesimapps",
   "desc": {
-   "tr": "Minik sevimli dünyalarda gizli farkları bul ya da yapbozu tamamla. Google Play'de çok yakında.",
-   "en": "Cozy miniature worlds: spot the hidden differences or build the puzzle. Coming soon to Google Play.",
-   "es": "Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma el puzle. Próximamente en Google Play.",
-   "pt": "Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte o quebra-cabeça. Em breve no Google Play."
+   "tr": "Minik sevimli dünyalarda gizli farkları bul ya da aynı sahneden yapboz kur; her gün yeni bir set.",
+   "en": "Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.",
+   "es": "Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.",
+   "pt": "Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2026-12-25"
  },
  {
   "slug": "pinlings",
