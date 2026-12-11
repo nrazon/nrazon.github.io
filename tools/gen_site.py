@@ -22,14 +22,14 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = {"knotlings"}  # Knotlings yayin gunu cikarilir. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
+HIDDEN = set()  # Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
 # eski not: Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
 NO_PROMO = {"brassline", "bellvault"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
-NO_STORE_LINK = {"knotlings"}  # Knotlings Play adresi yayin gununde acilir. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
+NO_STORE_LINK = set()  # Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
 SOON_BADGE = {"en": "Coming soon to Google Play", "tr": "Google Play'de çok yakında", "es": "Próximamente en Google Play", "pt": "Em breve no Google Play"}
-NO_CARD = {"knotlings"}  # Knotlings yayin gunu cikarilir. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
+NO_CARD = set()  # Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 # Ana sayfada kartında data-pkg olmayan (henüz "yakında" kartı olan) uygulamaların paket adları.
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos.json"), encoding="utf-8"))
 VIDEO_LABEL = {"tr": "Tanıtım videosu", "en": "Promo video", "es": "Vídeo de presentación", "pt": "Vídeo de apresentação"}
