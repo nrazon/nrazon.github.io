@@ -161,6 +161,12 @@
    "tr": "/tr/rehber/pinlings-nasil-oynanir-bowling-kurallari-ipuclari/",
    "es": "/es/guias/como-jugar-a-pinlings-reglas-de-bolos-consejos/",
    "pt": "/pt/guias/como-jogar-pinlings-regras-do-boliche-dicas/"
+  },
+  "dioralings": {
+   "en": "/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+   "tr": "/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+   "es": "/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+   "pt": "/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
   }
  },
  "pages": [
@@ -2233,6 +2239,50 @@
    "hash": "f27a65b6c339b30a8233cbc04379cef7"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+    "tr": "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
+   },
+   "default": "en",
+   "hash": "a4486ab6246ec6606a6081b85e889af8"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+    "tr": "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
+   },
+   "default": "en",
+   "hash": "c282c6278fc2b68878cb91d3625df982"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+    "tr": "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
+   },
+   "default": "en",
+   "hash": "0f64ba0a85626bfe5c908ae4e9da82bf"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/",
+    "tr": "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
+   },
+   "default": "en",
+   "hash": "9f109c5b4d184a055c9d384d9e14d924"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2241,7 +2291,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "51b05661bc3aeecb70fa76fea47ea73f"
+   "hash": "e3a681835e44cffa68df06189c69bdd1"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2252,7 +2302,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "fd053703dc8d3195666800c544c3d479"
+   "hash": "498c7387908223499b7285fb43643475"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2263,7 +2313,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "82c4d2aacde720582e150a3899a4b640"
+   "hash": "5aa60857087a90cc789a65b6eb1c67f7"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2274,7 +2324,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3bf3046c6353b8f874cccda1ed683480"
+   "hash": "6f06531a548b2e57d83459d8f85cd288"
   }
  ],
  "index": {

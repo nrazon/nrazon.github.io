@@ -1648,8 +1648,8 @@
   "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "82c4d2aacde720582e150a3899a4b640",
-  "date": "2026-12-09"
+  "hash": "5aa60857087a90cc789a65b6eb1c67f7",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "48860c0c38bb8f7dafd8445567b94f9c",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-11"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "51b05661bc3aeecb70fa76fea47ea73f",
-  "date": "2026-12-09"
+  "hash": "e3a681835e44cffa68df06189c69bdd1",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "1ea1dcb1466400bddadeed0c2138b2cb",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "3bf3046c6353b8f874cccda1ed683480",
-  "date": "2026-12-09"
+  "hash": "6f06531a548b2e57d83459d8f85cd288",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "fd7d00c5aab251bb64e183f4852187a1",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "fd053703dc8d3195666800c544c3d479",
-  "date": "2026-12-09"
+  "hash": "498c7387908223499b7285fb43643475",
+  "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "dbd48c7e01e9a6a08516fbe83281f4d8",
@@ -4152,19 +4152,35 @@
   "date": "2026-12-09"
  },
  "https://nesimapps.com/dioralings/": {
-  "hash": "8af4ec3a9dafd43a8375481a15ccd637",
+  "hash": "b9c0a70c16d7587d3e5ce907e87e710d",
   "date": "2026-12-11"
  },
  "https://nesimapps.com/es/dioralings/": {
-  "hash": "046bf48b55aef51ca0be13d2cec4f492",
+  "hash": "6282bd580f740b701b6996a31dc6c122",
   "date": "2026-12-11"
  },
  "https://nesimapps.com/pt/dioralings/": {
-  "hash": "a3263a9e013de1ff02b6bef703c12903",
+  "hash": "67ee3c5a56af748889923335989e0293",
   "date": "2026-12-11"
  },
  "https://nesimapps.com/tr/dioralings/": {
-  "hash": "11ae7dcb529426fc3d82192ca59f78bb",
+  "hash": "9af508200fbfc3ae6e1cc5df9d0b5f11",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/": {
+  "hash": "0f64ba0a85626bfe5c908ae4e9da82bf",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/": {
+  "hash": "a4486ab6246ec6606a6081b85e889af8",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/": {
+  "hash": "9f109c5b4d184a055c9d384d9e14d924",
+  "date": "2026-12-11"
+ },
+ "https://nesimapps.com/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/": {
+  "hash": "c282c6278fc2b68878cb91d3625df982",
   "date": "2026-12-11"
  }
 }
