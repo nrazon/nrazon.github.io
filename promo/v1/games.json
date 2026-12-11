@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "knotlings",
+   "name": "Knotlings",
+   "pkg": "com.knotlings.nesimapps",
+   "icon": "icons/knotlings.png",
+   "tr": "Sevimli Knotling'leri sürükle, ipleri çöz: 20 dünyada 300 rahatlatıcı bulmaca.",
+   "en": "Drag the cute Knotlings and untangle the ropes: 300 relaxing puzzles in 20 worlds.",
+   "es": "Arrastra a los adorables Knotlings y desenreda las cuerdas: 300 puzles relajantes en 20 mundos.",
+   "pt": "Arraste os Knotlings fofos e desembarace as cordas: 300 quebra-cabeças relaxantes em 20 mundos."
+  },
+  {
    "key": "dioralings",
    "name": "Dioralings",
    "pkg": "com.dioralings.nesimapps",
