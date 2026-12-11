@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "dioralings",
+   "name": "Dioralings",
+   "pkg": "com.dioralings.nesimapps",
+   "icon": "icons/dioralings.png",
+   "tr": "Minik sevimli dünyalarda gizli farkları bul ya da aynı sahneden yapboz kur; her gün yeni bir set.",
+   "en": "Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.",
+   "es": "Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.",
+   "pt": "Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário."
+  },
+  {
    "key": "pinlings",
    "name": "Pinlings",
    "pkg": "com.pinlings.nesimapps",
