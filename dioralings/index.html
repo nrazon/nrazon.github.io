@@ -50,11 +50,27 @@
 
 
 
-<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 1" height="780" loading="lazy" src="shots/en/01.jpg" width="360"/></div></figure>
-<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 2" height="780" loading="lazy" src="shots/en/02.jpg" width="360"/></div></figure>
-<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 3" height="780" loading="lazy" src="shots/en/03.jpg" width="360"/></div></figure>
-<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 4" height="780" loading="lazy" src="shots/en/04.jpg" width="360"/></div></figure>
-<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 5" height="780" loading="lazy" src="shots/en/05.jpg" width="360"/></div></figure>
+
+
+
+
+<figure class="vid" data-l="en"><button aria-label="Play promo video" class="vidbtn" data-app="dioralings" data-yt="Doz3RuqO5QI" type="button"><img alt="Dioralings video" height="360" loading="lazy" src="shots/en/video.jpg" width="640"/><span class="pl"><i></i></span><span class="vl">Promo video</span></button></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 1" height="691" loading="lazy" src="shots/en/01.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 2" height="691" loading="lazy" src="shots/en/02.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 3" height="691" loading="lazy" src="shots/en/03.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 4" height="691" loading="lazy" src="shots/en/04.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 5" height="691" loading="lazy" src="shots/en/05.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 6" height="691" loading="lazy" src="shots/en/06.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 7" height="691" loading="lazy" src="shots/en/07.jpg" width="360"/></div></figure>
+<figure data-l="en"><div class="phone"><img alt="Dioralings screenshot 8" height="691" loading="lazy" src="shots/en/08.jpg" width="360"/></div></figure>
+
+
+
+
+
+
+
+
 
 
 
@@ -85,6 +101,8 @@
 </section>
 <footer><span data-l="en">Contact</span>: <a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="privacy.html"><span data-l="en">Privacy Policy</span></a> · <a href="/site-privacy.html"><span data-l="en">Website privacy</span></a></footer>
 </main>
+<dialog aria-label="Video" class="vmodal" id="vmodal"><div class="vframe" id="vframe"></div><button aria-label="Close" class="vclose" type="button">✕</button></dialog>
+<script>(function(){var d=document.getElementById("vmodal");if(!d||!d.showModal)return;var f=document.getElementById("vframe");document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".vidbtn");if(b){f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.getAttribute("data-yt")+'?autoplay=1&rel=0&playsinline=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';d.showModal();return;}if(e.target===d||(e.target.classList&&e.target.classList.contains("vclose")))d.close();});d.addEventListener("close",function(){f.innerHTML="";});})();</script>
 <script>
   (function () {
     var today = new Date().toISOString().slice(0, 10);
@@ -97,5 +115,5 @@
   document.addEventListener("click", function (e) { document.querySelectorAll("details.qr[open]").forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute("open"); }); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") document.querySelectorAll("details.qr[open]").forEach(function (d) { d.removeAttribute("open"); }); });
 </script>
-<script>(function(){try{if(localStorage.getItem('lang_hint')==='0')return;}catch(e){}var A={"tr": "/tr/dioralings/", "es": "/es/dioralings/", "pt": "/pt/dioralings/"},M={"tr": "Bu sayfayı Türkçe aç", "es": "Ver esta página en español", "pt": "Ver esta página em português"};var c=(navigator.languages&&navigator.languages[0]||navigator.language||'en').toLowerCase().slice(0,2);if(!A[c])return;var d=document.createElement('div');d.setAttribute('role','region');d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:520px;margin:0 auto;background:#171A2B;color:#fff;border-radius:14px;padding:10px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);font:15px system-ui,sans-serif';var a=document.createElement('a');a.href=A[c];a.textContent=M[c]+' →';a.style.cssText='color:#9CC2FF;font-weight:700;flex:1;text-decoration:none';var x=document.createElement('button');x.type='button';x.setAttribute('aria-label','Close');x.textContent='✕';x.style.cssText='background:none;border:0;color:#fff;font-size:16px;cursor:pointer';x.onclick=function(){d.remove();try{localStorage.setItem('lang_hint','0');}catch(e){}};d.appendChild(a);d.appendChild(x);document.body.appendChild(d);})();</script><script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+<script>(function(){try{if(localStorage.getItem('lang_hint')==='0')return;}catch(e){}var A={"tr": "/tr/dioralings/", "es": "/es/dioralings/", "pt": "/pt/dioralings/"},M={"tr": "Bu sayfayı Türkçe aç", "es": "Ver esta página en español", "pt": "Ver esta página em português"};var c=(navigator.languages&&navigator.languages[0]||navigator.language||'en').toLowerCase().slice(0,2);if(!A[c])return;var d=document.createElement('div');d.setAttribute('role','region');d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:520px;margin:0 auto;background:#171A2B;color:#fff;border-radius:14px;padding:10px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);font:15px system-ui,sans-serif';var a=document.createElement('a');a.href=A[c];a.textContent=M[c]+' →';a.style.cssText='color:#9CC2FF;font-weight:700;flex:1;text-decoration:none';var x=document.createElement('button');x.type='button';x.setAttribute('aria-label','Close');x.textContent='✕';x.style.cssText='background:none;border:0;color:#fff;font-size:16px;cursor:pointer';x.onclick=function(){d.remove();try{localStorage.setItem('lang_hint','0');}catch(e){}};d.appendChild(a);d.appendChild(x);document.body.appendChild(d);})();</script><script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script></body>
 </html>
