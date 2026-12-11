@@ -10,7 +10,10 @@ SRC = os.path.join(HERE, "cast_src")
 OUT = os.path.join(os.path.dirname(HERE), "home", "cast")
 SIZE = 420
 
-# ad -> zemin turu (magenta: ton ile; gray: kenardan taşırma ile)
+# ad -> zemin turu. YENI karakterlerde "birefnet" kullan (12.12.2026): BiRefNet herhangi bir zeminden keser
+# (Araclar/gorsel/gorsel.py, ComfyUI acik olmali); kaynak gorseli "plain light gray seamless background" ile uret.
+# Eski magenta/gri/koyu girisler bilerek eski yontemde kaldi: magenta zemin nesnenin uzerine yansidigi icin
+# o kaynaklarda eski yontemin renk temizligi daha iyi sonuc veriyor (test: Referans/yerel_gorsel_araclari.md).
 JOBS = {"holelings_ball": "dark", "plonklings_jelly": "magenta", "nuzzlings_cat": "magenta", "flipperlings_monster": "magenta"}
 
 
@@ -88,7 +91,20 @@ def fill_holes(fg):
     return ~out
 
 
+def cut_birefnet(name):
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "Araclar", "gorsel"))
+    import gorsel
+    src = next(os.path.join(SRC, name + e) for e in (".png", ".webp", ".jpg") if os.path.exists(os.path.join(SRC, name + e)))
+    out = gorsel.cut(src, crop=True, size=SIZE)
+    os.makedirs(OUT, exist_ok=True)
+    p = os.path.join(OUT, name + ".webp")
+    out.save(p, "WEBP", quality=88, method=6)
+    print(name, out.size, os.path.getsize(p) // 1024, "KB (birefnet)")
+
+
 def cut(name, kind):
+    if kind == "birefnet":
+        return cut_birefnet(name)
     im = Image.open(os.path.join(SRC, name + ".png")).convert("RGB")
     a = np.asarray(im).astype(np.float32)
     bg = bg_mask(a, kind)
