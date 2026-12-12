@@ -12,7 +12,7 @@ MARK = "cloudflareinsights.com/beacon.min.js"
 SNIPPET = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
            "data-cf-beacon='{\"token\": \"" + TOKEN + "\"}'></script><!-- End Cloudflare Web Analytics -->")
 SKIP_DIRS = {".git", ".impeccable", "node_modules", ".github", "__pycache__"}
-SKIP_ROOT = {"tools"}  # arac sayfalari ve tarayici artiklari site sayfasi degil (yalniz kok altinda hariç)
+SKIP_ROOT = {"tools", "devtools"}  # arac sayfalari ve tarayici artiklari site sayfasi degil (yalniz kok altinda hariç)
 
 
 def inject(path):

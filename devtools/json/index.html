@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSON validator, formatter and sorter, online and private | Nesim Apps</title>
+<meta name="description" content="Validate JSON with exact line and column errors, prettify, compress or sort keys. Handles megabyte-sized files in your browser; nothing is uploaded.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://nesimapps.com/devtools/json/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/json/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/json/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/json/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/json/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/json/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="JSON validator, formatter and sorter, online and private | Nesim Apps">
+<meta property="og:description" content="Validate JSON with exact line and column errors, prettify, compress or sort keys. Handles megabyte-sized files in your browser; nothing is uploaded.">
+<meta property="og:url" content="https://nesimapps.com/devtools/json/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=1">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/devtools/">Dev Tools</a><a href="/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/json/" hreflang="en" aria-current="page">EN</a><a href="/devtools/tr/json/" hreflang="tr">TR</a><a href="/devtools/es/json/" hreflang="es">ES</a><a href="/devtools/pt/json/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+<p class="hidden-note">Preview: this section is not public yet. It is hidden from the menu and search engines.</p>
+<p class="crumbs"><a href="/devtools/">Dev Tools</a> › JSON tools</p>
+<h1>JSON tools</h1>
+<p class="lead">Paste or open a JSON file, then validate, prettify, compress or sort its keys. Errors point to the exact line and column. Large files run in a background thread, so the page stays responsive.</p>
+<p class="privacy">Your data stays in your browser. Nothing is sent to a server.</p>
+<div class="toolbar" role="toolbar">
+  <button class="btn main" data-op="validate" type="button">Validate</button>
+  <button class="btn" data-op="prettify" type="button">Prettify</button>
+  <button class="btn" data-op="compress" type="button">Compress</button>
+  <button class="btn" data-op="sort" type="button">Sort keys</button>
+  <span class="sep" aria-hidden="true"></span>
+  <label class="opt">Indent
+    <select id="indent"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option></select></label>
+  <label class="opt"><input type="checkbox" id="ic"> Ignore case</label>
+</div>
+<div class="panes">
+  <section class="pane" aria-label="Input">
+    <div class="phead"><h2>Input</h2><div class="acts">
+      <label class="btn sm" for="file" style="cursor:pointer">Open file</label><input id="file" type="file" accept=".json,.txt,application/json,text/plain" hidden>
+      <button class="btn sm" id="sample" type="button">Sample</button>
+      <button class="btn sm" id="copyIn" type="button">Copy</button>
+      <button class="btn sm" id="clear" type="button">Clear</button></div></div>
+    <div class="banner" id="inBanner" hidden></div>
+    <div class="ed" id="in"></div>
+  </section>
+  <section class="pane" aria-label="Output">
+    <div class="phead"><h2>Output</h2><div class="acts">
+      <button class="btn sm" id="swap" type="button">Use output as input</button>
+      <button class="btn sm" id="copyOut" type="button">Copy</button>
+      <button class="btn sm" id="dl" type="button">Download</button></div></div>
+    <div class="banner" id="outBanner" hidden></div>
+    <div class="ed" id="out"></div>
+  </section>
+</div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+<p class="lead" style="margin-top:12px;font-size:14px"><span class="kbd">Ctrl</span> + <span class="kbd">Enter</span> · Ctrl+Enter repeats the last action</p>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Input", "out": "Output", "validate": "Validate", "prettify": "Prettify", "compress": "Compress", "sort": "Sort keys", "indent": "Indent", "sp2": "2 spaces", "sp4": "4 spaces", "tab": "Tab", "ic": "Ignore case", "copy": "Copy", "copied": "Copied", "download": "Download", "clear": "Clear", "open": "Open file", "swap": "Use output as input", "sample": "{\"name\":\"Nesim Apps\",\"tags\":[\"tools\",\"json\"],\"nested\":{\"z\":1,\"a\":[1,2.50,{\"ok\":true,\"none\":null}]},\"id\":12345678901234567890}", "placeholder": "Paste JSON here, or drop a file", "out_placeholder": "The result appears here", "ready": "Ready. Paste JSON and pick an action.", "empty": "Paste some JSON first.", "running": "Working…", "fail": "Something went wrong.", "copy_fail": "Copy failed. Select the text and copy it manually.", "jump": "click to jump to it", "valid": "Valid JSON", "done": {"prettify": "Prettified", "compress": "Compressed", "sort": "Keys sorted"}, "at": "Line {line}, column {col}:", "stats": "depth {depth} · {nodes} values · {ms} ms", "kbd": "Ctrl+Enter repeats the last action", "big_in": "Large single-line file ({n} characters) is kept in memory. The editor shows only a preview. Run an action, or edit to discard it.", "big_out": "The result is very long ({n} characters). The editor shows only a preview; Copy and Download use the full result.", "err": {"eof": "Unexpected end of JSON: something is not closed or is missing.", "char": "Unexpected character {ch}.", "key": "Expected a property name in double quotes, found {ch}.", "colon": "Expected ':' after the property name, found {ch}.", "sep": "Expected ',' or '{close}', found {ch}.", "trailing_comma": "A trailing comma is not allowed in JSON.", "single_quote": "Use double quotes instead of single quotes.", "comment": "Comments are not allowed in JSON.", "number": "Invalid number: no leading zeros, and digits are required after '.', '-' and 'e'.", "ctrl": "A line break or control character inside a string must be escaped (use \\n).", "escape": "Invalid escape sequence in the string.", "extra": "Unexpected data after the end of the JSON, found {ch}.", "depth": "The JSON is nested too deeply."}}</script>
+<script type="module" src="/devtools/assets/json-page.js?v=1"></script>
+</body>
+</html>

@@ -33,7 +33,7 @@ jobs:
           KEY = "f2a977ef0f7d9bb6575d95c57f05a594"
           HOST = "nesimapps.com"
           out = subprocess.run(["git", "diff", "--name-only", "HEAD~1", "HEAD"], capture_output=True, text=True).stdout.split()
-          skip = ("tools/", ".github/")
+          skip = ("tools/", ".github/", "devtools/")  # devtools: yayina kadar gizli (13.12.2026); yayinda bu dislamayi kaldir
           urls = []
           for f in out:
               if not f.endswith(".html") or f.startswith(skip) or f.endswith(("privacy.html", "terms.html", "404.html")) or f.startswith("google"):
