@@ -167,6 +167,12 @@
    "tr": "/tr/rehber/dioralings-nasil-oynanir-fark-bulma-ve-yapboz-ipuclari/",
    "es": "/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/",
    "pt": "/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"
+  },
+  "knotlings": {
+   "en": "/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+   "tr": "/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+   "es": "/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+   "pt": "/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
   }
  },
  "pages": [
@@ -2283,6 +2289,50 @@
    "hash": "9f109c5b4d184a055c9d384d9e14d924"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
+   },
+   "default": "en",
+   "hash": "f39674643c7ee51cb340f06ad5d5557e"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
+   },
+   "default": "en",
+   "hash": "599f55f8eb9a5a5a57d137ecd3d1d370"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
+   },
+   "default": "en",
+   "hash": "3325d3d4d6b030f1d39d34ba973eec69"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
+   },
+   "default": "en",
+   "hash": "9c668b9df8fd637740fd584b5d8d7c39"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2291,7 +2341,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e3a681835e44cffa68df06189c69bdd1"
+   "hash": "c6f8e4f8b734a4297c84259af91008cb"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2302,7 +2352,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "498c7387908223499b7285fb43643475"
+   "hash": "5e42f5798414b21fde2d027a29dee414"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2313,7 +2363,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "5aa60857087a90cc789a65b6eb1c67f7"
+   "hash": "9d56f8923ed48d2eb644906030a6d6b7"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2324,7 +2374,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "6f06531a548b2e57d83459d8f85cd288"
+   "hash": "5c18aeaaac843d50892eae586da7067d"
   }
  ],
  "index": {

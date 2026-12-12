@@ -1648,8 +1648,8 @@
   "date": "2026-12-12"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "5aa60857087a90cc789a65b6eb1c67f7",
-  "date": "2026-12-11"
+  "hash": "9d56f8923ed48d2eb644906030a6d6b7",
+  "date": "2026-12-12"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "48860c0c38bb8f7dafd8445567b94f9c",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-12"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "e3a681835e44cffa68df06189c69bdd1",
-  "date": "2026-12-11"
+  "hash": "c6f8e4f8b734a4297c84259af91008cb",
+  "date": "2026-12-12"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "1ea1dcb1466400bddadeed0c2138b2cb",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-12"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "6f06531a548b2e57d83459d8f85cd288",
-  "date": "2026-12-11"
+  "hash": "5c18aeaaac843d50892eae586da7067d",
+  "date": "2026-12-12"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "fd7d00c5aab251bb64e183f4852187a1",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-12"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "498c7387908223499b7285fb43643475",
-  "date": "2026-12-11"
+  "hash": "5e42f5798414b21fde2d027a29dee414",
+  "date": "2026-12-12"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "dbd48c7e01e9a6a08516fbe83281f4d8",
@@ -4184,19 +4184,35 @@
   "date": "2026-12-11"
  },
  "https://nesimapps.com/es/knotlings/": {
-  "hash": "8acb489b8c9c560b26effcd9035a658b",
+  "hash": "0af46ed54437b1680012bb95c469c2dc",
   "date": "2026-12-12"
  },
  "https://nesimapps.com/knotlings/": {
-  "hash": "d2957e6c1e03912cc5c4f541ec06f46f",
+  "hash": "9f4afb3d08f9ab49161cdfcd53b9cfe3",
   "date": "2026-12-12"
  },
  "https://nesimapps.com/pt/knotlings/": {
-  "hash": "390cdd69c29bd4cebb6ebd0ddd449a5a",
+  "hash": "640d47e78441e14b78324e9a0f2c8f1e",
   "date": "2026-12-12"
  },
  "https://nesimapps.com/tr/knotlings/": {
-  "hash": "e60594a8dd8eaa80b512d5198c87ee3e",
+  "hash": "63e506bea557f70b672762b60a3567bb",
+  "date": "2026-12-12"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/": {
+  "hash": "3325d3d4d6b030f1d39d34ba973eec69",
+  "date": "2026-12-12"
+ },
+ "https://nesimapps.com/guides/how-to-play-knotlings-untangle-puzzle-tips/": {
+  "hash": "f39674643c7ee51cb340f06ad5d5557e",
+  "date": "2026-12-12"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/": {
+  "hash": "9c668b9df8fd637740fd584b5d8d7c39",
+  "date": "2026-12-12"
+ },
+ "https://nesimapps.com/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/": {
+  "hash": "599f55f8eb9a5a5a57d137ecd3d1d370",
   "date": "2026-12-12"
  }
 }
