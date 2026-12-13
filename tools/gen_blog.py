@@ -5,6 +5,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import re
 import sys
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +35,7 @@ BLOG_MODULES = ["mahjong_solvable", "mahjong_history", "daily_seed", "generated_
                 "codemagic_signing_certs", "advent_calendar_doors", "cloud_save_max_merge", "astronomy_engine_kmp", "photo_picker_kmp",
                 "billing_stopwatch", "firebase_mcp_crashlytics", "play_active_devices_zero", "url_inspection_sitemap_audit", "bing_api_empty_lists", "utm_naming_scheme", "narrated_videos_tts_python", "play_age_signals_ab1043", "youtube_posts_no_api", "clarity_ai_visibility_topics",
                 "nonogram_row_solver", "edge_to_edge_clipped_ui", "connect_two_turn_path", "kmp_ads_shell", "ice_slide_bfs", "github_actions_macos_to_codemagic", "secret_santa_single_cycle", "play_listing_experiment_utm", "kmp_deterministic_xorshift_levels", "gravity_puzzle_solver_hints", "ultimate_ttt_not_solved", "new_year_first_last_time_zones", "home_tombala_night_organizer", "flash_strength_multi_phone_testing", "grumblings_300_levels_solver_gate", "beamies_solver_curve", "kmp_nullable_platform_capability", "kn_swift_argument_labels", "custom_domain_seo_move", "new_year_family_games", "blender_code_mascot", "kmp_number_formatting", "bing_geturlinfo_throttle", "web_game_demo_ports", "kmp_dates_without_java_time", "ios_preflight_script", "static_site_four_languages", "webview_data_uri_images", "sprite_atlas_layered_scene",
-                "saved_games_merge", "compose_resources_61_images", "blender_command_line_traps", "health_app_play_declaration", "kmp_what_stays_platform_specific", "play_games_developer_error_fingerprint", "lint_newapi_fatal_old_android", "dependency_insight_ads_crash", "health_connect_source_split", "hint_test_vs_screen", "solo_launch_numbers", "pull_back_throw_control", "golf_par_bot_126_holes", "prerelease_static_audit", "ump_consent_offline_retry", "merge_puzzle_redesign_playtest"]  # 3 yazı (12.11.2026); son 3 yalnız Türkçe: merkur_retrosu, burclar_takimyildiz, ay_evreleri: yalnız Türkçe (Astrolings)
+                "saved_games_merge", "compose_resources_61_images", "blender_command_line_traps", "health_app_play_declaration", "kmp_what_stays_platform_specific", "play_games_developer_error_fingerprint", "lint_newapi_fatal_old_android", "dependency_insight_ads_crash", "health_connect_source_split", "hint_test_vs_screen", "solo_launch_numbers", "pull_back_throw_control", "golf_par_bot_126_holes", "tavla_history", "dama_history", "ludo_history", "pisti_fishing_history", "json_big_numbers", "json_regex_freeze", "qr_utf8_encoder", "uuid_v4_v7", "analytics_test_devices", "daily_leaderboard_score", "prerelease_static_audit", "ump_consent_offline_retry", "merge_puzzle_redesign_playtest"]  # 3 yazı (12.11.2026); son 3 yalnız Türkçe: merkur_retrosu, burclar_takimyildiz, ay_evreleri: yalnız Türkçe (Astrolings)
 
 BT = {
     "en": {"idx_title": "Blog: puzzle design, game history and dev notes", "idx_h1": "Blog", "idx_desc": "Notes from an independent mobile developer: how puzzles are generated and checked, the history of classic puzzle games and behind-the-scenes dev stories.",
@@ -67,6 +68,11 @@ TAGLABEL = {
 }
 TAGS_ALL = {"en": "All", "tr": "Tümü", "es": "Todas", "pt": "Todas"}
 TAG_CSS = ""  # etiket düğmesi stilleri guides.css içinde
+
+
+def lk(x):
+    """esc + nesimapps.com adreslerini tiklanabilir baglantiya cevirir (Dev Tools yazilari)."""
+    return re.sub(r'(https://nesimapps\.com/[A-Za-z0-9/_-]+)', r'<a href="\1">\1</a>', esc(x))
 
 
 def tag_links(tags, lang, index_url):
@@ -142,11 +148,11 @@ def main():
                 toc_items.append((f"s{si}", s["h"]))
                 sec.append(f'<h2 id="s{si}">{esc(s["h"])}</h2>')
                 for x in s.get("p", []):
-                    sec.append(f"<p>{esc(x)}</p>")
+                    sec.append(f"<p>{lk(x)}</p>")
                 if s.get("ul"):
-                    sec.append("<ul>" + "".join(f"<li>{esc(i)}</li>" for i in s["ul"]) + "</ul>")
+                    sec.append("<ul>" + "".join(f"<li>{lk(i)}</li>" for i in s["ul"]) + "</ul>")
                 for x in s.get("p2", []):
-                    sec.append(f"<p>{esc(x)}</p>")
+                    sec.append(f"<p>{lk(x)}</p>")
             cta = ""
             if app:
                 name = app["names"]["en"]
@@ -165,7 +171,7 @@ def main():
             if faq:
                 toc_items.append(("faq", t["faq"]))
             body = (f'  <div class="artgrid">{toc_html(lang, toc_items)}\n  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › <a href="{index_urls[lang]}">{esc(b["crumb"])}</a></nav>\n'
-                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{esc(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
+                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
             out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "blog")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
             pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})

@@ -91,6 +91,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-photo-picker-for-android-and-ios-without-asking-for-permission/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/10-mb-json-sayfayi-donduran-duzenli-ifade-editor-suclu-degildi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uma-expressao-regular-travava-minha-pagina-json-de-10-mb-o-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-solo-android-game-launch-in-numbers-the-first-week-on-play/"/>
@@ -143,6 +152,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/capturas-de-app-store-sin-telefono-robolectric-un-cargador-de-imagenes-falso-y-un-navegador-sin-interfaz/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/capturas-de-tela-da-app-store-sem-celular-robolectric-um-carregador-de-imagens-falso-e-um-navegador-sem-interface/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/app-store-screenshots-without-a-phone-robolectric-a-fake-image-loader-and-a-headless-browser/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tavla-tarihi-ur-oyunundan-katlama-kupune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-backgammon-del-juego-real-de-ur-al-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-gamao-do-jogo-real-de-ur-ao-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/beamies-how-a-solver-measures-and-raises-puzzle-difficulty/</loc>
@@ -280,6 +298,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/declaring-a-walking-games-health-data-in-play-console-and-wording-the-store-page/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/dama-oyununun-tarihi-alquerqueten-turk-damasina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-las-damas-del-alquerque-a-la-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-das-damas-do-alquerque-a-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/earthquake-magnitude-vs-intensity/"/>
@@ -305,6 +332,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/edge-to-edge-e-navegacao-de-3-botoes-corrigindo-a-interface-cortada/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/edge-to-edge-and-three-button-navigation-fixing-clipped-compose-ui/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uygulama-analitiginde-otomatik-test-cihazlarini-ayiklamak-uc-gosterge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/filtrar-dispositivos-de-prueba-automaticos-de-la-analitica-de-tu-app-tres-senales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/filtrar-dispositivos-de-teste-automaticos-da-analise-do-seu-app-tres-sinais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/</loc>
@@ -415,6 +451,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-run-an-online-secret-santa-draw-free-no-sign-up/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gunluk-bulmaca-liderlik-tablosu-skoru-once-yildiz-sonra-hiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-puntuar-la-clasificacion-de-un-puzle-diario-estrellas-y-velocidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-pontuar-o-ranking-de-um-quebra-cabeca-diario-estrelas-e-velocidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-we-guarantee-mahjong-solitaire-is-solvable/"/>
@@ -440,6 +485,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/de-java-time-a-kotlin-multiplatform-lo-que-escribi-a-mano/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/de-java-time-para-kotlin-multiplatform-o-que-escrevi-a-mao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/java-time-to-kotlin-multiplatform-what-i-wrote-by-hand/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/json-parse-buyuk-sayilari-sessizce-bozar-kati-ayristirici-neden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/json-parse-muda-numeros-grandes-em-silencio-por-que-escrevi-um-parser-estrito/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/keeping-two-dozen-android-apps-maintainable-solo/</loc>
@@ -476,6 +530,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cumpleanos-29-de-febrero-como-contar-la-edad/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/aniversario-29-de-fevereiro-como-contar-a-idade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/leap-day-birthday-how-to-count-age/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kizma-birader-ludo-tarihi-pachisi-den-bugune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-ludo-y-el-pachisi-origen-del-parchis/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-ludo-e-do-pachisi-origem-do-jogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/</loc>
@@ -602,6 +665,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-dos-pentominos-golomb-doze-pecas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pisti-ve-yakalamali-kart-oyunlari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pishti-y-los-juegos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/pishti-e-os-jogos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/</loc>
@@ -838,6 +910,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uuid-v4-mu-v7-mi-guid-icinden-olusturulma-zamani-nasil-okunur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uuid-v4-ou-v7-como-ler-a-data-de-criacao-dentro-de-um-guid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/what-is-bmi-how-to-calculate-and-read-it/"/>
@@ -899,6 +980,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-meu-quebra-cabeca-de-fusao-parecia-chato-e-como-o-redesenhei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/qr-kodda-turkce-karakter-ve-emoji-neden-bozuluyor-utf-8-cozumu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-letras-turcas-e-emojis-quebram-codigos-qr-e-a-correcao-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/bmicalculator/</loc>
@@ -1535,6 +1625,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/como-puntuar-la-clasificacion-de-un-puzle-diario-estrellas-y-velocidad/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gunluk-bulmaca-liderlik-tablosu-skoru-once-yildiz-sonra-hiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-puntuar-la-clasificacion-de-un-puzle-diario-estrellas-y-velocidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-pontuar-o-ranking-de-um-quebra-cabeca-diario-estrelas-e-velocidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/como-se-genera-un-carton-de-tombola-seis-cartones-noventa-numeros/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-tombala-card-is-generated-six-cards-ninety-numbers/"/>
@@ -1724,6 +1823,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/filtrar-dispositivos-de-prueba-automaticos-de-la-analitica-de-tu-app-tres-senales/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uygulama-analitiginde-otomatik-test-cihazlarini-ayiklamak-uc-gosterge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/filtrar-dispositivos-de-prueba-automaticos-de-la-analitica-de-tu-app-tres-senales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/filtrar-dispositivos-de-teste-automaticos-da-analise-do-seu-app-tres-sinais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/firma-ios-en-la-nube-un-certificado-nuevo-en-cada-compilacion-y-la-solucion/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cloud-ios-signing-a-new-certificate-on-every-build-and-the-fix/"/>
@@ -1751,6 +1859,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/app-store-review-guideline-2-1-information-needed-what-i-sent/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/historia-de-las-damas-del-alquerque-a-la-dama-turca/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/dama-oyununun-tarihi-alquerqueten-turk-damasina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-las-damas-del-alquerque-a-la-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-das-damas-do-alquerque-a-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
@@ -1758,6 +1875,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-los-pentominos-golomb-doce-piezas/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-dos-pentominos-golomb-doze-pecas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/historia-del-backgammon-del-juego-real-de-ur-al-cubo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tavla-tarihi-ur-oyunundan-katlama-kupune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-backgammon-del-juego-real-de-ur-al-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-gamao-do-jogo-real-de-ur-ao-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/historia-del-ludo-y-el-pachisi-origen-del-parchis/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kizma-birader-ludo-tarihi-pachisi-den-bugune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-ludo-y-el-pachisi-origen-del-parchis/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-ludo-e-do-pachisi-origem-do-jogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/</loc>
@@ -1776,6 +1911,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-mahjong-paciencia-e-diferencas-para-o-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/json-parse-buyuk-sayilari-sessizce-bozar-kati-ayristirici-neden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/json-parse-muda-numeros-grandes-em-silencio-por-que-escrevi-um-parser-estrito/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/juegos-de-nochevieja-en-casa-para-toda-la-familia/</loc>
@@ -1985,6 +2129,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/blog/pishti-y-los-juegos-de-captura-de-cartas/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pisti-ve-yakalamali-kart-oyunlari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pishti-y-los-juegos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/pishti-e-os-jogos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/blog/play-games-developer-error-el-nombre-del-paquete-y-la-huella-del-certificado-no-coinciden/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
@@ -2001,6 +2154,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/qr-kodda-turkce-karakter-ve-emoji-neden-bozuluyor-utf-8-cozumu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-letras-turcas-e-emojis-quebram-codigos-qr-e-a-correcao-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/por-que-mi-enlace-de-la-app-store-dio-404-y-la-pagina-mostraba-capturas-de-2018/</loc>
@@ -2217,6 +2379,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/um-utm-por-link-um-esquema-de-nomes-para-um-desenvolvedor-independente/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/10-mb-json-sayfayi-donduran-duzenli-ifade-editor-suclu-degildi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uma-expressao-regular-travava-minha-pagina-json-de-10-mb-o-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uuid-v4-mu-v7-mi-guid-icinden-olusturulma-zamani-nasil-okunur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uuid-v4-ou-v7-como-ler-a-data-de-criacao-dentro-de-um-guid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/blog/videos-de-blog-narrados-con-texto-a-voz-gratuito-y-python/</loc>
@@ -3836,6 +4016,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-host-a-tombala-night-at-home-an-organizers-guide/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/como-pontuar-o-ranking-de-um-quebra-cabeca-diario-estrelas-e-velocidade/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gunluk-bulmaca-liderlik-tablosu-skoru-once-yildiz-sonra-hiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-puntuar-la-clasificacion-de-un-puzle-diario-estrellas-y-velocidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-pontuar-o-ranking-de-um-quebra-cabeca-diario-estrelas-e-velocidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/como-um-app-de-calendario-do-advento-decide-qual-porta-abre-hoje/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-an-advent-calendar-app-decides-which-door-opens-today/"/>
@@ -3971,6 +4160,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-billing-8-crash-this-stopwatch-is-already-running-and-the-fix/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/filtrar-dispositivos-de-teste-automaticos-da-analise-do-seu-app-tres-sinais/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uygulama-analitiginde-otomatik-test-cihazlarini-ayiklamak-uc-gosterge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/filtrar-dispositivos-de-prueba-automaticos-de-la-analitica-de-tu-app-tres-senales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/filtrar-dispositivos-de-teste-automaticos-da-analise-do-seu-app-tres-sinais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
@@ -3980,6 +4178,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/game-feel-jetpack-compose-without-game-engine/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/historia-das-damas-do-alquerque-a-dama-turca/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/dama-oyununun-tarihi-alquerqueten-turk-damasina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-las-damas-del-alquerque-a-la-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-das-damas-do-alquerque-a-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/historia-do-gamao-do-jogo-real-de-ur-ao-cubo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tavla-tarihi-ur-oyunundan-katlama-kupune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-backgammon-del-juego-real-de-ur-al-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-gamao-do-jogo-real-de-ur-ao-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/historia-do-jogo-da-velha-e-variantes/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
@@ -3987,6 +4203,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-tres-en-raya-y-sus-variantes/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-jogo-da-velha-e-variantes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tic-tac-toe-history-and-variants/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/historia-do-ludo-e-do-pachisi-origem-do-jogo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kizma-birader-ludo-tarihi-pachisi-den-bugune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-ludo-y-el-pachisi-origen-del-parchis/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-ludo-e-do-pachisi-origem-do-jogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/historia-dos-pentominos-golomb-doze-pecas/</loc>
@@ -4005,6 +4230,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-mahjong-solitario-y-diferencias-con-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-mahjong-paciencia-e-diferencas-para-o-mahjong/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/mahjong-solitaire-history-vs-real-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/json-parse-muda-numeros-grandes-em-silencio-por-que-escrevi-um-parser-estrito/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/json-parse-buyuk-sayilari-sessizce-bozar-kati-ayristirici-neden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/json-parse-muda-numeros-grandes-em-silencio-por-que-escrevi-um-parser-estrito/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/kotlin-multiplatform-capacidades-da-plataforma-com-interface-anulavel/</loc>
@@ -4205,6 +4439,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/blog/pishti-e-os-jogos-de-captura-de-cartas/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pisti-ve-yakalamali-kart-oyunlari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pishti-y-los-juegos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/pishti-e-os-jogos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/blog/play-games-developer-error-nome-do-pacote-e-impressao-digital-do-certificado-nao-coincidem/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/"/>
@@ -4221,6 +4464,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/play-games-saved-games-una-fusion-que-nunca-retrocede-el-progreso/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/play-games-saved-games-uma-mesclagem-que-nunca-volta-atras/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/play-games-saved-games-merge-that-never-moves-progress-backwards/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/por-que-letras-turcas-e-emojis-quebram-codigos-qr-e-a-correcao-utf-8/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/qr-kodda-turkce-karakter-ve-emoji-neden-bozuluyor-utf-8-cozumu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-letras-turcas-e-emojis-quebram-codigos-qr-e-a-correcao-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/por-que-meu-link-da-app-store-deu-404-e-a-pagina-mostrava-capturas-de-2018/</loc>
@@ -4446,6 +4698,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-utm-por-enlace-un-esquema-de-nombres-para-un-desarrollador-independiente/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/um-utm-por-link-um-esquema-de-nomes-para-um-desenvolvedor-independente/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/one-utm-per-link-a-naming-scheme-for-a-solo-developer/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/uma-expressao-regular-travava-minha-pagina-json-de-10-mb-o-editor-era-inocente/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/10-mb-json-sayfayi-donduran-duzenli-ifade-editor-suclu-degildi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uma-expressao-regular-travava-minha-pagina-json-de-10-mb-o-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/blog/uuid-v4-ou-v7-como-ler-a-data-de-criacao-dentro-de-um-guid/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uuid-v4-mu-v7-mi-guid-icinden-olusturulma-zamani-nasil-okunur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uuid-v4-ou-v7-como-ler-a-data-de-criacao-dentro-de-um-guid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/blog/verifique-quais-paginas-o-google-indexou-com-a-api-de-inspecao-de-url/</loc>
@@ -6111,6 +6381,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/10-mb-json-sayfayi-donduran-duzenli-ifade-editor-suclu-degildi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/10-mb-json-sayfayi-donduran-duzenli-ifade-editor-suclu-degildi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uma-expressao-regular-travava-minha-pagina-json-de-10-mb-o-editor-era-inocente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-regex-froze-my-10-mb-json-page-the-editor-was-innocent/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/126-mini-golf-deliginin-parini-bir-bot-nasil-kanitliyor/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/"/>
@@ -6344,6 +6623,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/clarity-ai-visibility-topic-insights-for-a-small-site-first-results/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/dama-oyununun-tarihi-alquerqueten-turk-damasina/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/dama-oyununun-tarihi-alquerqueten-turk-damasina/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-de-las-damas-del-alquerque-a-la-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-das-damas-do-alquerque-a-dama-turca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/draughts-checkers-history-alquerque-to-turkish-dama/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/davranisi-degistirmeden-kotlin-multiplatforma-gecis-eski-kodu-test-kahini-olarak-tutmak/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/rewriting-for-kotlin-multiplatform-without-changing-behavior-old-code-as-a-test-oracle/"/>
@@ -6441,6 +6729,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/gunluk-bulmaca-liderlik-tablosu-skoru-once-yildiz-sonra-hiz/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/gunluk-bulmaca-liderlik-tablosu-skoru-once-yildiz-sonra-hiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/como-puntuar-la-clasificacion-de-un-puzle-diario-estrellas-y-velocidad/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/como-pontuar-o-ranking-de-um-quebra-cabeca-diario-estrelas-e-velocidade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/how-to-score-a-daily-puzzle-leaderboard-stars-then-speed/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/</loc>
@@ -6542,6 +6839,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/number-formatting-traps-when-moving-from-java-to-kotlin-multiplatform/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/json-parse-buyuk-sayilari-sessizce-bozar-kati-ayristirici-neden/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/json-parse-buyuk-sayilari-sessizce-bozar-kati-ayristirici-neden/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/json-parse-muda-numeros-grandes-em-silencio-por-que-escrevi-um-parser-estrito/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/json-parse-silently-changes-big-numbers-why-i-wrote-a-strict-parser/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/kaydir-mi-geri-cek-mi-mobil-bowling-atis-kontrolu-ilk-deneme/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
@@ -6549,6 +6855,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/deslizar-o-tirar-hacia-atras-control-de-lanzamiento-bolos-movil-primera-prueba/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/deslizar-ou-puxar-para-tras-controle-de-arremesso-boliche-mobile-primeiro-teste/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/swipe-or-pull-back-mobile-bowling-throw-control-first-playtest/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/kizma-birader-ludo-tarihi-pachisi-den-bugune/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kizma-birader-ludo-tarihi-pachisi-den-bugune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-ludo-y-el-pachisi-origen-del-parchis/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-ludo-e-do-pachisi-origem-do-jogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ludo-history-from-pachisi-to-modern-board-game/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/komut-satirindan-blender-soluk-renkler-toon-gorunum-ve-boolean-sirasi/</loc>
@@ -6690,6 +7005,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/pisti-ve-yakalamali-kart-oyunlari/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/pisti-ve-yakalamali-kart-oyunlari/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/pishti-y-los-juegos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/pishti-e-os-jogos-de-captura-de-cartas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/pishti-and-the-fishing-card-games-family/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/play-age-signals-api-ve-kaliforniya-ab-1043-kucuk-bir-gelistirici-ne-yapmali/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/play-age-signals-api-and-california-ab-1043-what-a-small-developer-must-do/"/>
@@ -6744,6 +7068,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/yazilar/qr-kodda-turkce-karakter-ve-emoji-neden-bozuluyor-utf-8-cozumu/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/qr-kodda-turkce-karakter-ve-emoji-neden-bozuluyor-utf-8-cozumu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/por-que-letras-turcas-e-emojis-quebram-codigos-qr-e-a-correcao-utf-8/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/why-turkish-letters-and-emoji-break-qr-codes-and-the-utf-8-fix/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/yazilar/resimli-yerel-html-sayfayi-android-ve-ios-ta-data-uri-ile-gostermek/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/"/>
@@ -6778,6 +7111,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/demos-de-juegos-en-el-navegador-llevar-las-reglas-de-la-app-a-javascript/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/demos-de-jogos-no-navegador-levando-as-regras-do-app-para-javascript/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/browser-game-demos-porting-app-rules-to-javascript-with-matching-tests/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/tavla-tarihi-ur-oyunundan-katlama-kupune/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tavla-tarihi-ur-oyunundan-katlama-kupune/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/historia-del-backgammon-del-juego-real-de-ur-al-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/historia-do-gamao-do-jogo-real-de-ur-ao-cubo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/backgammon-history-from-royal-game-of-ur-to-doubling-cube/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/tek-gelistirici-iki-duzine-android-uygulamasi-bakim/</loc>
@@ -6859,6 +7201,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/medir-instalaciones-en-play-con-enlaces-utm-y-experimentos-de-ficha/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/medir-instalacoes-no-play-com-links-utm-e-experimentos-de-pagina/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/measure-play-store-installs-with-utm-links-and-listing-experiments/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/uuid-v4-mu-v7-mi-guid-icinden-olusturulma-zamani-nasil-okunur/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uuid-v4-mu-v7-mi-guid-icinden-olusturulma-zamani-nasil-okunur/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uuid-v4-ou-v7-como-ler-a-data-de-criacao-dentro-de-um-guid/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/uuid-v4-or-v7-how-to-read-the-creation-time-from-a-guid/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/yazilar/uygulama-analitiginde-otomatik-test-cihazlarini-ayiklamak-uc-gosterge/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/uygulama-analitiginde-otomatik-test-cihazlarini-ayiklamak-uc-gosterge/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/filtrar-dispositivos-de-prueba-automaticos-de-la-analitica-de-tu-app-tres-senales/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/filtrar-dispositivos-de-teste-automaticos-da-analise-do-seu-app-tres-sinais/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/filter-automated-test-devices-out-of-app-analytics-three-signals/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/yazilar/xox-tarihi-ve-cesitleri/</loc>
