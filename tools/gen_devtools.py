@@ -261,6 +261,25 @@ def json_page(lang):
     return head(lang, t["json_title"], t["json_desc"], "json") + body
 
 
+RELATED = {"json": ["json_big_numbers", "json_regex_freeze"], "qr": ["qr_utf8_encoder"], "guid": ["uuid_v4_v7"]}
+RELATED_HEAD = {"en": "Read the story behind it", "tr": "Arkasındaki hikâye", "es": "La historia detrás", "pt": "A história por trás"}
+BLOG_DIRS = {"en": "blog", "tr": "tr/yazilar", "es": "es/blog", "pt": "pt/blog"}
+
+
+def related_html(lang, tool):
+    """Aracın arkasındaki blog yazılarına geri bağlantı (yazı dosyasındaki dil başlığı + adres)."""
+    mods = RELATED.get(tool)
+    if not mods:
+        return ""
+    import importlib
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "blog"))
+    items = []
+    for m in mods:
+        c = importlib.import_module(m).POST[lang]
+        items.append(f'<li><a href="/{BLOG_DIRS[lang]}/{c["slug"]}/">{esc(c["title"])}</a></li>')
+    return f'<h2>{esc(RELATED_HEAD[lang])}</h2>\n<ul>{"".join(items)}</ul>\n'
+
+
 def about_html(lang, tool):
     """Görünür açıklama + SSS bölümü ve aynı içeriğin JSON-LD'si (WebApplication + FAQPage)."""
     d = SEOX.SEO[tool][lang]
@@ -272,7 +291,7 @@ def about_html(lang, tool):
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": BASE + "/"}},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]}]}
     ldj = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-    return (f'<section class="about"><h2>{esc(ah)}</h2>\n<p>{esc(d["about"])}</p>\n<h2>{esc(fh)}</h2>\n{faq}</section>\n'
+    return (f'<section class="about"><h2>{esc(ah)}</h2>\n<p>{esc(d["about"])}</p>\n{related_html(lang, tool)}<h2>{esc(fh)}</h2>\n{faq}</section>\n'
             f'<script type="application/ld+json">{ldj}</script>\n')
 
 
