@@ -1,5 +1,33 @@
 [
  {
+  "slug": "tablelings",
+  "cat": "games",
+  "shelf": "cards",
+  "icon": "tablelings/icon.png",
+  "names": {
+   "tr": "Tablelings",
+   "en": "Tablelings",
+   "es": "Tablelings",
+   "pt": "Tablelings"
+  },
+  "tint": "#2F6B3F",
+  "pkg": "com.tablelings.nesimapps",
+  "desc": {
+   "tr": "Tavla, dama, pişti ve Kızma Birader tek kutuda; sevimli peluş rakiplere karşı oyna. Google Play'de çok yakında.",
+   "en": "Backgammon, checkers, Ludo and the Turkish card game Pishti in one cozy box, against cute plush rivals. Coming soon to Google Play.",
+   "es": "Backgammon, damas, ludo y Pishti, el juego de cartas turco, en una sola caja contra adorables rivales de peluche. Próximamente en Google Play.",
+   "pt": "Gamão, damas, ludo e Pishti, o jogo de cartas turco, numa só caixa contra rivais de pelúcia fofos. Em breve no Google Play."
+  },
+  "status": "soon",
+  "popular": false,
+  "desc_live": {
+   "tr": "Tavla, dama, pişti ve Kızma Birader tek kutuda; sevimli peluş rakiplere karşı oyna.",
+   "en": "Backgammon, checkers, Ludo and the Turkish card game Pishti in one cozy box, against cute plush rivals.",
+   "es": "Backgammon, damas, ludo y Pishti, el juego de cartas turco, en una sola caja contra adorables rivales de peluche.",
+   "pt": "Gamão, damas, ludo e Pishti, o jogo de cartas turco, numa só caixa contra rivais de pelúcia fofos."
+  }
+ },
+ {
   "slug": "knotlings",
   "cat": "games",
   "shelf": "puzzle",
