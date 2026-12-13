@@ -173,6 +173,12 @@
    "tr": "/tr/rehber/knotlings-nasil-oynanir-ip-cozme-bulmacasi-ipuclari/",
    "es": "/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
    "pt": "/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
+  },
+  "tablelings": {
+   "en": "/guides/how-to-play-backgammon-rules-for-beginners/",
+   "tr": "/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+   "es": "/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+   "pt": "/pt/guias/como-jogar-gamao-regras-para-iniciantes/"
   }
  },
  "pages": [
@@ -2333,6 +2339,182 @@
    "hash": "fc48c6d93d2559f65b472a776758c036"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
+    "tr": "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/"
+   },
+   "default": "en",
+   "hash": "8a28c855815080762c9d172705609b8f"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
+    "tr": "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/"
+   },
+   "default": "en",
+   "hash": "ed95ef28ce928292203484e2cc8db11f"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
+    "tr": "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/"
+   },
+   "default": "en",
+   "hash": "b0820e5716750b52c9d1723372a5338d"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
+    "tr": "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/"
+   },
+   "default": "en",
+   "hash": "51e151d877e3889178e49fd97bf3edb5"
+  },
+  {
+   "url": "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/",
+    "tr": "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/"
+   },
+   "default": "en",
+   "hash": "908a88d165f3f03314558a1b9ef0e9a6"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/",
+    "tr": "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/"
+   },
+   "default": "en",
+   "hash": "c46d76870a023fb3aff0c4f783168063"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/",
+    "tr": "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/"
+   },
+   "default": "en",
+   "hash": "6ae488afee2a26b806b0396c01d22df2"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/",
+    "tr": "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/"
+   },
+   "default": "en",
+   "hash": "6979a157f94d975daa05454ef92c91e1"
+  },
+  {
+   "url": "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/"
+   },
+   "default": "en",
+   "hash": "1e06f19da0c589512c8a6880fb15b0f6"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/"
+   },
+   "default": "en",
+   "hash": "986a65ba2114fa8e030b1eafb4e8937b"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/"
+   },
+   "default": "en",
+   "hash": "485ca698bd5dd65760be49564b3c5b59"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/",
+    "tr": "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/"
+   },
+   "default": "en",
+   "hash": "fb6d796a620cd94c9c0da51ce93035eb"
+  },
+  {
+   "url": "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/"
+   },
+   "default": "en",
+   "hash": "83f313dfcaf8a9f68047e363694ecaa1"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/"
+   },
+   "default": "en",
+   "hash": "26abf7d8aeb3e5e41de4b71864a0ca8b"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/"
+   },
+   "default": "en",
+   "hash": "89e85d751e2bc140b1ef4d4326dc7521"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/"
+   },
+   "default": "en",
+   "hash": "948fbbc1f0f2785768b8a7adfa683873"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2341,7 +2523,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "935bb50674ff1e68972482cc6f369981"
+   "hash": "dc2c3e11dd9ca1771063a55f60226952"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2352,7 +2534,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "57950487acfd234a5b3bdf1d65576fc9"
+   "hash": "4741ca5318c0ee2f2b35a10a627f8474"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2363,7 +2545,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "48b47c93edecb9f57700221d00da8b61"
+   "hash": "f678e45d89af80af10f6eba7a2e41d0a"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2374,7 +2556,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "a36b684f5eebdb398ddc57c65a281509"
+   "hash": "d7e48b6a1da9eccaac0e43c4b0310f2f"
   }
  ],
  "index": {

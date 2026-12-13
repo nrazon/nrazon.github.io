@@ -1648,7 +1648,7 @@
   "date": "2026-12-13"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "48b47c93edecb9f57700221d00da8b61",
+  "hash": "f678e45d89af80af10f6eba7a2e41d0a",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1824,7 +1824,7 @@
   "date": "2026-12-13"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "935bb50674ff1e68972482cc6f369981",
+  "hash": "dc2c3e11dd9ca1771063a55f60226952",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2124,7 +2124,7 @@
   "date": "2026-12-13"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "a36b684f5eebdb398ddc57c65a281509",
+  "hash": "d7e48b6a1da9eccaac0e43c4b0310f2f",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2368,7 +2368,7 @@
   "date": "2026-12-13"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "57950487acfd234a5b3bdf1d65576fc9",
+  "hash": "4741ca5318c0ee2f2b35a10a627f8474",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -4392,19 +4392,83 @@
   "date": "2026-12-13"
  },
  "https://nesimapps.com/es/tablelings/": {
-  "hash": "854d97bcaee95f50f9aa88bf9f3a2394",
+  "hash": "6d3ddbaadafd51a6ded02a3115366639",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/pt/tablelings/": {
-  "hash": "7a09cc2f4139e838e60b93cccd516f59",
+  "hash": "b0008e62f420e381bca54395969d43db",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/tablelings/": {
-  "hash": "83783ab6a5007bc7ef5b18674662d26a",
+  "hash": "4f17760defc4229ec6a25b5eb8a29a3a",
   "date": "2026-12-13"
  },
  "https://nesimapps.com/tr/tablelings/": {
-  "hash": "1aeb071f2304a480393e1f3229e00252",
+  "hash": "da71f68402393b48d2ee3b3f78bb36fa",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-al-backgammon-reglas-basicas/": {
+  "hash": "b0820e5716750b52c9d1723372a5338d",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/": {
+  "hash": "6ae488afee2a26b806b0396c01d22df2",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/": {
+  "hash": "89e85d751e2bc140b1ef4d4326dc7521",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/": {
+  "hash": "485ca698bd5dd65760be49564b3c5b59",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/": {
+  "hash": "8a28c855815080762c9d172705609b8f",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/": {
+  "hash": "83f313dfcaf8a9f68047e363694ecaa1",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/": {
+  "hash": "1e06f19da0c589512c8a6880fb15b0f6",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/": {
+  "hash": "908a88d165f3f03314558a1b9ef0e9a6",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/": {
+  "hash": "6979a157f94d975daa05454ef92c91e1",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-gamao-regras-para-iniciantes/": {
+  "hash": "51e151d877e3889178e49fd97bf3edb5",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/": {
+  "hash": "948fbbc1f0f2785768b8a7adfa683873",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/": {
+  "hash": "fb6d796a620cd94c9c0da51ce93035eb",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/tr/rehber/dama-nasil-oynanir-turk-damasi-ve-capraz-dama/": {
+  "hash": "c46d76870a023fb3aff0c4f783168063",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/tr/rehber/kizma-birader-nasil-oynanir-kurallar-ve-ipuclari/": {
+  "hash": "26abf7d8aeb3e5e41de4b71864a0ca8b",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/tr/rehber/pisti-nasil-oynanir-kurallar-ve-puanlama/": {
+  "hash": "986a65ba2114fa8e030b1eafb4e8937b",
+  "date": "2026-12-13"
+ },
+ "https://nesimapps.com/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/": {
+  "hash": "ed95ef28ce928292203484e2cc8db11f",
   "date": "2026-12-13"
  }
 }
