@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerador de QR code: de texto ou link para SVG e PNG | Nesim Apps</title>
+<meta name="description" content="Crie um QR code a partir de qualquer texto ou link e baixe como SVG ou PNG. Escolha correção de erros, tamanho, margem e cores. Roda no seu navegador, nada é enviado.">
+<link rel="canonical" href="https://nesimapps.com/devtools/pt/qr/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/qr/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/qr/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/qr/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/qr/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/qr/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Gerador de QR code: de texto ou link para SVG e PNG | Nesim Apps">
+<meta property="og:description" content="Crie um QR code a partir de qualquer texto ou link e baixe como SVG ou PNG. Escolha correção de erros, tamanho, margem e cores. Roda no seu navegador, nada é enviado.">
+<meta property="og:url" content="https://nesimapps.com/devtools/pt/qr/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/devtools/pt/">Dev Tools</a><a href="/pt/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/qr/" hreflang="en">EN</a><a href="/devtools/tr/qr/" hreflang="tr">TR</a><a href="/devtools/es/qr/" hreflang="es">ES</a><a href="/devtools/pt/qr/" hreflang="pt" aria-current="page">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Alternar entre tema claro e escuro" title="Alternar entre tema claro e escuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/pt/">Dev Tools</a> › Gerador de QR</p>
+<h1>Gerador de QR</h1>
+<p class="lead">Digite um link ou qualquer texto e obtenha um QR code que você pode baixar como SVG ou PNG. Escolha o nível de correção de erros, o tamanho, a margem e as cores.</p>
+<p class="privacy">Seus dados ficam no seu navegador. Nada é enviado a um servidor.</p>
+<div class="two">
+  <section class="card2"><h2>Texto ou link</h2>
+    <textarea class="field mono" id="text" rows="5" placeholder="https://exemplo.com" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+    <div class="frm"><button class="btn sm" id="sample" type="button">Exemplo</button><button class="btn sm" id="clear" type="button">Limpar</button></div>
+    <div class="qropts">
+      <label class="opt">Correção de erros <select id="ecc"><option value="L">L, baixa (resiste a 7% de dano)</option><option value="M" selected>M, média (15% de dano)</option><option value="Q">Q, quartil (25% de dano)</option><option value="H">H, alta (30% de dano)</option></select></label>
+      <label class="opt">Tamanho (px) <input class="field" id="size" type="number" min="64" max="2048" step="32" value="512"></label>
+      <label class="opt">Margem (módulos) <input class="field" id="margin" type="number" min="0" max="10" value="4"></label>
+      <label class="opt">Cor escura <input type="color" id="fg" value="#000000"><code id="fgHex" class="dim"></code></label>
+      <label class="opt">Cor clara <input type="color" id="bg" value="#ffffff"><code id="bgHex" class="dim"></code></label>
+      <label class="opt"><input type="checkbox" id="transparent"> Fundo transparente</label>
+    </div>
+    <p class="eccHint" id="eccHint" aria-live="polite"></p>
+    <p class="dim" style="font-size:13.5px;margin:8px 0 0">A correção de erros adiciona dados de reserva para que o código ainda seja lido quando estiver sujo, arranhado ou parcialmente coberto. A porcentagem indica quanto do código pode ser danificado e ainda ser lido. Níveis altos resistem a mais dano, mas deixam o código mais denso. Mantenha a margem em 4 para uma leitura confiável.</p></section>
+  <section class="card2"><div class="status" id="status" role="status" aria-live="polite"></div>
+    <div id="out" hidden><div class="qrbox"><div id="preview" role="img" aria-label="QR"></div></div>
+      <p class="errline" id="warn" style="color:var(--warn)"></p>
+      <div class="frm"><button class="btn main" id="dlSvg" type="button">Baixar SVG</button><button class="btn main" id="dlPng" type="button">Baixar PNG</button><button class="btn sm" id="copySvg" type="button">Copiar SVG</button></div></div></section>
+</div>
+<section class="about"><h2>Sobre esta ferramenta</h2>
+<p>Crie um QR code a partir de qualquer texto ou link e baixe como SVG ou PNG. Escolha o nível de correção de erros, o tamanho, a margem e as cores.</p>
+<h2>Perguntas frequentes</h2>
+<h3>O QR code é armazenado ou rastreado?</h3>
+<p>Não. Ele é desenhado no seu navegador e nada é enviado. O código contém seu texto diretamente, então não expira.</p>
+<h3>Qual nível de correção de erros devo escolher?</h3>
+<p>M serve para a maioria dos usos. Escolha Q ou H para códigos impressos ou se um pequeno logotipo cobrir parte dele; níveis altos deixam o código mais denso.</p>
+<h3>Quanto texto cabe?</h3>
+<p>Até 2.953 bytes no nível L, e menos nos níveis mais altos. Letras não inglesas e emoji ocupam mais de um byte.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Gerador de QR", "url": "https://nesimapps.com/devtools/pt/qr/", "description": "Crie um QR code a partir de qualquer texto ou link e baixe como SVG ou PNG. Escolha o nível de correção de erros, o tamanho, a margem e as cores.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "pt", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O QR code é armazenado ou rastreado?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ele é desenhado no seu navegador e nada é enviado. O código contém seu texto diretamente, então não expira."}}, {"@type": "Question", "name": "Qual nível de correção de erros devo escolher?", "acceptedAnswer": {"@type": "Answer", "text": "M serve para a maioria dos usos. Escolha Q ou H para códigos impressos ou se um pequeno logotipo cobrir parte dele; níveis altos deixam o código mais denso."}}, {"@type": "Question", "name": "Quanto texto cabe?", "acceptedAnswer": {"@type": "Answer", "text": "Até 2.953 bytes no nível L, e menos nos níveis mais altos. Letras não inglesas e emoji ocupam mais de um byte."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Entrada", "out": "Saída", "copy": "Copiar", "copied": "Copiado", "download": "Baixar", "clear": "Limpar", "sample": "Exemplo", "open": "Abrir arquivo", "ready": "Digite um texto ou link para criar um QR code.", "empty": "Digite ou cole algo primeiro.", "copy_fail": "Não foi possível copiar. Selecione o texto e copie manualmente.", "jump": "clique para ir ao erro", "at": "Linha {line}, coluna {col}:", "ecc_h_L": "O menor código, comporta mais texto. Ideal para telas limpas.", "ecc_h_M": "Bom padrão para a maioria dos usos. Resiste a pequenas manchas.", "ecc_h_Q": "Bom para códigos impressos usados ao ar livre ou muito manuseados.", "ecc_h_H": "Resiste a arranhões e a um pequeno logotipo no centro. Código mais denso, cabe menos texto.", "ecc_what": "A correção de erros adiciona dados de reserva para que o código ainda seja lido quando estiver sujo, arranhado ou parcialmente coberto. A porcentagem indica quanto do código pode ser danificado e ainda ser lido. Níveis altos resistem a mais dano, mas deixam o código mais denso.", "text": "Texto ou link", "ph": "https://exemplo.com", "ecc": "Correção de erros", "ecc_l": "L, baixa (resiste a 7% de dano)", "ecc_m": "M, média (15% de dano)", "ecc_q": "Q, quartil (25% de dano)", "ecc_h": "H, alta (30% de dano)", "size": "Tamanho (px)", "margin": "Margem (módulos)", "fg": "Cor escura", "bg": "Cor clara", "transparent": "Fundo transparente", "dl_svg": "Baixar SVG", "dl_png": "Baixar PNG", "copy_svg": "Copiar SVG", "info": "Versão {v}, {n}×{n} módulos, {b} bytes. O PNG terá {px}×{px} px.", "too_long": "Este texto é longo demais para um QR code neste nível de correção. Encurte-o ou escolha um nível menor (L comporta mais).", "warn_inverted": "Quadrados claros sobre fundo escuro: muitas câmeras de celular não leem códigos invertidos. Use cor escura sobre fundo claro.", "warn_low": "O contraste entre as duas cores é baixo; o código pode não ser lido. Escolha quadrados mais escuros ou um fundo mais claro.", "note": "Mantenha a margem em 4 para uma leitura confiável."}</script>
+<script src="/devtools/assets/qr-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/qr-page.js?v=23"></script>
+</body>
+</html>

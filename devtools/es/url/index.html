@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codificar y decodificar URL, codificación porcentual y tabla de parámetros | Nesim Apps</title>
+<meta name="description" content="Codifica y decodifica URL online: encodeURIComponent o encodeURI, el signo más como espacio, posición exacta del error y una tabla de partes de la URL y parámetros. Se ejecuta en tu navegador.">
+<link rel="canonical" href="https://nesimapps.com/devtools/es/url/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/url/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/url/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/url/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/url/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/url/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Codificar y decodificar URL, codificación porcentual y tabla de parámetros | Nesim Apps">
+<meta property="og:description" content="Codifica y decodifica URL online: encodeURIComponent o encodeURI, el signo más como espacio, posición exacta del error y una tabla de partes de la URL y parámetros. Se ejecuta en tu navegador.">
+<meta property="og:url" content="https://nesimapps.com/devtools/es/url/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/devtools/es/">Dev Tools</a><a href="/es/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/url/" hreflang="en">EN</a><a href="/devtools/tr/url/" hreflang="tr">TR</a><a href="/devtools/es/url/" hreflang="es" aria-current="page">ES</a><a href="/devtools/pt/url/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/es/">Dev Tools</a> › URL codificar/decodificar</p>
+<h1>URL codificar/decodificar</h1>
+<p class="lead">Codifica o decodifica texto y URL con codificación porcentual. Elige entre codificar un solo valor o una URL completa, y lee una URL o una query string como una tabla de parámetros decodificados. Las secuencias % rotas se señalan con exactitud.</p>
+<p class="privacy">Tus datos se quedan en tu navegador. No se envía nada a ningún servidor.</p>
+<div class="toolbar" role="toolbar">
+  <button class="btn main" data-op="encode" type="button">Codificar</button>
+  <button class="btn" data-op="decode" type="button">Decodificar</button>
+  <span class="sep" aria-hidden="true"></span>
+  <label class="opt">Codificar como
+    <select id="mode"><option value="component">Un solo valor (encodeURIComponent)</option><option value="uri">URL completa (encodeURI)</option></select></label>
+  <label class="opt"><input type="checkbox" id="plus"> Espacio como + (formularios)</label>
+</div>
+<div class="panes">
+  <section class="pane" aria-label="Entrada">
+    <div class="phead"><h2>Entrada</h2><div class="acts">
+      <button class="btn sm" id="sample" type="button">Ejemplo</button>
+      <button class="btn sm" id="copyIn" type="button">Copiar</button>
+      <button class="btn sm" id="clear" type="button">Borrar</button></div></div>
+    <div class="ed" id="in"></div>
+  </section>
+  <section class="pane" aria-label="Salida">
+    <div class="phead"><h2>Salida</h2><div class="acts">
+      <button class="btn sm" id="swap" type="button">Usar salida como entrada</button>
+      <button class="btn sm" id="copyOut" type="button">Copiar</button>
+      <button class="btn sm" id="dl" type="button">Descargar</button></div></div>
+    <div class="banner" id="outBanner" hidden></div>
+    <div class="ed" id="out"></div>
+  </section>
+</div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+<div class="card2" id="analysis" hidden></div>
+<section class="about"><h2>Sobre esta herramienta</h2>
+<p>Codifica o decodifica texto para URL con codificación porcentual. Elige entre codificar un solo valor o una URL completa, lee &#x27;+&#x27; como espacio para datos de formulario y ve una URL dividida en sus partes con una tabla de sus parámetros de consulta.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué diferencia hay entre codificar un valor y una URL completa?</h3>
+<p>Codificar un solo valor escapa todos los caracteres con significado especial en una URL, como / ? &amp; = y #. Codificar una URL completa conserva esos caracteres para que la dirección siga funcionando.</p>
+<h3>¿Por qué veo %20 y + para un espacio?</h3>
+<p>%20 es válido en cualquier parte de una URL. Un + significa espacio solo en datos de formulario y cadenas de consulta.</p>
+<h3>¿Qué significa una secuencia % no válida?</h3>
+<p>Un % debe ir seguido de dos dígitos hexadecimales. La herramienta muestra exactamente dónde se rompe el texto para que lo corrijas.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "URL codificar/decodificar", "url": "https://nesimapps.com/devtools/es/url/", "description": "Codifica o decodifica texto para URL con codificación porcentual. Elige entre codificar un solo valor o una URL completa, lee '+' como espacio para datos de formulario y ve una URL dividida en sus partes con una tabla de sus parámetros de consulta.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué diferencia hay entre codificar un valor y una URL completa?", "acceptedAnswer": {"@type": "Answer", "text": "Codificar un solo valor escapa todos los caracteres con significado especial en una URL, como / ? & = y #. Codificar una URL completa conserva esos caracteres para que la dirección siga funcionando."}}, {"@type": "Question", "name": "¿Por qué veo %20 y + para un espacio?", "acceptedAnswer": {"@type": "Answer", "text": "%20 es válido en cualquier parte de una URL. Un + significa espacio solo en datos de formulario y cadenas de consulta."}}, {"@type": "Question", "name": "¿Qué significa una secuencia % no válida?", "acceptedAnswer": {"@type": "Answer", "text": "Un % debe ir seguido de dos dígitos hexadecimales. La herramienta muestra exactamente dónde se rompe el texto para que lo corrijas."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Entrada", "out": "Salida", "copy": "Copiar", "copied": "Copiado", "download": "Descargar", "clear": "Borrar", "sample": "https://example.com/buscar?q=ca%C3%B1%C3%B3n+de+caf%C3%A9&idioma=es&etiqueta=a%26b&volver=https%3A%2F%2Fnesimapps.com%2Fdevtools%2F#arriba", "open": "Abrir archivo", "ready": "Listo.", "empty": "Escribe o pega algo primero.", "copy_fail": "No se pudo copiar. Selecciona el texto y cópialo a mano.", "jump": "haz clic para ir al error", "at": "Línea {line}, columna {col}:", "encode": "Codificar", "decode": "Decodificar", "mode": "Codificar como", "m_component": "Un solo valor (encodeURIComponent)", "m_uri": "URL completa (encodeURI)", "plus": "Espacio como + (formularios)", "swap": "Usar salida como entrada", "placeholder": "Escribe o pega texto, una URL o una query string", "out_placeholder": "El resultado aparece aquí", "encoded": "Codificado", "decoded": "Decodificado", "stats": "{i} → {o} caracteres · {ms} ms", "parts": "Partes de la URL", "query": "Parámetros de la consulta", "p_scheme": "Esquema", "p_host": "Host", "p_port": "Puerto", "p_path": "Ruta", "p_hash": "Fragmento", "k": "Nombre", "v": "Valor", "more": "{n} más sin mostrar", "err": {"percent": "Secuencia porcentual rota: tras % deben ir dos dígitos hexadecimales.", "utf8": "Estos bytes %XX no son texto UTF-8 válido.", "surrogate": "El texto contiene un carácter sustituto (surrogate) suelto que no se puede codificar."}, "big_out": "El resultado es muy largo ({n} caracteres). El editor solo muestra una vista previa; Copiar y Descargar usan el resultado completo."}</script>
+<script src="/devtools/assets/url-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/url-page.js?v=23"></script>
+</body>
+</html>

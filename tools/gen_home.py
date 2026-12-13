@@ -432,6 +432,7 @@ JS = r'''
 
 CAST = ["holelings_ball", "puff", "penguen", "plonklings_jelly", "karbaykusu", "flipperlings_monster", "nuzzlings_cat", "semender", "lumisprigs_pip"]  # home/cast/*.webp (c1..c9 konumlari CSS'te): her oyundan bir karakter; yeni kesitler tools/cast_cutout.py ile
 GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="#E8665A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13M5 13v8h14v-8M12 8C10 4 6 4 7 6.5 8 9 12 8 12 8zm0 0c2-4 6-4 5-1.5C16 9 12 8 12 8z"/></svg>'
+CODE = '<svg viewBox="0 0 24 24" fill="none" stroke="#6A7CF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>'
 
 
 def build(preview):
@@ -453,7 +454,7 @@ def build(preview):
     privacy_links = "".join(
         f'<li><a href="{a["slug"]}/privacy.html">{esc(a["names"]["en"])}</a></li>' for a in DATA if a["slug"] not in NO_CARD)
     bar_html = SC.bar(
-        f'<a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="#about">{L(T["nav_about"])}</a>',
+        f'<a href="#games">{L(T["nav_games"])}</a><a href="#apps">{L(T["nav_apps"])}</a><a href="guides/" data-guides-index>{L(T["nav_guides"])}</a><a href="blog/" data-blog-index>{L(T["nav_blog"])}</a><a href="devtools/" data-devtools-index>Dev Tools</a><a href="#about">{L(T["nav_about"])}</a>',
         '<div class="lang" role="group" aria-label="Language / Dil">' + "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in LANGS) + '</div>',
         SC.toggle("lang"), brand_href="#top", logo_src="logo.svg", nav_label="Menu")
     def _dim(n):
@@ -554,6 +555,13 @@ def build(preview):
           <p>{L({"tr": "İsimleri yaz, çekilişi yap, eşleşmeleri WhatsApp'tan kişiye özel gönder. Kayıt yok, veriler tarayıcında kalır.", "en": "Add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.", "es": "Escribe los nombres, haz el sorteo y envía cada pareja en privado por WhatsApp. Sin registro; los datos se quedan en tu navegador.", "pt": "Escreva os nomes, faça o sorteio e envie cada par em privado pelo WhatsApp. Sem cadastro; os dados ficam no seu navegador."})}</p>
         </div>
       </article>
+      <article class="tool" style="--tint:#6A7CF0">
+        <div class="icon toolicon" aria-hidden="true">{CODE}</div>
+        <div class="tbody">
+          <h3>{L({"tr": '<a class="stretch" href="/devtools/tr/">Dev Tools: JSON, Base64, JWT, cron ve daha fazlası</a>', "en": '<a class="stretch" href="/devtools/">Dev Tools: JSON, Base64, JWT, cron and more</a>', "es": '<a class="stretch" href="/devtools/es/">Dev Tools: JSON, Base64, JWT, cron y más</a>', "pt": '<a class="stretch" href="/devtools/pt/">Dev Tools: JSON, Base64, JWT, cron e mais</a>'})}</h3>
+          <p>{L({"tr": "Geliştirici araçları: JSON, Base64, JWT, URL, GUID, zaman damgası, cron, renk, QR ve metin farkı. Tarayıcıda çalışır, hiçbir şey sunucuya gitmez.", "en": "Developer tools: JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR and text diff. They run in your browser and nothing is sent to a server.", "es": "Herramientas para desarrolladores: JSON, Base64, JWT, URL, GUID, marca de tiempo, cron, color, QR y comparación de texto. Funcionan en el navegador y no se envía nada a un servidor.", "pt": "Ferramentas para desenvolvedores: JSON, Base64, JWT, URL, GUID, timestamp, cron, cor, QR e comparação de texto. Rodam no navegador e nada é enviado a um servidor."})}</p>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -610,6 +618,7 @@ if __name__ == "__main__":
         for a in live:
             if a["cat"] == "apps":
                 L_.append("- [" + nm_(a) + "](https://nesimapps.com/" + a["slug"] + "/): " + a["desc"]["en"])
+        L_ += ["", "## Web tools", "", "- [Free Secret Santa draw](https://nesimapps.com/secret-santa/): add names, draw, send each match privately on WhatsApp; data stays in the browser.", "- [Dev Tools](https://nesimapps.com/devtools/): developer tools that run entirely in the browser (JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR, text diff); nothing is uploaded."]
         L_ += ["", "## Policies", "", "- Each app has a privacy policy at /<app>/privacy.html and terms of use at /<app>/terms.html.", "- [Website privacy](https://nesimapps.com/site-privacy.html)", "", "## Developer", "", "- Google Play developer page: https://play.google.com/store/apps/dev?id=4632277715794688965"]
         open(os.path.join(G, "llms.txt"), "w", encoding="utf-8", newline="\n").write("\n".join(L_) + "\n")
     print("yazıldı:", out)

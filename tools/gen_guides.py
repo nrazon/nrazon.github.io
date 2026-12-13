@@ -245,7 +245,7 @@ BLOG_DIRS = {"en": "blog", "tr": "tr/yazilar", "es": "es/blog", "pt": "pt/blog"}
 def site_bar(lang, alternates, current=None):
     n = SC.NAV[lang]
     h = home_url(lang)
-    links = [(h + "#games", n[0], None), (h + "#apps", n[1], None), ("/" + DIRS[lang] + "/", n[2], "guides"), ("/" + BLOG_DIRS[lang] + "/", n[3], "blog"), (h + "#about", n[4], None)]
+    links = [(h + "#games", n[0], None), (h + "#apps", n[1], None), ("/" + DIRS[lang] + "/", n[2], "guides"), ("/" + BLOG_DIRS[lang] + "/", n[3], "blog"), (SC.DEVTOOLS_HREF[lang], n[5], None), (h + "#about", n[4], None)]
     nav = "".join(f'<a href="{u}"' + (' aria-current="page"' if k and k == current else "") + f">{t}</a>" for u, t, k in links)
     return SC.bar(nav, switcher(lang, alternates), SC.toggle("single", lang), nav_label=SC.MENU_LABEL[lang])
 

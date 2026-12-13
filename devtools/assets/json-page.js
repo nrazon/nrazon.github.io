@@ -1,9 +1,19 @@
 /* JSON aracı sayfası: CodeMirror 6 editörleri + Web Worker. Ağ isteği yok (yalnız aynı kaynaktan betik). */
-import { createEditor } from "/devtools/assets/vendor/cm.js?v=1";
+import { createEditor } from "/devtools/assets/vendor/cm.js?v=2";
 
 const I = JSON.parse(document.getElementById("i18n").textContent);
 const $ = (id) => document.getElementById(id);
-const LONG = /[^\n]{200000}/;          // tek satırda 200k+ karakter: editörde çizilmez
+const LONG_LINE = 200000;              // tek satırda 200k+ karakter: editörde çizilmez
+// Düzenli ifade (/[^\n]{200000}/) kısa satırlı 24 MB'lık çıktıda ~1,7 sn donduruyordu; satır satır indexOf ile tek geçiş
+function hasLongLine(t) {
+  let pos = 0;
+  for (;;) {
+    const n = t.indexOf("\n", pos), end = n < 0 ? t.length : n;
+    if (end - pos >= LONG_LINE) return true;
+    if (n < 0) return false;
+    pos = n + 1;
+  }
+}
 const PREVIEW = 3000;
 const fmt = (n) => n.toLocaleString(document.documentElement.lang || "en");
 const tpl = (s, a) => s.replace(/\{(\w+)\}/g, (_, k) => (a && a[k] != null ? a[k] : ""));
@@ -23,12 +33,24 @@ const inEd = createEditor({
 });
 const outEd = createEditor({ parent: $("out"), readOnly: true, placeholder: I.out_placeholder });
 
+// Çok uzun tek satır YA DA çok büyük belge: editörde yalnız önizleme; tam metin bellekte kalır (CodeMirror'a 10 MB yüklemek ~1,6 sn dondurur)
+const BIGDOC = 2000000, MAXLINES = 20000;
+function lineCut(text, maxLines) {
+  let pos = 0;
+  for (let i = 0; i < maxLines; i++) { const n = text.indexOf("\n", pos); if (n < 0) return { cut: text, lines: i + 1, all: true }; pos = n + 1; }
+  return { cut: text.slice(0, pos), lines: maxLines, all: false };
+}
 function setIn(text) {
   quiet = true;
-  if (LONG.test(text)) {
+  if (hasLongLine(text)) {
     held = text;
     inEd.set(text.slice(0, PREVIEW) + "\n…");
     $("inBanner").textContent = tpl(I.big_in, { n: fmt(text.length) });
+    $("inBanner").hidden = false;
+  } else if (text.length > BIGDOC) {
+    const c = lineCut(text, MAXLINES);
+    held = text; inEd.set(c.cut + "…");
+    $("inBanner").textContent = tpl(I.big_doc_in, { n: fmt(text.length), lines: fmt(c.lines) });
     $("inBanner").hidden = false;
   } else {
     held = null; $("inBanner").hidden = true; inEd.set(text);
@@ -38,9 +60,14 @@ function setIn(text) {
 }
 function setOut(text) {
   outFull = text;
-  if (LONG.test(text)) {
+  if (hasLongLine(text)) {
     outEd.set(text.slice(0, 100000) + "\n…");
     $("outBanner").textContent = tpl(I.big_out, { n: fmt(text.length) });
+    $("outBanner").hidden = false;
+  } else if (text.length > BIGDOC) {
+    const c = lineCut(text, MAXLINES);
+    outEd.set(c.cut + "…");
+    $("outBanner").textContent = tpl(I.big_doc_out, { n: fmt(text.length), lines: fmt(c.lines) });
     $("outBanner").hidden = false;
   } else { $("outBanner").hidden = true; outEd.set(text); }
 }

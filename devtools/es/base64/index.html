@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codificar y decodificar Base64, compatible con UTF-8 y privado | Nesim Apps</title>
+<meta name="description" content="Codifica y decodifica Base64 online con UTF-8 correcto, opción URL-safe, archivos y posición exacta del error. Se ejecuta en tu navegador; no se sube nada.">
+<link rel="canonical" href="https://nesimapps.com/devtools/es/base64/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/base64/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/base64/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/base64/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/base64/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/base64/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Codificar y decodificar Base64, compatible con UTF-8 y privado | Nesim Apps">
+<meta property="og:description" content="Codifica y decodifica Base64 online con UTF-8 correcto, opción URL-safe, archivos y posición exacta del error. Se ejecuta en tu navegador; no se sube nada.">
+<meta property="og:url" content="https://nesimapps.com/devtools/es/base64/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/devtools/es/">Dev Tools</a><a href="/es/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/base64/" hreflang="en">EN</a><a href="/devtools/tr/base64/" hreflang="tr">TR</a><a href="/devtools/es/base64/" hreflang="es" aria-current="page">ES</a><a href="/devtools/pt/base64/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/es/">Dev Tools</a> › Base64</p>
+<h1>Base64</h1>
+<p class="lead">Codifica texto o un archivo a Base64, o decodifica Base64 a texto o a un archivo. Las letras con tilde y los emoji salen bien, se aceptan saltos de línea y relleno ausente, y un error señala el carácter exacto.</p>
+<p class="privacy">Tus datos se quedan en tu navegador. No se envía nada a ningún servidor.</p>
+<div class="toolbar" role="toolbar">
+  <button class="btn main" data-op="encode" type="button">Codificar</button>
+  <button class="btn" data-op="decode" type="button">Decodificar</button>
+  <span class="sep" aria-hidden="true"></span>
+  <label class="opt"><input type="checkbox" id="urlsafe"> URL-safe (- y _)</label>
+  <label class="opt"><input type="checkbox" id="nopad"> Sin relleno (=)</label>
+</div>
+<div class="panes">
+  <section class="pane" aria-label="Entrada">
+    <div class="phead"><h2>Entrada</h2><div class="acts">
+      <label class="btn sm" for="file" style="cursor:pointer">Abrir archivo</label><input id="file" type="file" hidden>
+      <button class="btn sm" id="sample" type="button">Ejemplo</button>
+      <button class="btn sm" id="copyIn" type="button">Copiar</button>
+      <button class="btn sm" id="clear" type="button">Borrar</button></div></div>
+    <div class="banner" id="inBanner" hidden></div>
+    <div class="ed" id="in"></div>
+  </section>
+  <section class="pane" aria-label="Salida">
+    <div class="phead"><h2>Salida</h2><div class="acts">
+      <button class="btn sm" id="swap" type="button">Usar salida como entrada</button>
+      <button class="btn sm" id="copyOut" type="button">Copiar</button>
+      <button class="btn sm" id="dl" type="button">Descargar</button></div></div>
+    <div class="banner" id="outBanner" hidden></div>
+    <div class="ed" id="out"></div>
+  </section>
+</div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+<section class="about"><h2>Sobre esta herramienta</h2>
+<p>Codifica texto o un archivo a Base64 y decodifícalo de vuelta. El texto Unicode, como las letras turcas y los emoji, se trata como UTF-8, y puedes elegir el alfabeto URL-safe y omitir el relleno &#x27;=&#x27;.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Para qué sirve Base64?</h3>
+<p>Escribe datos binarios usando solo letras, dígitos, + y /, de modo que puedan viajar dentro de texto como JSON, correo o URLs de datos. Es una codificación, no un cifrado.</p>
+<h3>¿Qué es Base64 URL-safe?</h3>
+<p>Sustituye + y / por - y _ para que el resultado pueda ir en una URL o en un JWT sin escapes.</p>
+<h3>¿Puedo decodificar un archivo o una imagen?</h3>
+<p>Sí. Si los datos decodificados no son texto, se muestra una vista previa hexadecimal y Descargar guarda el archivo real. El prefijo data: se acepta y se quita por ti.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Base64", "url": "https://nesimapps.com/devtools/es/base64/", "description": "Codifica texto o un archivo a Base64 y decodifícalo de vuelta. El texto Unicode, como las letras turcas y los emoji, se trata como UTF-8, y puedes elegir el alfabeto URL-safe y omitir el relleno '='.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Para qué sirve Base64?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe datos binarios usando solo letras, dígitos, + y /, de modo que puedan viajar dentro de texto como JSON, correo o URLs de datos. Es una codificación, no un cifrado."}}, {"@type": "Question", "name": "¿Qué es Base64 URL-safe?", "acceptedAnswer": {"@type": "Answer", "text": "Sustituye + y / por - y _ para que el resultado pueda ir en una URL o en un JWT sin escapes."}}, {"@type": "Question", "name": "¿Puedo decodificar un archivo o una imagen?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Si los datos decodificados no son texto, se muestra una vista previa hexadecimal y Descargar guarda el archivo real. El prefijo data: se acepta y se quita por ti."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Entrada", "out": "Salida", "copy": "Copiar", "copied": "Copiado", "download": "Descargar", "clear": "Borrar", "sample": "¡Hola Mundo! Ñandú, canción 😀", "open": "Abrir archivo", "ready": "Listo.", "empty": "Escribe o pega algo primero.", "copy_fail": "No se pudo copiar. Selecciona el texto y cópialo a mano.", "jump": "haz clic para ir al error", "at": "Línea {line}, columna {col}:", "encode": "Codificar", "decode": "Decodificar", "urlsafe": "URL-safe (- y _)", "nopad": "Sin relleno (=)", "swap": "Usar salida como entrada", "placeholder": "Escribe o pega texto, o Base64 para decodificar. También puedes soltar un archivo.", "out_placeholder": "El resultado aparece aquí", "encoded": "Codificado", "decoded": "Decodificado", "enc_stats": "{i} bytes → {o} caracteres · {ms} ms", "dec_text": "{n} bytes · texto UTF-8 · {ms} ms", "dec_bin": "{n} bytes · datos binarios, no texto · {ms} ms", "data_uri": "prefijo data: eliminado", "not_text": "El archivo no es texto UTF-8, así que no se puede decodificar como texto Base64. Usa Codificar para archivos.", "binary_banner": "El resultado son datos binarios ({n} bytes). La salida muestra una vista hexadecimal; Descargar guarda el archivo real.", "big_in": "Texto grande de una sola línea ({n} caracteres) guardado en memoria. El editor solo muestra una vista previa. Ejecuta una acción o edita para descartarlo.", "big_out": "El resultado es muy largo ({n} caracteres). El editor solo muestra una vista previa; Copiar y Descargar usan el resultado completo.", "file_banner": "Archivo “{name}” ({n} bytes) cargado. Pulsa Codificar para convertirlo.", "err": {"char": "Carácter Base64 no válido {ch}.", "length": "Longitud no válida: sobra un carácter, el texto está cortado o dañado.", "padding": "El relleno '=' está mal colocado o es de cantidad incorrecta."}}</script>
+<script src="/devtools/assets/base64-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/base64-page.js?v=23"></script>
+</body>
+</html>

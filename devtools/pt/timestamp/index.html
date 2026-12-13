@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversor de timestamp Unix: segundos, milissegundos para data e vice-versa | Nesim Apps</title>
+<meta name="description" content="Converta timestamps Unix (segundos, milissegundos, microssegundos, nanossegundos) para hora local, UTC e ISO 8601, e datas para timestamps, em qualquer fuso horário. Roda no seu navegador.">
+<link rel="canonical" href="https://nesimapps.com/devtools/pt/timestamp/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/timestamp/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/timestamp/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/timestamp/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/timestamp/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/timestamp/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Conversor de timestamp Unix: segundos, milissegundos para data e vice-versa | Nesim Apps">
+<meta property="og:description" content="Converta timestamps Unix (segundos, milissegundos, microssegundos, nanossegundos) para hora local, UTC e ISO 8601, e datas para timestamps, em qualquer fuso horário. Roda no seu navegador.">
+<meta property="og:url" content="https://nesimapps.com/devtools/pt/timestamp/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/devtools/pt/">Dev Tools</a><a href="/pt/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/timestamp/" hreflang="en">EN</a><a href="/devtools/tr/timestamp/" hreflang="tr">TR</a><a href="/devtools/es/timestamp/" hreflang="es">ES</a><a href="/devtools/pt/timestamp/" hreflang="pt" aria-current="page">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Alternar entre tema claro e escuro" title="Alternar entre tema claro e escuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/pt/">Dev Tools</a> › Timestamp Unix</p>
+<h1>Timestamp Unix</h1>
+<p class="lead">Transforme um timestamp Unix em uma data legível em qualquer fuso horário, ou uma data em timestamp. A unidade (segundos, milissegundos etc.) é detectada sozinha e a hora atual corre ao vivo.</p>
+<p class="privacy">Seus dados ficam no seu navegador. Nada é enviado a um servidor.</p>
+<div class="card2"><h2>Hora atual</h2>
+  <div class="nowbar"><div class="big"><small>Segundos</small><button type="button" class="copyv" id="nowS"></button></div>
+  <div class="big"><small>Milissegundos</small><button type="button" class="copyv" id="nowMs"></button></div>
+  <label class="opt" style="margin-left:auto">Fuso horário <select id="tz"></select></label></div></div>
+<p class="dim" style="margin:-6px 0 12px;font-size:13.5px">Clique em um valor para copiá-lo.</p>
+<div class="two">
+  <section class="card2"><h2>De timestamp para data</h2>
+    <div class="frm"><input class="field mono" id="ts" type="text" inputmode="decimal" placeholder="ex.: 1797116299 ou 1797116299111" autocomplete="off" spellcheck="false">
+      <select id="unit"><option value="auto">Detectar automaticamente</option><option value="s">Segundos</option><option value="ms">Milissegundos</option><option value="us">Microssegundos</option><option value="ns">Nanossegundos</option></select>
+      <button class="btn sm" id="nowA" type="button">Usar agora</button></div>
+    <p class="errline" id="ea"></p><div id="ra"></div></section>
+  <section class="card2"><h2>De data para timestamp</h2>
+    <div class="frm"><input class="field mono" id="dt" type="text" placeholder="ex.: 2026-12-13 01:58:19 ou 2026-12-13T01:58:19+03:00" autocomplete="off" spellcheck="false">
+      <input class="field" id="pick" type="datetime-local" step="1" aria-label="Escolher data e hora" style="flex:0 1 210px">
+      <button class="btn sm" id="nowB" type="button">Usar agora</button></div>
+    <p class="errline" id="eb" style="color:var(--dim)"></p><div id="rb"></div></section>
+</div>
+<section class="about"><h2>Sobre esta ferramenta</h2>
+<p>Converta um timestamp Unix em uma data legível em qualquer fuso horário, ou uma data de volta em timestamp. Segundos, milissegundos, microssegundos e nanossegundos são detectados automaticamente, e a hora atual se atualiza ao vivo.</p>
+<h2>Perguntas frequentes</h2>
+<h3>Como ele sabe a unidade?</h3>
+<p>Pelo número de dígitos: cerca de 10 são segundos, 13 milissegundos, 16 microssegundos e 19 nanossegundos. Você também pode escolher a unidade manualmente.</p>
+<h3>O que é um timestamp Unix?</h3>
+<p>É o número de segundos desde 1º de janeiro de 1970 UTC. É igual em todo lugar; só a hora local exibida muda conforme o fuso horário.</p>
+<h3>Ele considera o horário de verão?</h3>
+<p>Sim. Cada fuso horário aplica suas próprias regras à data informada, incluindo a mudança de primavera e outono.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Timestamp Unix", "url": "https://nesimapps.com/devtools/pt/timestamp/", "description": "Converta um timestamp Unix em uma data legível em qualquer fuso horário, ou uma data de volta em timestamp. Segundos, milissegundos, microssegundos e nanossegundos são detectados automaticamente, e a hora atual se atualiza ao vivo.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "pt", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como ele sabe a unidade?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo número de dígitos: cerca de 10 são segundos, 13 milissegundos, 16 microssegundos e 19 nanossegundos. Você também pode escolher a unidade manualmente."}}, {"@type": "Question", "name": "O que é um timestamp Unix?", "acceptedAnswer": {"@type": "Answer", "text": "É o número de segundos desde 1º de janeiro de 1970 UTC. É igual em todo lugar; só a hora local exibida muda conforme o fuso horário."}}, {"@type": "Question", "name": "Ele considera o horário de verão?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cada fuso horário aplica suas próprias regras à data informada, incluindo a mudança de primavera e outono."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Entrada", "out": "Saída", "copy": "Copiar", "copied": "Copiado", "download": "Baixar", "clear": "Limpar", "sample": "Exemplo", "open": "Abrir arquivo", "ready": "Pronto.", "empty": "Digite ou cole algo primeiro.", "copy_fail": "Não foi possível copiar. Selecione o texto e copie manualmente.", "jump": "clique para ir ao erro", "at": "Linha {line}, coluna {col}:", "now_h": "Hora atual", "now_s": "Segundos", "now_ms": "Milissegundos", "tz": "Fuso horário", "tz_local": "Local (navegador)", "tz_utc": "UTC", "a_h": "De timestamp para data", "a_ph": "ex.: 1797116299 ou 1797116299111", "unit": "Unidade", "u_auto": "Detectar automaticamente", "u_s": "Segundos", "u_ms": "Milissegundos", "u_us": "Microssegundos", "u_ns": "Nanossegundos", "detected": "{u}, detectada automaticamente", "use_now": "Usar agora", "b_h": "De data para timestamp", "b_ph": "ex.: 2026-12-13 01:58:19 ou 2026-12-13T01:58:19+03:00", "pick": "Escolher data e hora", "r_local": "Data no fuso escolhido", "r_utc": "UTC", "r_iso": "ISO 8601", "r_rel": "Relativo", "r_sec": "Segundos", "r_ms": "Milissegundos", "r_dow": "Dia da semana", "r_zone": "Deslocamento do fuso", "interpreted": "Lido como horário de {tz}.", "own_zone": "O fuso horário escrito no texto é usado.", "fallback": "Formato não reconhecido com exatidão; o navegador leu como horário local.", "hint": "Clique em um valor para copiá-lo.", "err": {"nan": "Digite um número (somente dígitos).", "range": "Esse valor está fora do intervalo de datas suportado.", "date": "Não foi possível ler esta data. Tente 2026-12-13 01:58:19 ou uma data ISO 8601."}}</script>
+<script src="/devtools/assets/timestamp-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/timestamp-page.js?v=23"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decodificador JWT: lee header, payload y caducidad, en privado | Nesim Apps</title>
+<meta name="description" content="Decodifica un JSON Web Token en tu navegador: header, payload, claims y caducidad en tu hora local. El token no sale de tu dispositivo. La firma no se verifica.">
+<link rel="canonical" href="https://nesimapps.com/devtools/es/jwt/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/jwt/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/jwt/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/jwt/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/jwt/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/jwt/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Decodificador JWT: lee header, payload y caducidad, en privado | Nesim Apps">
+<meta property="og:description" content="Decodifica un JSON Web Token en tu navegador: header, payload, claims y caducidad en tu hora local. El token no sale de tu dispositivo. La firma no se verifica.">
+<meta property="og:url" content="https://nesimapps.com/devtools/es/jwt/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/devtools/es/">Dev Tools</a><a href="/es/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/jwt/" hreflang="en">EN</a><a href="/devtools/tr/jwt/" hreflang="tr">TR</a><a href="/devtools/es/jwt/" hreflang="es" aria-current="page">ES</a><a href="/devtools/pt/jwt/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/es/">Dev Tools</a> › Decodificador JWT</p>
+<h1>Decodificador JWT</h1>
+<p class="lead">Pega un JWT para leer su header y payload y ver exp, iat y nbf en tu hora local, con una etiqueta de válido o caducado. El token no sale de tu dispositivo. Esta herramienta no verifica la firma.</p>
+<p class="privacy">Tus datos se quedan en tu navegador. No se envía nada a ningún servidor.</p>
+<section aria-label="Token">
+  <div class="phead"><h2>Token</h2><div class="acts">
+    <button class="btn sm" id="sample" type="button">Ejemplo</button>
+    <button class="btn sm" id="copyTok" type="button">Copiar</button>
+    <button class="btn sm" id="clear" type="button">Borrar</button></div></div>
+  <div class="ed tok" id="tok"></div>
+</section>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+<div id="result" hidden>
+  <p class="notice">La firma NO se verifica. Solo quien tiene la clave puede verificarla, así que no confíes en un token solo porque se decodifica.</p>
+  <div class="card2"><h2>Claims <span class="pill" id="badge"></span></h2><div id="claims"></div></div>
+  <div class="panes">
+    <section class="pane" aria-label="Header">
+      <div class="phead"><h2>Header</h2><div class="acts"><button class="btn sm" id="copyHdr" type="button">Copiar header</button></div></div>
+      <div class="ed short" id="hdr"></div>
+    </section>
+    <section class="pane" aria-label="Payload">
+      <div class="phead"><h2>Payload</h2><div class="acts"><button class="btn sm" id="copyPay" type="button">Copiar payload</button></div></div>
+      <div class="ed short" id="pay"></div>
+    </section>
+  </div>
+  <div class="card2"><h2>Firma <span class="dim" id="sigmeta" style="text-transform:none;letter-spacing:0;font-weight:600"></span></h2><div class="sig" id="sig"></div></div>
+</div>
+<section class="about"><h2>Sobre esta herramienta</h2>
+<p>Pega un JSON Web Token para leer su cabecera y su carga útil y ver los claims (emisor, sujeto, audiencia, emitido, no válido antes de, caducidad) como fechas legibles. La firma no se verifica, así que úsalo para inspeccionar un token, no para fiarte de él.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Es seguro pegar un token real?</h3>
+<p>La página no envía nada a un servidor, pero un token es una credencial. Prefiere tokens de entornos de prueba y nunca compartas los de producción.</p>
+<h3>¿Verifica la firma?</h3>
+<p>No. Verificar requiere la clave secreta o la pública, y esta herramienta solo decodifica el token.</p>
+<h3>¿Por qué dice que el token ha caducado?</h3>
+<p>Compara el claim exp con el reloj de tu dispositivo, así que un reloj mal ajustado cambia el resultado.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Decodificador JWT", "url": "https://nesimapps.com/devtools/es/jwt/", "description": "Pega un JSON Web Token para leer su cabecera y su carga útil y ver los claims (emisor, sujeto, audiencia, emitido, no válido antes de, caducidad) como fechas legibles. La firma no se verifica, así que úsalo para inspeccionar un token, no para fiarte de él.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es seguro pegar un token real?", "acceptedAnswer": {"@type": "Answer", "text": "La página no envía nada a un servidor, pero un token es una credencial. Prefiere tokens de entornos de prueba y nunca compartas los de producción."}}, {"@type": "Question", "name": "¿Verifica la firma?", "acceptedAnswer": {"@type": "Answer", "text": "No. Verificar requiere la clave secreta o la pública, y esta herramienta solo decodifica el token."}}, {"@type": "Question", "name": "¿Por qué dice que el token ha caducado?", "acceptedAnswer": {"@type": "Answer", "text": "Compara el claim exp con el reloj de tu dispositivo, así que un reloj mal ajustado cambia el resultado."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Entrada", "out": "Salida", "copy": "Copiar", "copied": "Copiado", "download": "Descargar", "clear": "Borrar", "sample": "Ejemplo", "open": "Abrir archivo", "ready": "Listo.", "empty": "Escribe o pega algo primero.", "copy_fail": "No se pudo copiar. Selecciona el texto y cópialo a mano.", "jump": "haz clic para ir al error", "at": "Línea {line}, columna {col}:", "token": "Token", "header": "Header", "payload": "Payload", "signature": "Firma", "claims": "Claims", "copy_hdr": "Copiar header", "copy_pay": "Copiar payload", "placeholder": "Pega un JWT aquí (eyJ…). Un “Bearer ” delante no molesta.", "decoded": "Decodificado", "notverified_short": "firma sin verificar", "notverified": "La firma NO se verifica. Solo quien tiene la clave puede verificarla, así que no confíes en un token solo porque se decodifica.", "b_valid": "Válido ahora", "b_expired": "Caducado", "b_notyet": "Aún no válido", "b_noexp": "Sin caducidad", "alg_none": "alg es “none”: este token no está firmado", "bad_time": "no es una hora válida", "no_claims": "No hay claims estándar.", "empty_sig": "(vacía)", "sig_bytes": "{n} bytes", "parts": {"header": "El header", "payload": "El payload"}, "claims_l": {"alg": "Algoritmo", "iss": "Emisor (iss)", "sub": "Sujeto (sub)", "aud": "Audiencia (aud)", "jti": "ID del token", "iat": "Emitido", "nbf": "No válido antes de", "exp": "Caduca"}, "err": {"empty": "Pega primero un token.", "parts": "Un JWT tiene 3 partes separadas por puntos, pero este tiene {n}.", "b64": "{part} no es Base64URL válido.", "utf8": "{part} no es texto UTF-8 válido.", "json": "{part} no es JSON válido (línea {line}, columna {col}).", "notobject": "{part} debe ser un objeto JSON."}}</script>
+<script src="/devtools/assets/json-engine.js?v=23"></script>
+<script src="/devtools/assets/base64-engine.js?v=23"></script>
+<script src="/devtools/assets/jwt-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/jwt-page.js?v=23"></script>
+</body>
+</html>

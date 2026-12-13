@@ -49,6 +49,11 @@
 - [TurkSail](https://nesimapps.com/turksail/): Sailing and sea news, race results and articles from turksail.com (in Turkish).
 - [MedyaFobi](https://nesimapps.com/medyafobi/): Media relations, crisis communication and speaking trainings from medyafobi.com (in Turkish).
 
+## Web tools
+
+- [Free Secret Santa draw](https://nesimapps.com/secret-santa/): add names, draw, send each match privately on WhatsApp; data stays in the browser.
+- [Dev Tools](https://nesimapps.com/devtools/): developer tools that run entirely in the browser (JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR, text diff); nothing is uploaded.
+
 ## Policies
 
 - Each app has a privacy policy at /<app>/privacy.html and terms of use at /<app>/terms.html.

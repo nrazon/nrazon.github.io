@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color converter: HEX, RGB, HSL and WCAG contrast checker | Nesim Apps</title>
+<meta name="description" content="Convert colors between HEX, RGB, HSL, HSV and CMYK, pick a color, and check WCAG contrast ratio with AA and AAA results. Runs in your browser.">
+<link rel="canonical" href="https://nesimapps.com/devtools/color/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/color/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/color/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/color/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/color/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/color/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Color converter: HEX, RGB, HSL and WCAG contrast checker | Nesim Apps">
+<meta property="og:description" content="Convert colors between HEX, RGB, HSL, HSV and CMYK, pick a color, and check WCAG contrast ratio with AA and AAA results. Runs in your browser.">
+<meta property="og:url" content="https://nesimapps.com/devtools/color/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<script src="/theme.js?v=1" defer></script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/devtools/">Dev Tools</a><a href="/">nesimapps.com</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/color/" hreflang="en" aria-current="page">EN</a><a href="/devtools/tr/color/" hreflang="tr">TR</a><a href="/devtools/es/color/" hreflang="es">ES</a><a href="/devtools/pt/color/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/">Dev Tools</a> › Color converter</p>
+<h1>Color converter</h1>
+<p class="lead">Convert a color between HEX, RGB, HSL, HSV and CMYK, with opacity. Check the contrast between a text color and a background against the WCAG AA and AAA rules.</p>
+<p class="privacy">Your data stays in your browser. Nothing is sent to a server.</p>
+<div class="cgrid">
+  <section>
+    <div class="swatch" id="swatch" style="--c:#ff8000"></div>
+    <div class="picks"><input type="color" id="picker" aria-label="Pick a color"><label class="opt" style="flex:1">Opacity <input type="range" id="alpha" min="0" max="100"> <span id="alphaV" class="dim">100%</span></label></div>
+  </section>
+  <section>
+    <div class="frow"><label for="hex">HEX</label><input class="field mono" id="hex" type="text" autocomplete="off" spellcheck="false"><button class="btn sm" type="button" data-copy="hex">Copy</button></div><div class="frow"><label for="rgb">RGB</label><input class="field mono" id="rgb" type="text" autocomplete="off" spellcheck="false"><button class="btn sm" type="button" data-copy="rgb">Copy</button></div><div class="frow"><label for="hsl">HSL</label><input class="field mono" id="hsl" type="text" autocomplete="off" spellcheck="false"><button class="btn sm" type="button" data-copy="hsl">Copy</button></div><div class="frow"><label for="hsv">HSV</label><input class="field mono" id="hsv" type="text" readonly autocomplete="off" spellcheck="false"><button class="btn sm" type="button" data-copy="hsv">Copy</button></div><div class="frow"><label for="cmyk">CMYK</label><input class="field mono" id="cmyk" type="text" readonly autocomplete="off" spellcheck="false"><button class="btn sm" type="button" data-copy="cmyk">Copy</button></div>
+    <p class="errline" id="msg"></p>
+    <p class="dim" style="font-size:13.5px;margin:4px 0">Click a field to edit it; the others follow.</p>
+  </section>
+</div>
+<div class="card2"><h2>Contrast check (WCAG)</h2>
+  <p class="dim" style="font-size:14px;margin:4px 0 10px">The color above is used as the text color; the contrast is measured against the background color.</p>
+  <div class="frm"><label class="opt">Background color <input type="color" id="bgPick"></label><input class="field mono" id="bgHex" type="text" style="max-width:150px" autocomplete="off" spellcheck="false">
+    <button class="btn sm" id="swap" type="button">Swap text and background</button></div>
+  <div class="sample" id="sample"><div class="l">The quick brown fox</div><div class="s">Small text sample</div></div>
+  <div class="nowbar"><div><small>Contrast ratio</small><span class="ratio" id="ratio"></span></div><div class="dim" id="quick" style="font-size:14px"></div></div>
+  <div class="badges">
+    <div><span>AA, normal text (4.5:1)</span><span id="aaN"></span></div><div><span>AA, large text (3:1)</span><span id="aaL"></span></div>
+    <div><span>AAA, normal text (7:1)</span><span id="aaaN"></span></div><div><span>AAA, large text (4.5:1)</span><span id="aaaL"></span></div>
+    <div><span>UI components (3:1)</span><span id="uiC"></span></div>
+  </div></div>
+<section class="about"><h2>About this tool</h2>
+<p>Convert a color between HEX, RGB, HSL, HSV and CMYK, with opacity, and check the contrast ratio between a text color and a background against the WCAG AA and AAA rules.</p>
+<h2>Frequently asked questions</h2>
+<h3>What contrast ratio do I need?</h3>
+<p>WCAG AA asks for 4.5:1 for normal text and 3:1 for large text. AAA asks for 7:1 and 4.5:1. Interface components need 3:1.</p>
+<h3>Can I type a color name?</h3>
+<p>Yes. Names such as tomato work, along with #ff8000, rgb(255 128 0) and hsl(30 100% 50%).</p>
+<h3>Is the CMYK value exact?</h3>
+<p>It is a plain mathematical conversion. Printers use color profiles, so a printed color can look different.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Color converter", "url": "https://nesimapps.com/devtools/color/", "description": "Convert a color between HEX, RGB, HSL, HSV and CMYK, with opacity, and check the contrast ratio between a text color and a background against the WCAG AA and AAA rules.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What contrast ratio do I need?", "acceptedAnswer": {"@type": "Answer", "text": "WCAG AA asks for 4.5:1 for normal text and 3:1 for large text. AAA asks for 7:1 and 4.5:1. Interface components need 3:1."}}, {"@type": "Question", "name": "Can I type a color name?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Names such as tomato work, along with #ff8000, rgb(255 128 0) and hsl(30 100% 50%)."}}, {"@type": "Question", "name": "Is the CMYK value exact?", "acceptedAnswer": {"@type": "Answer", "text": "It is a plain mathematical conversion. Printers use color profiles, so a printed color can look different."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"in": "Input", "out": "Output", "copy": "Copy", "copied": "Copied", "download": "Download", "clear": "Clear", "sample": "The quick brown fox", "open": "Open file", "ready": "Ready.", "empty": "Type or paste something first.", "copy_fail": "Copy failed. Select the text and copy it manually.", "jump": "click to jump to it", "at": "Line {line}, column {col}:", "picker": "Pick a color", "alpha": "Opacity", "hex": "HEX", "rgb": "RGB", "hsl": "HSL", "hsv": "HSV", "cmyk": "CMYK", "invalid": "Not a valid color. Try #ff8000, rgb(255, 128, 0), hsl(30, 100%, 50%) or a color name.", "c_h": "Contrast check (WCAG)", "bg": "Background color", "swap": "Swap text and background", "ratio": "Contrast ratio", "aa_n": "AA, normal text (4.5:1)", "aa_l": "AA, large text (3:1)", "aaa_n": "AAA, normal text (7:1)", "aaa_l": "AAA, large text (4.5:1)", "ui": "UI components (3:1)", "pass": "Pass", "fail": "Fail", "sample_s": "Small text sample", "on_white": "On white", "on_black": "On black", "note": "The color above is used as the text color; the contrast is measured against the background color.", "hint": "Click a field to edit it; the others follow."}</script>
+<script src="/devtools/assets/color-engine.js?v=23"></script>
+<script type="module" src="/devtools/assets/color-page.js?v=23"></script>
+</body>
+</html>

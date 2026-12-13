@@ -9,12 +9,13 @@ THEME_JS = '<script src="/theme.js?v=1" defer></script>'
 THEME_COLOR_META = '<meta name="theme-color" content="#141829">'
 
 NAV = {  # Oyunlar, Uygulamalar, Rehberler, Yazılar, Hakkımda
-    "en": ("Games", "Apps", "Guides", "Blog", "About"),
-    "tr": ("Oyunlar", "Uygulamalar", "Rehberler", "Yazılar", "Hakkımda"),
-    "es": ("Juegos", "Apps", "Guías", "Blog", "Acerca de"),
-    "pt": ("Jogos", "Apps", "Guias", "Blog", "Sobre"),
-    "fr": ("Jeux", "Apps", "Guides", "Blog", "À propos"),
+    "en": ("Games", "Apps", "Guides", "Blog", "About", "Dev Tools"),
+    "tr": ("Oyunlar", "Uygulamalar", "Rehberler", "Yazılar", "Hakkımda", "Dev Tools"),
+    "es": ("Juegos", "Apps", "Guías", "Blog", "Acerca de", "Dev Tools"),
+    "pt": ("Jogos", "Apps", "Guias", "Blog", "Sobre", "Dev Tools"),
+    "fr": ("Jeux", "Apps", "Guides", "Blog", "À propos", "Dev Tools"),
 }
+DEVTOOLS_HREF = {"en": "/devtools/", "tr": "/devtools/tr/", "es": "/devtools/es/", "pt": "/devtools/pt/", "fr": "/devtools/"}  # fr: Fransızca sayfa yok, İngilizceye
 THEME_LABEL = {"en": "Switch between light and dark theme", "tr": "Açık ve koyu tema arasında geçiş yap",
                "es": "Cambiar entre tema claro y oscuro", "pt": "Alternar entre tema claro e escuro", "fr": "Basculer entre thème clair et sombre"}
 MENU_LABEL = {"en": "Menu", "tr": "Menü", "es": "Menú", "pt": "Menu", "fr": "Menu"}

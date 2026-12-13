@@ -448,9 +448,9 @@ def page(cfg):
             ph = "".join(f'<div class="ph p{i}"><img src="{fl[n]}" alt="" width="360" height="640" loading="eager"></div>' for i, n in ((1, 2), (3, 4), (2, 1)))
             parts.append(f'<div class="collage" data-l="{l}" aria-hidden="true">{ph}<img class="badge" src="{cfg["icon"].split("/", 1)[1]}" alt="" width="96" height="96"></div>')
         art_html = "".join(parts)
-    _nv = [{l: SC.NAV[l][i] for l in L} for i in range(5)]
+    _nv = [{l: SC.NAV[l][i] for l in L} for i in range(6)]
     page_nav = (f'<a href="/#games">{multi(_nv[0], L)}</a><a href="/#apps">{multi(_nv[1], L)}</a>'
-                f'<a href="/guides/" data-guides-index>{multi(_nv[2], L)}</a><a href="/blog/" data-blog-index>{multi(_nv[3], L)}</a><a href="/#about">{multi(_nv[4], L)}</a>')
+                f'<a href="/guides/" data-guides-index>{multi(_nv[2], L)}</a><a href="/blog/" data-blog-index>{multi(_nv[3], L)}</a><a href="/devtools/" data-devtools-index>{multi(_nv[5], L)}</a><a href="/#about">{multi(_nv[4], L)}</a>')
     langbtn = "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in L)
     more = "".join(f'<a href="{href}"><img src="../{icon}" alt="{esc(name)} icon" width="40" height="40">{name}</a>' for href, name, icon in OTHERS if name != cfg["name"])
     more_block = "" if cfg["slug"] in NO_PROMO else f'''  <section class="block" aria-labelledby="h-more">
