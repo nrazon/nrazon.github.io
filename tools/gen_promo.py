@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('tablelings', 'Tablelings', 'com.tablelings.nesimapps', 'Tablelings'),
     ('knotlings', 'Knotlings', 'com.knotlings.nesimapps', 'Knotlings'),
     ('dioralings', 'Dioralings', 'com.dioralings.nesimapps', 'Dioralings'),
     ('pinlings', 'Pinlings', 'com.pinlings.nesimapps', 'Pinlings'),
@@ -36,6 +37,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'tablelings': ('Tavla, dama, pişti ve Kızma Birader tek kutuda; sevimli peluş rakiplere karşı oyna.',
+                   'Backgammon, checkers, Ludo and the Turkish card game Pishti in one cozy box, against cute plush rivals.',
+                   'Backgammon, damas, ludo y Pishti, el juego de cartas turco, en una sola caja contra adorables rivales de peluche.',
+                   'Gamão, damas, ludo e Pishti, o jogo de cartas turco, numa só caixa contra rivais de pelúcia fofos.'),
     'knotlings': ('Sevimli Knotling\'leri sürükle, ipleri çöz: 20 dünyada 300 rahatlatıcı bulmaca.',
                   'Drag the cute Knotlings and untangle the ropes: 300 relaxing puzzles in 20 worlds.',
                   'Arrastra a los adorables Knotlings y desenreda las cuerdas: 300 puzles relajantes en 20 mundos.',

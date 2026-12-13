@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "tablelings",
+   "name": "Tablelings",
+   "pkg": "com.tablelings.nesimapps",
+   "icon": "icons/tablelings.png",
+   "tr": "Tavla, dama, pişti ve Kızma Birader tek kutuda; sevimli peluş rakiplere karşı oyna.",
+   "en": "Backgammon, checkers, Ludo and the Turkish card game Pishti in one cozy box, against cute plush rivals.",
+   "es": "Backgammon, damas, ludo y Pishti, el juego de cartas turco, en una sola caja contra adorables rivales de peluche.",
+   "pt": "Gamão, damas, ludo e Pishti, o jogo de cartas turco, numa só caixa contra rivais de pelúcia fofos."
+  },
+  {
    "key": "knotlings",
    "name": "Knotlings",
    "pkg": "com.knotlings.nesimapps",

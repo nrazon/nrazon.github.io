@@ -2894,6 +2894,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/tablelings/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tablelings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/tictactoe/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tictactoe/"/>
@@ -5051,6 +5060,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/tablelings/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tablelings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/tictactoe/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tictactoe/"/>
@@ -5141,6 +5159,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/sondepremler/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/sondepremler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/sondepremler/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tablelings/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tablelings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tictactoe/</loc>
@@ -5884,6 +5911,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/sondepremler/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/sondepremler/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/sondepremler/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/tablelings/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/tablelings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tablelings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/tictactoe/</loc>
