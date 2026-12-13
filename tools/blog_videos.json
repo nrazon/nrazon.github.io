@@ -9,6 +9,11 @@
   "id": "lm-Jb3ztuCA",
   "sec": 172
  },
+ "analytics_test_devices": {
+  "at": "2027-01-07T17:00:00Z",
+  "id": "PwCHbMpzSJ8",
+  "sec": 214
+ },
  "app_review_information_request": {
   "at": "2026-12-08T15:00:00Z",
   "id": "7_1MttQb2b0",
@@ -109,10 +114,20 @@
   "id": "z4GCxdHC3Yw",
   "sec": 278
  },
+ "daily_leaderboard_score": {
+  "at": "2027-01-08T15:00:00Z",
+  "id": "rIEApFeNxPo",
+  "sec": 158
+ },
  "daily_seed": {
   "at": "2026-11-24T15:00:00Z",
   "id": "iCKdUy0hbDA",
   "sec": 163
+ },
+ "dama_history": {
+  "at": "2027-01-04T17:00:00Z",
+  "id": "6cRGNIACWtA",
+  "sec": 242
  },
  "dependency_insight_ads_crash": {
   "at": "2026-12-31T15:00:00Z",
@@ -224,6 +239,16 @@
   "id": "CosdhtuiXaU",
   "sec": 177
  },
+ "json_big_numbers": {
+  "at": "2027-01-04T15:00:00Z",
+  "id": "rFphcE2AdCM",
+  "sec": 291
+ },
+ "json_regex_freeze": {
+  "at": "2027-01-07T15:00:00Z",
+  "id": "1m6TVaAZi6U",
+  "sec": 300
+ },
  "kmp_ads_shell": {
   "at": "2026-12-13T17:00:00Z",
   "id": "li1-GpngMK0",
@@ -268,6 +293,11 @@
   "at": "2026-12-30T15:00:00Z",
   "id": "J7JDV2-a9po",
   "sec": 227
+ },
+ "ludo_history": {
+  "at": "2027-01-05T17:00:00Z",
+  "id": "dODX2nl_RBE",
+  "sec": 222
  },
  "mahjong_history": {
   "at": "2026-12-09T15:00:00Z",
@@ -324,6 +354,11 @@
   "id": "VelVQp2ukGs",
   "sec": 164
  },
+ "pisti_fishing_history": {
+  "at": "2027-01-06T17:00:00Z",
+  "id": "AJdNnj2SyeU",
+  "sec": 266
+ },
  "play_active_devices_zero": {
   "at": "2026-12-09T15:00:00Z",
   "id": "lV1gckhtVz4",
@@ -353,6 +388,11 @@
   "at": "2027-01-01T15:00:00Z",
   "id": "oJCo3Ae4tb0",
   "sec": 227
+ },
+ "qr_utf8_encoder": {
+  "at": "2027-01-05T15:00:00Z",
+  "id": "DSbDiMlULb4",
+  "sec": 223
  },
  "remote_promo_list": {
   "at": "2026-12-03T15:00:00Z",
@@ -399,6 +439,11 @@
   "id": "QLntbshBuD8",
   "sec": 152
  },
+ "tavla_history": {
+  "at": "2027-01-03T17:00:00Z",
+  "id": "DW4Ph7pwSx0",
+  "sec": 181
+ },
  "tombala_cards": {
   "at": "2026-11-28T15:00:00Z",
   "id": "Dh6uNdeeR0k",
@@ -428,6 +473,11 @@
   "at": "2026-12-09T17:00:00Z",
   "id": "hmUgZHBNj_8",
   "sec": 161
+ },
+ "uuid_v4_v7": {
+  "at": "2027-01-06T15:00:00Z",
+  "id": "-e_FyfSVdp4",
+  "sec": 266
  },
  "web_game_demo_ports": {
   "at": "2026-12-23T17:00:00Z",
