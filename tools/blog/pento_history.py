@@ -169,7 +169,7 @@ POST = {"tags": ["history", "game-design"],
     },
     "es": {
         "slug": "historia-de-los-pentominos-golomb-doce-piezas",
-        "title": "Pentominós: la historia de las 12 piezas y de Golomb",
+        "title": "Los 12 pentominós: qué son, sus nombres y la historia de Golomb",
         "desc": "Qué es un pentominó, cómo Solomon Golomb los nombró y estudió en los años 50, cómo Martin Gardner los hizo famosos y por qué un 6x10 tiene 2339 soluciones.",
         "intro": "¿Cuántos pentominós hay y quién les puso nombre? Hay exactamente 12 figuras de cinco cuadrados si se permite girarlas y voltearlas, y el matemático estadounidense Solomon W. Golomb les dio su nombre: habló de los poliominós en el Club de Matemáticas de Harvard en 1953 y publicó un artículo sobre ellos en 1954. Esta es la breve historia de las doce piezas, de Golomb a Martin Gardner y los puzles de rectángulos.",
         "sections": [

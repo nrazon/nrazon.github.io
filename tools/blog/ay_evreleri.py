@@ -6,7 +6,7 @@ POST = {"tags": ["astronomy"],
     "date": "2026-11-10",
     "tr": {
         "slug": "ay-evreleri-neden-29-5-gunde-doner-yeniay-dolunay",
-        "title": "Ay Evreleri Neden 29,5 Günde Döner? Yeniay ve Dolunay",
+        "title": "Ay Evreleri Neden 29,5 Günde Tamamlanır? Dolunay Kaç Günde Bir?",
         "desc": "Ay evreleri nasıl oluşur, bir döngü neden yaklaşık 29,5 gün sürer ve yeniay ile dolunay saatleri nasıl bulunur? Sade ve doğru bir anlatım.",
         "intro": "Ay'ın evreleri her ay aynı sırayı tekrarlar ama dolunay hep aynı güne denk gelmez. Bir döngü neden yaklaşık 29,5 gün sürer ve yeniay ya da dolunayın saatini nasıl bilebiliriz? Bu yazıda Ay evrelerinin arkasındaki basit düzeneği anlatıyoruz.",
         "sections": [

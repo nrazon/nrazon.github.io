@@ -3,7 +3,7 @@ POST = {"tags": ["tools"],
     "id": "leap-day-birthday-age", "app": "agecalculator", "date": "2026-11-10",
     "en": {
         "slug": "leap-day-birthday-how-to-count-age",
-        "title": "Leap Day Birthdays: How Do You Count Age on 29 February?",
+        "title": "Born on 29 February: How Old Are You and When Do You Celebrate?",
         "desc": "How people born on 29 February count age and celebrate: the leap year rule (4, 100, 400), leaplings, 28 February or 1 March, and how age apps treat it.",
         "intro": "If you were born on 29 February, your birthday officially exists only in leap years. So how old are you, and when do you celebrate in the other three years? This article explains why the leap day exists, the exact leap year rule, the common ways leaplings handle their birthday and what an age app has to decide.",
         "sections": [
@@ -51,8 +51,8 @@ POST = {"tags": ["tools"],
     },
     "es": {
         "slug": "cumpleanos-29-de-febrero-como-contar-la-edad",
-        "title": "Cumpleaños del 29 de febrero: ¿cómo se cuenta la edad?",
-        "desc": "Cómo cuentan la edad y celebran los nacidos un 29 de febrero: regla del año bisiesto (4, 100, 400), 28 de febrero o 1 de marzo y cómo lo tratan las apps.",
+        "title": "Si naciste el 29 de febrero, ¿cuándo cumples años?",
+        "desc": "Quien nace el 29 de febrero cumple años todos los años; en los no bisiestos suele celebrar el 28 de febrero o el 1 de marzo. Regla del bisiesto (4, 100, 400) y apps de edad.",
         "intro": "Si naciste el 29 de febrero, tu cumpleaños existe oficialmente solo en los años bisiestos. Entonces, ¿cuántos años tienes y cuándo celebras en los otros tres años? Este artículo explica por qué existe el día bisiesto, la regla exacta del año bisiesto, las formas habituales en que los nacidos ese día manejan su cumpleaños y lo que debe decidir una aplicación de edad.",
         "sections": [
             {"h": "Por qué existe el día bisiesto", "p": ["Un año es el tiempo que tarda la Tierra en dar una vuelta al Sol, y eso son unos 365,24 días, no un 365 redondo. Un calendario de exactamente 365 días se desfasa un poco cada año, y tras unas décadas las estaciones ya no coincidirían con las fechas. Para corregirlo se añade un día extra a febrero en la mayoría de los años divisibles entre cuatro. Ese día extra es el 29 de febrero, el día bisiesto.", "Añadir un día entero cada cuatro años se pasa un poco, y por eso la regla tiene excepciones."]},
@@ -75,8 +75,8 @@ POST = {"tags": ["tools"],
     },
     "pt": {
         "slug": "aniversario-29-de-fevereiro-como-contar-a-idade",
-        "title": "Aniversário em 29 de fevereiro: como contar a idade?",
-        "desc": "Como quem nasceu em 29 de fevereiro conta a idade e comemora: regra do ano bissexto (4, 100, 400), 28 de fevereiro ou 1º de março e os apps.",
+        "title": "29 de fevereiro: de quantos em quantos anos e quando comemorar?",
+        "desc": "O 29 de fevereiro volta a cada 4 anos, com exceções (regra 4, 100, 400). Quem nasceu nesse dia faz aniversário todo ano e costuma comemorar em 28 de fevereiro ou 1º de março.",
         "intro": "Se você nasceu em 29 de fevereiro, o seu aniversário existe oficialmente só nos anos bissextos. Então, quantos anos você tem, e quando comemora nos outros três anos? Este artigo explica por que existe o dia bissexto, a regra exata do ano bissexto, as formas comuns como quem nasceu nesse dia lida com o aniversário e o que um aplicativo de idade precisa decidir.",
         "sections": [
             {"h": "Por que existe o dia bissexto", "p": ["Um ano é o tempo que a Terra leva para dar uma volta ao redor do Sol, e isso dá cerca de 365,24 dias, não um 365 redondo. Um calendário de exatamente 365 dias se desajusta um pouco a cada ano, e depois de algumas décadas as estações não combinariam mais com as datas. Para corrigir isso, acrescenta-se um dia extra a fevereiro na maioria dos anos divisíveis por quatro. Esse dia extra é o 29 de fevereiro, o dia bissexto.", "Acrescentar um dia inteiro a cada quatro anos passa um pouco do ponto, e por isso a regra tem exceções."]},

@@ -185,7 +185,7 @@ POST = {"tags": ["earthquake"],'id': 'earthquake-magnitude-vs-intensity',
                 ['Sığ deprem neden daha güçlü hissedilir?',
                  'Kaynak yüzeye daha yakın olduğu için dalgalar daha kısa yol alır ve daha güçlü ulaşır.']]},
  'es': {'slug': 'magnitud-e-intensidad-de-un-terremoto',
-        'title': 'Magnitud e intensidad de un terremoto: cuál es la diferencia',
+        'title': 'Diferencia entre magnitud e intensidad de un sismo o terremoto',
         'desc': 'La magnitud mide la energía liberada por un sismo; la intensidad, la sacudida en un lugar. Así se diferencian las escalas '
                 'de Richter, Mw y Mercalli.',
         'intro': 'Después de cada terremoto se oyen dos palabras: magnitud e intensidad. Con frecuencia se usan como si fueran sinónimos, '
@@ -274,7 +274,7 @@ POST = {"tags": ["earthquake"],'id': 'earthquake-magnitude-vs-intensity',
                 ['¿Por qué un sismo superficial se siente más fuerte?',
                  'Porque el foco está más cerca de la superficie: las ondas recorren menos camino y llegan con más fuerza.']]},
  'pt': {'slug': 'magnitude-e-intensidade-de-um-terremoto',
-        'title': 'Magnitude e intensidade de um terremoto: qual é a diferença?',
+        'title': 'O que é magnitude de um terremoto e qual a diferença da intensidade',
         'desc': 'A magnitude mede a energia liberada por um terremoto; a intensidade, o tremor em um lugar. Entenda as escalas de Richter, '
                 'Mw e Mercalli.',
         'intro': 'Depois de cada terremoto surgem duas palavras: magnitude e intensidade. Muitas vezes são usadas como se fossem a mesma '

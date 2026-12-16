@@ -79,7 +79,7 @@ POST = {
     },
     "pt": {
         "slug": "historia-do-jogo-da-velha-e-variantes",
-        "title": "Jogo da velha: história de um jogo resolvido e suas variantes",
+        "title": "História do jogo da velha: origem, tipos e por que está resolvido",
         "desc": "Do OXO no EDSAC em 1952 ao jogo da velha definitivo: por que é um jogo resolvido, quão pequena é sua árvore de jogo e quais variantes existem.",
         "intro": "O jogo da velha é o primeiro jogo que quase todos nós aprendemos, e também um dos primeiros que um computador jogou. Ele é minúsculo, está resolvido e mesmo assim tem uma quantidade surpreendente de primos. Eis o que se pode afirmar com certeza sobre seu passado, sua matemática e suas variantes.",
         "sections": [
