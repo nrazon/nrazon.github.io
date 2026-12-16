@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -46,6 +46,8 @@
 <details class="build"><summary>Montar uma expressão</summary><p class="dim" style="font-size:14px">Escolha como cada campo deve se comportar. A expressão acima é atualizada conforme você muda (formato Unix de 5 campos).</p><div id="builder"></div></details>
 <section class="about"><h2>Sobre esta ferramenta</h2>
 <p>Cole uma expressão cron para lê-la em linguagem simples e ver suas próximas execuções no fuso horário que escolher. Unix (5 campos) e Quartz ou Spring (6 ou 7 campos, com ?, L, W e #) são detectados automaticamente.</p>
+<h2>A história por trás</h2>
+<ul><li><a href="/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/">Cron: o mesmo número, outro dia e uma hora que some</a></li></ul>
 <h2>Perguntas frequentes</h2>
 <h3>Qual a diferença entre cron Unix e Quartz?</h3>
 <p>O cron Unix tem cinco campos, do minuto ao dia da semana. O Quartz acrescenta segundos e um ano opcional e aceita ? L W e #. Os números do dia da semana também diferem: no Unix o 0 é domingo, no Quartz o 1 é domingo.</p>
@@ -59,8 +61,8 @@
 </main>
 <script type="application/json" id="i18n">{"in": "Entrada", "out": "Saída", "copy": "Copiar", "copied": "Copiado", "download": "Baixar", "clear": "Limpar", "sample": "Exemplo", "open": "Abrir arquivo", "ready": "Pronto.", "empty": "Digite ou cole algo primeiro.", "copy_fail": "Não foi possível copiar. Selecione o texto e copie manualmente.", "jump": "clique para ir ao erro", "at": "Linha {line}, coluna {col}:", "expr": "Expressão cron", "ph": "*/5 * * * *", "preset": "Exemplos", "tz": "Fuso horário", "tz_local": "Local (navegador)", "tz_utc": "UTC", "desc_h": "Em palavras", "kind_unix": "Cron Unix, 5 campos", "kind_quartz": "Quartz / Spring, 6–7 campos", "fields_h": "Campos", "f": {"sec": "Segundo", "min": "Minuto", "hour": "Hora", "dom": "Dia do mês", "mon": "Mês", "dow": "Dia da semana", "year": "Ano"}, "next_h": "Próximas execuções", "count": "Quantas", "none": "Nenhuma execução encontrada nos próximos 12 anos.", "no_desc": "Esta expressão é válida, mas não pode ser descrita em palavras.", "builder": "Montar uma expressão", "b_note": "Escolha como cada campo deve se comportar. A expressão acima é atualizada conforme você muda (formato Unix de 5 campos).", "t_every": "Todo", "t_step": "A cada N", "t_list": "Valores específicos", "t_range": "Intervalo", "b_ph_step": "N, ex.: 5", "b_ph_list": "ex.: 1,15,30", "b_ph_range": "ex.: 9-17", "p": ["A cada minuto", "A cada 5 minutos", "A cada hora", "Todo dia às 09:00", "Dias úteis às 09:00", "No primeiro dia de cada mês", "Todo domingo à meia-noite", "Todo ano em 1º de janeiro", "Na segunda segunda-feira do mês às 12:00 (Quartz)", "No último dia do mês às 12:00 (Quartz)"], "err": {"empty": "Digite ou cole uma expressão cron.", "fields": "Foram encontrados {n} campos. O cron Unix tem 5 campos e o Quartz 6 ou 7.", "token": "Não foi possível ler “{token}” no campo {field}.", "range": "“{token}” está fora do intervalo no campo {field} (permitido {min}–{max}).", "step": "O passo de “{token}” (campo {field}) deve ser 1 ou mais."}}</script>
 <script type="application/json" id="presets">["* * * * *", "*/5 * * * *", "0 * * * *", "0 9 * * *", "0 9 * * 1-5", "0 0 1 * *", "0 0 * * 0", "0 0 1 1 *", "0 0 12 ? * MON#2", "0 0 12 L * ?"]</script>
-<script src="/devtools/assets/timestamp-engine.js?v=23"></script>
-<script src="/devtools/assets/cron-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/cron-page.js?v=23"></script>
+<script src="/devtools/assets/timestamp-engine.js?v=24"></script>
+<script src="/devtools/assets/cron-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/cron-page.js?v=24"></script>
 </body>
 </html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un usuario, un fallo repetido: cuándo no publico un arreglo</title>
+<meta name="description" content="Un fallo repetido del servicio de audio en un solo móvil, las pruebas reunidas, por qué no publiqué y un detalle sobre cerrar incidencias en Crashlytics.">
+<link rel="canonical" href="https://nesimapps.com/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/one-user-one-crash-when-i-do-not-ship-a-fix/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tek-kullanici-tek-cokme-ne-zaman-duzeltme-yayinlamiyorum/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/um-usuario-uma-falha-repetida-quando-nao-lanco-correcao/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/one-user-one-crash-when-i-do-not-ship-a-fix/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Un usuario, un fallo repetido: cuándo no publico un arreglo">
+<meta property="og:description" content="Un fallo repetido del servicio de audio en un solo móvil, las pruebas reunidas, por qué no publiqué y un detalle sobre cerrar incidencias en Crashlytics.">
+<meta property="og:url" content="https://nesimapps.com/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/crash-one-user-when-not-to-release.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Un usuario, un fallo repetido: cuándo no publico un arreglo">
+<meta name="twitter:description" content="Un fallo repetido del servicio de audio en un solo móvil, las pruebas reunidas, por qué no publiqué y un detalle sobre cerrar incidencias en Crashlytics.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Un usuario, un fallo repetido: cuándo no publico un arreglo", "description": "Un fallo repetido del servicio de audio en un solo móvil, las pruebas reunidas, por qué no publiqué y un detalle sobre cerrar incidencias en Crashlytics.", "inLanguage": "es", "mainEntityOfPage": "https://nesimapps.com/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/", "image": "https://nesimapps.com/blog/covers/crash-one-user-when-not-to-release.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, Notas de desarrollo"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Un usuario, un fallo repetido: cuándo no publico un arreglo", "item": "https://nesimapps.com/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Hay que arreglar cada fallo enseguida?", "acceptedAnswer": {"@type": "Answer", "text": "Arregla lo que entiendes y lo que afecta a muchos. Con un solo dispositivo y sin causa, reúne pruebas primero."}}, {"@type": "Question", "name": "¿Qué provoca la excepción de startForegroundService?", "acceptedAnswer": {"@type": "Answer", "text": "Un servicio iniciado en primer plano no mostró su notificación a tiempo. Los servicios de audio pueden caer en ello en segundo plano."}}, {"@type": "Question", "name": "¿Se reabre una incidencia cerrada en Crashlytics?", "acceptedAnswer": {"@type": "Answer", "text": "Solo si el informe viene de una versión que no había enviado ningún fallo al cerrarla."}}, {"@type": "Question", "name": "¿Puede un ANR venir del informador de fallos?", "acceptedAnswer": {"@type": "Answer", "text": "Un manejador que trabaja en el hilo principal mientras la app falla puede aparecer como ANR. Lee la traza antes de tratarlo aparte."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/es/#games">Juegos</a><a href="/es/#apps">Apps</a><a href="/es/guias/">Guías</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/devtools/es/">Dev Tools</a><a href="/es/#about">Acerca de</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/tek-kullanici-tek-cokme-ne-zaman-duzeltme-yayinlamiyorum/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/" hreflang="es" data-lang="es" aria-current="page">ES</a><a href="/pt/blog/um-usuario-uma-falha-repetida-quando-nao-lanco-correcao/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="En esta página"><b>En esta página</b><a href="#s1">Qué decían los informes</a><a href="#s2">Qué comprobé</a><a href="#s3">Por qué no publiqué</a><a href="#s4">Qué cambiaría la decisión</a><a href="#s5">Cerrar no es lo mismo que vigilar</a><a href="#s6">Leer primero la traza</a><a href="#s7">Los números necesitan un denominador</a><a href="#s8">Cuándo actuaría con un solo informe</a><a href="#s9">Dejarlo por escrito</a><a href="#faq">Preguntas frecuentes</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/es/">Nesim Apps</a> › <a href="/es/blog/">Blog</a></nav>
+    <h1>Un usuario, un fallo repetido: cuándo no publico un arreglo</h1>
+    <p class="by">Por Nesim Razon, desarrollador móvil independiente · 2026-12-17</p>
+    <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
+    <img class="cover" src="/blog/covers/crash-one-user-when-not-to-release.webp" width="1200" height="630" alt="">
+    <p class="lead">Un informe de fallo que se repite parece urgente. Este venía de una de mis apps pequeñas, un reproductor de himnos, y todo procedía de un solo teléfono. Tras mirarlo decidí no publicar nada. Este es el razonamiento, incluido lo que me haría cambiar de opinión.</p>
+    <h2 id="s1">Qué decían los informes</h2>
+    <p>El mensaje era &quot;Context.startForegroundService() did not then call Service.startForeground()&quot;. Había cinco fallos y dos ANR, un único Samsung Galaxy con Android 11 y la app en segundo plano. El servicio es un MediaSessionService de Media3 que reproduce el audio con una notificación.</p>
+    <p>Los dos ANR no eran problemas distintos. Eran el propio manejador del informador de fallos bloqueando el hilo principal mientras la app se cerraba.</p>
+    <h2 id="s2">Qué comprobé</h2>
+    <ul><li>El manifiesto ya declara el tipo de servicio mediaPlayback y su permiso.</li><li>El código del servicio es corto y sigue el patrón normal de la biblioteca.</li><li>Una app hermana con el mismo código no tenía informes así.</li><li>El gestor de incidencias de Media3 tiene casos de esta familia y no encontré un arreglo confirmado que aplicara.</li></ul>
+    <h2 id="s3">Por qué no publiqué</h2>
+    <p>Un cambio sin causa es una suposición. Podía mover cosas en el servicio, pero no lograba reproducir el fallo, así que no sabría si ayudaba. Publicar además cuesta: revisión, versión nueva para todos y el riesgo de romper la reproducción a quien no tenía problemas.</p>
+    <p>El daño para esa persona es real y no lo desprecio. Pero un cambio a ciegas en una ruta que usan todos es un mal intercambio.</p>
+    <h2 id="s4">Qué cambiaría la decisión</h2>
+    <ul><li>Un segundo dispositivo o una segunda versión de Android.</li><li>Que suba el número de usuarios afectados.</li><li>Una versión de la biblioteca que mencione el problema.</li><li>Una forma de reproducirlo.</li></ul>
+    <h2 id="s5">Cerrar no es lo mismo que vigilar</h2>
+    <p>Cerré las incidencias en Crashlytics pensando que se reabrirían si el fallo volvía. La documentación dice algo más estrecho: una incidencia cerrada se reabre como regresión cuando llega un informe de una versión que no había enviado ningún informe de fallo al cerrarla. Una versión que ya había enviado no la reabre.</p>
+    <p>En mi caso, el mismo teléfono con la misma versión quedaría en silencio. El plan honesto es revisar las cerradas en la próxima versión, o dejar abierta la que aún quiero seguir.</p>
+    <h2 id="s6">Leer primero la traza</h2>
+    <p>Antes de contar nada leí qué eran realmente los marcos. La mayoría pertenecía al sistema y a la biblioteca de audio, no a mi código. Eso no demuestra que la culpa sea de la biblioteca; una app puede llamar en mal orden a una biblioteca correcta. Sí acota dónde cabría un cambio.</p>
+    <p>También importaba que la app estaba en segundo plano. Las versiones recientes de Android son estrictas con lo que puede iniciar una app en segundo plano y con la rapidez con que un servicio en primer plano debe mostrar su notificación, y el comportamiento varía entre fabricantes.</p>
+    <h2 id="s7">Los números necesitan un denominador</h2>
+    <p>&quot;Cinco fallos&quot; suena distinto de &quot;una persona&quot;. Crashlytics muestra eventos y usuarios afectados, y miro primero los usuarios. Un solo dispositivo puede generar muchos eventos, sobre todo si la persona vuelve a abrir la app tras cada fallo.</p>
+    <p>En una app muy pequeña, el porcentaje de usuarios sin fallos también se mueve mucho con un solo teléfono. Merece la pena leerlo, pero no dejo que decida por mí.</p>
+    <h2 id="s8">Cuándo actuaría con un solo informe</h2>
+    <ul><li>El fallo hace perder datos o dinero.</li><li>Ocurre al arrancar, así que la persona no puede usar la app.</li><li>La causa se ve en la traza y el arreglo es pequeño y comprobable.</li><li>Afecta a la seguridad o la privacidad.</li></ul>
+    <p>Nada de eso ocurría. La app reproduce una pieza breve de audio, no guarda datos del usuario y funciona en los demás dispositivos que han enviado informes.</p>
+    <h2 id="s9">Dejarlo por escrito</h2>
+    <p>Lo más útil fue una nota con el número de eventos, el dispositivo, lo que comprobé y por qué no publiqué. Cuando llegue otro informe no partiré de cero ni confiaré en el recuerdo de haber decidido algo sensato.</p>
+    
+    <section class="faq"><h2 id="faq">Preguntas frecuentes</h2><details><summary>¿Hay que arreglar cada fallo enseguida?</summary><p>Arregla lo que entiendes y lo que afecta a muchos. Con un solo dispositivo y sin causa, reúne pruebas primero.</p></details><details><summary>¿Qué provoca la excepción de startForegroundService?</summary><p>Un servicio iniciado en primer plano no mostró su notificación a tiempo. Los servicios de audio pueden caer en ello en segundo plano.</p></details><details><summary>¿Se reabre una incidencia cerrada en Crashlytics?</summary><p>Solo si el informe viene de una versión que no había enviado ningún fallo al cerrarla.</p></details><details><summary>¿Puede un ANR venir del informador de fallos?</summary><p>Un manejador que trabaja en el hilo principal mientras la app falla puede aparecer como ANR. Lee la traza antes de tratarlo aparte.</p></details></section>
+    <section><h2>Más del blog</h2><ul class="glist"><li><a href="/es/blog/republicar-articulos-en-plataformas-con-enlace-canonico/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republicar tus artículos sin perder el original</b></div></a></li><li><a href="/es/blog/desarrollar-una-seccion-oculta-y-publicarla-la-lista/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Una sección del sitio en secreto: una sola marca no basta</b></div></a></li><li><a href="/es/blog/una-pequena-biblioteca-de-escenas-de-blender-para-videos-cortos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cinco escenas de Blender reutilizables para vídeos cortos</b></div></a></li><li><a href="/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Publicar una app iOS sin proyecto de Xcode en git</b></div></a></li><li><a href="/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Herramientas para programadores que no envían tus datos</b></div></a></li><li><a href="/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: el mismo número, otro día y una hora que desaparece</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

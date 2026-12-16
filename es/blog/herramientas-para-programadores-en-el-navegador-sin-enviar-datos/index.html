@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herramientas para programadores que no envían tus datos</title>
+<meta name="description" content="Diez pequeñas herramientas que funcionan por completo en el navegador. Cómo está construida la promesa y cómo comprobé que no sale ninguna petición.">
+<link rel="canonical" href="https://nesimapps.com/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/tarayicida-calisan-gelistirici-araclari-veriniz-cihazdan-cikmaz/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/ferramentas-para-desenvolvedores-no-navegador-sem-enviar-dados/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Herramientas para programadores que no envían tus datos">
+<meta property="og:description" content="Diez pequeñas herramientas que funcionan por completo en el navegador. Cómo está construida la promesa y cómo comprobé que no sale ninguna petición.">
+<meta property="og:url" content="https://nesimapps.com/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/browser-developer-tools-no-server.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Herramientas para programadores que no envían tus datos">
+<meta name="twitter:description" content="Diez pequeñas herramientas que funcionan por completo en el navegador. Cómo está construida la promesa y cómo comprobé que no sale ninguna petición.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Herramientas para programadores que no envían tus datos", "description": "Diez pequeñas herramientas que funcionan por completo en el navegador. Cómo está construida la promesa y cómo comprobé que no sale ninguna petición.", "inLanguage": "es", "mainEntityOfPage": "https://nesimapps.com/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/", "image": "https://nesimapps.com/blog/covers/browser-developer-tools-no-server.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Herramientas y calculadoras, Notas de desarrollo"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/es/blog/"}, {"@type": "ListItem", "position": 3, "name": "Herramientas para programadores que no envían tus datos", "item": "https://nesimapps.com/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es seguro pegar tokens en herramientas en línea?", "acceptedAnswer": {"@type": "Answer", "text": "Solo si el texto se procesa en tu navegador. Mira la pestaña de red mientras la usas."}}, {"@type": "Question", "name": "¿El descodificador JWT verifica la firma?", "acceptedAnswer": {"@type": "Answer", "text": "No. Muestra la cabecera, el contenido y la caducidad."}}, {"@type": "Question", "name": "¿Funcionan sin conexión?", "acceptedAnswer": {"@type": "Answer", "text": "Una vez cargada la página, el procesamiento no necesita red."}}, {"@type": "Question", "name": "¿Son gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, y no piden cuenta."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/es/#games">Juegos</a><a href="/es/#apps">Apps</a><a href="/es/guias/">Guías</a><a href="/es/blog/" aria-current="page">Blog</a><a href="/devtools/es/">Dev Tools</a><a href="/es/#about">Acerca de</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/tarayicida-calisan-gelistirici-araclari-veriniz-cihazdan-cikmaz/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/herramientas-para-programadores-en-el-navegador-sin-enviar-datos/" hreflang="es" data-lang="es" aria-current="page">ES</a><a href="/pt/blog/ferramentas-para-desenvolvedores-no-navegador-sem-enviar-dados/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="En esta página"><b>En esta página</b><a href="#s1">Qué incluye</a><a href="#s2">Sin servidor por construcción</a><a href="#s3">Sin analítica en estas páginas</a><a href="#s4">Cómo lo comprobé</a><a href="#s5">Límites honestos</a><a href="#s6">Archivos grandes sin servidor</a><a href="#s7">Escribir motores pequeños</a><a href="#s8">Lo que recibe el visitante</a><a href="#s9">Historias detrás de las herramientas</a><a href="#faq">Preguntas frecuentes</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/es/">Nesim Apps</a> › <a href="/es/blog/">Blog</a></nav>
+    <h1>Herramientas para programadores que no envían tus datos</h1>
+    <p class="by">Por Nesim Razon, desarrollador móvil independiente · 2026-12-17</p>
+    <p class="tags"><a href="/es/blog/#tools">#Herramientas y calculadoras</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
+    <img class="cover" src="/blog/covers/browser-developer-tools-no-server.webp" width="1200" height="630" alt="">
+    <p class="lead">Los programadores pegan cosas sorprendentes en herramientas en línea: tokens de acceso, registros de clientes, archivos de configuración. Quería un conjunto donde la respuesta a &quot;¿adónde va mi texto?&quot; fuera sencillamente a ningún sitio. Puedes probarlo en <a href="https://nesimapps.com/devtools/es/">https://nesimapps.com/devtools/es/</a> .</p>
+    <h2 id="s1">Qué incluye</h2>
+    <p>Son diez herramientas: formato y validación de JSON, Base64, descodificador JWT, codificación de URL, generador de GUID y UUID, conversor de marcas de tiempo Unix, explicador de cron, conversor de colores con contraste, generador de códigos QR y comparador de textos. Cada una está en inglés, turco, español y portugués.</p>
+    <h2 id="s2">Sin servidor por construcción</h2>
+    <p>El sitio es alojamiento estático. No hay un backend que pueda recibir nada. Todo ocurre en JavaScript en tu pestaña, y los documentos JSON grandes se procesan en un Web Worker para que la página no se congele.</p>
+    <p>Las pocas bibliotecas que uso, el editor de código, el redactor de frases de cron y el generador de matrices QR, van empaquetadas en archivos del mismo sitio. No se carga nada de una CDN de terceros.</p>
+    <h2 id="s3">Sin analítica en estas páginas</h2>
+    <p>El resto de mi sitio cuenta visitas. Estas páginas no, a propósito. Los scripts de compilación que añaden el código de analítica y reescriben páginas excluyen expresamente la carpeta de herramientas, para que un cambio futuro no lo devuelva sin avisar.</p>
+    <p>Eso me cuesta saber qué herramienta gusta más. Lo acepto, porque un script de seguimiento en una página donde la gente pega tokens rompería la promesa aunque nunca leyera el texto.</p>
+    <h2 id="s4">Cómo lo comprobé</h2>
+    <p>Una promesa en un párrafo no es una prueba. Antes de publicar recorrí las páginas registrando todas las peticiones de red: 88 visitas a páginas generaron 689 peticiones, todas al mismo origen.</p>
+    <p>Puedes repetir lo importante en un minuto:</p>
+    <ul><li>Abre una herramienta y la pestaña de red del navegador.</li><li>Vacía la lista, pega un texto y usa la herramienta.</li><li>No debería aparecer ninguna petición con tus datos.</li><li>Desconecta la red: la página cargada sigue funcionando.</li></ul>
+    <h2 id="s5">Límites honestos</h2>
+    <ul><li>Las páginas se descargan de un servidor web, que ve las peticiones normales de página.</li><li>Las extensiones del navegador pueden leer lo que hay en una página. Una herramienta local no te protege de ellas.</li><li>El descodificador JWT lee tokens, pero no verifica firmas.</li></ul>
+    <h2 id="s6">Archivos grandes sin servidor</h2>
+    <p>El argumento habitual para tener backend es el tamaño. En la práctica, un navegador actual aguanta mucho. En mis mediciones, analizar y formatear un JSON de 10 MB en un worker tardó entre un segundo y segundo y medio. La pausa visible llega después, al cargar el resultado en el editor.</p>
+    <p>Así que el trabajo no fue llevar el cálculo a otro sitio, sino mantener la página fluida: analizar en un worker, mostrar una vista previa para líneas sueltas enormes y que copiar y descargar sigan usando el texto completo.</p>
+    <h2 id="s7">Escribir motores pequeños</h2>
+    <p>Donde la función incorporada no bastaba, escribí una pequeña. La herramienta JSON tiene su propio analizador estricto, porque el estándar redondea en silencio los números grandes. Base64 trata bien UTF-8 e indica dónde empieza una entrada errónea. El diff es mi implementación de Myers.</p>
+    <p>Cada motor es un script sin código de página, así que se prueba desde la línea de comandos con Node. El script de la página solo lee entradas y dibuja resultados.</p>
+    <h2 id="s8">Lo que recibe el visitante</h2>
+    <p>Sin registro, sin barra de subida y sin límites que dependan de la factura de un servidor. Ajustes como la disposición pueden guardarse en el navegador. Las páginas están en cuatro idiomas y cada herramienta lleva una breve explicación debajo.</p>
+    <p>El precio es que todo corre en tu dispositivo. Un móvil muy viejo irá más lento y no hay adónde enviar un trabajo que le venga grande.</p>
+    <h2 id="s9">Historias detrás de las herramientas</h2>
+    <p>Varias me enseñaron algo que merecía escribirse:</p>
+    <ul><li>Números grandes y JSON.parse: <a href="https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/">https://nesimapps.com/es/blog/json-parse-cambia-en-silencio-los-numeros-grandes-por-que-escribi-un-parser-estricto/</a></li><li>La expresión regular que congelaba la página: <a href="https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/">https://nesimapps.com/es/blog/una-expresion-regular-congelaba-mi-pagina-json-de-10-mb-el-editor-era-inocente/</a></li><li>Letras turcas y emojis en códigos QR: <a href="https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/">https://nesimapps.com/es/blog/por-que-las-letras-turcas-y-los-emojis-rompen-los-codigos-qr-y-la-solucion-utf-8/</a></li><li>UUID v4 o v7: <a href="https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/">https://nesimapps.com/es/blog/uuid-v4-o-v7-como-leer-la-fecha-de-creacion-dentro-de-un-guid/</a></li><li>Escribir un diff de Myers: <a href="https://nesimapps.com/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/">https://nesimapps.com/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/</a></li><li>Cron y horario de verano: <a href="https://nesimapps.com/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/">https://nesimapps.com/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/</a></li></ul>
+    <p>Las herramientas están aquí: <a href="https://nesimapps.com/devtools/es/">https://nesimapps.com/devtools/es/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Preguntas frecuentes</h2><details><summary>¿Es seguro pegar tokens en herramientas en línea?</summary><p>Solo si el texto se procesa en tu navegador. Mira la pestaña de red mientras la usas.</p></details><details><summary>¿El descodificador JWT verifica la firma?</summary><p>No. Muestra la cabecera, el contenido y la caducidad.</p></details><details><summary>¿Funcionan sin conexión?</summary><p>Una vez cargada la página, el procesamiento no necesita red.</p></details><details><summary>¿Son gratis?</summary><p>Sí, y no piden cuenta.</p></details></section>
+    <section><h2>Más del blog</h2><ul class="glist"><li><a href="/es/blog/republicar-articulos-en-plataformas-con-enlace-canonico/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republicar tus artículos sin perder el original</b></div></a></li><li><a href="/es/blog/desarrollar-una-seccion-oculta-y-publicarla-la-lista/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Una sección del sitio en secreto: una sola marca no basta</b></div></a></li><li><a href="/es/blog/un-usuario-un-fallo-repetido-cuando-no-publico-un-arreglo/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Un usuario, un fallo repetido: cuándo no publico un arreglo</b></div></a></li><li><a href="/es/blog/una-pequena-biblioteca-de-escenas-de-blender-para-videos-cortos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cinco escenas de Blender reutilizables para vídeos cortos</b></div></a></li><li><a href="/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Publicar una app iOS sin proyecto de Xcode en git</b></div></a></li><li><a href="/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: el mismo número, otro día y una hora que desaparece</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

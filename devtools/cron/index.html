@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -46,6 +46,8 @@
 <details class="build"><summary>Build an expression</summary><p class="dim" style="font-size:14px">Choose how each field should behave. The expression above updates as you change them (5-field Unix format).</p><div id="builder"></div></details>
 <section class="about"><h2>About this tool</h2>
 <p>Paste a cron expression to read it in plain words and see its next run times in the time zone you choose. Unix (5 fields) and Quartz or Spring (6 or 7 fields, with ?, L, W and #) are detected automatically.</p>
+<h2>Read the story behind it</h2>
+<ul><li><a href="/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">Cron: The Same Number, a Different Day, and a Missing Hour</a></li></ul>
 <h2>Frequently asked questions</h2>
 <h3>What is the difference between Unix and Quartz cron?</h3>
 <p>Unix cron has five fields, from minute to weekday. Quartz adds seconds and an optional year and supports ? L W and #. Weekday numbers differ too: 0 is Sunday in Unix, 1 is Sunday in Quartz.</p>
@@ -59,8 +61,8 @@
 </main>
 <script type="application/json" id="i18n">{"in": "Input", "out": "Output", "copy": "Copy", "copied": "Copied", "download": "Download", "clear": "Clear", "sample": "Sample", "open": "Open file", "ready": "Ready.", "empty": "Type or paste something first.", "copy_fail": "Copy failed. Select the text and copy it manually.", "jump": "click to jump to it", "at": "Line {line}, column {col}:", "expr": "Cron expression", "ph": "*/5 * * * *", "preset": "Examples", "tz": "Time zone", "tz_local": "Local (browser)", "tz_utc": "UTC", "desc_h": "In words", "kind_unix": "Unix cron, 5 fields", "kind_quartz": "Quartz / Spring, 6–7 fields", "fields_h": "Fields", "f": {"sec": "Second", "min": "Minute", "hour": "Hour", "dom": "Day of month", "mon": "Month", "dow": "Day of week", "year": "Year"}, "next_h": "Next runs", "count": "How many", "none": "No run found in the next 12 years.", "no_desc": "This expression is valid, but it cannot be described in words.", "builder": "Build an expression", "b_note": "Choose how each field should behave. The expression above updates as you change them (5-field Unix format).", "t_every": "Every", "t_step": "Every N", "t_list": "Specific values", "t_range": "Range", "b_ph_step": "N, e.g. 5", "b_ph_list": "e.g. 1,15,30", "b_ph_range": "e.g. 9-17", "p": ["Every minute", "Every 5 minutes", "Every hour", "Every day at 09:00", "Weekdays at 09:00", "First day of every month", "Every Sunday at midnight", "Every year on 1 January", "Second Monday of the month at 12:00 (Quartz)", "Last day of the month at 12:00 (Quartz)"], "err": {"empty": "Type or paste a cron expression.", "fields": "Found {n} fields. Unix cron has 5 fields, Quartz has 6 or 7.", "token": "Cannot read “{token}” in the {field} field.", "range": "“{token}” is out of range in the {field} field (allowed {min}–{max}).", "step": "The step in “{token}” ({field} field) must be 1 or more."}}</script>
 <script type="application/json" id="presets">["* * * * *", "*/5 * * * *", "0 * * * *", "0 9 * * *", "0 9 * * 1-5", "0 0 1 * *", "0 0 * * 0", "0 0 1 1 *", "0 0 12 ? * MON#2", "0 0 12 L * ?"]</script>
-<script src="/devtools/assets/timestamp-engine.js?v=23"></script>
-<script src="/devtools/assets/cron-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/cron-page.js?v=23"></script>
+<script src="/devtools/assets/timestamp-engine.js?v=24"></script>
+<script src="/devtools/assets/cron-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/cron-page.js?v=24"></script>
 </body>
 </html>

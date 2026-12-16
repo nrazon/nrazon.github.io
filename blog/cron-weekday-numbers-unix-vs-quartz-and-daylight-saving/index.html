@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron: The Same Number, a Different Day, and a Missing Hour</title>
+<meta name="description" content="Unix and Quartz number weekdays differently, and daylight saving time removes or repeats an hour. What a next run calculator has to handle.">
+<link rel="canonical" href="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Cron: The Same Number, a Different Day, and a Missing Hour">
+<meta property="og:description" content="Unix and Quartz number weekdays differently, and daylight saving time removes or repeats an hour. What a next run calculator has to handle.">
+<meta property="og:url" content="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/cron-next-run-daylight-saving.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cron: The Same Number, a Different Day, and a Missing Hour">
+<meta name="twitter:description" content="Unix and Quartz number weekdays differently, and daylight saving time removes or repeats an hour. What a next run calculator has to handle.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cron: The Same Number, a Different Day, and a Missing Hour", "description": "Unix and Quartz number weekdays differently, and daylight saving time removes or repeats an hour. What a next run calculator has to handle.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/", "image": "https://nesimapps.com/blog/covers/cron-next-run-daylight-saving.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Algorithms, Tools and calculators"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Cron: The Same Number, a Different Day, and a Missing Hour", "item": "https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Sunday 0 or 1 in cron?", "acceptedAnswer": {"@type": "Answer", "text": "In Unix cron it is 0, and 7 is also accepted. In Quartz it is 1."}}, {"@type": "Question", "name": "What happens to a cron job during the daylight saving jump?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the scheduler. A time inside the skipped hour may run late, run right after the jump or not run at all."}}, {"@type": "Question", "name": "What does L mean in a cron expression?", "acceptedAnswer": {"@type": "Answer", "text": "In Quartz it means last: the last day of the month, or with a weekday number the last such weekday."}}, {"@type": "Question", "name": "Should servers use UTC?", "acceptedAnswer": {"@type": "Answer", "text": "For scheduled jobs it removes the skipped and repeated hours, which is usually worth it."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/#games">Games</a><a href="/#apps">Apps</a><a href="/guides/">Guides</a><a href="/blog/" aria-current="page">Blog</a><a href="/devtools/">Dev Tools</a><a href="/#about">About</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#s1">Two dialects</a><a href="#s2">Quartz extras</a><a href="#s3">Computing the next run</a><a href="#s4">The missing hour, and a bug I found</a><a href="#s5">The repeated hour</a><a href="#s6">Reading a few expressions</a><a href="#s7">Why a sentence is not enough</a><a href="#s8">Time zones belong to the schedule</a><a href="#s9">Practical advice</a><a href="#faq">Frequently asked questions</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>Cron: The Same Number, a Different Day, and a Missing Hour</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-17</p>
+    <p class="tags"><a href="/blog/#algorithms">#Algorithms</a><a href="/blog/#tools">#Tools and calculators</a></p>
+    <img class="cover" src="/blog/covers/cron-next-run-daylight-saving.webp" width="1200" height="630" alt="">
+    <p class="lead">I built a cron explainer that shows the next run times of an expression. Two things turned out to be less obvious than they look: what a weekday number means, and what happens on the two nights a year when the clock jumps. You can try your own expression at <a href="https://nesimapps.com/devtools/cron/">https://nesimapps.com/devtools/cron/</a> .</p>
+    <h2 id="s1">Two dialects</h2>
+    <p>Classic Unix cron has five fields: minute, hour, day of month, month and day of week. Quartz, used in Java and by many schedulers, has six or seven: seconds come first and a year may come last.</p>
+    <p>The trap is the weekday. In Unix, 0 means Sunday, so 2 is Tuesday. In Quartz, 1 means Sunday, so 2 is Monday. An expression copied from one system to the other still parses and runs on the wrong day. Writing MON or TUE avoids the question.</p>
+    <h2 id="s2">Quartz extras</h2>
+    <ul><li>? means &quot;no specific value&quot; in the day of month or day of week field.</li><li>L is the last day of the month, L-2 two days before it.</li><li>LW is the last weekday of the month, and 15W the weekday nearest to the 15th.</li><li>6L is the last Friday of the month, MON#2 the second Monday.</li></ul>
+    <p>There is also a difference in how the two day fields combine. In the Unix style used by Vixie cron, if both day of month and day of week are restricted, a day that matches either one runs. 30 9 15 * 1 runs on the 15th and also on every Monday.</p>
+    <h2 id="s3">Computing the next run</h2>
+    <p>The calculator walks forward day by day. For each day it checks month, year and the two day fields, and only for matching days does it try the hours, minutes and seconds. It stops after it has found enough runs or after twelve years, so an impossible date such as the 30th of February cannot loop forever.</p>
+    <p>The times are wall clock times in the chosen time zone, so each one has to be converted to a real instant. JavaScript has no direct function for that. The browser&#x27;s Intl API gives the offset of a zone at any instant, and the conversion guesses, checks the offset and corrects.</p>
+    <h2 id="s4">The missing hour, and a bug I found</h2>
+    <p>In New York on 14 March 2027, clocks jump from 2:00 to 3:00. A job at 2:30 names a time that does not exist. While writing this article I tried exactly that case, and my own tool showed 1:30, one hour early. My test only covered a 9:00 job across the change, which could never catch it.</p>
+    <p>The fix moves a missing time forward by the size of the gap, so 2:30 becomes 3:30, the same choice Java&#x27;s java.time makes. There is now a test for that night. Real schedulers differ here: some run a skipped job right after the jump and some skip it, so check the documentation of the one you use.</p>
+    <h2 id="s5">The repeated hour</h2>
+    <p>In autumn an hour happens twice. The calculator lists such a time once, at its first occurrence. Again, a real scheduler may behave differently.</p>
+    <h2 id="s6">Reading a few expressions</h2>
+    <p>Examples make the fields clear. In Unix form, */15 * * * * runs every fifteen minutes. 0 9 * * 1-5 runs at nine in the morning from Monday to Friday. 0 0 29 2 * runs only on the 29th of February, so its next runs are years apart.</p>
+    <p>In Quartz form, 0 0 12 L * ? means noon on the last day of each month, and 0 15 10 15W * ? means a quarter past ten on the weekday nearest to the 15th. Each of these is a test case in the tool, with the expected dates written out, because a sentence that describes a schedule is easy to get almost right.</p>
+    <h2 id="s7">Why a sentence is not enough</h2>
+    <p>Many explainers turn an expression into words and stop there. Words hide the edge cases: whether the two day fields combine with and or with or, what happens in a short month, and which weekday numbering was assumed.</p>
+    <p>A list of real dates answers all of these at once. If you expected the job on Mondays and the list shows Tuesdays, you see the dialect mistake immediately, before it reaches a server.</p>
+    <h2 id="s8">Time zones belong to the schedule</h2>
+    <p>An expression has no time zone of its own. The same 0 9 * * * means a different instant on a server in UTC and on a laptop in Istanbul, three hours apart. So the tool asks for a zone and computes in it, and when you read a schedule in a document it is worth asking which zone was meant.</p>
+    <p>Some zones, like Istanbul today, have no seasonal change. Code that was only ever run there can pass for years and fail on the first server placed elsewhere.</p>
+    <h2 id="s9">Practical advice</h2>
+    <ul><li>Write weekday names instead of numbers.</li><li>Avoid scheduling between 1:00 and 3:00 local time, or run the scheduler in UTC.</li><li>Before trusting an expression, look at its next few runs, including one across a clock change.</li></ul>
+    <p>The tool works entirely in your browser: <a href="https://nesimapps.com/devtools/cron/">https://nesimapps.com/devtools/cron/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Frequently asked questions</h2><details><summary>Is Sunday 0 or 1 in cron?</summary><p>In Unix cron it is 0, and 7 is also accepted. In Quartz it is 1.</p></details><details><summary>What happens to a cron job during the daylight saving jump?</summary><p>It depends on the scheduler. A time inside the skipped hour may run late, run right after the jump or not run at all.</p></details><details><summary>What does L mean in a cron expression?</summary><p>In Quartz it means last: the last day of the month, or with a weekday number the last such weekday.</p></details><details><summary>Should servers use UTC?</summary><p>For scheduled jobs it removes the skipped and repeated hours, which is usually worth it.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/republishing-blog-posts-on-writing-platforms-with-a-canonical-link/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republishing Blog Posts Elsewhere Without Losing the Original</b></div></a></li><li><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Building a Site Section in Secret: One Flag Is Not Enough</b></div></a></li><li><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>One User, One Repeating Crash: When I Do Not Ship a Fix</b></div></a></li><li><a href="/blog/a-small-blender-scene-library-for-short-blog-videos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Five Reusable Blender Scenes for Short Blog Videos</b></div></a></li><li><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Shipping an iOS App With No Xcode Project in Git</b></div></a></li><li><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Developer Tools That Never Send Your Data to a Server</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

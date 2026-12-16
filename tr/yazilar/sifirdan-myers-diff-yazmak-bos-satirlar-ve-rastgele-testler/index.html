@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak</title>
+<meta name="description" content="JavaScript ile neden kendi satır diff motorumu yazdım, boş satır ve yoksayma seçenekleri nasıl çalışıyor, en kısa sonuç rastgele testle nasıl denetleniyor.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/escrever-um-diff-de-myers-do-zero-linhas-em-branco-e-testes/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak">
+<meta property="og:description" content="JavaScript ile neden kendi satır diff motorumu yazdım, boş satır ve yoksayma seçenekleri nasıl çalışıyor, en kısa sonuç rastgele testle nasıl denetleniyor.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/myers-diff-from-scratch.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak">
+<meta name="twitter:description" content="JavaScript ile neden kendi satır diff motorumu yazdım, boş satır ve yoksayma seçenekleri nasıl çalışıyor, en kısa sonuç rastgele testle nasıl denetleniyor.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak", "description": "JavaScript ile neden kendi satır diff motorumu yazdım, boş satır ve yoksayma seçenekleri nasıl çalışıyor, en kısa sonuç rastgele testle nasıl denetleniyor.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/", "image": "https://nesimapps.com/blog/covers/myers-diff-from-scratch.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Algoritmalar, Araçlar ve hesaplayıcılar"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak", "item": "https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Myers diff algoritması nedir?", "acceptedAnswer": {"@type": "Answer", "text": "İki dizi arasındaki en kısa ekleme ve silme kümesini bulan bir yöntem. Git varsayılan olarak Myers tabanlı bir diff kullanır."}}, {"@type": "Question", "name": "Neden en uzun ortak alt diziyle karşılaştırılıyor?", "acceptedAnswer": {"@type": "Answer", "text": "En kısa düzenleme listesindeki değişmeyen satır sayısı en uzun ortak alt dizinin uzunluğuna eşittir; bu bağımsız bir denetim sağlar."}}, {"@type": "Question", "name": "Yoksayma seçenekleri çıktıyı değiştirmeden nasıl çalışıyor?", "acceptedAnswer": {"@type": "Answer", "text": "Yalnız karşılaştırma anahtarı sadeleştiriliyor. Gösterilen satırlar özgün satırlar."}}, {"@type": "Question", "name": "Araç metnimi sunucuya yüklüyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Karşılaştırma tarayıcınızda yapılıyor."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menü"><a href="/tr/#games">Oyunlar</a><a href="/tr/#apps">Uygulamalar</a><a href="/tr/rehber/">Rehberler</a><a href="/tr/yazilar/" aria-current="page">Yazılar</a><a href="/devtools/tr/">Dev Tools</a><a href="/tr/#about">Hakkımda</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/escrever-um-diff-de-myers-do-zero-linhas-em-branco-e-testes/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Açık ve koyu tema arasında geçiş yap" title="Açık ve koyu tema arasında geçiş yap"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="Bu sayfada"><b>Bu sayfada</b><a href="#s1">Satır farkı aslında neyi hesaplıyor</a><a href="#s2">Küçük ama önemli hazırlıklar</a><a href="#s3">Boş satırlar</a><a href="#s4">Düzenlemelerden değişen satırlara</a><a href="#s5">Rastgele girdiyle sınamak</a><a href="#s6">Küçük bir örnek</a><a href="#s7">Tam sayılar ve kırpma neden işe yarıyor</a><a href="#s8">En kısa ile en okunur arasındaki fark</a><a href="#s9">Değdi mi?</a><a href="#faq">Sık sorulan sorular</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-12-17</p>
+    <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
+    <img class="cover" src="/blog/covers/myers-diff-from-scratch.webp" width="1200" height="630" alt="">
+    <p class="lead">Tamamen tarayıcıda çalışan bir metin karşılaştırma sayfasına ihtiyacım vardı. Hazır bir birleştirme editörü kullanabilirdim ama belirli bir söz vermek istiyordum: en başa boş bir satır eklerseniz yalnız o satır işaretlensin. Bu yüzden motoru kendim yazdım. Sonucu <a href="https://nesimapps.com/devtools/tr/diff/">https://nesimapps.com/devtools/tr/diff/</a> adresinde deneyebilirsiniz.</p>
+    <h2 id="s1">Satır farkı aslında neyi hesaplıyor</h2>
+    <p>Diff, bir metni diğerine çeviren en kısa silme ve ekleme listesidir. Geriye kalan her şey değişmemiştir. 1986 tarihli Myers algoritması bu listeyi bir ızgarada yürüyerek bulur: her eksende bir metin, eşit satırlar için çapraz adım, düzenlemeler için yatay ve dikey adım. Önce sıfır düzenlemeli yolları, sonra bir, sonra iki düzenlemeli yolları dener ve karşı köşeye varana kadar sürdürür.</p>
+    <p>Maliyeti metin uzunluğu ile fark sayısının çarpımıyla büyür; bu yüzden neredeyse aynı olan iki uzun dosya çok hızlı karşılaştırılır.</p>
+    <h2 id="s2">Küçük ama önemli hazırlıklar</h2>
+    <ul><li>Her satır bir tam sayıya çevriliyor, satır karşılaştırmak sayı karşılaştırmaya dönüyor.</li><li>Algoritma çalışmadan önce ortak baş ve ortak son kırpılıyor.</li><li>Sondaki satır sonu fazladan bir boş satır sayılmıyor.</li><li>Yoksayma seçenekleri (kırpma, boşlukları sadeleştirme, büyük küçük harf) yalnız karşılaştırma anahtarını değiştiriyor. Ekranda özgün metin görünüyor.</li></ul>
+    <p>İki metin 3.000 düzenlemeden fazla farklıysa motor aramayı bırakıyor ve orta bölümü tümü silinmiş, tümü eklenmiş diye bildiriyor. Sayfa da sonucun yaklaşık olduğunu yazıyor. Kimsenin okumayacağı kesin bir sonuç için sekmeyi dondurmaktansa saniyeler içinde cevap vermek doğru.</p>
+    <h2 id="s3">Boş satırlar</h2>
+    <p>Eklenen ya da silinen boş satırlar sıradan satırlardır, bu yüzden başta, ortada ya da sonda tek başlarına işaretlenir. Testler her konumu, ayrıca silinen boş satırları ve var olan iki boş satırın arasına giren bir fazlasını kapsıyor.</p>
+    <p>Boş satırları yoksayma seçeneği de var. Bu satırlar karşılaştırmadan önce çıkarılıyor, sonra sağ taraftakiler nötr bağlam olarak geri konuyor; dosyayı olduğu gibi okuyabiliyorsunuz.</p>
+    <h2 id="s4">Düzenlemelerden değişen satırlara</h2>
+    <p>Ham sonuç yalnız sil ve ekle bilir. İnsan ise değişen satır diye düşünür. Bu yüzden art arda gelen silme ve eklemeler sırayla eşleştirilip değişiklik olarak gösteriliyor, artan kalanlar düz silme ya da ekleme oluyor. Her çift için kelime, boşluk ve noktalama üzerinde ikinci bir Myers geçişi çalışıyor; satırın içinde hangi kelimenin değiştiğini görüyorsunuz.</p>
+    <p>Uzun karşılaştırmalar 200 satırı geçince üç satır bağlamla yalnız değişiklikleri gösteren görünüme geçiyor.</p>
+    <h2 id="s5">Rastgele girdiyle sınamak</h2>
+    <p>Elle yazılan örnekler fazla kolay geçer. İki test sabit bir tohumdan rastgele girdi üretiyor, böylece bir hata tekrarlanabiliyor.</p>
+    <ul><li>300 rastgele çift: işlem listesinden iki özgün metni yeniden kurup satır numaralarının yalnız arttığını doğrula.</li><li>200 rastgele çift: değişmeyen satırları say ve düz bir dinamik programlama tablosuyla hesaplanan en uzun ortak alt diziyle karşılaştır. Eşitse düzenleme listesi olabilecek en kısa listedir.</li></ul>
+    <p>İkinci test, hızlı yöntemi yavaş ama doğruluğu apaçık bir yöntemle yargılıyor. Bir başarım testi de 50.000 satırlık iki dosyayı karşılaştırıyor ve benim makinemde cevabı 1,5 saniyenin altında bekliyor.</p>
+    <h2 id="s6">Küçük bir örnek</h2>
+    <p>Soldaki metin a, b, c; sağdaki a, x, c olsun. İlk ve son satır ortak baş ve son olarak kırpılır. Geriye her iki tarafta birer satır kalır: b ve x. En kısa liste bir silme ve bir eklemedir, eşleştirme adımı da ikisini tek bir değişen satıra çevirir. Görmek istediğiniz de budur: ikinci satır değişti; bir satır yok oldu, başka bir yerde yenisi belirdi değil.</p>
+    <p>Şimdi sağdaki metnin önüne boş bir satır koyun. Artık ortak baş yok ama ortak son üç satırın hepsini kapsıyor. Yalnız boş satır kalıyor, sonuç da tam olarak bir eklenen satır.</p>
+    <h2 id="s7">Tam sayılar ve kırpma neden işe yarıyor</h2>
+    <p>İki dizgeyi karşılaştırmak uzunluklarıyla orantılı zaman alır; algoritma yolları ararken aynı satırları defalarca karşılaştırır. Her farklı satıra bir numara vermek her karşılaştırmayı tek bir tam sayı denetimine indirir.</p>
+    <p>Ortak kısımları kırpmak olağan durumda önemli. Çoğu düzenleme dosyanın küçük bir bölümüne dokunur; baş ve son kesilince algoritma yalnız gerçekten farklı bölgeyi görür. Birbirinden uzak iki değişikliği olan büyük dosya daha zor durumdur, o da düzenleme sayısı küçük olduğu için hızlıdır.</p>
+    <h2 id="s8">En kısa ile en okunur arasındaki fark</h2>
+    <p>En kısa düzenleme listesi tek değildir. Kapanan süslü parantez gibi aynı satır birkaç kez geçiyorsa aynı uzunlukta birkaç liste olur ve bazıları insana tuhaf görünür. Motorum en güzelini seçmeye çalışmıyor. Uzunluğu garanti ediyor ve davranışı öngörülebilir tutuyor.</p>
+    <p>Okunurluk üstüne ekleniyor: değişen satırlara eşleştirme, farklı kelimeleri vurgulama ve değişmeyen kısımları katlama. Bunları ayrı adımlar olarak tutmak testleri de sade bırakıyor, çünkü çekirdek tek bir sayıyla yargılanabiliyor.</p>
+    <h2 id="s9">Değdi mi?</h2>
+    <p>Genel amaçlı bir editör için kütüphane kullanırdım. Burada motor kısa, bağımlılığı yok ve sayfada anlattığım gibi davranıyor. Metin cihazınızdan çıkmıyor, bunu ağ sekmesinden görebilirsiniz: <a href="https://nesimapps.com/devtools/tr/diff/">https://nesimapps.com/devtools/tr/diff/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Sık sorulan sorular</h2><details><summary>Myers diff algoritması nedir?</summary><p>İki dizi arasındaki en kısa ekleme ve silme kümesini bulan bir yöntem. Git varsayılan olarak Myers tabanlı bir diff kullanır.</p></details><details><summary>Neden en uzun ortak alt diziyle karşılaştırılıyor?</summary><p>En kısa düzenleme listesindeki değişmeyen satır sayısı en uzun ortak alt dizinin uzunluğuna eşittir; bu bağımsız bir denetim sağlar.</p></details><details><summary>Yoksayma seçenekleri çıktıyı değiştirmeden nasıl çalışıyor?</summary><p>Yalnız karşılaştırma anahtarı sadeleştiriliyor. Gösterilen satırlar özgün satırlar.</p></details><details><summary>Araç metnimi sunucuya yüklüyor mu?</summary><p>Hayır. Karşılaştırma tarayıcınızda yapılıyor.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blog-yazilarini-yazi-platformlarina-canonical-baglantiyla-tasimak/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Yazıyı Başka Yerde Yayınlarken Aslını Kaybetmemek</b></div></a></li><li><a href="/tr/yazilar/site-bolumunu-gizli-gelistirip-yayina-almak-kontrol-listesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Site Bölümünü Gizli Geliştirmek: Tek Bayrak Yetmiyor</b></div></a></li><li><a href="/tr/yazilar/tek-kullanici-tek-cokme-ne-zaman-duzeltme-yayinlamiyorum/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tek Kullanıcı, Tekrarlayan Çökme: Ne Zaman Sürüm Çıkarmam</b></div></a></li><li><a href="/tr/yazilar/kisa-blog-videolari-icin-kucuk-bir-blender-sahne-kutuphanesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Kısa Blog Videoları İçin Beş Hazır Blender Sahnesi</b></div></a></li><li><a href="/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak</b></div></a></li><li><a href="/tr/yazilar/tarayicida-calisan-gelistirici-araclari-veriniz-cihazdan-cikmaz/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Verinizi Sunucuya Hiç Göndermeyen Geliştirici Araçları</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak</title>
+<meta name="description" content="Windows&#x27;ta yazılan bir Kotlin Multiplatform uygulaması: Xcode projesini XcodeGen derleme makinesinde üretiyor, veriyi Compose Resources taşıyor.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-ios-sem-projeto-xcode-no-git-xcodegen-e-compose-resources/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak">
+<meta property="og:description" content="Windows&#x27;ta yazılan bir Kotlin Multiplatform uygulaması: Xcode projesini XcodeGen derleme makinesinde üretiyor, veriyi Compose Resources taşıyor.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/xcodegen-compose-resources-kmp.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak">
+<meta name="twitter:description" content="Windows&#x27;ta yazılan bir Kotlin Multiplatform uygulaması: Xcode projesini XcodeGen derleme makinesinde üretiyor, veriyi Compose Resources taşıyor.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Git'te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak", "description": "Windows'ta yazılan bir Kotlin Multiplatform uygulaması: Xcode projesini XcodeGen derleme makinesinde üretiyor, veriyi Compose Resources taşıyor.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/", "image": "https://nesimapps.com/blog/covers/xcodegen-compose-resources-kmp.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Jetpack Compose"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Git'te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak", "item": "https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "XcodeGen nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Bir YAML ya da JSON tanımından Xcode projesi üreten bir komut satırı aracı."}}, {"@type": "Question", "name": "Üretilen proje git'e konmalı mı?", "acceptedAnswer": {"@type": "Answer", "text": "Ben koymuyorum. Her zaman yeniden üretilebilir; tutmak iki doğru kaynak yaratır."}}, {"@type": "Question", "name": "Compose Multiplatform uygulamasına dosya nasıl eklenir?", "acceptedAnswer": {"@type": "Answer", "text": "composeResources/files altına konur ve Res.readBytes ile okunur."}}, {"@type": "Question", "name": "Mac olmadan iOS uygulaması yayınlanır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bulutta çalışan bir macOS derleme hizmeti derleyip imzalayıp yükleyebilir. Apple geliştirici hesabı yine gerekir."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menü"><a href="/tr/#games">Oyunlar</a><a href="/tr/#apps">Uygulamalar</a><a href="/tr/rehber/">Rehberler</a><a href="/tr/yazilar/" aria-current="page">Yazılar</a><a href="/devtools/tr/">Dev Tools</a><a href="/tr/#about">Hakkımda</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/app-ios-sem-projeto-xcode-no-git-xcodegen-e-compose-resources/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Açık ve koyu tema arasında geçiş yap" title="Açık ve koyu tema arasında geçiş yap"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="Bu sayfada"><b>Bu sayfada</b><a href="#s1">Proje yerine tek YAML dosyası</a><a href="#s2">Kotlin kodu nereden giriyor</a><a href="#s3">İki platformun da okuduğu veri</a><a href="#s4">Bulutta derleme</a><a href="#s5">Derleme numarasında bir sürpriz</a><a href="#s6">Git&#x27;te ne kalıyor</a><a href="#s7">Yerel kod ince kalıyor</a><a href="#s8">Gizli bilgiler dosyaya girmiyor</a><a href="#s9">Ne zaman uygun</a><a href="#faq">Sık sorulan sorular</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-12-17</p>
+    <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#compose">#Jetpack Compose</a></p>
+    <img class="cover" src="/blog/covers/xcodegen-compose-resources-kmp.webp" width="1200" height="630" alt="">
+    <p class="lead">Kodu Windows&#x27;ta yazıyor, iOS&#x27;u bulutta derliyorum. Yani Xcode&#x27;u hiç açmıyorum; elle bakılan bir Xcode projesi benim için içine bakamadığım bir dosya olurdu. Çözümüm git&#x27;te kısa bir metin tanımı tutmak ve projeyi derleme makinesinde üretmek.</p>
+    <h2 id="s1">Proje yerine tek YAML dosyası</h2>
+    <p>XcodeGen project.yml dosyasını okuyup .xcodeproj üretiyor. Dosyada Swift kaynakları, Swift paketleri (reklam, izin ve Firebase), derleme ayarları, Info.plist değerleri ve derleme betikleri yazıyor. Üretilen proje ve Info.plist git&#x27;e girmiyor.</p>
+    <p>Değişiklikler farkta okunuyor. Makinenin yazdığı proje dosyasında birleştirme çakışması olmuyor, yeni bir uygulama da bir YAML dosyasını kopyalayıp kimlikleri değiştirerek başlıyor.</p>
+    <h2 id="s2">Kotlin kodu nereden giriyor</h2>
+    <p>Ortak modül statik bir framework üretiyor. Swift derlemesinden önce çalışan bir betik Gradle&#x27;ın embedAndSignAppleFrameworkForXcode görevini çağırıyor, iki ayar da bağlayıcıya sonucu gösteriyor. Betik kum havuzu kapalı, çünkü Gradle&#x27;ın bütün depoyu okuması gerekiyor.</p>
+    <p>Simülatör arm64 ile sınırlı, çünkü Compose Multiplatform Intel simülatör için yayınlanmıyor.</p>
+    <h2 id="s3">İki platformun da okuduğu veri</h2>
+    <p>Uygulamalarımdan biri metin bankasını paketin içinde taşıyor: toplam yaklaşık 750 KB&#x27;lık on bir JSON dosyası. composeResources/files altında duruyorlar ve ortak kod onları Res.readBytes ile okuyor. Android ve iOS için verinin tek kopyası, yükleme kodunun tek hâli var.</p>
+    <p>project.yml&#x27;e bir klasör başvurusu eklemedim. Framework&#x27;ü gömen aynı Gradle görevi kaynakları da uygulamaya koyuyor. Dosyalar bir suspend fonksiyonda okunup ana iş parçacığının dışında ayrıştırılıyor.</p>
+    <h2 id="s4">Bulutta derleme</h2>
+    <p>Hat XcodeGen&#x27;i kuruyor, projeyi üretiyor ve ondan sonra her proje gibi davranıyor: imza dosyaları App Store Connect arayüzüyle alınıyor, arşiv üretilip TestFlight&#x27;a yükleniyor. Bir de yalnız kodun derlendiğini kontrol eden imzasız bir simülatör akışı var.</p>
+    <h2 id="s5">Derleme numarasında bir sürpriz</h2>
+    <p>TestFlight her yüklemede daha yüksek bir derleme numarası istiyor. Numarayı üretmeden önce project.yml&#x27;e yazıyorum. Benim kurulumumda Info.plist&#x27;teki değer eski numarada kalabiliyordu; hat artık CFBundleVersion&#x27;ı PlistBuddy ile doğrudan yazıyor, ekrana basıyor ve yüklemeden önce bitmiş IPA&#x27;nın içinden bir daha okuyor.</p>
+    <p>Bitmiş dosyayı okuyan bir kontrol ucuz ve ne yüklemek üzere olduğunuzu söyleyen tek kontrol o.</p>
+    <h2 id="s6">Git&#x27;te ne kalıyor</h2>
+    <p>Depomdaki iOS klasörü küçük: YAML dosyası, Swift kaynakları, simgenin bulunduğu varlık kataloğu, gizlilik bildirimi, yerelleştirilmiş metinler ve Firebase ayar dosyası. Geri kalan her şeyi derleme üretiyor.</p>
+    <p>Bu yüzden iOS tarafındaki bir değişikliği incelemek Swift ve YAML okumak demek. Yeni bir izin metni ya da paket birkaç görünür satır, üretilmiş kimliklerden oluşan bir blok değil.</p>
+    <h2 id="s7">Yerel kod ince kalıyor</h2>
+    <p>Swift kısmı yalnız platformun yapabildiğini yapıyor: reklamı ve izin formunu gösteriyor, Firebase&#x27;i başlatıyor ve ortak koda birkaç hizmet veriyor. Ekranlar ve mantık Android&#x27;deki gibi Kotlin ve Compose.</p>
+    <p>Projeyi üretmenin burada iyi çalışmasının nedeni bu. Storyboard yok, bir dosyada ifade etmesi zor, elle dizilmiş hedef ayarları yok.</p>
+    <h2 id="s8">Gizli bilgiler dosyaya girmiyor</h2>
+    <p>İmza anahtarları ve API bilgileri project.yml içinde değil. Hat bunları korumalı ortam değişkeni olarak alıyor, geçici dosyalara yazıp imza ve yükleme için kullanıyor. YAML&#x27;da yalnız zaten uygulamanın içinde giden kimlikler var.</p>
+    <p>Uygulamadan bir ayrıntı: değişkene yapıştırılan özel anahtar satır sonlarını kaybedebiliyor. Hattım anahtar dosyasını değişkenden yeniden kurup ilerlemeden önce ayrıştığını doğruluyor; hata uzun bir derlemenin sonunda değil başında çıkıyor.</p>
+    <h2 id="s9">Ne zaman uygun</h2>
+    <ul><li>Mac&#x27;iniz yoksa ya da iOS kabuğunuz inceyse.</li><li>Birbirine benzeyen birkaç uygulamanız varsa.</li><li>Pencerelerde tıklamak yerine incelenebilir bir metin dosyasını tercih ediyorsanız.</li></ul>
+    <p>Her gün Xcode&#x27;da çalışıp ayarları orada değiştiriyorsanız unutmayın: üretim onların üzerine yazar. Her ayar YAML&#x27;da durmalı.</p>
+    
+    <section class="faq"><h2 id="faq">Sık sorulan sorular</h2><details><summary>XcodeGen nedir?</summary><p>Bir YAML ya da JSON tanımından Xcode projesi üreten bir komut satırı aracı.</p></details><details><summary>Üretilen proje git&#x27;e konmalı mı?</summary><p>Ben koymuyorum. Her zaman yeniden üretilebilir; tutmak iki doğru kaynak yaratır.</p></details><details><summary>Compose Multiplatform uygulamasına dosya nasıl eklenir?</summary><p>composeResources/files altına konur ve Res.readBytes ile okunur.</p></details><details><summary>Mac olmadan iOS uygulaması yayınlanır mı?</summary><p>Bulutta çalışan bir macOS derleme hizmeti derleyip imzalayıp yükleyebilir. Apple geliştirici hesabı yine gerekir.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blog-yazilarini-yazi-platformlarina-canonical-baglantiyla-tasimak/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Yazıyı Başka Yerde Yayınlarken Aslını Kaybetmemek</b></div></a></li><li><a href="/tr/yazilar/site-bolumunu-gizli-gelistirip-yayina-almak-kontrol-listesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Site Bölümünü Gizli Geliştirmek: Tek Bayrak Yetmiyor</b></div></a></li><li><a href="/tr/yazilar/tek-kullanici-tek-cokme-ne-zaman-duzeltme-yayinlamiyorum/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tek Kullanıcı, Tekrarlayan Çökme: Ne Zaman Sürüm Çıkarmam</b></div></a></li><li><a href="/tr/yazilar/kisa-blog-videolari-icin-kucuk-bir-blender-sahne-kutuphanesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Kısa Blog Videoları İçin Beş Hazır Blender Sahnesi</b></div></a></li><li><a href="/tr/yazilar/tarayicida-calisan-gelistirici-araclari-veriniz-cihazdan-cikmaz/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Verinizi Sunucuya Hiç Göndermeyen Geliştirici Araçları</b></div></a></li><li><a href="/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

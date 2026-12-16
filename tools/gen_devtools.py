@@ -22,7 +22,7 @@ HIDDEN = False
 LANGS = ["en", "tr", "es", "pt"]
 LABEL = {"en": "EN", "tr": "TR", "es": "ES", "pt": "PT"}
 OGLOC = {"en": "en_US", "tr": "tr_TR", "es": "es_ES", "pt": "pt_BR"}
-V = "23"  # assets önbellek sürümü: dosyalar değişince artır
+V = "24"  # assets önbellek sürümü: dosyalar değişince artır
 
 # id, simge, {dil: (ad, açıklama)}, yapıldı mı
 TOOLS = [
@@ -261,7 +261,7 @@ def json_page(lang):
     return head(lang, t["json_title"], t["json_desc"], "json") + body
 
 
-RELATED = {"json": ["json_big_numbers", "json_regex_freeze"], "qr": ["qr_utf8_encoder"], "guid": ["uuid_v4_v7"]}
+RELATED = {"json": ["json_big_numbers", "json_regex_freeze"], "qr": ["qr_utf8_encoder"], "guid": ["uuid_v4_v7"], "diff": ["myers_diff"], "cron": ["cron_dst"]}
 RELATED_HEAD = {"en": "Read the story behind it", "tr": "Arkasındaki hikâye", "es": "La historia detrás", "pt": "A história por trás"}
 BLOG_DIRS = {"en": "blog", "tr": "tr/yazilar", "es": "es/blog", "pt": "pt/blog"}
 

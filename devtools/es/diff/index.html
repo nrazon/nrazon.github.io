@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -58,6 +58,8 @@
 <div id="result"></div>
 <section class="about"><h2>Sobre esta herramienta</h2>
 <p>Compara dos textos o dos documentos JSON. Las líneas y palabras cambiadas se resaltan, puedes ignorar espacios, mayúsculas y líneas vacías, y el modo JSON ordena primero las claves para que solo se vean las diferencias reales.</p>
+<h2>La historia detrás</h2>
+<ul><li><a href="/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/">Escribir un diff de Myers desde cero para comparar textos</a></li></ul>
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cómo funciona el modo JSON?</h3>
 <p>Ambos lados se analizan, se ordenan por clave y se formatean igual antes de comparar, así que un orden de claves o una sangría distintos no se cuentan como cambio.</p>
@@ -70,8 +72,8 @@
 <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
 </main>
 <script type="application/json" id="i18n">{"in": "Entrada", "out": "Salida", "copy": "Copiar", "copied": "Copiado", "download": "Descargar", "clear": "Borrar", "sample": "Ejemplo", "open": "Abrir archivo", "ready": "Listo.", "empty": "Pega texto en ambos lados para comparar.", "copy_fail": "No se pudo copiar. Selecciona el texto y cópialo a mano.", "jump": "haz clic para ir al error", "at": "Línea {line}, columna {col}:", "left": "Original", "right": "Modificado", "ph_l": "Pega aquí el texto original", "ph_r": "Pega aquí el texto modificado", "mode": "Modo", "m_text": "Texto", "m_json": "JSON (ignorar orden de claves)", "view": "Vista", "v_side": "En paralelo", "v_uni": "Unificada", "ws": "Espacios", "ws_none": "Comparar exactamente", "ws_trim": "Ignorar espacios al final de línea", "ws_collapse": "Ignorar todas las diferencias de espacios", "ic": "Ignorar mayúsculas", "ib": "Ignorar líneas vacías", "only": "Solo cambios", "swap": "Intercambiar lados", "copy_diff": "Copiar como texto", "prev": "Cambio anterior", "next": "Cambio siguiente", "same": "Sin diferencias.", "same_opts": "Sin diferencias con las opciones de omisión actuales.", "stats": "{add} añadidas, {del} eliminadas, {chg} cambiadas", "changes_n": "{i} / {n}", "fold": "{n} líneas idénticas", "limit": "Se muestran las primeras {n} filas. Activa “Solo cambios” para ver todas las diferencias.", "approx": "Los textos son muy distintos, así que las líneas se muestran como eliminadas y añadidas sin emparejar.", "json_err": "{side}: {msg} (línea {line}, columna {col})", "sample_l": "{\n  \"nombre\": \"Ana\",\n  \"edad\": 30,\n  \"etiquetas\": [\"código\", \"música\"],\n  \"direccion\": { \"ciudad\": \"Sevilla\", \"cp\": \"41001\" }\n}", "sample_r": "{\n  \"edad\": 31,\n  \"nombre\": \"Ana\",\n  \"direccion\": { \"cp\": \"41001\", \"ciudad\": \"Madrid\" },\n  \"etiquetas\": [\"código\", \"música\", \"ajedrez\"]\n}", "jerr": {"eof": "El JSON termina de forma inesperada: falta algo o hay algo sin cerrar.", "char": "Carácter inesperado {ch}.", "key": "Se esperaba un nombre de propiedad entre comillas dobles, se encontró {ch}.", "colon": "Se esperaba ':' tras el nombre de la propiedad, se encontró {ch}.", "sep": "Se esperaba ',' o '{close}', se encontró {ch}.", "trailing_comma": "JSON no permite una coma al final.", "single_quote": "Usa comillas dobles en lugar de comillas simples.", "comment": "JSON no permite comentarios.", "number": "Número no válido: sin ceros a la izquierda, y se necesitan dígitos tras '.', '-' y 'e'.", "ctrl": "Un salto de línea o carácter de control dentro de una cadena debe escaparse (usa \\n).", "escape": "Secuencia de escape no válida en la cadena.", "extra": "Hay datos inesperados después del final del JSON, se encontró {ch}.", "depth": "El JSON está anidado a demasiada profundidad."}}</script>
-<script src="/devtools/assets/json-engine.js?v=23"></script>
-<script src="/devtools/assets/diff-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/diff-page.js?v=23"></script>
+<script src="/devtools/assets/json-engine.js?v=24"></script>
+<script src="/devtools/assets/diff-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/diff-page.js?v=24"></script>
 </body>
 </html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping an iOS App With No Xcode Project in Git</title>
+<meta name="description" content="A Kotlin Multiplatform app built on Windows: XcodeGen creates the Xcode project in CI, and Compose Resources carries the data to both platforms.">
+<link rel="canonical" href="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/app-ios-sem-projeto-xcode-no-git-xcodegen-e-compose-resources/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Shipping an iOS App With No Xcode Project in Git">
+<meta property="og:description" content="A Kotlin Multiplatform app built on Windows: XcodeGen creates the Xcode project in CI, and Compose Resources carries the data to both platforms.">
+<meta property="og:url" content="https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/xcodegen-compose-resources-kmp.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shipping an iOS App With No Xcode Project in Git">
+<meta name="twitter:description" content="A Kotlin Multiplatform app built on Windows: XcodeGen creates the Xcode project in CI, and Compose Resources carries the data to both platforms.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Shipping an iOS App With No Xcode Project in Git", "description": "A Kotlin Multiplatform app built on Windows: XcodeGen creates the Xcode project in CI, and Compose Resources carries the data to both platforms.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/", "image": "https://nesimapps.com/blog/covers/xcodegen-compose-resources-kmp.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "iOS, Jetpack Compose"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Shipping an iOS App With No Xcode Project in Git", "item": "https://nesimapps.com/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is XcodeGen?", "acceptedAnswer": {"@type": "Answer", "text": "A command line tool that generates an Xcode project from a YAML or JSON description."}}, {"@type": "Question", "name": "Should the generated project be committed?", "acceptedAnswer": {"@type": "Answer", "text": "I do not. It can always be recreated, and keeping it would allow two sources of truth."}}, {"@type": "Question", "name": "How do Compose Multiplatform apps include files?", "acceptedAnswer": {"@type": "Answer", "text": "Put them under composeResources/files and read them with Res.readBytes."}}, {"@type": "Question", "name": "Can you release an iOS app without a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "A cloud macOS build service can compile, sign and upload. You still need an Apple developer account."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/#games">Games</a><a href="/#apps">Apps</a><a href="/guides/">Guides</a><a href="/blog/" aria-current="page">Blog</a><a href="/devtools/">Dev Tools</a><a href="/#about">About</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/app-ios-sin-proyecto-xcode-en-git-xcodegen-y-compose-resources/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/app-ios-sem-projeto-xcode-no-git-xcodegen-e-compose-resources/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#s1">One YAML file instead of a project</a><a href="#s2">Where the Kotlin code comes in</a><a href="#s3">Data that both platforms read</a><a href="#s4">The build in the cloud</a><a href="#s5">A surprise with build numbers</a><a href="#s6">What stays in git</a><a href="#s7">Native code stays thin</a><a href="#s8">Secrets do not belong in the file</a><a href="#s9">When this fits</a><a href="#faq">Frequently asked questions</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>Shipping an iOS App With No Xcode Project in Git</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-17</p>
+    <p class="tags"><a href="/blog/#ios">#iOS</a><a href="/blog/#compose">#Jetpack Compose</a></p>
+    <img class="cover" src="/blog/covers/xcodegen-compose-resources-kmp.webp" width="1200" height="630" alt="">
+    <p class="lead">I write on Windows and build iOS in the cloud. That means I never open Xcode, so a hand maintained Xcode project would be a file I cannot inspect. My answer is to keep a short text description in git and generate the project on the build machine.</p>
+    <h2 id="s1">One YAML file instead of a project</h2>
+    <p>XcodeGen reads project.yml and writes the .xcodeproj. The file lists the Swift sources, the Swift packages (ads, consent and Firebase), build settings, the Info.plist values and the build scripts. The generated project and Info.plist are not committed.</p>
+    <p>Changes are readable in a diff. There is no merge conflict in a machine written project file, and a new app starts by copying one YAML file and changing the identifiers.</p>
+    <h2 id="s2">Where the Kotlin code comes in</h2>
+    <p>The shared module builds a static framework. A script that runs before the Swift compilation calls Gradle&#x27;s embedAndSignAppleFrameworkForXcode task, and two settings point the linker at the result. Script sandboxing is switched off, because Gradle needs to read the whole repository.</p>
+    <p>The simulator is limited to arm64, since Compose Multiplatform is not published for the Intel simulator.</p>
+    <h2 id="s3">Data that both platforms read</h2>
+    <p>One app of mine ships its text bank inside the package: eleven JSON files, about 750 KB together. They live in composeResources/files and the shared code reads them with Res.readBytes. There is one copy of the data and one piece of loading code for Android and iOS.</p>
+    <p>I did not add a folder reference to project.yml. The same Gradle task that embeds the framework also places the resources in the app. The files are read in a suspend function and parsed away from the main thread.</p>
+    <h2 id="s4">The build in the cloud</h2>
+    <p>The pipeline installs XcodeGen, generates the project and then works with it like any other: signing files are fetched through the App Store Connect API, an archive is built and uploaded to TestFlight. There is a second, unsigned simulator workflow that only checks that the code compiles.</p>
+    <h2 id="s5">A surprise with build numbers</h2>
+    <p>TestFlight needs a higher build number every upload. I write it into project.yml before generating. In my setup the value in Info.plist could stay at the old number, so the pipeline now writes CFBundleVersion directly with PlistBuddy, prints it, and reads it again from the finished IPA before uploading.</p>
+    <p>A check that reads the finished file is cheap, and it is the only one that tells you what you are about to upload.</p>
+    <h2 id="s6">What stays in git</h2>
+    <p>The iOS folder in my repository is small: the YAML file, the Swift sources, an asset catalog with the icon, the privacy manifest, the localized strings and the Firebase configuration file. Everything else is produced by the build.</p>
+    <p>Reviewing a change to the iOS side therefore means reading Swift and YAML. A new permission text or a new package is a few visible lines, not a block of generated identifiers.</p>
+    <h2 id="s7">Native code stays thin</h2>
+    <p>The Swift part does what only the platform can do: shows ads and the consent form, starts Firebase and passes a few services to the shared code. Screens and logic are Kotlin and Compose, the same as on Android.</p>
+    <p>This is why generating the project works well here. There are no storyboards and no hand arranged target settings that would be hard to express in a file.</p>
+    <h2 id="s8">Secrets do not belong in the file</h2>
+    <p>Signing keys and API credentials are not in project.yml. The pipeline receives them as protected environment variables, writes them to temporary files and uses them for signing and upload. The YAML holds identifiers that ship inside the app anyway.</p>
+    <p>One practical detail: a private key pasted into a variable can lose its line breaks. My pipeline rebuilds the key file from the variable and checks that it parses before going further, so the error appears at the start and not after a long build.</p>
+    <h2 id="s9">When this fits</h2>
+    <ul><li>You do not have a Mac, or your iOS shell is thin.</li><li>You keep several similar apps.</li><li>You prefer a reviewable text file over clicking through dialogs.</li></ul>
+    <p>If you work in Xcode every day and change settings there, remember that generation overwrites them. Every setting has to live in the YAML.</p>
+    
+    <section class="faq"><h2 id="faq">Frequently asked questions</h2><details><summary>What is XcodeGen?</summary><p>A command line tool that generates an Xcode project from a YAML or JSON description.</p></details><details><summary>Should the generated project be committed?</summary><p>I do not. It can always be recreated, and keeping it would allow two sources of truth.</p></details><details><summary>How do Compose Multiplatform apps include files?</summary><p>Put them under composeResources/files and read them with Res.readBytes.</p></details><details><summary>Can you release an iOS app without a Mac?</summary><p>A cloud macOS build service can compile, sign and upload. You still need an Apple developer account.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/republishing-blog-posts-on-writing-platforms-with-a-canonical-link/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republishing Blog Posts Elsewhere Without Losing the Original</b></div></a></li><li><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Building a Site Section in Secret: One Flag Is Not Enough</b></div></a></li><li><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>One User, One Repeating Crash: When I Do Not Ship a Fix</b></div></a></li><li><a href="/blog/a-small-blender-scene-library-for-short-blog-videos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Five Reusable Blender Scenes for Short Blog Videos</b></div></a></li><li><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Developer Tools That Never Send Your Data to a Server</b></div></a></li><li><a href="/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: The Same Number, a Different Day, and a Missing Hour</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

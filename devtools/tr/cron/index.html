@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -46,6 +46,8 @@
 <details class="build"><summary>İfade oluştur</summary><p class="dim" style="font-size:14px">Her alanın nasıl davranacağını seç. Değiştirdikçe yukarıdaki ifade güncellenir (5 alanlı Unix biçimi).</p><div id="builder"></div></details>
 <section class="about"><h2>Bu araç hakkında</h2>
 <p>Bir cron ifadesini yapıştır; cümleyle oku ve seçtiğin saat diliminde sonraki çalışma zamanlarını gör. Unix (5 alan) ve Quartz ya da Spring (6 veya 7 alan; ?, L, W ve #) otomatik algılanır.</p>
+<h2>Arkasındaki hikâye</h2>
+<ul><li><a href="/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/">Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat</a></li></ul>
 <h2>Sık sorulan sorular</h2>
 <h3>Unix ve Quartz cron arasındaki fark nedir?</h3>
 <p>Unix cron beş alanlıdır, dakikadan hafta gününe kadar. Quartz saniye ve isteğe bağlı yıl ekler, ? L W ve # destekler. Hafta günü numaraları da farklıdır: Unix&#x27;te 0 pazar, Quartz&#x27;ta 1 pazardır.</p>
@@ -59,8 +61,8 @@
 </main>
 <script type="application/json" id="i18n">{"in": "Girdi", "out": "Çıktı", "copy": "Kopyala", "copied": "Kopyalandı", "download": "İndir", "clear": "Temizle", "sample": "Örnek", "open": "Dosya aç", "ready": "Hazır.", "empty": "Önce bir şey yaz ya da yapıştır.", "copy_fail": "Kopyalanamadı. Metni seçip elle kopyala.", "jump": "yere gitmek için tıkla", "at": "Satır {line}, sütun {col}:", "expr": "Cron ifadesi", "ph": "*/5 * * * *", "preset": "Örnekler", "tz": "Saat dilimi", "tz_local": "Yerel (tarayıcı)", "tz_utc": "UTC", "desc_h": "Cümleyle", "kind_unix": "Unix cron, 5 alan", "kind_quartz": "Quartz / Spring, 6–7 alan", "fields_h": "Alanlar", "f": {"sec": "Saniye", "min": "Dakika", "hour": "Saat", "dom": "Ayın günü", "mon": "Ay", "dow": "Haftanın günü", "year": "Yıl"}, "next_h": "Sonraki çalışmalar", "count": "Kaç tane", "none": "Önümüzdeki 12 yılda çalışma bulunamadı.", "no_desc": "Bu ifade geçerli ama cümleyle anlatılamıyor.", "builder": "İfade oluştur", "b_note": "Her alanın nasıl davranacağını seç. Değiştirdikçe yukarıdaki ifade güncellenir (5 alanlı Unix biçimi).", "t_every": "Her", "t_step": "Her N", "t_list": "Belirli değerler", "t_range": "Aralık", "b_ph_step": "N, örn. 5", "b_ph_list": "örn. 1,15,30", "b_ph_range": "örn. 9-17", "p": ["Her dakika", "Her 5 dakikada", "Her saat başı", "Her gün 09:00'da", "Hafta içi 09:00'da", "Her ayın ilk günü", "Her pazar gece yarısı", "Her yıl 1 Ocak'ta", "Ayın ikinci pazartesisi 12:00'de (Quartz)", "Ayın son günü 12:00'de (Quartz)"], "err": {"empty": "Bir cron ifadesi yaz ya da yapıştır.", "fields": "{n} alan bulundu. Unix cron 5, Quartz 6 ya da 7 alanlıdır.", "token": "{field} alanındaki “{token}” okunamadı.", "range": "{field} alanında “{token}” aralık dışında (izin verilen {min}–{max}).", "step": "“{token}” ({field} alanı) adımı 1 ya da daha büyük olmalı."}}</script>
 <script type="application/json" id="presets">["* * * * *", "*/5 * * * *", "0 * * * *", "0 9 * * *", "0 9 * * 1-5", "0 0 1 * *", "0 0 * * 0", "0 0 1 1 *", "0 0 12 ? * MON#2", "0 0 12 L * ?"]</script>
-<script src="/devtools/assets/timestamp-engine.js?v=23"></script>
-<script src="/devtools/assets/cron-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/cron-page.js?v=23"></script>
+<script src="/devtools/assets/timestamp-engine.js?v=24"></script>
+<script src="/devtools/assets/cron-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/cron-page.js?v=24"></script>
 </body>
 </html>

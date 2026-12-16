@@ -68,6 +68,8 @@ t("cron: Quartz", () => {
 t("cron: saat dilimi ve yaz saati", () => {
   assert.deepStrictEqual(runs("0 9 * * *", F, 1, "Europe/Istanbul"), ["2026-12-13T06:00"]);        // 09:00 +03 = 06:00 UTC
   assert.deepStrictEqual(runs("0 9 * * *", Date.UTC(2026, 2, 6), 3, "America/New_York"), ["2026-03-06T14:00", "2026-03-07T14:00", "2026-03-08T13:00"]);   // 8 Mart'ta saat ileri
+  assert.deepStrictEqual(runs("30 2 * * *", Date.UTC(2027, 2, 13), 3, "America/New_York"), ["2027-03-13T07:30", "2027-03-14T07:30", "2027-03-15T06:30"]);   // 02:30 yok: 03:30'a kayar
+  assert.strictEqual(T.zonedToMs(2027, 3, 28, 2, 30, 0, 0, "Europe/Berlin"), Date.UTC(2027, 2, 28, 1, 30));
 });
 t("cron: hatalar", () => {
   const e = (x) => C.parse(x);

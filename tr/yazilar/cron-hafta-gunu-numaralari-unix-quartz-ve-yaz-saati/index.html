@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat</title>
+<meta name="description" content="Unix ile Quartz hafta günlerini farklı numaralar, yaz saati geçişi ise bir saati siler ya da tekrarlar. Sonraki çalışma hesabının çözmesi gerekenler.">
+<link rel="canonical" href="https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat">
+<meta property="og:description" content="Unix ile Quartz hafta günlerini farklı numaralar, yaz saati geçişi ise bir saati siler ya da tekrarlar. Sonraki çalışma hesabının çözmesi gerekenler.">
+<meta property="og:url" content="https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/cron-next-run-daylight-saving.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat">
+<meta name="twitter:description" content="Unix ile Quartz hafta günlerini farklı numaralar, yaz saati geçişi ise bir saati siler ya da tekrarlar. Sonraki çalışma hesabının çözmesi gerekenler.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat", "description": "Unix ile Quartz hafta günlerini farklı numaralar, yaz saati geçişi ise bir saati siler ya da tekrarlar. Sonraki çalışma hesabının çözmesi gerekenler.", "inLanguage": "tr", "mainEntityOfPage": "https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/", "image": "https://nesimapps.com/blog/covers/cron-next-run-daylight-saving.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Algoritmalar, Araçlar ve hesaplayıcılar"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Yazılar", "item": "https://nesimapps.com/tr/yazilar/"}, {"@type": "ListItem", "position": 3, "name": "Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat", "item": "https://nesimapps.com/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cron'da Pazar 0 mı 1 mi?", "acceptedAnswer": {"@type": "Answer", "text": "Unix cron'da 0'dır, 7 de kabul edilir. Quartz'ta 1'dir."}}, {"@type": "Question", "name": "Yaz saatine geçişte cron işine ne olur?", "acceptedAnswer": {"@type": "Answer", "text": "Zamanlayıcıya bağlıdır. Atlanan saatteki iş geç çalışabilir, sıçramadan hemen sonra çalışabilir ya da hiç çalışmayabilir."}}, {"@type": "Question", "name": "Cron ifadesinde L ne demek?", "acceptedAnswer": {"@type": "Answer", "text": "Quartz'ta son demektir: ayın son günü ya da hafta günü rakamıyla birlikte o günün sonuncusu."}}, {"@type": "Question", "name": "Sunucular UTC mi kullanmalı?", "acceptedAnswer": {"@type": "Answer", "text": "Zamanlanmış işlerde atlanan ve tekrarlanan saatleri ortadan kaldırır, genellikle değer."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menü"><a href="/tr/#games">Oyunlar</a><a href="/tr/#apps">Uygulamalar</a><a href="/tr/rehber/">Rehberler</a><a href="/tr/yazilar/" aria-current="page">Yazılar</a><a href="/devtools/tr/">Dev Tools</a><a href="/tr/#about">Hakkımda</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/cron-hafta-gunu-numaralari-unix-quartz-ve-yaz-saati/" hreflang="tr" data-lang="tr" aria-current="page">TR</a><a href="/es/blog/cron-numeros-de-dia-unix-quartz-y-horario-de-verano/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Açık ve koyu tema arasında geçiş yap" title="Açık ve koyu tema arasında geçiş yap"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="Bu sayfada"><b>Bu sayfada</b><a href="#s1">İki lehçe</a><a href="#s2">Quartz&#x27;ın ek işaretleri</a><a href="#s3">Sonraki çalışmayı hesaplamak</a><a href="#s4">Kaybolan saat ve bulduğum hata</a><a href="#s5">Tekrarlanan saat</a><a href="#s6">Birkaç ifadeyi okumak</a><a href="#s7">Cümle neden yetmez</a><a href="#s8">Saat dilimi takvimin parçası</a><a href="#s9">Uygulamada öneriler</a><a href="#faq">Sık sorulan sorular</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/tr/">Nesim Apps</a> › <a href="/tr/yazilar/">Yazılar</a></nav>
+    <h1>Cron: Aynı Rakam Farklı Gün ve Kaybolan Bir Saat</h1>
+    <p class="by">Nesim Razon, bağımsız mobil uygulama geliştiricisi · 2026-12-17</p>
+    <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
+    <img class="cover" src="/blog/covers/cron-next-run-daylight-saving.webp" width="1200" height="630" alt="">
+    <p class="lead">Bir ifadenin sonraki çalışma zamanlarını gösteren bir cron açıklayıcısı yaptım. İki konu göründüğünden az açık çıktı: hafta günü rakamının ne anlama geldiği ve yılda iki gece saat atladığında ne olduğu. Kendi ifadenizi <a href="https://nesimapps.com/devtools/tr/cron/">https://nesimapps.com/devtools/tr/cron/</a> adresinde deneyebilirsiniz.</p>
+    <h2 id="s1">İki lehçe</h2>
+    <p>Klasik Unix cron beş alanlıdır: dakika, saat, ayın günü, ay ve haftanın günü. Java&#x27;da ve birçok zamanlayıcıda kullanılan Quartz ise altı ya da yedi alanlıdır: başa saniye gelir, sona yıl eklenebilir.</p>
+    <p>Tuzak hafta günü. Unix&#x27;te 0 Pazar demektir, yani 2 Salıdır. Quartz&#x27;ta 1 Pazar demektir, yani 2 Pazartesidir. Bir sistemden diğerine kopyalanan ifade yine ayrıştırılır ve yanlış gün çalışır. MON ya da TUE yazmak bu soruyu ortadan kaldırır.</p>
+    <h2 id="s2">Quartz&#x27;ın ek işaretleri</h2>
+    <ul><li>? ayın günü ya da hafta günü alanında &quot;belirli bir değer yok&quot; demek.</li><li>L ayın son günü, L-2 ondan iki gün öncesi.</li><li>LW ayın son iş günü, 15W ise 15&#x27;ine en yakın iş günü.</li><li>6L ayın son Cuması, MON#2 ikinci Pazartesi.</li></ul>
+    <p>İki gün alanının nasıl birleştiği de farklı. Vixie cron&#x27;un kullandığı Unix biçiminde hem ayın günü hem hafta günü kısıtlıysa ikisinden birine uyan gün çalışır. 30 9 15 * 1 hem ayın 15&#x27;inde hem de her Pazartesi çalışır.</p>
+    <h2 id="s3">Sonraki çalışmayı hesaplamak</h2>
+    <p>Hesaplayıcı gün gün ileri yürüyor. Her gün için ay, yıl ve iki gün alanını kontrol ediyor; yalnız uyan günlerde saat, dakika ve saniyeleri deniyor. Yeterince çalışma bulunca ya da on iki yıl sonra duruyor; böylece 30 Şubat gibi imkânsız bir tarih sonsuz döngü kurmuyor.</p>
+    <p>Saatler seçilen saat diliminin duvar saati, bu yüzden her biri gerçek bir ana çevrilmeli. JavaScript&#x27;te bunun hazır bir fonksiyonu yok. Tarayıcının Intl arayüzü bir dilimin herhangi bir andaki farkını veriyor; çeviri tahmin ediyor, farkı kontrol ediyor ve düzeltiyor.</p>
+    <h2 id="s4">Kaybolan saat ve bulduğum hata</h2>
+    <p>New York&#x27;ta 14 Mart 2027&#x27;de saat 2:00&#x27;den 3:00&#x27;e atlıyor. 2:30&#x27;daki bir iş, var olmayan bir zamanı gösteriyor. Bu yazıyı yazarken tam bu durumu denedim ve kendi aracım 1:30 gösterdi, yani bir saat erken. Testim geçiş boyunca yalnız 9:00 işini kapsıyordu; bunu yakalaması imkânsızdı.</p>
+    <p>Düzeltme var olmayan zamanı boşluk kadar ileri kaydırıyor, 2:30 oluyor 3:30; Java&#x27;nın java.time kütüphanesi de aynı seçimi yapıyor. Artık o gece için bir test var. Gerçek zamanlayıcılar bu konuda farklı davranır: kimi atlanan işi sıçramadan hemen sonra çalıştırır, kimi atlar. Kullandığınızın belgesine bakın.</p>
+    <h2 id="s5">Tekrarlanan saat</h2>
+    <p>Sonbaharda bir saat iki kez yaşanır. Hesaplayıcı böyle bir zamanı bir kez, ilk geçişinde listeliyor. Gerçek bir zamanlayıcı yine farklı davranabilir.</p>
+    <h2 id="s6">Birkaç ifadeyi okumak</h2>
+    <p>Örnekler alanları netleştiriyor. Unix biçiminde */15 * * * * her on beş dakikada bir çalışır. 0 9 * * 1-5 pazartesiden cumaya sabah dokuzda çalışır. 0 0 29 2 * yalnız 29 Şubat&#x27;ta çalışır, yani sonraki çalışmaları yıllar arayla gelir.</p>
+    <p>Quartz biçiminde 0 0 12 L * ? her ayın son günü öğlen, 0 15 10 15W * ? ise ayın 15&#x27;ine en yakın iş günü onu çeyrek geçe demektir. Bunların her biri araçta beklenen tarihleri tek tek yazılmış bir test durumu, çünkü bir takvimi anlatan cümleyi neredeyse doğru yazmak kolaydır.</p>
+    <h2 id="s7">Cümle neden yetmez</h2>
+    <p>Birçok açıklayıcı ifadeyi söze çevirip orada duruyor. Sözler uç durumları saklar: iki gün alanı ve ile mi veya ile mi birleşiyor, kısa bir ayda ne oluyor, hangi hafta günü numaralaması varsayıldı.</p>
+    <p>Gerçek tarihlerden oluşan bir liste bunların hepsine birden cevap verir. İşi pazartesi beklerken listede salı görürseniz lehçe hatasını sunucuya ulaşmadan hemen anlarsınız.</p>
+    <h2 id="s8">Saat dilimi takvimin parçası</h2>
+    <p>İfadenin kendi saat dilimi yoktur. Aynı 0 9 * * *, UTC&#x27;deki bir sunucuda ve İstanbul&#x27;daki bir dizüstünde üç saat farklı anlar demektir. Bu yüzden araç bir dilim soruyor ve hesabı onda yapıyor; bir belgede takvim okurken de hangi dilimin kastedildiğini sormaya değer.</p>
+    <p>Bugünkü İstanbul gibi bazı dilimlerde mevsimlik değişim yoktur. Yalnız orada çalışmış kod yıllarca sorunsuz görünüp başka yere konan ilk sunucuda hata verebilir.</p>
+    <h2 id="s9">Uygulamada öneriler</h2>
+    <ul><li>Rakam yerine gün adlarını yazın.</li><li>Yerel saatle 1:00 ile 3:00 arasına iş koymayın ya da zamanlayıcıyı UTC&#x27;de çalıştırın.</li><li>Bir ifadeye güvenmeden önce sonraki birkaç çalışmasına, saat değişimini geçen bir tanesi dahil, bakın.</li></ul>
+    <p>Araç tamamen tarayıcınızda çalışıyor: <a href="https://nesimapps.com/devtools/tr/cron/">https://nesimapps.com/devtools/tr/cron/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Sık sorulan sorular</h2><details><summary>Cron&#x27;da Pazar 0 mı 1 mi?</summary><p>Unix cron&#x27;da 0&#x27;dır, 7 de kabul edilir. Quartz&#x27;ta 1&#x27;dir.</p></details><details><summary>Yaz saatine geçişte cron işine ne olur?</summary><p>Zamanlayıcıya bağlıdır. Atlanan saatteki iş geç çalışabilir, sıçramadan hemen sonra çalışabilir ya da hiç çalışmayabilir.</p></details><details><summary>Cron ifadesinde L ne demek?</summary><p>Quartz&#x27;ta son demektir: ayın son günü ya da hafta günü rakamıyla birlikte o günün sonuncusu.</p></details><details><summary>Sunucular UTC mi kullanmalı?</summary><p>Zamanlanmış işlerde atlanan ve tekrarlanan saatleri ortadan kaldırır, genellikle değer.</p></details></section>
+    <section><h2>Diğer yazılar</h2><ul class="glist"><li><a href="/tr/yazilar/blog-yazilarini-yazi-platformlarina-canonical-baglantiyla-tasimak/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Yazıyı Başka Yerde Yayınlarken Aslını Kaybetmemek</b></div></a></li><li><a href="/tr/yazilar/site-bolumunu-gizli-gelistirip-yayina-almak-kontrol-listesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Site Bölümünü Gizli Geliştirmek: Tek Bayrak Yetmiyor</b></div></a></li><li><a href="/tr/yazilar/tek-kullanici-tek-cokme-ne-zaman-duzeltme-yayinlamiyorum/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Tek Kullanıcı, Tekrarlayan Çökme: Ne Zaman Sürüm Çıkarmam</b></div></a></li><li><a href="/tr/yazilar/kisa-blog-videolari-icin-kucuk-bir-blender-sahne-kutuphanesi/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Kısa Blog Videoları İçin Beş Hazır Blender Sahnesi</b></div></a></li><li><a href="/tr/yazilar/git-te-xcode-projesi-olmadan-ios-uygulamasi-xcodegen-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Git&#x27;te Xcode Projesi Olmadan iOS Uygulaması Yayınlamak</b></div></a></li><li><a href="/tr/yazilar/tarayicida-calisan-gelistirici-araclari-veriniz-cihazdan-cikmaz/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Verinizi Sunucuya Hiç Göndermeyen Geliştirici Araçları</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

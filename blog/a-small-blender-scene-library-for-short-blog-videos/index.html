@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Reusable Blender Scenes for Short Blog Videos</title>
+<meta name="description" content="How a small Python library turns an article script into a 3D video: five scene patterns, measured render times and the settings that saved hours.">
+<link rel="canonical" href="https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/kisa-blog-videolari-icin-kucuk-bir-blender-sahne-kutuphanesi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/una-pequena-biblioteca-de-escenas-de-blender-para-videos-cortos/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/uma-pequena-biblioteca-de-cenas-do-blender-para-videos-curtos/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Five Reusable Blender Scenes for Short Blog Videos">
+<meta property="og:description" content="How a small Python library turns an article script into a 3D video: five scene patterns, measured render times and the settings that saved hours.">
+<meta property="og:url" content="https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/blender-python-scene-library-for-videos.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Five Reusable Blender Scenes for Short Blog Videos">
+<meta name="twitter:description" content="How a small Python library turns an article script into a 3D video: five scene patterns, measured render times and the settings that saved hours.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Five Reusable Blender Scenes for Short Blog Videos", "description": "How a small Python library turns an article script into a 3D video: five scene patterns, measured render times and the settings that saved hours.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/", "image": "https://nesimapps.com/blog/covers/blender-python-scene-library-for-videos.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Dev notes, Tools and calculators"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Five Reusable Blender Scenes for Short Blog Videos", "item": "https://nesimapps.com/blog/a-small-blender-scene-library-for-short-blog-videos/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Blender be driven entirely from Python?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs in background mode with a script, and the script creates objects, materials, camera and animation."}}, {"@type": "Question", "name": "Does the rendering need a strong GPU?", "acceptedAnswer": {"@type": "Answer", "text": "A laptop GPU is enough with EEVEE and modest samples. Rendering takes minutes per video, not seconds."}}, {"@type": "Question", "name": "How do you keep narration and picture in sync?", "acceptedAnswer": {"@type": "Answer", "text": "Generate the speech first, measure it, then render each scene for that duration."}}, {"@type": "Question", "name": "Does text to speech need a paid service?", "acceptedAnswer": {"@type": "Answer", "text": "I use the edge-tts Python package. Availability is not guaranteed, so the script retries."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/#games">Games</a><a href="/#apps">Apps</a><a href="/guides/">Guides</a><a href="/blog/" aria-current="page">Blog</a><a href="/devtools/">Dev Tools</a><a href="/#about">About</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/a-small-blender-scene-library-for-short-blog-videos/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/kisa-blog-videolari-icin-kucuk-bir-blender-sahne-kutuphanesi/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/una-pequena-biblioteca-de-escenas-de-blender-para-videos-cortos/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/uma-pequena-biblioteca-de-cenas-do-blender-para-videos-curtos/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#s1">A video is a list of beats</a><a href="#s2">Five patterns</a><a href="#s3">Where the time went</a><a href="#s4">Readability fixes</a><a href="#s5">Small traps</a><a href="#s6">Why three dimensions at all</a><a href="#s7">Text on screen</a><a href="#s8">What I would tell myself at the start</a><a href="#s9">What it cannot do yet</a><a href="#faq">Frequently asked questions</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>Five Reusable Blender Scenes for Short Blog Videos</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-17</p>
+    <p class="tags"><a href="/blog/#devlog">#Dev notes</a><a href="/blog/#tools">#Tools and calculators</a></p>
+    <img class="cover" src="/blog/covers/blender-python-scene-library-for-videos.webp" width="1200" height="630" alt="">
+    <p class="lead">My article videos used to be long slide shows with flat diagrams. I wanted them shorter, about one to two minutes, and better to look at. So I wrote a small library that builds 3D scenes in Blender from plain Python data.</p>
+    <h2 id="s1">A video is a list of beats</h2>
+    <p>A scenario is a list of beats. Each beat has one to three sentences and one scene. The script reads the sentences with a text to speech voice, measures how long the audio is, and renders the scene for exactly that long. Subtitles, a title and a progress bar are drawn on top afterwards.</p>
+    <p>Because the text drives the timing, I never adjust a timeline by hand.</p>
+    <h2 id="s2">Five patterns</h2>
+    <ul><li>Characters: a developer and a server with a few facial expressions and a lit sign.</li><li>Phone: a standing phone showing lines of code or output.</li><li>Blocks: labelled blocks that drop in and can merge into one.</li><li>Number: a large 3D number with a caption.</li><li>Code: a window with highlighted lines.</li></ul>
+    <p>Each pattern is a function that returns a description. In code and phone lines, a leading exclamation mark turns a line red and a plus turns it green. Five patterns are not many, but varying their order is enough for a one minute video.</p>
+    <h2 id="s3">Where the time went</h2>
+    <p>The first settings were far too generous. With 64 samples per pixel and every frame rendered, a 67 second video took 1 hour 52 minutes on a laptop with an RTX 4070.</p>
+    <p>Two changes fixed it. The samples went down to 32, with no difference I could see in a side by side comparison. And motion is limited to the first five seconds of a scene: after that nothing moves, so the frames are copied instead of rendered. The same kind of video then took about half an hour: 33 minutes for 67 seconds, 32 for 76.</p>
+    <h2 id="s4">Readability fixes</h2>
+    <p>The pretty version of a long number was hard to read. Numbers longer than eight characters are now drawn flat and evenly spaced on a dark sign, with the important last digits in red. Signs that were cut off at the edge needed their own fix, and the thumbnail can shift the camera so the scene does not sit under the headline.</p>
+    <h2 id="s5">Small traps</h2>
+    <ul><li>Give Blender absolute paths. A relative output path was resolved against the root of the drive on Windows.</li><li>Use the Standard view transform. The default made my toy colors look washed out.</li><li>Retry the speech service. It sometimes returns no audio for the same sentence several times in a row.</li><li>Cache by scene description and frame count, so changing one sentence does not render the whole video again.</li></ul>
+    <h2 id="s6">Why three dimensions at all</h2>
+    <p>A flat diagram explains well and is forgotten quickly. A small 3D scene with a character who looks worried gives the viewer something to hold on to while the voice explains the problem. The content is the same; the difference is whether someone keeps watching.</p>
+    <p>I did not want realism. Rounded toy shapes, a few materials and soft light are cheap to render and forgiving: nothing has to look like a photograph.</p>
+    <h2 id="s7">Text on screen</h2>
+    <p>The subtitle shows the sentence being spoken, so the video works without sound. It is drawn after rendering with an ordinary image library, which means a wording change does not require a new 3D render unless the length of the audio changes the number of frames.</p>
+    <p>The voice sometimes mispronounces technical words. A small dictionary replaces them only in the text sent to the voice: the subtitle keeps the correct spelling while the audio hears something like &quot;X code&quot; for Xcode.</p>
+    <h2 id="s8">What I would tell myself at the start</h2>
+    <ul><li>Measure one video before improving anything; my guess about where the time went was not enough.</li><li>Keep the scene list short and reuse it.</li><li>Make every scene readable in a still frame, because that is what the thumbnail and a paused viewer see.</li><li>Run one long render at a time and leave the machine alone.</li></ul>
+    <h2 id="s9">What it cannot do yet</h2>
+    <p>The characters stand still. Only the face changes. There is no lip movement and no hand gesture, and there are only two of them.</p>
+    <p>That is fine for now. The goal was a video that a curious reader can finish, and shorter with clear pictures does that better than long with many diagrams.</p>
+    
+    <section class="faq"><h2 id="faq">Frequently asked questions</h2><details><summary>Can Blender be driven entirely from Python?</summary><p>Yes. It runs in background mode with a script, and the script creates objects, materials, camera and animation.</p></details><details><summary>Does the rendering need a strong GPU?</summary><p>A laptop GPU is enough with EEVEE and modest samples. Rendering takes minutes per video, not seconds.</p></details><details><summary>How do you keep narration and picture in sync?</summary><p>Generate the speech first, measure it, then render each scene for that duration.</p></details><details><summary>Does text to speech need a paid service?</summary><p>I use the edge-tts Python package. Availability is not guaranteed, so the script retries.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/republishing-blog-posts-on-writing-platforms-with-a-canonical-link/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republishing Blog Posts Elsewhere Without Losing the Original</b></div></a></li><li><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Building a Site Section in Secret: One Flag Is Not Enough</b></div></a></li><li><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>One User, One Repeating Crash: When I Do Not Ship a Fix</b></div></a></li><li><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Shipping an iOS App With No Xcode Project in Git</b></div></a></li><li><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Developer Tools That Never Send Your Data to a Server</b></div></a></li><li><a href="/blog/cron-weekday-numbers-unix-vs-quartz-and-daylight-saving/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: The Same Number, a Different Day, and a Missing Hour</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Duplicate Translation Key That Crashed Only Some Phones</title>
+<meta name="description" content="My emulator ran fine while a Turkish phone crashed at launch. A lazy translation map, a duplicate key and a unit test that now guards it.">
+<link rel="canonical" href="https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/yinelenen-ceviri-anahtari-yalniz-turkce-telefonda-cokme/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/clave-de-traduccion-duplicada-que-solo-falla-en-otros-idiomas/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/chave-de-traducao-duplicada-que-so-quebra-em-outros-idiomas/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="A Duplicate Translation Key That Crashed Only Some Phones">
+<meta property="og:description" content="My emulator ran fine while a Turkish phone crashed at launch. A lazy translation map, a duplicate key and a unit test that now guards it.">
+<meta property="og:url" content="https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/duplicate-dictionary-key-crash-turkish-phones.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A Duplicate Translation Key That Crashed Only Some Phones">
+<meta name="twitter:description" content="My emulator ran fine while a Turkish phone crashed at launch. A lazy translation map, a duplicate key and a unit test that now guards it.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#5A4FD0; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "A Duplicate Translation Key That Crashed Only Some Phones", "description": "My emulator ran fine while a Turkish phone crashed at launch. A lazy translation map, a duplicate key and a unit test that now guards it.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/", "image": "https://nesimapps.com/blog/covers/duplicate-dictionary-key-crash-turkish-phones.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Android, Dev notes", "about": {"@type": "SoftwareApplication", "name": "Plonklings", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://nesimapps.com/plonklings/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "A Duplicate Translation Key That Crashed Only Some Phones", "item": "https://nesimapps.com/blog/duplicate-translation-key-crashes-only-non-english-phones/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does an app crash on one language only?", "acceptedAnswer": {"@type": "Answer", "text": "Code that runs only for translated languages, such as loading a translation table, is skipped on the source language. An error inside it stays hidden there."}}, {"@type": "Question", "name": "Should I remove the duplicate check instead?", "acceptedAnswer": {"@type": "Answer", "text": "No. Without it the later entry silently replaces the earlier one. Keep the check and run it in a test."}}, {"@type": "Question", "name": "Would Android string resources avoid this?", "acceptedAnswer": {"@type": "Answer", "text": "Duplicate names in the same resource file are rejected at build time, so this particular case would be caught. It applies to hand written maps."}}, {"@type": "Question", "name": "How can I test a language without changing my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Android 13 added per app languages. The adb locale command sets one app's language and leaves the system unchanged."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/#games">Games</a><a href="/#apps">Apps</a><a href="/guides/">Guides</a><a href="/blog/" aria-current="page">Blog</a><a href="/devtools/">Dev Tools</a><a href="/#about">About</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/duplicate-translation-key-crashes-only-non-english-phones/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/yinelenen-ceviri-anahtari-yalniz-turkce-telefonda-cokme/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/clave-de-traduccion-duplicada-que-solo-falla-en-otros-idiomas/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/chave-de-traducao-duplicada-que-so-quebra-em-outros-idiomas/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#s1">How the translation table works</a><a href="#s2">Why English phones never saw it</a><a href="#s3">The combination that makes it sneaky</a><a href="#s4">The test that closes the gap</a><a href="#s5">Checking the other languages by hand</a><a href="#s6">Why the key is the English text</a><a href="#s7">Building the map entry by entry</a><a href="#s8">What else the same test can guard</a><a href="#s9">The general lesson</a><a href="#faq">Frequently asked questions</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>A Duplicate Translation Key That Crashed Only Some Phones</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-17</p>
+    <p class="tags"><a href="/blog/#android">#Android</a><a href="/blog/#devlog">#Dev notes</a></p>
+    <img class="cover" src="/blog/covers/duplicate-dictionary-key-crash-turkish-phones.webp" width="1200" height="630" alt="">
+    <p class="lead">The emulator was fine. Every screen opened, every test I did by hand passed. A phone set to Turkish crashed as soon as the game started. The difference was not the phone model or the Android version. It was the language, and the way my translation table was built.</p>
+    <h2 id="s1">How the translation table works</h2>
+    <p>My games use a small dictionary written in Kotlin. The key is the English text itself, and the value holds three strings: Turkish, Spanish and Portuguese. A function t(&quot;Resume&quot;) returns the translation for the current language.</p>
+    <p>The map is built lazily, on the first lookup, from a long list of entries. While building, it checks that no key appears twice and stops with an exception if one does. That check is deliberate: two entries for one key would otherwise silently overwrite each other.</p>
+    <h2 id="s2">Why English phones never saw it</h2>
+    <p>The lookup function has a shortcut. If the language is English, it returns the key and never touches the map. So the lazy initializer never runs on an English device.</p>
+    <p>My emulator was set to English. I could add a duplicate entry, build, install and play for an hour without any sign of trouble. On a Turkish, Spanish or Portuguese device, the very first translated string built the map, hit the duplicate and the app closed with a message naming the key.</p>
+    <h2 id="s3">The combination that makes it sneaky</h2>
+    <ul><li>The check is correct, but it runs late, at first use.</li><li>The first use depends on a runtime setting, the language.</li><li>The development device uses the one setting that skips it.</li><li>Adding a string is a routine change that nobody retests in four languages.</li></ul>
+    <p>Each of these is reasonable on its own. Together they moved a mistake that a compiler style check could catch immediately to a user&#x27;s phone.</p>
+    <h2 id="s4">The test that closes the gap</h2>
+    <p>The fix for the string was trivial: remove the second entry. The useful change is a unit test that builds the map on every run, whatever the machine&#x27;s language is. It reads Dict.map, asserts that it is not empty and that every entry has exactly three translations.</p>
+    <p>Touching the map is enough to run the duplicate check, so the test fails with the name of the repeated key. It takes a fraction of a second and needs no emulator. I add the same test to new games.</p>
+    <h2 id="s5">Checking the other languages by hand</h2>
+    <p>A unit test covers the table, not the screens. To look at the screens I change the language of one app without changing the whole device, on Android 13 or newer:</p>
+    <ul><li>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</li><li>Restart the app and walk through the menus.</li><li>Repeat with es and pt.</li></ul>
+    <p>Before adding a new entry, I also search the file for the English key. It is faster than finding out from a test.</p>
+    <h2 id="s6">Why the key is the English text</h2>
+    <p>Using the English sentence as the key keeps the calling code readable: t(&quot;Settings&quot;) says what will appear on screen. There is no second file of identifiers to maintain, and a missing translation falls back to English instead of showing a code name.</p>
+    <p>The price is that two places can want the same English word for different meanings. &quot;Next&quot; on a button and &quot;Next&quot; above a preview may need different words in another language, and one key cannot hold both. It also means a duplicate is easy to create: you need a word, you do not remember that it is already in the list, and you add it again.</p>
+    <h2 id="s7">Building the map entry by entry</h2>
+    <p>The obvious way to write such a table is mapOf with a list of pairs. It accepts repeated keys without complaint and keeps the last one. That is the quiet version of the same mistake: you edit the upper entry, nothing changes on screen, and you wonder why.</p>
+    <p>So the map is filled in a loop, and put is checked. If it returns an earlier value, the key was already there. The check costs a few microseconds once per app start and turns a silent overwrite into a message that names the key.</p>
+    <h2 id="s8">What else the same test can guard</h2>
+    <p>Once a test touches every entry, adding rules is cheap. Mine also asserts that each entry has exactly three translations. Other useful rules for a table like this follow from how the strings are used.</p>
+    <ul><li>A string with a %d placeholder must keep it in every language, because the code replaces that exact text.</li><li>No translation should be empty.</li><li>Short labels on buttons can be checked against a maximum length.</li></ul>
+    <p>None of these need an emulator. They are plain assertions on data, and they fail on the developer&#x27;s machine rather than on a phone set to a language the developer cannot read.</p>
+    <h2 id="s9">The general lesson</h2>
+    <p>Lazy initialization is convenient, but any validation inside it inherits the laziness. If a check matters, force it in a test, where it runs under your control and not under a user&#x27;s settings.</p>
+    <p>And if your default test device uses your source language, treat translated languages as a separate platform. They execute code that your daily run skips.</p>
+    <aside class="gcta"><img class="ic" src="/plonklings/icon.png" alt="Plonklings icon" width="64" height="64"><div class="tx"><b>Try it free: Plonklings</b><span>Free on Google Play. No account needed.</span></div><a class="play" href="https://play.google.com/store/apps/details?id=com.plonklings.nesimapps&amp;referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dblog%26utm_campaign%3Dduplicate-dictionary-key-crash-turkish-phones"><img src="/badges/google-play-en.svg" alt="Google Play" width="162" height="48"></a><a class="small" href="/plonklings/">About Plonklings</a></aside>
+    <section class="faq"><h2 id="faq">Frequently asked questions</h2><details><summary>Why does an app crash on one language only?</summary><p>Code that runs only for translated languages, such as loading a translation table, is skipped on the source language. An error inside it stays hidden there.</p></details><details><summary>Should I remove the duplicate check instead?</summary><p>No. Without it the later entry silently replaces the earlier one. Keep the check and run it in a test.</p></details><details><summary>Would Android string resources avoid this?</summary><p>Duplicate names in the same resource file are rejected at build time, so this particular case would be caught. It applies to hand written maps.</p></details><details><summary>How can I test a language without changing my phone?</summary><p>Android 13 added per app languages. The adb locale command sets one app&#x27;s language and leaves the system unchanged.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/republishing-blog-posts-on-writing-platforms-with-a-canonical-link/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republishing Blog Posts Elsewhere Without Losing the Original</b></div></a></li><li><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Building a Site Section in Secret: One Flag Is Not Enough</b></div></a></li><li><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>One User, One Repeating Crash: When I Do Not Ship a Fix</b></div></a></li><li><a href="/blog/a-small-blender-scene-library-for-short-blog-videos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Five Reusable Blender Scenes for Short Blog Videos</b></div></a></li><li><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Shipping an iOS App With No Xcode Project in Git</b></div></a></li><li><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Developer Tools That Never Send Your Data to a Server</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

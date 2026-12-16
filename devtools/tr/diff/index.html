@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -58,6 +58,8 @@
 <div id="result"></div>
 <section class="about"><h2>Bu araç hakkında</h2>
 <p>İki metni ya da iki JSON belgesini karşılaştır. Değişen satır ve kelimeler işaretlenir; boşluk, büyük/küçük harf ve boş satırları yoksayabilirsin. JSON modu önce anahtarları sıralar, böylece yalnızca gerçek farklar görünür.</p>
+<h2>Arkasındaki hikâye</h2>
+<ul><li><a href="/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/">Metin Karşılaştırma İçin Sıfırdan Myers Diff Yazmak</a></li></ul>
 <h2>Sık sorulan sorular</h2>
 <h3>JSON modu nasıl çalışır?</h3>
 <p>İki taraf da çözülür, anahtarlarına göre sıralanır ve aynı biçimde yazılır; sonra karşılaştırılır. Farklı anahtar sırası ya da girinti değişiklik sayılmaz.</p>
@@ -70,8 +72,8 @@
 <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
 </main>
 <script type="application/json" id="i18n">{"in": "Girdi", "out": "Çıktı", "copy": "Kopyala", "copied": "Kopyalandı", "download": "İndir", "clear": "Temizle", "sample": "Örnek", "open": "Dosya aç", "ready": "Hazır.", "empty": "Karşılaştırmak için iki tarafa da metin yapıştır.", "copy_fail": "Kopyalanamadı. Metni seçip elle kopyala.", "jump": "yere gitmek için tıkla", "at": "Satır {line}, sütun {col}:", "left": "Özgün", "right": "Değişen", "ph_l": "Özgün metni buraya yapıştır", "ph_r": "Değişen metni buraya yapıştır", "mode": "Mod", "m_text": "Metin", "m_json": "JSON (anahtar sırasını yoksay)", "view": "Görünüm", "v_side": "Yan yana", "v_uni": "Birleşik", "ws": "Boşluk", "ws_none": "Aynen karşılaştır", "ws_trim": "Satır sonu boşluklarını yoksay", "ws_collapse": "Tüm boşluk farklarını yoksay", "ic": "Büyük/küçük harfi yoksay", "ib": "Boş satırları yoksay", "only": "Yalnız değişenler", "swap": "Tarafları değiştir", "copy_diff": "Metin olarak kopyala", "prev": "Önceki değişiklik", "next": "Sonraki değişiklik", "same": "Fark yok.", "same_opts": "Mevcut yoksayma seçenekleriyle fark yok.", "stats": "{add} eklendi, {del} silindi, {chg} değişti", "changes_n": "{i} / {n}", "fold": "{n} aynı satır", "limit": "İlk {n} satır gösteriliyor. Tüm farkları görmek için “Yalnız değişenler”i aç.", "approx": "Metinler çok farklı olduğu için satırlar eşleştirilmeden silindi ve eklendi olarak gösteriliyor.", "json_err": "{side}: {msg} (satır {line}, sütun {col})", "sample_l": "{\n  \"ad\": \"Ayşe\",\n  \"yas\": 30,\n  \"etiketler\": [\"yazılım\", \"müzik\"],\n  \"adres\": { \"sehir\": \"İzmir\", \"posta\": \"35000\" }\n}", "sample_r": "{\n  \"yas\": 31,\n  \"ad\": \"Ayşe\",\n  \"adres\": { \"posta\": \"35000\", \"sehir\": \"İstanbul\" },\n  \"etiketler\": [\"yazılım\", \"müzik\", \"satranç\"]\n}", "jerr": {"eof": "JSON beklenmedik şekilde bitti: bir şey kapatılmamış ya da eksik.", "char": "Beklenmeyen karakter {ch}.", "key": "Çift tırnaklı bir özellik adı bekleniyordu, {ch} bulundu.", "colon": "Özellik adından sonra ':' bekleniyordu, {ch} bulundu.", "sep": "',' ya da '{close}' bekleniyordu, {ch} bulundu.", "trailing_comma": "JSON'da sondaki virgüle izin yoktur.", "single_quote": "Tek tırnak yerine çift tırnak kullan.", "comment": "JSON'da yorum satırına izin yoktur.", "number": "Geçersiz sayı: başta sıfır olamaz; '.', '-' ve 'e' sonrasında rakam gerekir.", "ctrl": "Dizgenin içindeki satır sonu veya denetim karakteri kaçışlanmalı (\\n kullan).", "escape": "Dizgede geçersiz kaçış dizisi var.", "extra": "JSON bittikten sonra beklenmeyen veri var, {ch} bulundu.", "depth": "JSON çok derin iç içe."}}</script>
-<script src="/devtools/assets/json-engine.js?v=23"></script>
-<script src="/devtools/assets/diff-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/diff-page.js?v=23"></script>
+<script src="/devtools/assets/json-engine.js?v=24"></script>
+<script src="/devtools/assets/diff-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/diff-page.js?v=24"></script>
 </body>
 </html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing a Myers Diff From Scratch for a Text Compare Tool</title>
+<meta name="description" content="Why I wrote my own line diff in JavaScript, how blank lines and ignore options work, and how random tests check the result is the shortest.">
+<link rel="canonical" href="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/escrever-um-diff-de-myers-do-zero-linhas-em-branco-e-testes/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Writing a Myers Diff From Scratch for a Text Compare Tool">
+<meta property="og:description" content="Why I wrote my own line diff in JavaScript, how blank lines and ignore options work, and how random tests check the result is the shortest.">
+<meta property="og:url" content="https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/myers-diff-from-scratch.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Writing a Myers Diff From Scratch for a Text Compare Tool">
+<meta name="twitter:description" content="Why I wrote my own line diff in JavaScript, how blank lines and ignore options work, and how random tests check the result is the shortest.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Writing a Myers Diff From Scratch for a Text Compare Tool", "description": "Why I wrote my own line diff in JavaScript, how blank lines and ignore options work, and how random tests check the result is the shortest.", "inLanguage": "en", "mainEntityOfPage": "https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/", "image": "https://nesimapps.com/blog/covers/myers-diff-from-scratch.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Algorithms, Tools and calculators"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Writing a Myers Diff From Scratch for a Text Compare Tool", "item": "https://nesimapps.com/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Myers diff algorithm?", "acceptedAnswer": {"@type": "Answer", "text": "A method that finds the shortest set of insertions and deletions between two sequences. Git uses a Myers based diff by default."}}, {"@type": "Question", "name": "Why compare against the longest common subsequence?", "acceptedAnswer": {"@type": "Answer", "text": "The number of unchanged lines in a shortest edit list equals the length of the longest common subsequence, so it is an independent check."}}, {"@type": "Question", "name": "How do ignore options work without changing the output?", "acceptedAnswer": {"@type": "Answer", "text": "Only the key used for comparison is normalized. The displayed lines are the originals."}}, {"@type": "Question", "name": "Does the tool upload my text?", "acceptedAnswer": {"@type": "Answer", "text": "No. The comparison runs in your browser."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/#games">Games</a><a href="/#apps">Apps</a><a href="/guides/">Guides</a><a href="/blog/" aria-current="page">Blog</a><a href="/devtools/">Dev Tools</a><a href="/#about">About</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/" hreflang="en" data-lang="en" aria-current="page">EN</a><a href="/tr/yazilar/sifirdan-myers-diff-yazmak-bos-satirlar-ve-rastgele-testler/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/escribir-un-diff-de-myers-desde-cero-lineas-en-blanco-y-pruebas/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/escrever-um-diff-de-myers-do-zero-linhas-em-branco-e-testes/" hreflang="pt" data-lang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Switch between light and dark theme" title="Switch between light and dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#s1">What a line diff really computes</a><a href="#s2">Small preparations that matter</a><a href="#s3">Blank lines</a><a href="#s4">From edits to changed lines</a><a href="#s5">Testing with random input</a><a href="#s6">A small example</a><a href="#s7">Why whole numbers and trimming help</a><a href="#s8">The difference between shortest and readable</a><a href="#s9">Was it worth it?</a><a href="#faq">Frequently asked questions</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Nesim Apps</a> › <a href="/blog/">Blog</a></nav>
+    <h1>Writing a Myers Diff From Scratch for a Text Compare Tool</h1>
+    <p class="by">By Nesim Razon, independent mobile developer · 2026-12-17</p>
+    <p class="tags"><a href="/blog/#algorithms">#Algorithms</a><a href="/blog/#tools">#Tools and calculators</a></p>
+    <img class="cover" src="/blog/covers/myers-diff-from-scratch.webp" width="1200" height="630" alt="">
+    <p class="lead">I needed a text compare page that runs entirely in the browser. I could have used a ready made merge editor, but I wanted a specific promise: if you add an empty line at the top, only that line is marked. So I wrote the diff engine myself. You can try the result at <a href="https://nesimapps.com/devtools/diff/">https://nesimapps.com/devtools/diff/</a> .</p>
+    <h2 id="s1">What a line diff really computes</h2>
+    <p>A diff is the shortest list of deletions and insertions that turns one text into the other. Everything left over is unchanged. The Myers algorithm from 1986 finds that list by walking a grid: one text on each axis, diagonal steps for equal lines, horizontal and vertical steps for edits. It explores paths with zero edits, then one, then two, until it reaches the far corner.</p>
+    <p>Its cost grows with the text length times the number of differences, so two long files that are almost identical compare very quickly.</p>
+    <h2 id="s2">Small preparations that matter</h2>
+    <ul><li>Each line is mapped to an integer, so comparing lines is comparing numbers.</li><li>The common start and the common end are cut off before the algorithm runs.</li><li>A trailing newline does not count as an extra empty line.</li><li>Ignore options (trim, collapse whitespace, ignore case) change only the comparison key. The screen still shows the original text.</li></ul>
+    <p>If two texts differ by more than 3,000 edits, the engine stops searching and reports the middle part as fully removed and fully added. The page says that the result is approximate. A tool should answer in seconds rather than freeze the tab for an exact result nobody will read.</p>
+    <h2 id="s3">Blank lines</h2>
+    <p>Added or removed blank lines are normal lines, so they are marked on their own, at the top, in the middle or at the end. The tests cover each position, plus removed blank lines and an extra one squeezed between two existing ones.</p>
+    <p>There is also an option to ignore blank lines. Those lines are removed before comparing and put back afterwards on the right side as neutral context, so you can still read the file as it is.</p>
+    <h2 id="s4">From edits to changed lines</h2>
+    <p>The raw result only knows delete and add. People think in changed lines. So consecutive deletions and additions are paired in order and shown as changes, and whatever is left stays a pure deletion or addition. For each pair, a second Myers pass runs on words, spaces and punctuation, so you see which word changed inside the line.</p>
+    <p>Long comparisons switch to showing only the changes, with three lines of context, once there are more than 200 rows.</p>
+    <h2 id="s5">Testing with random input</h2>
+    <p>Hand written examples pass too easily. Two tests generate random input from a fixed seed, so a failure can be repeated.</p>
+    <ul><li>300 random pairs: rebuild both original texts from the list of operations and check that line numbers only go up.</li><li>200 random pairs: count the unchanged lines and compare with the longest common subsequence computed by a plain dynamic programming table. If they match, the edit list is the shortest possible.</li></ul>
+    <p>The second test uses a slow but obviously correct method to judge the fast one. A performance test also compares two files of 50,000 lines and expects the answer in under 1.5 seconds on my machine.</p>
+    <h2 id="s6">A small example</h2>
+    <p>Take the left text a, b, c and the right text a, x, c. The first and last lines are cut off as common start and end. What remains is one line on each side, b against x. The shortest script is one deletion and one insertion, and the pairing step turns those two into a single changed line. That is what you want to see: line two changed, not one line gone and another appeared somewhere.</p>
+    <p>Now put an empty line in front of the right text. There is no common start anymore, but the common end still covers all three lines. Only the empty line is left, so the result is exactly one added line.</p>
+    <h2 id="s7">Why whole numbers and trimming help</h2>
+    <p>Comparing two strings costs time proportional to their length, and the algorithm compares the same lines many times while it explores paths. Giving every distinct line a number means each comparison is a single integer test.</p>
+    <p>Trimming the common parts matters for the usual case. Most edits touch a small part of a file, so after cutting the start and end the algorithm only sees the region that really differs. A large file with two changes far apart is the harder case, and it is still quick because the number of edits is small.</p>
+    <h2 id="s8">The difference between shortest and readable</h2>
+    <p>A shortest edit script is not unique. When the same line appears several times, such as a closing brace, several scripts have the same length and some look odd to a person. My engine does not try to choose the prettiest one. It guarantees the length and keeps behaviour predictable.</p>
+    <p>Readability is added on top: pairing into changed lines, highlighting the words that differ, and folding the unchanged parts. Keeping these as separate steps also keeps the tests simple, because the core can be judged by one number.</p>
+    <h2 id="s9">Was it worth it?</h2>
+    <p>For a general editor I would use a library. Here the engine is short, has no dependencies, and behaves exactly as I describe it on the page. The text never leaves your device, which you can check in the network tab: <a href="https://nesimapps.com/devtools/diff/">https://nesimapps.com/devtools/diff/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Frequently asked questions</h2><details><summary>What is the Myers diff algorithm?</summary><p>A method that finds the shortest set of insertions and deletions between two sequences. Git uses a Myers based diff by default.</p></details><details><summary>Why compare against the longest common subsequence?</summary><p>The number of unchanged lines in a shortest edit list equals the length of the longest common subsequence, so it is an independent check.</p></details><details><summary>How do ignore options work without changing the output?</summary><p>Only the key used for comparison is normalized. The displayed lines are the originals.</p></details><details><summary>Does the tool upload my text?</summary><p>No. The comparison runs in your browser.</p></details></section>
+    <section><h2>More from the blog</h2><ul class="glist"><li><a href="/blog/republishing-blog-posts-on-writing-platforms-with-a-canonical-link/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republishing Blog Posts Elsewhere Without Losing the Original</b></div></a></li><li><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Building a Site Section in Secret: One Flag Is Not Enough</b></div></a></li><li><a href="/blog/one-user-one-crash-when-i-do-not-ship-a-fix/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>One User, One Repeating Crash: When I Do Not Ship a Fix</b></div></a></li><li><a href="/blog/a-small-blender-scene-library-for-short-blog-videos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Five Reusable Blender Scenes for Short Blog Videos</b></div></a></li><li><a href="/blog/ios-app-without-an-xcode-project-in-git-xcodegen-and-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Shipping an iOS App With No Xcode Project in Git</b></div></a></li><li><a href="/blog/developer-tools-in-the-browser-your-data-never-leaves-the-device/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Developer Tools That Never Send Your Data to a Server</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

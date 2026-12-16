@@ -22,7 +22,8 @@
   // tz'deki duvar saatini (y,m,d,h,mi,s,ms) UTC ms'ye çevirir
   function zonedToMs(y, m, d, h, mi, s, ms, tz) {
     var guess = Date.UTC(y, m - 1, d, h, mi, s, ms || 0), off = offsetMin(guess, tz), t = guess - off * 60000, off2 = offsetMin(t, tz);
-    if (off2 !== off) t = guess - off2 * 60000;
+    // Yaz saati boslugunda (saat ileri alinirken) yazilan saat yoktur: bosluk kadar ileri kayar (02:30 -> 03:30, java.time gibi).
+    if (off2 !== off) { var t2 = guess - off2 * 60000; t = offsetMin(t2, tz) === off2 ? t2 : guess - Math.min(off, off2) * 60000; }
     return t;
   }
   function fmtOffset(min) { var a = Math.abs(min); return (min < 0 ? "-" : "+") + String(Math.floor(a / 60)).padStart(2, "0") + ":" + String(a % 60).padStart(2, "0"); }

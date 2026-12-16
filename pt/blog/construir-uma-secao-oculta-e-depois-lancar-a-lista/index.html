@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uma seção do site em segredo: uma única chave não basta</title>
+<meta name="description" content="Criei uma parte nova do meu site estático escondida dos buscadores. O que a única chave fazia de verdade e o que precisou mudar à mão.">
+<link rel="canonical" href="https://nesimapps.com/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/build-a-site-section-hidden-then-launch-it-the-checklist/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/yazilar/site-bolumunu-gizli-gelistirip-yayina-almak-kontrol-listesi/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/es/blog/desarrollar-una-seccion-oculta-y-publicarla-la-lista/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/blog/build-a-site-section-hidden-then-launch-it-the-checklist/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Uma seção do site em segredo: uma única chave não basta">
+<meta property="og:description" content="Criei uma parte nova do meu site estático escondida dos buscadores. O que a única chave fazia de verdade e o que precisou mudar à mão.">
+<meta property="og:url" content="https://nesimapps.com/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/blog/covers/hidden-site-section-launch-checklist.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Uma seção do site em segredo: uma única chave não basta">
+<meta name="twitter:description" content="Criei uma parte nova do meu site estático escondida dos buscadores. O que a única chave fazia de verdade e o que precisou mudar à mão.">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=3">
+<style>:root { --accent:#7FB2FF; }</style>
+<link rel="stylesheet" href="/landing.css?v=13">
+<link rel="stylesheet" href="/guides.css?v=11">
+<script src="/theme.js?v=1" defer></script>
+<script src="/site.js?v=1" defer></script>
+<script src="/analytics.js?v=5" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Uma seção do site em segredo: uma única chave não basta", "description": "Criei uma parte nova do meu site estático escondida dos buscadores. O que a única chave fazia de verdade e o que precisou mudar à mão.", "inLanguage": "pt", "mainEntityOfPage": "https://nesimapps.com/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/", "image": "https://nesimapps.com/blog/covers/hidden-site-section-launch-checklist.webp", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/", "sameAs": ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965", "https://www.youtube.com/@NesimApps", "https://dev.to/nesimrazon", "https://medium.com/@nesim.razon"]}, "publisher": {"@type": "Person", "name": "Nesim Razon", "url": "https://nesimapps.com/"}, "keywords": "Notas de desenvolvimento, Ferramentas e calculadoras"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/pt/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nesimapps.com/pt/blog/"}, {"@type": "ListItem", "position": 3, "name": "Uma seção do site em segredo: uma única chave não basta", "item": "https://nesimapps.com/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Noindex esconde a página?", "acceptedAnswer": {"@type": "Answer", "text": "Mantém fora dos resultados de busca. Quem tem o endereço abre."}}, {"@type": "Question", "name": "Páginas ocultas entram no mapa do site?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O mapa pede aos buscadores que visitem os endereços dele."}}, {"@type": "Question", "name": "Uma chave de recurso basta num site estático?", "acceptedAnswer": {"@type": "Answer", "text": "Só para o que o gerador que a lê escreve. Menus, mapa e outros arquivos precisam de cuidado próprio."}}, {"@type": "Question", "name": "Como confiro se o lançamento deu certo?", "acceptedAnswer": {"@type": "Answer", "text": "Abra as páginas no ar, veja a marcação de robôs, siga o link do menu e leia o mapa do site."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menu"><a href="/pt/#games">Jogos</a><a href="/pt/#apps">Apps</a><a href="/pt/guias/">Guias</a><a href="/pt/blog/" aria-current="page">Blog</a><a href="/devtools/pt/">Dev Tools</a><a href="/pt/#about">Sobre</a></nav><div class="tools"><div class="lang" role="navigation" aria-label="Language"><a href="/blog/build-a-site-section-hidden-then-launch-it-the-checklist/" hreflang="en" data-lang="en">EN</a><a href="/tr/yazilar/site-bolumunu-gizli-gelistirip-yayina-almak-kontrol-listesi/" hreflang="tr" data-lang="tr">TR</a><a href="/es/blog/desarrollar-una-seccion-oculta-y-publicarla-la-lista/" hreflang="es" data-lang="es">ES</a><a href="/pt/blog/construir-uma-secao-oculta-e-depois-lancar-a-lista/" hreflang="pt" data-lang="pt" aria-current="page">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Alternar entre tema claro e escuro" title="Alternar entre tema claro e escuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+  <div class="artgrid"><aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#s1">O que a chave faz</a><a href="#s2">O que fica fora da seção</a><a href="#s3">Noindex não é segredo</a><a href="#s4">Exclusões que ficam para sempre</a><a href="#s5">Um vizinho pequeno: ads.txt</a><a href="#s6">Por que trabalhar no servidor real</a><a href="#s7">Onde os nomes de pasta atrapalharam</a><a href="#s8">Um comando para o site inteiro</a><a href="#s9">A lista que guardo agora</a><a href="#faq">Perguntas frequentes</a></aside>
+  <article class="guide">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/pt/">Nesim Apps</a> › <a href="/pt/blog/">Blog</a></nav>
+    <h1>Uma seção do site em segredo: uma única chave não basta</h1>
+    <p class="by">Por Nesim Razon, desenvolvedor mobile independente · 2026-12-17</p>
+    <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
+    <img class="cover" src="/blog/covers/hidden-site-section-launch-checklist.webp" width="1200" height="630" alt="">
+    <p class="lead">Eu queria adicionar ao meu site um conjunto de ferramentas para desenvolvedores e trabalhar nelas por um tempo no servidor real, sem visitantes ou buscadores acharem páginas pela metade. O plano era uma única chave. Ela ajudou, mas o dia do lançamento ainda pediu uma lista.</p>
+    <h2 id="s1">O que a chave faz</h2>
+    <p>O gerador de páginas tem uma variável, HIDDEN. Quando é verdadeira, toda página da seção recebe a marcação de robôs noindex, nofollow e um aviso visível de prévia. Mudar e reconstruir desliga as duas coisas.</p>
+    <p>Essa parte é confiável porque o gerador escreve todas as páginas. Não há página para esquecer.</p>
+    <h2 id="s2">O que fica fora da seção</h2>
+    <p>Ficar oculto não depende só das páginas. Outras partes do site podem apontar para elas.</p>
+    <ul><li>O menu de cada página.</li><li>Um cartão na página inicial.</li><li>O mapa do site, com os idiomas alternativos.</li><li>O arquivo llms.txt que descreve o site.</li><li>O aviso automático aos buscadores depois de publicar.</li><li>A página de privacidade, se a seção trata dados de outro jeito.</li></ul>
+    <p>Nenhum deles lê a minha chave. Enquanto oculto, simplesmente não citavam a seção, e o fluxo de aviso pulava a pasta. No lançamento mudei um por um. Religar a chave hoje não desfaria isso.</p>
+    <h2 id="s3">Noindex não é segredo</h2>
+    <p>Uma página oculta continua pública para quem tem o endereço. A marcação só pede aos buscadores que não a listem. Para ferramentas inacabadas bastava. Para algo confidencial, não: isso vai atrás de um login ou não vai ao ar.</p>
+    <h2 id="s4">Exclusões que ficam para sempre</h2>
+    <p>Algumas regras não eram sobre esconder. Essas páginas prometem que nada sai do seu aparelho, então os scripts que inserem medição e reescrevem páginas pulam a pasta permanentemente. Anotei quais exclusões são temporárias e quais são permanentes, porque no código parecem iguais.</p>
+    <h2 id="s5">Um vizinho pequeno: ads.txt</h2>
+    <p>No mesmo dia coloquei na raiz um arquivo ads.txt para verificar a conta de publicidade. Ele tem uma linha, a mesma do meu app-ads.txt. Se um dia eu puser anúncios nas ferramentas, a promessa de privacidade precisa ser reescrita antes.</p>
+    <h2 id="s6">Por que trabalhar no servidor real</h2>
+    <p>Para layout basta um servidor local, mas algumas coisas só aparecem no site de verdade: a estrutura de endereços, a troca de idioma e o comportamento na hospedagem real e num celular. Trabalhar no lugar também evitava um ramo separado que se afastasse do resto.</p>
+    <p>O preço é que um erro fica visível a quem tiver o endereço. Para ferramentas de desenvolvimento isso era aceitável.</p>
+    <h2 id="s7">Onde os nomes de pasta atrapalharam</h2>
+    <p>Meu primeiro plano era usar /tools/ para a seção. O nome já estava ocupado: os scripts geradores ficam numa pasta tools na raiz do site. E as pastas curtas de idioma são apagadas e reescritas a cada build.</p>
+    <p>Então a seção ganhou nome próprio e pastas de idioma dentro dela. Olhar o que o build apaga antes de escolher o caminho me poupou de perder páginas na primeira reconstrução.</p>
+    <h2 id="s8">Um comando para o site inteiro</h2>
+    <p>A seção tem seu gerador, mas ele é chamado pelo mesmo comando de build de todo o resto. Numa seção oculta isso pesa: se exigisse um passo à parte, um dia eu esqueceria e publicaria um menu apontando para páginas velhas.</p>
+    <p>Os arquivos escritos à mão, como scripts e folha de estilo, ficam fora do gerador. Ele só escreve as páginas HTML, então reconstruir não atropela o trabalho manual.</p>
+    <h2 id="s9">A lista que guardo agora</h2>
+    <ul><li>Construa com a chave ligada e abra uma página: a marcação está lá?</li><li>Procure no site gerado links para a seção: não deve haver nenhum.</li><li>No lançamento: chave desligada, menu, cartão, mapa do site, llms.txt, privacidade e aviso aos buscadores.</li><li>Depois: abra as páginas no ar e confira que a marcação sumiu.</li></ul>
+    <p>O resultado está em <a href="https://nesimapps.com/devtools/pt/">https://nesimapps.com/devtools/pt/</a> .</p>
+    
+    <section class="faq"><h2 id="faq">Perguntas frequentes</h2><details><summary>Noindex esconde a página?</summary><p>Mantém fora dos resultados de busca. Quem tem o endereço abre.</p></details><details><summary>Páginas ocultas entram no mapa do site?</summary><p>Não. O mapa pede aos buscadores que visitem os endereços dele.</p></details><details><summary>Uma chave de recurso basta num site estático?</summary><p>Só para o que o gerador que a lê escreve. Menus, mapa e outros arquivos precisam de cuidado próprio.</p></details><details><summary>Como confiro se o lançamento deu certo?</summary><p>Abra as páginas no ar, veja a marcação de robôs, siga o link do menu e leia o mapa do site.</p></details></section>
+    <section><h2>Mais do blog</h2><ul class="glist"><li><a href="/pt/blog/republicar-artigos-em-plataformas-com-link-canonico/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Republicando seus artigos sem perder o original</b></div></a></li><li><a href="/pt/blog/um-usuario-uma-falha-repetida-quando-nao-lanco-correcao/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Um usuário, uma falha repetida: quando não lanço correção</b></div></a></li><li><a href="/pt/blog/uma-pequena-biblioteca-de-cenas-do-blender-para-videos-curtos/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cinco cenas reutilizáveis do Blender para vídeos curtos</b></div></a></li><li><a href="/pt/blog/app-ios-sem-projeto-xcode-no-git-xcodegen-e-compose-resources/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Publicando um app iOS sem projeto do Xcode no git</b></div></a></li><li><a href="/pt/blog/ferramentas-para-desenvolvedores-no-navegador-sem-enviar-dados/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Ferramentas para devs que não enviam seus dados a servidores</b></div></a></li><li><a href="/pt/blog/cron-numeros-de-dia-unix-quartz-e-horario-de-verao/"><img src="/logo.svg" alt="Nesim Apps" width="48" height="48"><div><b>Cron: o mesmo número, outro dia e uma hora que some</b></div></a></li></ul></section>
+  </article></div>
+  <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script>(function(){[].forEach.call(document.querySelectorAll('.lang a'),function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang_hint','0')}catch(e){}})})})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

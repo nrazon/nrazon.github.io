@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://nesimapps.com/og-v3.png">
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 <link rel="stylesheet" href="/chrome.css?v=3">
-<link rel="stylesheet" href="/devtools/assets/devtools.css?v=23">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
 <script src="/theme.js?v=1" defer></script>
 </head>
 <body>
@@ -58,6 +58,8 @@
 <div id="result"></div>
 <section class="about"><h2>About this tool</h2>
 <p>Compare two texts or two JSON documents. Changed lines and words are highlighted, you can ignore whitespace, case and blank lines, and JSON mode sorts the keys first so only real differences show.</p>
+<h2>Read the story behind it</h2>
+<ul><li><a href="/blog/writing-myers-diff-from-scratch-blank-lines-and-random-tests/">Writing a Myers Diff From Scratch for a Text Compare Tool</a></li></ul>
 <h2>Frequently asked questions</h2>
 <h3>How does JSON mode work?</h3>
 <p>Both sides are parsed, sorted by key and formatted the same way before comparing, so a different key order or indentation is not reported as a change.</p>
@@ -70,8 +72,8 @@
 <footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
 </main>
 <script type="application/json" id="i18n">{"in": "Input", "out": "Output", "copy": "Copy", "copied": "Copied", "download": "Download", "clear": "Clear", "sample": "Sample", "open": "Open file", "ready": "Ready.", "empty": "Paste text on both sides to compare.", "copy_fail": "Copy failed. Select the text and copy it manually.", "jump": "click to jump to it", "at": "Line {line}, column {col}:", "left": "Original", "right": "Changed", "ph_l": "Paste the original text here", "ph_r": "Paste the changed text here", "mode": "Mode", "m_text": "Text", "m_json": "JSON (ignore key order)", "view": "View", "v_side": "Side by side", "v_uni": "Unified", "ws": "Whitespace", "ws_none": "Compare exactly", "ws_trim": "Ignore spaces at line ends", "ws_collapse": "Ignore all space differences", "ic": "Ignore case", "ib": "Ignore blank lines", "only": "Only changes", "swap": "Swap sides", "copy_diff": "Copy as text", "prev": "Previous change", "next": "Next change", "same": "No differences.", "same_opts": "No differences with the current ignore options.", "stats": "{add} added, {del} removed, {chg} changed", "changes_n": "{i} / {n}", "fold": "{n} identical lines", "limit": "Showing the first {n} rows. Turn on “Only changes” to see all differences.", "approx": "The texts are very different, so lines are shown as removed and added without matching.", "json_err": "{side}: {msg} (line {line}, column {col})", "sample_l": "{\n  \"name\": \"Alex\",\n  \"age\": 30,\n  \"tags\": [\"dev\", \"music\"],\n  \"address\": { \"city\": \"Izmir\", \"zip\": \"35000\" }\n}", "sample_r": "{\n  \"age\": 31,\n  \"name\": \"Alex\",\n  \"address\": { \"zip\": \"35000\", \"city\": \"Istanbul\" },\n  \"tags\": [\"dev\", \"music\", \"chess\"]\n}", "jerr": {"eof": "Unexpected end of JSON: something is not closed or is missing.", "char": "Unexpected character {ch}.", "key": "Expected a property name in double quotes, found {ch}.", "colon": "Expected ':' after the property name, found {ch}.", "sep": "Expected ',' or '{close}', found {ch}.", "trailing_comma": "A trailing comma is not allowed in JSON.", "single_quote": "Use double quotes instead of single quotes.", "comment": "Comments are not allowed in JSON.", "number": "Invalid number: no leading zeros, and digits are required after '.', '-' and 'e'.", "ctrl": "A line break or control character inside a string must be escaped (use \\n).", "escape": "Invalid escape sequence in the string.", "extra": "Unexpected data after the end of the JSON, found {ch}.", "depth": "The JSON is nested too deeply."}}</script>
-<script src="/devtools/assets/json-engine.js?v=23"></script>
-<script src="/devtools/assets/diff-engine.js?v=23"></script>
-<script type="module" src="/devtools/assets/diff-page.js?v=23"></script>
+<script src="/devtools/assets/json-engine.js?v=24"></script>
+<script src="/devtools/assets/diff-engine.js?v=24"></script>
+<script type="module" src="/devtools/assets/diff-page.js?v=24"></script>
 </body>
 </html>
