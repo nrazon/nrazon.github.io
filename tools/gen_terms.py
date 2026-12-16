@@ -15,7 +15,7 @@ APPS = {
     "tictactoe": ("Tic-Tac-Toe", "game", True, False, False, None),
     "cubbles": ("Cubbles", "game", True, False, True, None),
     "cardles": ("Cardles", "game", True, False, True, None),
-    "beamies": ("Beamies: Beam Home", "game", True, True, True, None),
+    "beamies": ("Beamies: Alien Slide Puzzle", "game", True, True, True, None),
     "logiclings": ("Logiclings", "game", True, True, True, None),
     "tilelings": ("Tilelings", "game", True, True, True, None),
     "grumblings": ("Grumblings", "game", True, True, True, None),

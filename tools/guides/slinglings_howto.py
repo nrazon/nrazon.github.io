@@ -4,7 +4,7 @@ GUIDE = {
     "en": {
         "slug": "how-to-play-slinglings-sling-and-gravity-puzzle",
         "title": "How to Play Slinglings: Slingshot, Gravity, Stars and Hints",
-        "desc": "Learn how to play Slinglings: Cosmic Mail. How to aim the sling, how planets bend your shot, how stamps and stars work, what each courier does, plus tips.",
+        "desc": "Learn how to play Slinglings. How to aim the sling, how planets bend your shot, how stamps and stars work, what each courier does, plus tips.",
         "intro": "Slinglings: Cosmic Mail is a physics puzzle about flinging a fluffy courier through space. You pull the sling back, let go, and the planets bend the flight toward a glowing mailbox. There is no timer and no lives, so you can experiment as much as you like. This guide covers the basics of aiming, how gravity behaves, how stars are earned and the common mistakes that cost the most shots.",
         "sections": [
             {"h": "The goal and your first shot", "p": ["In every level you launch a courier so that it lands in the glowing mailbox ring. Touch anywhere on the screen, pull the character back toward the red ring, aim along the dotted line and let go. The dotted line is not a guess: it shows where the courier will fly, planets included. When the end of the line shows a green ring, the shot will deliver.", "The pull distance sets the power, and the game shows it as a number out of 12 while you drag. The direction you pull is the opposite of the direction you fly, like a real sling. If that feels backwards at first, remember that you always pull away from the target."]},
@@ -26,7 +26,7 @@ GUIDE = {
     "tr": {
         "slug": "slinglings-nasil-oynanir-sapan-ve-yercekimi-bulmacasi",
         "title": "Slinglings Nasıl Oynanır? Sapan, Çekim, Yıldızlar ve İpuçları",
-        "desc": "Slinglings: Cosmic Mail nasıl oynanır? Sapanı nasıl nişan alacağını, gezegenlerin atışı nasıl büktüğünü, pul ve yıldızları, kuryeleri ve ipuçlarını öğren.",
+        "desc": "Slinglings nasıl oynanır? Sapanı nasıl nişan alacağını, gezegenlerin atışı nasıl büktüğünü, pul ve yıldızları, kuryeleri ve ipuçlarını öğren.",
         "intro": "Slinglings: Cosmic Mail, yumuşacık bir kuryeyi uzayda fırlatmaya dayanan bir fizik bulmacasıdır. Sapanı geri çekip bırakırsın, gezegenler uçuşu parlayan posta kutusuna doğru büker. Süre ve can yok, istediğin kadar deneyebilirsin. Bu rehber nişan almanın temelini, çekimin nasıl davrandığını, yıldızların nasıl kazanıldığını ve en çok atış kaybettiren yaygın hataları anlatıyor.",
         "sections": [
             {"h": "Amaç ve ilk atış", "p": ["Her bölümde kuryeyi, parlayan posta kutusu halkasına inecek şekilde fırlatırsın. Ekranda herhangi bir yere dokun, karakteri kırmızı halkaya doğru geri çek, noktalı çizgi boyunca nişan al ve bırak. Noktalı çizgi tahmin değildir: gezegenler dahil kuryenin nereden uçacağını gösterir. Çizginin ucunda yeşil bir halka görünüyorsa atış teslim edecek demektir.", "Çekme mesafesi gücü belirler ve oyun sürüklerken bunu 12 üzerinden bir sayı olarak gösterir. Çektiğin yön, uçacağın yönün tersidir; gerçek bir sapan gibi. İlk başta ters gelirse şunu hatırla: her zaman hedeften uzağa çekersin."]},
@@ -49,7 +49,7 @@ GUIDE = {
     "es": {
         "slug": "como-jugar-slinglings-tirachinas-y-gravedad",
         "title": "Cómo jugar a Slinglings: tirachinas, gravedad, estrellas y pistas",
-        "desc": "Aprende a jugar a Slinglings: Cosmic Mail. Cómo apuntar, cómo los planetas curvan el disparo, cómo funcionan sellos y estrellas y qué hace cada cartero.",
+        "desc": "Aprende a jugar a Slinglings. Cómo apuntar, cómo los planetas curvan el disparo, cómo funcionan sellos y estrellas y qué hace cada cartero.",
         "intro": "Slinglings: Cosmic Mail es un puzle de física en el que lanzas por el espacio a un cartero peludo. Estiras el tirachinas, sueltas, y los planetas curvan el vuelo hacia un buzón brillante. No hay cronómetro ni vidas, así que puedes experimentar tanto como quieras. Esta guía explica cómo apuntar, cómo se comporta la gravedad, cómo se ganan las estrellas y los errores habituales que más disparos cuestan.",
         "sections": [
             {"h": "El objetivo y tu primer disparo", "p": ["En cada nivel lanzas a un cartero para que caiga en el aro brillante del buzón. Toca en cualquier parte de la pantalla, tira del personaje hacia atrás, hacia el aro rojo, apunta siguiendo la línea de puntos y suelta. La línea de puntos no es una suposición: muestra por dónde volará el cartero, planetas incluidos. Si al final de la línea aparece un aro verde, el disparo entregará la carta.", "La distancia de tirón fija la fuerza, y el juego la muestra como un número sobre 12 mientras arrastras. Tiras en la dirección contraria a la del vuelo, como en un tirachinas de verdad. Si al principio te parece al revés, recuerda que siempre tiras alejándote del objetivo."]},
@@ -71,7 +71,7 @@ GUIDE = {
     "pt": {
         "slug": "como-jogar-slinglings-estilingue-e-gravidade",
         "title": "Como jogar Slinglings: estilingue, gravidade, estrelas e dicas",
-        "desc": "Aprenda a jogar Slinglings: Cosmic Mail. Como mirar, como os planetas curvam o tiro, como funcionam selos e estrelas e o que cada carteiro faz.",
+        "desc": "Aprenda a jogar Slinglings. Como mirar, como os planetas curvam o tiro, como funcionam selos e estrelas e o que cada carteiro faz.",
         "intro": "Slinglings: Cosmic Mail é um quebra-cabeça de física em que você lança um carteiro fofinho pelo espaço. Você puxa o estilingue, solta, e os planetas curvam o voo até uma caixa de correio brilhante. Não há cronômetro nem vidas, então você pode experimentar à vontade. Este guia explica como mirar, como a gravidade se comporta, como as estrelas são ganhas e os erros comuns que mais custam tiros.",
         "sections": [
             {"h": "O objetivo e o seu primeiro tiro", "p": ["Em cada fase você lança um carteiro para que ele caia no anel brilhante da caixa de correio. Toque em qualquer lugar da tela, puxe o personagem para trás, em direção ao anel vermelho, mire ao longo da linha pontilhada e solte. A linha pontilhada não é um palpite: ela mostra por onde o carteiro vai voar, planetas incluídos. Se o fim da linha mostrar um anel verde, o tiro vai entregar a carta.", "A distância do puxão define a força, e o jogo a mostra como um número de 12 enquanto você arrasta. Você puxa na direção contrária à do voo, como num estilingue de verdade. Se no começo parecer ao contrário, lembre-se de que você sempre puxa se afastando do alvo."]},
