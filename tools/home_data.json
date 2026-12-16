@@ -1,5 +1,27 @@
 [
  {
+  "slug": "snorelings",
+  "cat": "games",
+  "shelf": "puzzle",
+  "icon": "snorelings/icon.png",
+  "names": {
+   "tr": "Snorelings",
+   "en": "Snorelings",
+   "es": "Snorelings",
+   "pt": "Snorelings"
+  },
+  "tint": "#5B5FC7",
+  "pkg": "com.snorelings.nesimapps",
+  "desc": {
+   "tr": "Uyuyan hayvanlarla tahmin gerektirmeyen mayın tarlası: horlamaları say, kimseyi uyandırma. Google Play'de çok yakında.",
+   "en": "A cozy no-guess minesweeper with sleeping animals: count the snores and don't wake anyone. Coming soon to Google Play.",
+   "es": "Un buscaminas tierno y sin adivinar con animalitos dormidos: cuenta los ronquidos y no despiertes a nadie. Próximamente en Google Play.",
+   "pt": "Um campo minado fofo e sem chute com bichinhos dormindo: conte os roncos e não acorde ninguém. Em breve no Google Play."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "tablelings",
   "cat": "games",
   "shelf": "cards",
