@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-16T01:11:37Z",
+ "uretim": "2026-12-16T15:58:26Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-16",
+   "baslik": "LBN 777: the Baby Eagle Nebula",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "ozet_en": "Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself.",
+   "kredi": "Nicola Bugin",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-15",
    "baslik": "Filaments on the Rotating Sun",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
    "ozet_en": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars.",
    "kredi": "Kay Ogetay",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-06",
-   "baslik": "Parker: Sounds of the Solar Wind",
-   "tur": "video",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "ozet_en": "Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA's near-Sun Parker Solar Probe is being translated into sound.",
-   "kredi": "NASA, JHUAPL, Naval Research Lab, Parker Solar Probe; Processing: Avi Solomon",
    "nasa_kaynakli": false
   }
  ],
@@ -201,11 +201,11 @@
     "tarih": "2026-Dec-16 14:52",
     "mesafe_ay": 1.3,
     "hiz_kms": 8.2,
-    "cap_m": 8
+    "cap_m": 7
    },
    {
     "ad": "(2026 XN7)",
-    "tarih": "2026-Dec-16 21:44",
+    "tarih": "2026-Dec-16 21:45",
     "mesafe_ay": 1.1,
     "hiz_kms": 9.9,
     "cap_m": 8
@@ -229,7 +229,7 @@
     "tarih": "2026-Dec-18 01:07",
     "mesafe_ay": 9.1,
     "hiz_kms": 7.7,
-    "cap_m": 22
+    "cap_m": 20
    },
    {
     "ad": "(2025 YN)",
@@ -254,10 +254,10 @@
    },
    {
     "ad": "(2026 XB3)",
-    "tarih": "2026-Dec-22 14:55",
+    "tarih": "2026-Dec-22 14:56",
     "mesafe_ay": 18.5,
-    "hiz_kms": 11.3,
-    "cap_m": 31
+    "hiz_kms": 11.2,
+    "cap_m": 30
    },
    {
     "ad": "(2026 XW4)",
@@ -268,10 +268,10 @@
    },
    {
     "ad": "(2026 XT6)",
-    "tarih": "2026-Dec-23 11:22",
+    "tarih": "2026-Dec-23 11:21",
     "mesafe_ay": 13.3,
     "hiz_kms": 7.2,
-    "cap_m": 23
+    "cap_m": 21
    }
   ],
   "kredi": "NASA/JPL CNEOS"
@@ -281,9 +281,9 @@
    {
     "baslik": "Tropical Cyclone Yani",
     "tur": "Severe Storms",
-    "tarih": "2026-12-15",
-    "boylam": -165.5,
-    "enlem": -11.8
+    "tarih": "2026-12-16",
+    "boylam": -165.2,
+    "enlem": -11.4
    },
    {
     "baslik": "Wildfire Marsh 2, Yuma, Arizona",
@@ -314,13 +314,6 @@
     "enlem": 37.509806
    },
    {
-    "baslik": "Tropical Cyclone Kaani",
-    "tur": "Severe Storms",
-    "tarih": "2026-12-11",
-    "boylam": 72.8,
-    "enlem": 2.3
-   },
-   {
     "baslik": "Karangtang Volcano, Indonesia",
     "tur": "Volcanoes",
     "tarih": "2026-12-08",
@@ -344,9 +337,9 @@
    {
     "baslik": "Tropical Cyclone Bertrand",
     "tur": "Severe Storms",
-    "tarih": "2026-12-15",
-    "boylam": 67.7,
-    "enlem": -20.4
+    "tarih": "2026-12-16",
+    "boylam": 67.9,
+    "enlem": -21.2
    },
    {
     "baslik": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
@@ -382,6 +375,13 @@
     "tarih": "2026-11-30",
     "boylam": 169.447,
     "enlem": -19.532
+   },
+   {
+    "baslik": "Wildfire Dugger, Cleburne, Alabama",
+    "tur": "Wildfires",
+    "tarih": "2026-11-25",
+    "boylam": -85.567703,
+    "enlem": 33.877067
    }
   ],
   "kredi": "NASA EONET"
@@ -389,20 +389,20 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-14T13:09:23.285088",
-  "MEAN_MOTION": 15.49873516,
-  "ECCENTRICITY": 0.00071057,
+  "EPOCH": "2026-12-16T05:23:27.484224",
+  "MEAN_MOTION": 15.49891222,
+  "ECCENTRICITY": 0.0007036,
   "INCLINATION": 51.6313,
-  "RA_OF_ASC_NODE": 127.4454,
-  "ARG_OF_PERICENTER": 128.3373,
-  "MEAN_ANOMALY": 231.8255,
+  "RA_OF_ASC_NODE": 119.1403,
+  "ARG_OF_PERICENTER": 134.057,
+  "MEAN_ANOMALY": 226.0999,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 59971,
-  "BSTAR": 0.00010372318,
-  "MEAN_MOTION_DOT": 5.443e-05,
+  "REV_AT_EPOCH": 59997,
+  "BSTAR": 9.6173365e-05,
+  "MEAN_MOTION_DOT": 5.017e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
