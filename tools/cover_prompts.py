@@ -125,5 +125,6 @@ SCENE = {
  "crash-one-user-when-not-to-release": "a single small toy phone with a cracked screen among many happy intact toy phones, a balance scale in front",
  "local-image-model-blender-game-art": "an artist desk with a small computer box painting on a tiny easel, glossy toy game characters and bricks around it",
  "canonical-link-cross-posting-blog": "one original glowing paper scroll on a pedestal with several paper copies around it, thin ribbons leading every copy back to the original",
+ "kotlin-golden-tests-ios-simulator-codemagic": "two identical stacks of colorful toy cubes, one beside a tiny toy laptop and one beside a tiny toy phone, a glowing round green check ring floating between the stacks",
  "hidden-site-section-launch-checklist": "a toy theater with a red curtain half drawn over a small glossy website window made of blocks, a tiny checklist board with blank tick boxes beside it",
 }
