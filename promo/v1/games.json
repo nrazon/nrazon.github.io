@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "snorelings",
+   "name": "Snorelings",
+   "pkg": "com.snorelings.nesimapps",
+   "icon": "icons/snorelings.png",
+   "tr": "Uyuyan hayvanlarla tahmin gerektirmeyen mayın tarlası: horlamaları say, kimseyi uyandırma.",
+   "en": "A cozy no-guess minesweeper with sleeping animals: count the snores and don't wake anyone.",
+   "es": "Un buscaminas tierno y sin adivinar con animalitos dormidos: cuenta los ronquidos y no despiertes a nadie.",
+   "pt": "Um campo minado fofo e sem chute com bichinhos dormindo: conte os roncos e não acorde ninguém."
+  },
+  {
    "key": "tablelings",
    "name": "Tablelings",
    "pkg": "com.tablelings.nesimapps",

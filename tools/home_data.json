@@ -18,8 +18,15 @@
    "es": "Un buscaminas tierno y sin adivinar con animalitos dormidos: cuenta los ronquidos y no despiertes a nadie. Próximamente en Google Play.",
    "pt": "Um campo minado fofo e sem chute com bichinhos dormindo: conte os roncos e não acorde ninguém. Em breve no Google Play."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2026-12-31",
+  "desc_live": {
+   "tr": "Uyuyan hayvanlarla tahmin gerektirmeyen mayın tarlası: horlamaları say, kimseyi uyandırma.",
+   "en": "A cozy no-guess minesweeper with sleeping animals: count the snores and don't wake anyone.",
+   "es": "Un buscaminas tierno y sin adivinar con animalitos dormidos: cuenta los ronquidos y no despiertes a nadie.",
+   "pt": "Um campo minado fofo e sem chute com bichinhos dormindo: conte os roncos e não acorde ninguém."
+  }
  },
  {
   "slug": "tablelings",
