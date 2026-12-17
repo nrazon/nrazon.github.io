@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-16T15:58:26Z",
+ "uretim": "2026-12-17T11:41:07Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-17",
+   "baslik": "Geminids Between Winter Walnut Trees",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "ozet_en": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak.",
+   "kredi": "Eder Galway",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-16",
    "baslik": "LBN 777: the Baby Eagle Nebula",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
    "ozet_en": "Explanation: How do stars form and die? To help answer this question, NASA's new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex.",
    "kredi": "NASA, STScI, Caltech/IPAC; Processing: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC)",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-07",
-   "baslik": "Deep Andromeda",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-   "ozet_en": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth-based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lanes, bright yellowish core, and spiral arms traced by clouds of bright blue stars.",
-   "kredi": "Kay Ogetay",
    "nasa_kaynakli": false
   }
  ],
@@ -185,37 +185,16 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-16",
-   "2026-12-30"
+   "2026-12-17",
+   "2026-12-31"
   ],
   "liste": [
    {
-    "ad": "(2026 XY)",
-    "tarih": "2026-Dec-16 05:17",
-    "mesafe_ay": 7.7,
-    "hiz_kms": 16.1,
-    "cap_m": 37
-   },
-   {
-    "ad": "(2026 XO7)",
-    "tarih": "2026-Dec-16 14:52",
-    "mesafe_ay": 1.3,
-    "hiz_kms": 8.2,
-    "cap_m": 7
-   },
-   {
-    "ad": "(2026 XN7)",
-    "tarih": "2026-Dec-16 21:45",
-    "mesafe_ay": 1.1,
-    "hiz_kms": 9.9,
-    "cap_m": 8
-   },
-   {
-    "ad": "(2026 XU6)",
-    "tarih": "2026-Dec-16 22:00",
-    "mesafe_ay": 8.8,
-    "hiz_kms": 12.7,
-    "cap_m": 47
+    "ad": "(2026 YC)",
+    "tarih": "2026-Dec-17 07:01",
+    "mesafe_ay": 11.5,
+    "hiz_kms": 10.2,
+    "cap_m": 21
    },
    {
     "ad": "(2026 XH7)",
@@ -246,11 +225,25 @@
     "cap_m": 14
    },
    {
+    "ad": "(2026 XS9)",
+    "tarih": "2026-Dec-19 07:00",
+    "mesafe_ay": 6.2,
+    "hiz_kms": 13.0,
+    "cap_m": 54
+   },
+   {
     "ad": "(2026 XW2)",
     "tarih": "2026-Dec-20 05:37",
     "mesafe_ay": 13.3,
     "hiz_kms": 13.1,
     "cap_m": 34
+   },
+   {
+    "ad": "(2026 YF)",
+    "tarih": "2026-Dec-21 09:19",
+    "mesafe_ay": 8.4,
+    "hiz_kms": 9.4,
+    "cap_m": 11
    },
    {
     "ad": "(2026 XB3)",
@@ -272,6 +265,13 @@
     "mesafe_ay": 13.3,
     "hiz_kms": 7.2,
     "cap_m": 21
+   },
+   {
+    "ad": "(2026 YG)",
+    "tarih": "2026-Dec-23 22:40",
+    "mesafe_ay": 8.1,
+    "hiz_kms": 7.4,
+    "cap_m": 14
    }
   ],
   "kredi": "NASA/JPL CNEOS"
@@ -389,25 +389,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-16T05:23:27.484224",
-  "MEAN_MOTION": 15.49891222,
-  "ECCENTRICITY": 0.0007036,
-  "INCLINATION": 51.6313,
-  "RA_OF_ASC_NODE": 119.1403,
-  "ARG_OF_PERICENTER": 134.057,
-  "MEAN_ANOMALY": 226.0999,
+  "EPOCH": "2026-12-16T20:51:56.045088",
+  "MEAN_MOTION": 15.49902583,
+  "ECCENTRICITY": 0.00070561,
+  "INCLINATION": 51.6312,
+  "RA_OF_ASC_NODE": 115.9453,
+  "ARG_OF_PERICENTER": 136.8403,
+  "MEAN_ANOMALY": 223.314,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 59997,
-  "BSTAR": 9.6173365e-05,
-  "MEAN_MOTION_DOT": 5.017e-05,
+  "REV_AT_EPOCH": 60007,
+  "BSTAR": 0.00010688616,
+  "MEAN_MOTION_DOT": 5.63e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-15",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-15&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-16",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-16&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
