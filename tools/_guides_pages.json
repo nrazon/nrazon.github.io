@@ -174,6 +174,12 @@
    "es": "/es/guias/como-jugar-knotlings-puzle-de-desenredar-cuerdas/",
    "pt": "/pt/guias/como-jogar-knotlings-quebra-cabeca-de-desembaracar-cordas/"
   },
+  "snorelings": {
+   "en": "/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+   "tr": "/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+   "es": "/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+   "pt": "/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/"
+  },
   "tablelings": {
    "en": "/guides/how-to-play-backgammon-rules-for-beginners/",
    "tr": "/tr/rehber/tavla-nasil-oynanir-kurallar-ve-ipuclari/",
@@ -2339,6 +2345,50 @@
    "hash": "fc48c6d93d2559f65b472a776758c036"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/"
+   },
+   "default": "en",
+   "hash": "bd686fba45f2a924b5e3bf5d2f3ef411"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/"
+   },
+   "default": "en",
+   "hash": "5593cfc0e50ffaec1d6ddd4a1f4b5f8c"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/"
+   },
+   "default": "en",
+   "hash": "8aa09f8efe6dd30c1914494e6eda6b74"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/"
+   },
+   "default": "en",
+   "hash": "e01f89650a9d5fa0423299f255ac51e9"
+  },
+  {
    "url": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
    "loc": {
     "en": "https://nesimapps.com/guides/how-to-play-backgammon-rules-for-beginners/",
@@ -2523,7 +2573,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "51e5143198c03bd41ce1a2831aa3c0f3"
+   "hash": "a3b34a9dae2506beadda7e898fc0e1ad"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2534,7 +2584,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "d51d950a10d54401144f35401b6e9276"
+   "hash": "3ae9bf18b77f677c64dc6ec7b91038da"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2545,7 +2595,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3171f357957d0acf41a5aa30df0a5823"
+   "hash": "c3017ed0b5dc82abb4c1f6c49a644336"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2556,7 +2606,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3a9850bc03c5c7756d3f6c741db69da8"
+   "hash": "c2cc7b2f6062322d16a5354dd47822a4"
   }
  ],
  "index": {

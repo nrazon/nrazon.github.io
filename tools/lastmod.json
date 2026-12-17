@@ -1648,8 +1648,8 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "3171f357957d0acf41a5aa30df0a5823",
-  "date": "2026-12-16"
+  "hash": "c3017ed0b5dc82abb4c1f6c49a644336",
+  "date": "2026-12-17"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "2df0b5b7aaf7a4da86e38e1e6984fb39",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "51e5143198c03bd41ce1a2831aa3c0f3",
-  "date": "2026-12-16"
+  "hash": "a3b34a9dae2506beadda7e898fc0e1ad",
+  "date": "2026-12-17"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "bc140bd46a4c98936c00916b09791ed1",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "3a9850bc03c5c7756d3f6c741db69da8",
-  "date": "2026-12-16"
+  "hash": "c2cc7b2f6062322d16a5354dd47822a4",
+  "date": "2026-12-17"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "f634d7057422b792ed6b0928e9fa739a",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "d51d950a10d54401144f35401b6e9276",
-  "date": "2026-12-16"
+  "hash": "3ae9bf18b77f677c64dc6ec7b91038da",
+  "date": "2026-12-17"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "115bfa63d2e16eda7a6d6cb7d0aedd3b",
@@ -4792,19 +4792,35 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/es/snorelings/": {
-  "hash": "2be569605f791956799af0aee097ec91",
+  "hash": "3585b716fd15cdc746d0480b0d7b8341",
   "date": "2026-12-17"
  },
  "https://nesimapps.com/pt/snorelings/": {
-  "hash": "c713568275faef816c0e83963f798f6a",
+  "hash": "67152fd003d43685cad6c2a5a7a3207b",
   "date": "2026-12-17"
  },
  "https://nesimapps.com/snorelings/": {
-  "hash": "548bee3b58bd4c011281960aa7d2b3d8",
+  "hash": "a11279075e56d6a1ba9ffb064d9a1cb3",
   "date": "2026-12-17"
  },
  "https://nesimapps.com/tr/snorelings/": {
-  "hash": "78a281c0709db1b864464977c26616bf",
+  "hash": "a4437442f94e8e7305d0cb46471dabc9",
+  "date": "2026-12-17"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-snorelings-buscaminas-sin-adivinar/": {
+  "hash": "8aa09f8efe6dd30c1914494e6eda6b74",
+  "date": "2026-12-17"
+ },
+ "https://nesimapps.com/guides/how-to-play-snorelings-no-guess-minesweeper-tips/": {
+  "hash": "bd686fba45f2a924b5e3bf5d2f3ef411",
+  "date": "2026-12-17"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-snorelings-campo-minado-sem-chute/": {
+  "hash": "e01f89650a9d5fa0423299f255ac51e9",
+  "date": "2026-12-17"
+ },
+ "https://nesimapps.com/tr/rehber/snorelings-nasil-oynanir-tahminsiz-mayin-tarlasi/": {
+  "hash": "5593cfc0e50ffaec1d6ddd4a1f4b5f8c",
   "date": "2026-12-17"
  }
 }
