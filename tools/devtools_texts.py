@@ -316,7 +316,7 @@ UI_COLOR = {
            "on_white": "On white", "on_black": "On black", "note": "The color above is used as the text color; the contrast is measured against the background color.", "hint": "Click a field to edit it; the others follow."},
     "tr": {"picker": "Renk seç", "alpha": "Saydamlık", "hex": "HEX", "rgb": "RGB", "hsl": "HSL", "hsv": "HSV", "cmyk": "CMYK", "invalid": "Geçerli bir renk değil. #ff8000, rgb(255, 128, 0), hsl(30, 100%, 50%) ya da bir renk adı dene.",
            "c_h": "Kontrast denetimi (WCAG)", "bg": "Arka plan rengi", "swap": "Yazı ve arka planı değiştir", "ratio": "Kontrast oranı", "aa_n": "AA, normal yazı (4.5:1)", "aa_l": "AA, büyük yazı (3:1)",
-           "aaa_n": "AAA, normal yazı (7:1)", "aaa_l": "AAA, büyük yazı (4.5:1)", "ui": "Arayüz bileşenleri (3:1)", "pass": "Geçti", "fail": "Kaldı", "sample": "Pijamalı hasta yağız şoföre çabucak güvendi", "sample_s": "Küçük yazı örneği",
+           "aaa_n": "AAA, normal yazı (7:1)", "aaa_l": "AAA, büyük yazı (4.5:1)", "ui": "Arayüz bileşenleri (3:1)", "pass": "Uygun", "fail": "Uygun değil", "sample": "Pijamalı hasta yağız şoföre çabucak güvendi", "sample_s": "Küçük yazı örneği",
            "on_white": "Beyaz üstünde", "on_black": "Siyah üstünde", "note": "Yukarıdaki renk yazı rengi olarak kullanılır; kontrast arka plan rengine göre ölçülür.", "hint": "Düzenlemek için bir alana tıkla; diğerleri uyar."},
     "es": {"picker": "Elegir un color", "alpha": "Opacidad", "hex": "HEX", "rgb": "RGB", "hsl": "HSL", "hsv": "HSV", "cmyk": "CMYK", "invalid": "No es un color válido. Prueba #ff8000, rgb(255, 128, 0), hsl(30, 100%, 50%) o el nombre de un color.",
            "c_h": "Comprobación de contraste (WCAG)", "bg": "Color de fondo", "swap": "Intercambiar texto y fondo", "ratio": "Relación de contraste", "aa_n": "AA, texto normal (4.5:1)", "aa_l": "AA, texto grande (3:1)",
@@ -324,7 +324,7 @@ UI_COLOR = {
            "on_white": "Sobre blanco", "on_black": "Sobre negro", "note": "El color de arriba se usa como color del texto; el contraste se mide frente al color de fondo.", "hint": "Haz clic en un campo para editarlo; los demás se actualizan."},
     "pt": {"picker": "Escolher uma cor", "alpha": "Opacidade", "hex": "HEX", "rgb": "RGB", "hsl": "HSL", "hsv": "HSV", "cmyk": "CMYK", "invalid": "Não é uma cor válida. Tente #ff8000, rgb(255, 128, 0), hsl(30, 100%, 50%) ou o nome de uma cor.",
            "c_h": "Verificação de contraste (WCAG)", "bg": "Cor de fundo", "swap": "Trocar texto e fundo", "ratio": "Razão de contraste", "aa_n": "AA, texto normal (4.5:1)", "aa_l": "AA, texto grande (3:1)",
-           "aaa_n": "AAA, texto normal (7:1)", "aaa_l": "AAA, texto grande (4.5:1)", "ui": "Componentes de interface (3:1)", "pass": "Passa", "fail": "Reprova", "sample": "A rápida raposa marrom salta sobre o cão preguiçoso", "sample_s": "Exemplo de texto pequeno",
+           "aaa_n": "AAA, texto normal (7:1)", "aaa_l": "AAA, texto grande (4.5:1)", "ui": "Componentes de interface (3:1)", "pass": "Atende", "fail": "Não atende", "sample": "A rápida raposa marrom salta sobre o cão preguiçoso", "sample_s": "Exemplo de texto pequeno",
            "on_white": "Sobre branco", "on_black": "Sobre preto", "note": "A cor acima é usada como cor do texto; o contraste é medido em relação à cor de fundo.", "hint": "Clique em um campo para editá-lo; os outros acompanham."},
 }
 
