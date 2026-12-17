@@ -259,6 +259,11 @@
   "id": "YiX9R8Jm6G4",
   "sec": 124
  },
+ "ios_golden_tests_codemagic": {
+  "at": "2027-01-14T15:00:00Z",
+  "id": "0j89KRnbu4o",
+  "sec": 54
+ },
  "ios_preflight_script": {
   "at": "2026-12-25T17:00:00Z",
   "id": "NVhiQWNC38Y",
