@@ -432,6 +432,8 @@ JS = r'''
 
 CAST = ["holelings_ball", "puff", "penguen", "plonklings_jelly", "karbaykusu", "flipperlings_monster", "nuzzlings_cat", "semender", "lumisprigs_pip"]  # home/cast/*.webp (c1..c9 konumlari CSS'te): her oyundan bir karakter; yeni kesitler tools/cast_cutout.py ile
 GIFT = '<svg viewBox="0 0 24 24" fill="none" stroke="#E8665A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M12 8v13M5 13v8h14v-8M12 8C10 4 6 4 7 6.5 8 9 12 8 12 8zm0 0c2-4 6-4 5-1.5C16 9 12 8 12 8z"/></svg>'
+GRID = '<svg viewBox="0 0 24 24" fill="none" stroke="#C8372A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M3 14.5h18M9 5v14M15 5v14"/></svg>'
+BALL = '<svg viewBox="0 0 24 24" fill="none" stroke="#C8372A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.2"/><path d="M10.6 11.2l1.4-1v3.6"/></svg>'
 CODE = '<svg viewBox="0 0 24 24" fill="none" stroke="#6A7CF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>'
 
 
@@ -555,6 +557,20 @@ def build(preview):
           <p>{L({"tr": "İsimleri yaz, çekilişi yap, eşleşmeleri WhatsApp'tan kişiye özel gönder. Kayıt yok, veriler tarayıcında kalır.", "en": "Add names, run the draw and send each match privately on WhatsApp. No sign-up; data stays in your browser.", "es": "Escribe los nombres, haz el sorteo y envía cada pareja en privado por WhatsApp. Sin registro; los datos se quedan en tu navegador.", "pt": "Escreva os nomes, faça o sorteio e envie cada par em privado pelo WhatsApp. Sem cadastro; os dados ficam no seu navegador."})}</p>
         </div>
       </article>
+      <article class="tool" style="--tint:#C8372A">
+        <div class="icon toolicon" aria-hidden="true">{GRID}</div>
+        <div class="tbody">
+          <h3>{L({"tr": '<a class="stretch" href="/tombala-karti/">Tombala kartı oluştur ve yazdır</a>', "en": '<a class="stretch" href="/tambola-ticket-generator/">Tambola / Housie ticket generator</a>', "es": '<a class="stretch" href="/tambola-ticket-generator/">Cartones de tómbola para imprimir (en inglés)</a>', "pt": '<a class="stretch" href="/tambola-ticket-generator/">Cartelas de tômbola para imprimir (em inglês)</a>'})}</h3>
+          <p>{L({"tr": "6'lı tombala kart takımları üret, A4'e yazdır. 1'den 90'a her sayı sette bir kez geçer. Kayıt yok.", "en": "Make strips of six 90-ball tickets and print them on A4. Every number from 1 to 90 appears once per strip. No sign-up. A 75-ball bingo card generator is on the site too.", "es": "Genera juegos de seis cartones de 90 bolas e imprímelos en A4. Cada número del 1 al 90 aparece una vez por juego. Sin registro.", "pt": "Gere conjuntos de seis cartelas de 90 bolas e imprima em A4. Cada número de 1 a 90 aparece uma vez por conjunto. Sem cadastro."})}</p>
+        </div>
+      </article>
+      <article class="tool" style="--tint:#C8372A">
+        <div class="icon toolicon" aria-hidden="true">{BALL}</div>
+        <div class="tbody">
+          <h3>{L({"tr": '<a class="stretch" href="/tombala-sayi-cekici/">Online tombala sayı çekici</a>', "en": '<a class="stretch" href="/tambola-number-caller/">Online tambola number caller</a>', "es": '<a class="stretch" href="/tambola-number-caller/">Cantador de números online (en inglés)</a>', "pt": '<a class="stretch" href="/tambola-number-caller/">Sorteador de números online (em inglês)</a>'})}</h3>
+          <p>{L({"tr": "1'den 90'a sayıları karışık sırayla çeker, tabloda işaretler, sesli okur ve otomatik çekebilir.", "en": "Calls 1 to 90 in random order, marks them on a board, reads them aloud and can auto-call.", "es": "Canta del 1 al 90 en orden aleatorio, los marca en un tablero, los lee en voz alta y puede cantar solo.", "pt": "Sorteia de 1 a 90 em ordem aleatória, marca no quadro, lê em voz alta e pode sortear sozinho."})}</p>
+        </div>
+      </article>
       <article class="tool" style="--tint:#6A7CF0">
         <div class="icon toolicon" aria-hidden="true">{CODE}</div>
         <div class="tbody">
@@ -618,7 +634,7 @@ if __name__ == "__main__":
         for a in live:
             if a["cat"] == "apps":
                 L_.append("- [" + nm_(a) + "](https://nesimapps.com/" + a["slug"] + "/): " + a["desc"]["en"])
-        L_ += ["", "## Web tools", "", "- [Free Secret Santa draw](https://nesimapps.com/secret-santa/): add names, draw, send each match privately on WhatsApp; data stays in the browser.", "- [Dev Tools](https://nesimapps.com/devtools/): developer tools that run entirely in the browser (JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR, text diff); nothing is uploaded."]
+        L_ += ["", "## Web tools", "", "- [Free Secret Santa draw](https://nesimapps.com/secret-santa/): add names, draw, send each match privately on WhatsApp; data stays in the browser.", "- [Tambola / Housie ticket generator](https://nesimapps.com/tambola-ticket-generator/): printable strips of six 90-ball tickets; also [75-ball bingo cards](https://nesimapps.com/bingo-card-generator/) and an [online number caller](https://nesimapps.com/tambola-number-caller/). Runs in the browser.", "- [Dev Tools](https://nesimapps.com/devtools/): developer tools that run entirely in the browser (JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR, text diff); nothing is uploaded."]
         L_ += ["", "## Policies", "", "- Each app has a privacy policy at /<app>/privacy.html and terms of use at /<app>/terms.html.", "- [Website privacy](https://nesimapps.com/site-privacy.html)", "", "## Developer", "", "- Google Play developer page: https://play.google.com/store/apps/dev?id=4632277715794688965"]
         open(os.path.join(G, "llms.txt"), "w", encoding="utf-8", newline="\n").write("\n".join(L_) + "\n")
     print("yazıldı:", out)

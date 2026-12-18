@@ -55,6 +55,7 @@
 ## Web tools
 
 - [Free Secret Santa draw](https://nesimapps.com/secret-santa/): add names, draw, send each match privately on WhatsApp; data stays in the browser.
+- [Tambola / Housie ticket generator](https://nesimapps.com/tambola-ticket-generator/): printable strips of six 90-ball tickets; also [75-ball bingo cards](https://nesimapps.com/bingo-card-generator/) and an [online number caller](https://nesimapps.com/tambola-number-caller/). Runs in the browser.
 - [Dev Tools](https://nesimapps.com/devtools/): developer tools that run entirely in the browser (JSON, Base64, JWT, URL, GUID, timestamp, cron, color, QR, text diff); nothing is uploaded.
 
 ## Policies
