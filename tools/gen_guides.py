@@ -338,6 +338,7 @@ def main():
             pages.append({"url": canon, "loc": alternates, "default": "en", "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
 
     # dizin sayfaları
+    newest = sorted(guides, key=lambda q: (q["date"], guides.index(q)), reverse=True)  # dizin: en yeni rehber en üstte (18.12.2026; blog dizini gibi)
     alternates = {l: url(l) for l in LANGS}
     for lang in LANGS:
         t = T[lang]
@@ -345,12 +346,12 @@ def main():
         ui = UI[lang]
         items = "".join(
             f'<li data-k="{g["app"]}"><a class="gc" style="--t:{home[g["app"]].get("tint", "#7FB2FF")}" href="/{DIRS[lang]}/{g[lang]["slug"]}/"><span class="gtop"><img src="/{home[g["app"]]["icon"]}" alt="" width="38" height="38"><span>{esc(home[g["app"]]["names"].get(lang) or home[g["app"]]["names"]["en"])}</span></span>'
-            f'<span class="gb"><b>{esc(g[lang]["title"])}</b><span class="gd">{esc(g[lang]["desc"])}</span><span class="go">{esc(t["read"])} →</span></span></a></li>' for g in guides)
+            f'<span class="gb"><b>{esc(g[lang]["title"])}</b><span class="gd">{esc(g[lang]["desc"])}</span><span class="go">{esc(t["read"])} →</span></span></a></li>' for g in newest)
         apps_used = sorted({g["app"] for g in guides}, key=lambda a: (home[a]["names"].get(lang) or home[a]["names"]["en"]).lower())
         opts = f'<option value="">{esc(ui["all_games"])}</option>' + "".join(f'<option value="{a}">{esc(home[a]["names"].get(lang) or home[a]["names"]["en"])}</option>' for a in apps_used)
         sel = f'<div class="fsel" hidden><label class="vh" for="gsel">{esc(ui["filter"])}</label><select id="gsel" data-filter-select>{opts}</select></div>'
         list_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["idx_h1"], "inLanguage": lang, "url": canon, "description": t["idx_desc"],
-                   "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url(lang, g[lang]["slug"]), "name": g[lang]["title"]} for i, g in enumerate(guides)]}}
+                   "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url(lang, g[lang]["slug"]), "name": g[lang]["title"]} for i, g in enumerate(newest)]}}
         body = (f'  <div class="idx">\n    <header class="ph1"><nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › {esc(t["crumb"])}</nav>\n'
                 f'    <h1>{esc(t["idx_h1"])}</h1>\n    <p class="lead">{esc(t["idx_intro"])}</p></header>\n'
                 f'    <div class="listbar">{count_html(len(guides), ui["one"], ui["other"])}{sel}</div>\n'
