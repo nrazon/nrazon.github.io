@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online tombala sayı çekici (1-90, sesli okur) | Tombalings</title>
+<meta name="description" content="Ücretsiz online tombala sayı çekici: 1&#x27;den 90&#x27;a sayıları karışık sırayla çeker, çekilenleri tabloda işaretler, isterseniz sesli okur ve otomatik çeker. Kayıt yok.">
+<link rel="canonical" href="https://nesimapps.com/tombala-sayi-cekici/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-number-caller/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-sayi-cekici/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-number-caller/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Online tombala sayı çekici">
+<meta property="og:description" content="1-90 sayıları çek, tabloda işaretle, sesli oku. Ücretsiz, kayıt yok.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nesimapps.com/tombala-sayi-cekici/">
+<meta property="og:image" content="https://nesimapps.com/tombalings/icon.png">
+<style>
+:root{--bg:#FFF7E8;--card:#FFFFFF;--text:#2B1A12;--dim:#6C5A4E;--red:#C8372A;--gold:#E8A93A;--line:#E6D6BC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:14px 16px 56px}
+a{color:var(--red)}
+.crumbs{font-size:14px;color:var(--dim);margin:4px 0 8px}.crumbs a{color:var(--dim)}
+h1{font-size:clamp(26px,5.5vw,38px);margin:6px 0 8px;line-height:1.12}
+p.lead{color:var(--dim);margin:0 0 16px;font-size:17px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 2px 10px rgba(120,70,30,.06)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.ctl label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.ctl .f{flex:1;min-width:180px}.ctl .n{flex:0 0 150px}
+input[type=text],input[type=number],select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);font:inherit}
+button{border:0;border-radius:14px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;color:#fff;background:var(--red)}
+button:disabled{opacity:.45;cursor:default}
+button.alt{background:#F1E3C8;color:var(--text)}
+button.bigbtn{font-size:20px;padding:16px 26px}
+.info-line{color:var(--dim);font-size:14px;margin:10px 0 0}
+.sheet{margin:16px 0}.sheet-h{font-size:15px;color:var(--dim);margin:0 0 6px;font-weight:600}
+.tickets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.tickets{grid-template-columns:1fr}}
+.ticket{background:#fff;border:2px solid var(--red);border-radius:10px;padding:6px 6px 8px;break-inside:avoid}
+.t-head{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--red);padding:0 4px 4px}.t-head span{color:var(--dim)}
+.t-grid{display:grid;grid-template-columns:repeat(9,1fr);border:1px solid var(--red)}
+.t-grid .c{aspect-ratio:1/1.05;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(14px,3.2vw,22px);border:1px solid #E7BDB6}
+.t-grid .c.e{background:repeating-linear-gradient(135deg,#FBE9E5 0 5px,#fff 5px 10px)}
+.b-grid{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--red)}
+.b-grid .c{aspect-ratio:1/0.85;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(15px,3.5vw,24px);border:1px solid #E7BDB6}
+.b-grid .c.h{background:var(--red);color:#fff;aspect-ratio:auto;padding:4px 0;font-size:18px}.b-grid .c.free{background:#FFE9B8;font-size:12px;color:var(--dim)}
+.bingos{grid-template-columns:repeat(2,1fr)}
+.caller{text-align:center}
+.big{font-size:clamp(70px,22vw,150px);font-weight:800;line-height:1;margin:6px 0;color:var(--red);min-height:1.05em}.big.idle{color:#E0CDB0;font-size:clamp(50px,14vw,90px)}
+.hist{color:var(--dim);min-height:1.5em;font-size:15px}.hint{color:var(--dim);font-size:14px;min-height:1.4em}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0}
+.opts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;color:var(--dim);font-size:15px}
+.opts label{display:flex;gap:6px;align-items:center}.opts select{width:auto;padding:6px 8px}
+.count{font-weight:700;color:var(--text)}
+.board{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:12px}
+.board.b75{grid-template-columns:repeat(15,minmax(0,1fr))}
+.bc{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#F4E9D4;color:#8B7B6C;font-weight:700;font-size:clamp(11px,2.4vw,16px)}
+.bc.on{background:var(--red);color:#fff}.bc.now{background:var(--gold);color:#2B1A12;outline:3px solid var(--red)}
+.cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-color:var(--gold);background:#FFF1D1}
+.cta img{width:64px;height:64px;border-radius:14px}.cta .t{flex:1;min-width:200px}.cta h2{margin:0 0 2px;font-size:18px}.cta p{margin:0;color:var(--dim);font-size:14px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:11px 18px}
+.info{color:var(--dim);margin-top:26px}.info h2{color:var(--text);font-size:21px;margin:22px 0 8px}.info h3{color:var(--text);font-size:16px;margin:14px 0 4px}.info p,.info li{margin:4px 0}
+footer{margin-top:28px;color:var(--dim);font-size:13px}footer a{color:var(--dim)}
+@media print{
+  body{background:#fff}.noprint,.crumbs,h1,p.lead,.info,footer,.cta{display:none!important}
+  main{max-width:none;padding:0}.sheet{page-break-after:always;margin:0}.sheet:last-child{page-break-after:auto}
+  .sheet-h{font-size:13px;color:#000}.tickets{gap:8mm}.ticket{border:1.5px solid #000}.t-head{color:#000}.t-grid,.b-grid{border-color:#000}
+  .t-grid .c,.b-grid .c{border-color:#555;color:#000}.t-grid .c{height:12mm;aspect-ratio:auto;font-size:15pt}.t-grid .c.e{background:repeating-linear-gradient(135deg,#ddd 0 1.5mm,#fff 1.5mm 3mm)}
+  .b-grid .c{height:15mm;aspect-ratio:auto;font-size:17pt}.b-grid .c.h{background:#000;color:#fff;height:auto}.b-grid .c.free{background:#eee}
+  .tickets{grid-template-columns:repeat(2,1fr)!important}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Online tombala sayı çekici", "url": "https://nesimapps.com/tombala-sayi-cekici/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "tr", "description": "Ücretsiz online tombala sayı çekici: 1'den 90'a sayıları karışık sırayla çeker, çekilenleri tabloda işaretler, isterseniz sesli okur ve otomatik çeker. Kayıt yok.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "isPartOf": {"@type": "WebSite", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Sayılar gerçekten rastgele mi?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 1'den 90'a tüm sayılar tarayıcının güvenli rastgele üreticisiyle karıştırılır ve her sayı yalnızca bir kez çekilir."}}, {"@type": "Question", "name": "Çekilmiş sayıları nasıl takip ederim?", "acceptedAnswer": {"@type": "Answer", "text": "Ekrandaki tabloda çekilen sayılar renkli görünür, son sayı vurgulanır ve son çekilenler listelenir."}}, {"@type": "Question", "name": "Sesli okuma çalışmıyor, ne yapmalıyım?", "acceptedAnswer": {"@type": "Answer", "text": "Sesli okuma tarayıcınızın konuşma özelliğini kullanır. Telefonun sesini ve tarayıcının ses iznini kontrol edin; çalışmazsa sayılar yine ekranda görünür."}}, {"@type": "Question", "name": "Verilerim kaydediliyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Her şey tarayıcınızda çalışır; hesap gerekmez, hiçbir şey sunucuya gönderilmez."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Tombalings", "item": "https://nesimapps.com/tr/tombalings/"}, {"@type": "ListItem", "position": 3, "name": "Online tombala sayı çekici", "item": "https://nesimapps.com/tombala-sayi-cekici/"}]}]}</script>
+</head>
+<body>
+<main>
+  <nav class="crumbs noprint"><a href="/tr/">Nesim Apps</a> › <a href="/tr/tombalings/">Tombalings</a> › Tombala araçları</nav>
+  <h1>Online tombala sayı çekici</h1>
+  <p class="lead">1&#x27;den 90&#x27;a sayıları karışık sırayla çeker ve çekilenleri tabloda işaretler. «Sıradaki sayı»ya basın ya da otomatik çekimi açın; isterseniz sayıları sesli okur.</p>
+  <noscript><p>Bu araç JavaScript ile çalışır.</p></noscript>
+  
+  <section class="panel caller noprint" id="caller" data-caller>
+  
+  <div class="big idle" data-big>–</div>
+  <div class="hist" data-hist></div>
+  <div class="hint" data-hint></div>
+  <div class="row"><button class="bigbtn" data-next type="button">Sıradaki sayı</button></div>
+  <div class="row"><button class="alt" data-undo type="button">Geri al</button><button class="alt" data-reset type="button">Yeniden başla</button></div>
+  <div class="opts">
+    <label><input type="checkbox" data-auto> Otomatik çek
+      <select data-sec aria-label="saniyede bir"><option value="5">5</option><option value="8" selected>8</option><option value="12">12</option><option value="20">20</option></select> saniyede bir</label>
+    <label><input type="checkbox" data-speak> Sesli oku</label>
+    <span class="count" data-count></span>
+  </div>
+  <div class="board" data-board></div>
+</section>
+  <section class="panel cta noprint">
+    <img src="/tombalings/icon.png" alt="Tombalings" width="64" height="64">
+    <div class="t"><h2>Kartla uğraşmadan oynamak ister misiniz?</h2><p>Tombalings: Tombala ve Bingo, sevimli rakiplere karşı. Ücretsiz oynanır; gerçek para, bahis ya da ödül yoktur.</p></div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.tombalings.nesimapps&referrer=utm_source%3Dnesimapps.com%26utm_medium%3Dweb_tool%26utm_campaign%3Dtombala-sayi-cekici" data-cta rel="noopener">Google Play&#x27;de aç</a>
+  </section>
+  <section class="info noprint">
+    <h2>Tombala sayı çekici nasıl kullanılır?</h2>
+    <ol>
+    <li><b>Telefonu ya da bilgisayarı ortaya koyun;</b> oyuncular kartlarını önlerinde tutar (kartları <a href="/tombala-karti/">buradan yazdırabilirsiniz</a>).</li>
+    <li><b>«Sıradaki sayı»ya basın:</b> sayı büyük görünür, tabloda işaretlenir. Yanlış çekimi «Geri al» ile düzeltin.</li>
+    <li><b>Kolaylık için:</b> «Sesli oku»yu açın; sayılar yüksek sesle okunur. «Otomatik çek» seçili saniyede bir sayı çeker.</li>
+    <li><b>Oyun bitince</b> «Yeniden başla» ile sayılar yeniden karıştırılır.</li>
+    </ol>
+    <h2>Sık sorulan sorular</h2>
+  <h3>Sayılar gerçekten rastgele mi?</h3>
+  <p>Evet. 1'den 90'a tüm sayılar tarayıcının güvenli rastgele üreticisiyle karıştırılır ve her sayı yalnızca bir kez çekilir.</p>
+  <h3>Çekilmiş sayıları nasıl takip ederim?</h3>
+  <p>Ekrandaki tabloda çekilen sayılar renkli görünür, son sayı vurgulanır ve son çekilenler listelenir.</p>
+  <h3>Sesli okuma çalışmıyor, ne yapmalıyım?</h3>
+  <p>Sesli okuma tarayıcınızın konuşma özelliğini kullanır. Telefonun sesini ve tarayıcının ses iznini kontrol edin; çalışmazsa sayılar yine ekranda görünür.</p>
+  <h3>Verilerim kaydediliyor mu?</h3>
+  <p>Hayır. Her şey tarayıcınızda çalışır; hesap gerekmez, hiçbir şey sunucuya gönderilmez.</p>
+    <p>Kart yazdırmak için: <a href="/tombala-karti/">Tombala kartı oluştur ve yazdır</a></p>
+  </section>
+  <footer class="noprint"><p>Yalnızca eğlence ve aile/arkadaş etkinlikleri içindir; bahis ve gerçek parayla ilgisi yoktur. Veriler tarayıcıdan çıkmaz. · <a href="/site-privacy.html">Gizlilik</a></p></footer>
+</main>
+<script src="/tombala-arac.js?v=1"></script>
+<script>
+TombalaArac.mountCaller(document.getElementById("caller"), 90, {"tool": "tombala-sayi-cekici", "lang": "tr-TR", "prev": "Önceki:", "start": "Başlamak için «Sıradaki sayı»ya basın (ya da boşluk tuşuna).", "keys": "Boşluk veya Enter ile sıradaki sayıyı çekin.", "done": "Tüm sayılar çekildi.", "reset": "Yeniden başla", "resetSure": "Emin misiniz? Tekrar dokunun"});
+document.querySelectorAll("[data-cta]").forEach(function(a){a.addEventListener("click",function(){if(window.gtag)window.gtag("event","tombala_tool_cta",{tool:"tombala-sayi-cekici"})})});
+</script>
+<script defer src="/analytics.js?v=5"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

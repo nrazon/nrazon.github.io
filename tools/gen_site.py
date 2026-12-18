@@ -907,6 +907,13 @@ def build_apps():
                     "es": "Bellvault es para adultos (18+) y solo para entretenimiento. Usa fichas de juego gratis: sin dinero real, sin premios, sin venta de fichas. Las fichas no tienen valor ni se pueden canjear. Jugar aquí no dice nada sobre el éxito en juegos de azar reales.",
                     "pt": "Bellvault é para adultos (18+) e apenas para diversão. Usa fichas de jogo grátis: sem dinheiro real, sem prêmios, sem venda de fichas. As fichas não têm valor e não podem ser trocadas. Jogar aqui não diz nada sobre sucesso em jogos de azar reais.",
                 }
+            if slug == "tombalings":  # tombala/bingo web araclari (18.12.2026)
+                cfg["note"] = {
+                    "en": 'Free web tools: <a href="/tambola-ticket-generator/">printable tambola (housie) tickets</a>, <a href="/tambola-number-caller/">online number caller</a> and <a href="/bingo-card-generator/">75-ball bingo cards</a>. Nothing is stored on a server.',
+                    "tr": 'Ücretsiz web araçları: <a href="/tombala-karti/">tombala kartı oluştur ve yazdır</a> ve <a href="/tombala-sayi-cekici/">online tombala sayı çekici</a>. Hiçbir şey sunucuda saklanmaz.',
+                    "es": 'Herramientas web gratis (en inglés): <a href="/tambola-ticket-generator/">cartones de tómbola para imprimir</a>, <a href="/tambola-number-caller/">cantador de números online</a> y <a href="/bingo-card-generator/">cartones de bingo de 75 bolas</a>. Nada se guarda en un servidor.',
+                    "pt": 'Ferramentas web grátis (em inglês): <a href="/tambola-ticket-generator/">cartelas de tômbola para imprimir</a>, <a href="/tambola-number-caller/">sorteador de números online</a> e <a href="/bingo-card-generator/">cartelas de bingo de 75 bolas</a>. Nada é guardado em servidor.',
+                }
             if slug == "snowlings":  # yilbasi cekilisi web araci (16.11.2026)
                 cfg["note"] = {
                     "en": 'Free web tool: <a href="/secret-santa/">online Secret Santa draw</a> (names, exclusions, private WhatsApp links; nothing is stored on a server).',

@@ -1472,7 +1472,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/blog/where-earthquake-data-comes-from/": {
-  "hash": "5ba91b9277f7ca7b55dc1ce142de694c",
+  "hash": "dd18f1c667179da92f2704cf1c3aee5c",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/blog/why-my-app-store-link-returned-404-and-the-page-showed-2018-screenshots/": {
@@ -1804,7 +1804,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/es/tombalings/": {
-  "hash": "89503ffc5de44e349956e77040598eb8",
+  "hash": "d52ea351222342559c613aafb2d8bae4",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/es/whereami/": {
@@ -2280,7 +2280,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/pt/tombalings/": {
-  "hash": "d3a8eb1119d183d527bedbea94360ff2",
+  "hash": "313420a45cacd109ab28fda5a28331d6",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/pt/whereami/": {
@@ -2308,7 +2308,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tombalings/": {
-  "hash": "7b0425c6643c8c898376ece039c185d6",
+  "hash": "c07808da96def0f4a5938c8c35273417",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/": {
@@ -2512,7 +2512,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/tombalings/": {
-  "hash": "c918a0969aaeb64c279353eb1a9d3def",
+  "hash": "5457619c33eed301ac9918fa161cce43",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/whereami/": {
@@ -3244,7 +3244,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/blog/turn-based-maze-with-monsters-300-levels-checked-by-a-solver/": {
-  "hash": "c27e95e52633fba75b68d69f106f934d",
+  "hash": "afea873781d2326ca580835db335df06",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/": {
@@ -3252,7 +3252,7 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/": {
-  "hash": "facf925c54305fb92d42db89457a815f",
+  "hash": "4a00d6a3b7ee6ed31089941ae7f91773",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/es/blog/como-organizar-una-noche-de-tombola-en-casa-guia-del-organizador/": {
@@ -4885,6 +4885,26 @@
  },
  "https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/": {
   "hash": "a1b3e17e504aa2c1c4700bae243c67ba",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/bingo-card-generator/": {
+  "hash": "f4fe44d9a83b7e0c3c9b14646ccf3404",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tambola-number-caller/": {
+  "hash": "e10ee74199b9dd3c68b5aa72547fcfd6",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tambola-ticket-generator/": {
+  "hash": "21f4455062c2b2128f5fe5b7e81d8bfb",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tombala-karti/": {
+  "hash": "da695783706241add9e1608c1762df8a",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tombala-sayi-cekici/": {
+  "hash": "b67a147feb4229f1f258e23aadffbf7c",
   "date": "2026-12-18"
  }
 }

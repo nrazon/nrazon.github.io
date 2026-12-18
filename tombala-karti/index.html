@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tombala kartı oluştur ve yazdır (ücretsiz, 6&#x27;lı set) | Tombalings</title>
+<meta name="description" content="Ücretsiz tombala kartı oluşturucu: 1&#x27;den 90&#x27;a tüm sayıları içeren 6&#x27;lı kart takımları üretin, A4&#x27;e yazdırın. Kayıt yok, veriler tarayıcıdan çıkmaz.">
+<link rel="canonical" href="https://nesimapps.com/tombala-karti/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-ticket-generator/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-karti/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-ticket-generator/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Tombala kartı oluştur ve yazdır">
+<meta property="og:description" content="6&#x27;lı tombala kart takımları üret, yazdır. Ücretsiz, kayıt yok.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nesimapps.com/tombala-karti/">
+<meta property="og:image" content="https://nesimapps.com/tombalings/icon.png">
+<style>
+:root{--bg:#FFF7E8;--card:#FFFFFF;--text:#2B1A12;--dim:#6C5A4E;--red:#C8372A;--gold:#E8A93A;--line:#E6D6BC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:14px 16px 56px}
+a{color:var(--red)}
+.crumbs{font-size:14px;color:var(--dim);margin:4px 0 8px}.crumbs a{color:var(--dim)}
+h1{font-size:clamp(26px,5.5vw,38px);margin:6px 0 8px;line-height:1.12}
+p.lead{color:var(--dim);margin:0 0 16px;font-size:17px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 2px 10px rgba(120,70,30,.06)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.ctl label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+.ctl .f{flex:1;min-width:180px}.ctl .n{flex:0 0 150px}
+input[type=text],input[type=number],select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--text);font:inherit}
+button{border:0;border-radius:14px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;color:#fff;background:var(--red)}
+button:disabled{opacity:.45;cursor:default}
+button.alt{background:#F1E3C8;color:var(--text)}
+button.bigbtn{font-size:20px;padding:16px 26px}
+.info-line{color:var(--dim);font-size:14px;margin:10px 0 0}
+.sheet{margin:16px 0}.sheet-h{font-size:15px;color:var(--dim);margin:0 0 6px;font-weight:600}
+.tickets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.tickets{grid-template-columns:1fr}}
+.ticket{background:#fff;border:2px solid var(--red);border-radius:10px;padding:6px 6px 8px;break-inside:avoid}
+.t-head{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--red);padding:0 4px 4px}.t-head span{color:var(--dim)}
+.t-grid{display:grid;grid-template-columns:repeat(9,1fr);border:1px solid var(--red)}
+.t-grid .c{aspect-ratio:1/1.05;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(14px,3.2vw,22px);border:1px solid #E7BDB6}
+.t-grid .c.e{background:repeating-linear-gradient(135deg,#FBE9E5 0 5px,#fff 5px 10px)}
+.b-grid{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--red)}
+.b-grid .c{aspect-ratio:1/0.85;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(15px,3.5vw,24px);border:1px solid #E7BDB6}
+.b-grid .c.h{background:var(--red);color:#fff;aspect-ratio:auto;padding:4px 0;font-size:18px}.b-grid .c.free{background:#FFE9B8;font-size:12px;color:var(--dim)}
+.bingos{grid-template-columns:repeat(2,1fr)}
+.caller{text-align:center}
+.big{font-size:clamp(70px,22vw,150px);font-weight:800;line-height:1;margin:6px 0;color:var(--red);min-height:1.05em}.big.idle{color:#E0CDB0;font-size:clamp(50px,14vw,90px)}
+.hist{color:var(--dim);min-height:1.5em;font-size:15px}.hint{color:var(--dim);font-size:14px;min-height:1.4em}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0}
+.opts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;color:var(--dim);font-size:15px}
+.opts label{display:flex;gap:6px;align-items:center}.opts select{width:auto;padding:6px 8px}
+.count{font-weight:700;color:var(--text)}
+.board{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:12px}
+.board.b75{grid-template-columns:repeat(15,minmax(0,1fr))}
+.bc{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#F4E9D4;color:#8B7B6C;font-weight:700;font-size:clamp(11px,2.4vw,16px)}
+.bc.on{background:var(--red);color:#fff}.bc.now{background:var(--gold);color:#2B1A12;outline:3px solid var(--red)}
+.cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-color:var(--gold);background:#FFF1D1}
+.cta img{width:64px;height:64px;border-radius:14px}.cta .t{flex:1;min-width:200px}.cta h2{margin:0 0 2px;font-size:18px}.cta p{margin:0;color:var(--dim);font-size:14px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:11px 18px}
+.info{color:var(--dim);margin-top:26px}.info h2{color:var(--text);font-size:21px;margin:22px 0 8px}.info h3{color:var(--text);font-size:16px;margin:14px 0 4px}.info p,.info li{margin:4px 0}
+footer{margin-top:28px;color:var(--dim);font-size:13px}footer a{color:var(--dim)}
+@media print{
+  body{background:#fff}.noprint,.crumbs,h1,p.lead,.info,footer,.cta{display:none!important}
+  main{max-width:none;padding:0}.sheet{page-break-after:always;margin:0}.sheet:last-child{page-break-after:auto}
+  .sheet-h{font-size:13px;color:#000}.tickets{gap:8mm}.ticket{border:1.5px solid #000}.t-head{color:#000}.t-grid,.b-grid{border-color:#000}
+  .t-grid .c,.b-grid .c{border-color:#555;color:#000}.t-grid .c{height:12mm;aspect-ratio:auto;font-size:15pt}.t-grid .c.e{background:repeating-linear-gradient(135deg,#ddd 0 1.5mm,#fff 1.5mm 3mm)}
+  .b-grid .c{height:15mm;aspect-ratio:auto;font-size:17pt}.b-grid .c.h{background:#000;color:#fff;height:auto}.b-grid .c.free{background:#eee}
+  .tickets{grid-template-columns:repeat(2,1fr)!important}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Tombala kartı oluşturucu", "url": "https://nesimapps.com/tombala-karti/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "tr", "description": "Ücretsiz tombala kartı oluşturucu: 1'den 90'a tüm sayıları içeren 6'lı kart takımları üretin, A4'e yazdırın. Kayıt yok, veriler tarayıcıdan çıkmaz.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}, "isPartOf": {"@type": "WebSite", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bir tombala kartında kaç sayı olur?", "acceptedAnswer": {"@type": "Answer", "text": "15 sayı: 3 satır, her satırda 5 sayı ve 9 sütun. Sütunlar 1-9, 10-19, 20-29 ... 80-90 aralıklarına ayrılır ve her sütunda 1 ile 3 arasında sayı bulunur."}}, {"@type": "Question", "name": "«6'lı set» ne demek?", "acceptedAnswer": {"@type": "Answer", "text": "Altı kartın birlikte 1'den 90'a tüm sayıları tam bir kez içermesi. Çekilen her sayı sette tek bir kartta bulunur; böylece dağıtım adil olur ve iki oyuncunun aynı kartı alması engellenir."}}, {"@type": "Question", "name": "Kartları nasıl yazdırırım?", "acceptedAnswer": {"@type": "Answer", "text": "«Kartları üret»e, ardından «Yazdır»a basın. Her set bir A4 sayfasına sığar. Çizgiler siyah-beyaz yazıcıda da okunur; arka plan rengi yazdırmak gerekmez."}}, {"@type": "Question", "name": "Tombala oyununun kuralları neler?", "acceptedAnswer": {"@type": "Answer", "text": "Önce çinko (bir satırı tamamlayan), sonra ikinci çinko ve en son tombala (15 sayının tamamı) kazanılır. Ayrıntılı anlatım: Tombala nasıl oynanır."}}, {"@type": "Question", "name": "Ücretsiz mi? Verilerim kaydediliyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Tamamen ücretsiz, hesap gerekmez. Kartlar tarayıcınızda üretilir; hiçbir şey sunucuya gönderilmez ve saklanmaz."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nesim Apps", "item": "https://nesimapps.com/tr/"}, {"@type": "ListItem", "position": 2, "name": "Tombalings", "item": "https://nesimapps.com/tr/tombalings/"}, {"@type": "ListItem", "position": 3, "name": "Tombala kartı oluştur ve yazdır", "item": "https://nesimapps.com/tombala-karti/"}]}]}</script>
+</head>
+<body>
+<main>
+  <nav class="crumbs noprint"><a href="/tr/">Nesim Apps</a> › <a href="/tr/tombalings/">Tombalings</a> › Tombala araçları</nav>
+  <h1>Tombala kartı oluştur ve yazdır</h1>
+  <p class="lead">Her set 6 karttan oluşur ve 1&#x27;den 90&#x27;a kadar her sayı sette tam bir kez geçer. Etkinlik adını yazın, kaç set istediğinizi seçin, yazdırın.</p>
+  <noscript><p>Bu araç JavaScript ile çalışır.</p></noscript>
+  <section class="panel noprint" id="cards" data-cards>
+  <div class="ctl">
+    <div class="f"><label for="nm">Etkinlik adı (isteğe bağlı)</label><input type="text" id="nm" data-name maxlength="40" placeholder="Tombala"></div>
+    <div class="n"><label for="st">Set sayısı (her set 6 kart)</label><input type="number" id="st" data-sets min="1" max="10" value="1"></div>
+    <button data-go type="button">Kartları üret</button>
+    <button class="alt" data-print type="button" disabled>Yazdır</button>
+  </div>
+  <p class="info-line" data-info></p>
+</section>
+<div data-out></div>
+  
+  <section class="panel cta noprint">
+    <img src="/tombalings/icon.png" alt="Tombalings" width="64" height="64">
+    <div class="t"><h2>Kartla uğraşmadan oynamak ister misiniz?</h2><p>Tombalings: Tombala ve Bingo, sevimli rakiplere karşı. Ücretsiz oynanır; gerçek para, bahis ya da ödül yoktur.</p></div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.tombalings.nesimapps&referrer=utm_source%3Dnesimapps.com%26utm_medium%3Dweb_tool%26utm_campaign%3Dtombala-karti" data-cta rel="noopener">Google Play&#x27;de aç</a>
+  </section>
+  <section class="info noprint">
+    <h2>Tombala kartı nasıl oluşturulur ve yazdırılır?</h2>
+    <ol>
+    <li><b>Etkinlik adını yazın</b> (örneğin "Yılbaşı Tombalası"); her kartın üstünde görünür.</li>
+    <li><b>Set sayısını seçin:</b> her set 6 kart içerir. Kalabalık için birkaç set üretin.</li>
+    <li><b>«Kartları üret»e basın,</b> sonra «Yazdır»a dokunun. Her set bir A4 sayfasıdır; tarayıcı yazdırma penceresinden PDF olarak da kaydedebilirsiniz.</li>
+    <li><b>Sayıları çekmek için</b> <a href="/tombala-sayi-cekici/">online tombala sayı çekiciyi</a> kullanın.</li>
+    </ol>
+    <h2>Sık sorulan sorular</h2>
+  <h3>Bir tombala kartında kaç sayı olur?</h3>
+  <p>15 sayı: 3 satır, her satırda 5 sayı ve 9 sütun. Sütunlar 1-9, 10-19, 20-29 ... 80-90 aralıklarına ayrılır ve her sütunda 1 ile 3 arasında sayı bulunur.</p>
+  <h3>«6&#x27;lı set» ne demek?</h3>
+  <p>Altı kartın birlikte 1'den 90'a tüm sayıları tam bir kez içermesi. Çekilen her sayı sette tek bir kartta bulunur; böylece dağıtım adil olur ve iki oyuncunun aynı kartı alması engellenir.</p>
+  <h3>Kartları nasıl yazdırırım?</h3>
+  <p>«Kartları üret»e, ardından «Yazdır»a basın. Her set bir A4 sayfasına sığar. Çizgiler siyah-beyaz yazıcıda da okunur; arka plan rengi yazdırmak gerekmez.</p>
+  <h3>Tombala oyununun kuralları neler?</h3>
+  <p>Önce çinko (bir satırı tamamlayan), sonra ikinci çinko ve en son tombala (15 sayının tamamı) kazanılır. Ayrıntılı anlatım: <a href="/tr/rehber/tombala-nasil-oynanir-kurallar-ve-ipuclari/">Tombala nasıl oynanır</a>.</p>
+  <h3>Ücretsiz mi? Verilerim kaydediliyor mu?</h3>
+  <p>Tamamen ücretsiz, hesap gerekmez. Kartlar tarayıcınızda üretilir; hiçbir şey sunucuya gönderilmez ve saklanmaz.</p>
+    <p>Sayı çekmek için: <a href="/tombala-sayi-cekici/">Online tombala sayı çekici</a></p>
+  </section>
+  <footer class="noprint"><p>Yalnızca eğlence ve aile/arkadaş etkinlikleri içindir; bahis ve gerçek parayla ilgisi yoktur. Veriler tarayıcıdan çıkmaz. · <a href="/site-privacy.html">Gizlilik</a></p></footer>
+</main>
+<script src="/tombala-arac.js?v=1"></script>
+<script>
+TombalaArac.mountCards(document.querySelector("[data-cards]").parentNode, "tombala", {"tool": "tombala-karti", "defaultTitle": "Tombala", "card": "Kart", "set": "Set", "made": "{n} kart üretildi. Yazdırmak için «Yazdır»a basın; her set bir A4 sayfasına sığar."});
+document.querySelectorAll("[data-cta]").forEach(function(a){a.addEventListener("click",function(){if(window.gtag)window.gtag("event","tombala_tool_cta",{tool:"tombala-karti"})})});
+</script>
+<script defer src="/analytics.js?v=5"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bafd8267d00847e096b7e6d5f3d11d62"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

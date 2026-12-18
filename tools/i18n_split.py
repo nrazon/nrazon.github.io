@@ -28,7 +28,7 @@ LANGS = ["en", "tr", "es", "pt", "fr"]
 LABEL = {"tr": "TR", "en": "EN", "es": "ES", "pt": "PT", "fr": "FR"}
 OGLOC = {"en": "en_US", "tr": "tr_TR", "es": "es_ES", "pt": "pt_BR", "fr": "fr_CA"}
 SC_DEVTOOLS = {"en": "/devtools/", "tr": "/devtools/tr/", "es": "/devtools/es/", "pt": "/devtools/pt/", "fr": "/devtools/"}
-SKIP_DIRS = {"tools", "qr", "go", "badges", "node_modules", ".git", ".github", "playreports", "tr", "es", "pt", "fr", "guides", "rehber", "guias", "blog", "yazilar", "cekilis", "secret-santa", "amigo-invisible", "amigo-secreto", "devtools"}
+SKIP_DIRS = {"tools", "qr", "go", "badges", "node_modules", ".git", ".github", "playreports", "tr", "es", "pt", "fr", "guides", "rehber", "guias", "blog", "yazilar", "cekilis", "secret-santa", "amigo-invisible", "amigo-secreto", "devtools", "tombala-karti", "tombala-sayi-cekici", "tambola-ticket-generator", "tambola-number-caller", "bingo-card-generator"}
 SOCIAL = ["https://x.com/nrazon", "https://www.linkedin.com/in/nesimrazon/", "https://play.google.com/store/apps/dev?id=4632277715794688965"]
 
 SUFFIX = {
@@ -458,6 +458,17 @@ def write_sitemap(lastmod, today):
         p = os.path.join(G, d, "index.html")
         if os.path.exists(p):
             entries.append({"url": loc[l], "hash": hashlib.md5(read(p).encode("utf-8")).hexdigest(), "loc": loc, "default": "en"})
+    # Tombala/Bingo araclari (gen_tombala_araclari.py yazar; i18n_split'e GIRMEZ, 18.12.2026): tr<->en ciftleri hreflang'li, bingo yalniz EN
+    sys.path.insert(0, TOOLS)
+    from gen_tombala_araclari import PAGES as TB_PAGES
+    for slug, lang, kind, peer in TB_PAGES:
+        p = os.path.join(G, slug, "index.html")
+        if not os.path.exists(p):
+            continue
+        loc = {lang: f"{BASE}/{slug}/"}
+        if peer:
+            loc["en" if lang == "tr" else "tr"] = f"{BASE}/{peer}/"
+        entries.append({"url": loc[lang], "hash": hashlib.md5(read(p).encode("utf-8")).hexdigest(), "loc": loc, "default": "en" if "en" in loc else lang})
     # Dev Tools (gen_devtools.py yazar; i18n_split'e GIRMEZ): ana sayfa + her arac, 4 dil
     dt_root = os.path.join(G, "devtools")
     dt_dirs = {"en": "devtools", "tr": "devtools/tr", "es": "devtools/es", "pt": "devtools/pt"}

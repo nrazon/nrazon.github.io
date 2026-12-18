@@ -25,6 +25,7 @@ run(os.path.join(T, "gen_covers.py"))  # blog kapakları (var olan atlanır; --f
 if os.path.exists(os.path.join(T, "gen_blog.py")):
     run(os.path.join(T, "gen_blog.py"))
 run(os.path.join(T, "gen_cekilis.py"))  # sitemap'ten önce
+run(os.path.join(T, "gen_tombala_araclari.py"))  # tombala/bingo araçları (18.12.2026), sitemap'ten önce
 run(os.path.join(T, "gen_devtools.py"))  # Dev Tools (gizli, noindex; yalniz devtools/*.html yazar, 13.12.2026)
 run(os.path.join(T, "i18n_split.py"))
 run(os.path.join(T, "inject_cf_beacon.py"))  # Cloudflare Web Analytics: HER sayfa, dil ayirmadan SONRA (9.12.2026)

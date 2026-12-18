@@ -73,6 +73,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/bellvault/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/bingo-card-generator/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://nesimapps.com/blog/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/blog/"/>
@@ -5980,6 +5984,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tablelings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tambola-number-caller/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-number-caller/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-sayi-cekici/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-number-caller/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tambola-ticket-generator/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-ticket-generator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-karti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-ticket-generator/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tictactoe/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tictactoe/"/>
@@ -5996,6 +6014,20 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/tilelings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/tilelings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tilelings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tombala-karti/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-ticket-generator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-karti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-ticket-generator/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tombala-sayi-cekici/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/tambola-number-caller/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tombala-sayi-cekici/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/tambola-number-caller/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tombalings/</loc>
