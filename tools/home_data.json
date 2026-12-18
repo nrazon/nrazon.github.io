@@ -1,5 +1,27 @@
 [
  {
+  "slug": "okeylings",
+  "cat": "games",
+  "shelf": "cards",
+  "icon": "okeylings/icon.png",
+  "names": {
+   "tr": "Okeylings",
+   "en": "Okeylings",
+   "es": "Okeylings",
+   "pt": "Okeylings"
+  },
+  "tint": "#2F5D8A",
+  "pkg": "com.okeylings.nesimapps",
+  "desc": {
+   "tr": "Klasik Okey ve 101 Okey tek masada: yüzleri ve adları olan üç sevimli rakibe karşı oyna. Google Play'de çok yakında.",
+   "en": "Classic Okey and 101 Okey at one cozy table, against three friendly rivals with faces and names. Coming soon to Google Play.",
+   "es": "Okey clásico y Okey 101 en una misma mesa, contra tres rivales simpáticos con cara y nombre. Próximamente en Google Play.",
+   "pt": "Okey clássico e Okey 101 na mesma mesa, contra três rivais simpáticos com rosto e nome. Em breve no Google Play."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "snorelings",
   "cat": "games",
   "shelf": "puzzle",
