@@ -1,0 +1,275 @@
+{
+ "v": 1,
+ "games": [
+  {
+   "key": "tombalings",
+   "name": "Tombalings",
+   "pkg": "com.tombalings.nesimapps",
+   "icon": "icons/tombalings.png",
+   "tr": "Tombala ve Bingo sevimli rakiplere karşı: sayıları işaretle, çinko ve tombalayı ilk sen yap. Gerçek para yok.",
+   "en": "Tombala and Bingo against cute rivals: mark your numbers and call the line and the full house first. No real money.",
+   "es": "Tómbola y Bingo contra rivales simpáticos: marca tus números y canta línea y bingo antes que nadie. Sin dinero real.",
+   "pt": "Tômbola e Bingo contra rivais fofos: marque seus números e cante a linha e a cartela cheia primeiro. Sem dinheiro real."
+  },
+  {
+   "key": "okeylings",
+   "name": "Okeylings",
+   "pkg": "com.okeylings.nesimapps",
+   "icon": "icons/okeylings.png",
+   "tr": "Klasik Okey ve 101 Okey tek masada: yüzleri ve adları olan üç sevimli rakibe karşı oyna.",
+   "en": "Classic Okey and 101 Okey at one cozy table, against three friendly rivals with faces and names.",
+   "es": "Okey clásico y Okey 101 en una misma mesa, contra tres rivales simpáticos con cara y nombre.",
+   "pt": "Okey clássico e Okey 101 na mesma mesa, contra três rivais simpáticos com rosto e nome."
+  },
+  {
+   "key": "snorelings",
+   "name": "Snorelings",
+   "pkg": "com.snorelings.nesimapps",
+   "icon": "icons/snorelings.png",
+   "tr": "Uyuyan hayvanlarla tahmin gerektirmeyen mayın tarlası: horlamaları say, kimseyi uyandırma.",
+   "en": "A cozy no-guess minesweeper with sleeping animals: count the snores and don't wake anyone.",
+   "es": "Un buscaminas tierno y sin adivinar con animalitos dormidos: cuenta los ronquidos y no despiertes a nadie.",
+   "pt": "Um campo minado fofo e sem chute com bichinhos dormindo: conte os roncos e não acorde ninguém."
+  },
+  {
+   "key": "tablelings",
+   "name": "Tablelings",
+   "pkg": "com.tablelings.nesimapps",
+   "icon": "icons/tablelings.png",
+   "tr": "Tavla, dama, pişti ve Kızma Birader tek kutuda; sevimli peluş rakiplere karşı oyna.",
+   "en": "Backgammon, checkers, Ludo and the Turkish card game Pishti in one cozy box, against cute plush rivals.",
+   "es": "Backgammon, damas, ludo y Pishti, el juego de cartas turco, en una sola caja contra adorables rivales de peluche.",
+   "pt": "Gamão, damas, ludo e Pishti, o jogo de cartas turco, numa só caixa contra rivais de pelúcia fofos."
+  },
+  {
+   "key": "knotlings",
+   "name": "Knotlings",
+   "pkg": "com.knotlings.nesimapps",
+   "icon": "icons/knotlings.png",
+   "tr": "Sevimli Knotling'leri sürükle, ipleri çöz: 20 dünyada 300 rahatlatıcı bulmaca.",
+   "en": "Drag the cute Knotlings and untangle the ropes: 300 relaxing puzzles in 20 worlds.",
+   "es": "Arrastra a los adorables Knotlings y desenreda las cuerdas: 300 puzles relajantes en 20 mundos.",
+   "pt": "Arraste os Knotlings fofos e desembarace as cordas: 300 quebra-cabeças relaxantes em 20 mundos."
+  },
+  {
+   "key": "dioralings",
+   "name": "Dioralings",
+   "pkg": "com.dioralings.nesimapps",
+   "icon": "icons/dioralings.png",
+   "tr": "Minik sevimli dünyalarda gizli farkları bul ya da aynı sahneden yapboz kur; her gün yeni bir set.",
+   "en": "Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.",
+   "es": "Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.",
+   "pt": "Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário."
+  },
+  {
+   "key": "pinlings",
+   "name": "Pinlings",
+   "pkg": "com.pinlings.nesimapps",
+   "icon": "icons/pinlings.png",
+   "tr": "Sevimli lobut karakterleriyle neon bowling: üç salonda rakipleri yen, günlük bulmacayı çöz.",
+   "en": "Neon bowling with cute pin characters: beat rivals across three lanes and solve the daily puzzle.",
+   "es": "Bolos de neón con adorables bolos con carita: vence a rivales en tres salones y resuelve el puzle diario.",
+   "pt": "Boliche neon com pinos fofos: vença rivais em três salões e resolva o quebra-cabeça diário."
+  },
+  {
+   "key": "cuelings",
+   "name": "Cuelings",
+   "pkg": "com.cuelings.nesimapps",
+   "icon": "icons/cuelings.png",
+   "tr": "Sevimli bilardo topları: altı salonda 18 maç kazan, günlük bulmaca masasını en az vuruşta temizle.",
+   "en": "Cute pool-ball characters: win 18 matches across six salons and clear the daily puzzle table in as few shots as you can.",
+   "es": "Bolas de billar adorables: gana 18 partidas en seis salones y limpia la mesa-puzle diaria con los menos tiros.",
+   "pt": "Bolinhas de sinuca fofas: vença 18 partidas em seis salões e limpe a mesa-quebra-cabeça diária com poucas tacadas."
+  },
+  {
+   "key": "holelings",
+   "name": "Holelings",
+   "pkg": "com.holelings.nesimapps",
+   "icon": "icons/holelings.png",
+   "tr": "Geri çek, bırak, deliğe sok! 14 parkur, 126 delik, günlük delik; süre yok, can yok.",
+   "en": "Pull back, let go and sink it! 14 courses, 126 holes and a daily hole; no timer, no lives.",
+   "es": "¡Tira hacia atrás, suelta y mete la bola! 14 campos, 126 hoyos y un hoyo del día; sin tiempo ni vidas.",
+   "pt": "Puxe, solte e acerte o buraco! 14 campos, 126 buracos e um buraco do dia; sem tempo nem vidas."
+  },
+  {
+   "key": "plonklings",
+   "name": "Plonklings",
+   "pkg": "com.plonklings.nesimapps",
+   "icon": "icons/plonklings.png",
+   "tr": "Topu zıplat, jöle tuğlaları patlat, her duvarın arkasındaki resmi ortaya çıkar!",
+   "en": "Bounce the ball, pop jelly bricks and reveal a painted picture in every wall!",
+   "es": "¡Rebota la bola, revienta ladrillos de gelatina y descubre una imagen pintada en cada muro!",
+   "pt": "Rebata a bola, estoure tijolos de gelatina e revele uma imagem pintada em cada muro!"
+  },
+  {
+   "key": "flipperlings",
+   "name": "Flipperlings",
+   "pkg": "com.flipperlings.nesimapps",
+   "icon": "icons/flipperlings.png",
+   "tr": "Sevimli karakterlerle dolu 14 eğlenceli pinball masasında zıpla, puan topla!",
+   "en": "Flip, bounce and score on 14 playful pinball tables full of cute characters!",
+   "es": "¡Rebota y suma puntos en 14 mesas de pinball llenas de personajes simpáticos!",
+   "pt": "Role, bata e some pontos em 14 mesas de pinball cheias de personagens fofos!"
+  },
+  {
+   "key": "pathkins",
+   "name": "Pathkins",
+   "pkg": "com.pathkins.nesimapps",
+   "icon": "icons/pathkins.png",
+   "tr": "Gerçek adımların minik yoldaşını yürütür: keşfet, dost edin, kampını kur.",
+   "en": "Your real steps move a tiny explorer. Find things, hatch friends, build a camp.",
+   "es": "Tus pasos reales mueven a un pequeño explorador: descubre, haz amigos y acampa.",
+   "pt": "Seus passos reais movem um pequeno explorador: descubra, faça amigos e acampe."
+  },
+  {
+   "key": "lumisprigs",
+   "name": "Lumisprigs",
+   "pkg": "com.lumisprigs.nesimapps",
+   "icon": "icons/lumisprigs.png",
+   "tr": "Sevimli parçaları birleştir, zincir kur ve altı uçan adayı süsle.",
+   "en": "Merge cute pieces, chain big combos and decorate six floating islands.",
+   "es": "Une piezas adorables, encadena combos y decora seis islas flotantes.",
+   "pt": "Junte peças fofas, faça combos em cadeia e decore seis ilhas flutuantes."
+  },
+  {
+   "key": "flowlings",
+   "name": "Flowlings",
+   "pkg": "com.flowlings.nesimapps",
+   "icon": "icons/flowlings.png",
+   "tr": "Boru döşe, uykulu bitki dostlara enerji ulaştır, çiçek açışlarını izle.",
+   "en": "Lay pipes, bring energy to sleepy plant pals and watch them bloom.",
+   "es": "Tiende tuberías, lleva energía a plantitas dormidas y mira cómo florecen.",
+   "pt": "Coloque os canos, leve energia às plantinhas dorminhocas e veja-as florescer."
+  },
+  {
+   "key": "slinglings",
+   "name": "Slinglings",
+   "pkg": "com.slinglings.nesimapps",
+   "icon": "icons/slinglings.png",
+   "tr": "Sevimli postacıları uzayda fırlat, gezegenlerin çevresinden kavisli atışlarla postayı teslim et!",
+   "en": "Sling cute couriers through space, bend shots around planets, deliver the mail!",
+   "es": "Lanza carteros adorables por el espacio y entrega el correo con tiros curvos alrededor de los planetas.",
+   "pt": "Lance carteiros fofos pelo espaço e entregue a correspondência com tiros curvos ao redor dos planetas!"
+  },
+  {
+   "key": "snowlings",
+   "name": "Snowlings",
+   "pkg": "com.snowlings.nesimapps",
+   "icon": "icons/snowlings.png",
+   "tr": "Yılbaşı kış takvimi: Aralık'ta her gün yeni bir kapı, 6 kış bulmaca oyunu, tebrik kartları ve yeni yıl geri sayımı.",
+   "en": "A winter calendar for December: a new door every day, 6 winter puzzle games, greeting cards and a New Year countdown.",
+   "es": "Un calendario de invierno para diciembre: una puerta nueva cada día, 6 juegos de puzles, tarjetas y cuenta atrás de Año Nuevo.",
+   "pt": "Um calendário de inverno para dezembro: uma porta nova por dia, 6 jogos de quebra-cabeça, cartões e contagem regressiva do Ano Novo."
+  },
+  {
+   "key": "pentolings",
+   "name": "Pentolings",
+   "pkg": "com.pentolings.nesimapps",
+   "icon": "icons/pentolings.png",
+   "tr": "Parçaları şekle döşe, renkleri patlat: tek uygulamada iki sevimli bulmaca. 150 bölüm.",
+   "en": "Fit the pieces, pop the colours: two cute puzzle games in one. 150 levels.",
+   "es": "Encaja las piezas, explota los colores: dos puzles adorables en uno. 150 niveles.",
+   "pt": "Encaixe as peças, estoure as cores: dois quebra-cabeças fofos em um. 150 níveis."
+  },
+  {
+   "key": "nudgelings",
+   "name": "Nudgelings",
+   "pkg": "com.nudgelings.nesimapps",
+   "icon": "icons/nudgelings.png",
+   "tr": "Araçları kaydır, kristalleri it: tek uygulamada iki sevimli bulmaca. 400 bölüm.",
+   "en": "Slide the pods, push the crystals: two cute puzzle games in one. 400 levels.",
+   "es": "Desliza las cápsulas, empuja los cristales: dos puzles adorables en uno. 400 niveles.",
+   "pt": "Deslize as cápsulas, empurre os cristais: dois quebra-cabeças fofos em um. 400 níveis."
+  },
+  {
+   "key": "grumblings",
+   "name": "Grumblings",
+   "pkg": "com.grumblings.nesimapps",
+   "icon": "icons/grumblings.png",
+   "tr": "Huysuz canavarı kandır: 300 sıra tabanlı labirent bulmacası. Günlük meydan okuma.",
+   "en": "Outsmart a grumpy monster in 300 turn-based maze puzzles. Daily challenge.",
+   "es": "Engaña a un monstruo gruñón en 300 puzles de laberinto por turnos. Reto diario.",
+   "pt": "Engane um monstro rabugento em 300 quebra-cabeças de labirinto por turnos. Desafio diário."
+  },
+  {
+   "key": "tilelings",
+   "name": "Tilelings",
+   "pkg": "com.tilelings.nesimapps",
+   "icon": "icons/tilelings.png",
+   "tr": "Sevimli Mahjong Solitaire, Connect ve Taş Eşleştirme. Her gün yeni bulmaca.",
+   "en": "Cute Mahjong Solitaire, Connect and Tile Match. New puzzles every day.",
+   "es": "Mahjong Solitario adorable, Connect y Tile Match. Puzles nuevos cada día.",
+   "pt": "Mahjong Paciência fofo, Connect e Tile Match. Novos desafios todo dia."
+  },
+  {
+   "key": "logiclings",
+   "name": "Logiclings",
+   "pkg": "com.logiclings.nesimapps",
+   "icon": "icons/logiclings.png",
+   "tr": "Her gün yeni mantık bulmacaları, yedi tür: Taç, Koyun Ağılları, Altılı Sudoku ve daha fazlası.",
+   "en": "New logic puzzles every day, seven kinds: Crown, Sheep Pens, Sudoku Six and more.",
+   "es": "Puzles de lógica nuevos cada día, siete tipos: Corona, Corrales, Sudoku Seis y más.",
+   "pt": "Novos quebra-cabeças de lógica todo dia, sete tipos: Coroa, Currais, Sudoku Seis e mais."
+  },
+  {
+   "key": "beamies",
+   "name": "Beamies",
+   "pkg": "com.beamies.nesimapps",
+   "icon": "icons/beamies.png",
+   "tr": "Sevimli uzay bulmacası: kapıları kaydırıp uzaylıları eve ışınla. 400 bölüm, her birinde 3 yıldız.",
+   "en": "Cute space puzzle: slide gates to beam aliens home. 400 levels, 3 stars each.",
+   "es": "Puzle espacial adorable: desliza puertas y lleva a los alienígenas a casa. 400 niveles, 3 estrellas cada uno.",
+   "pt": "Quebra-cabeça espacial fofo: deslize portais e leve alienígenas para casa. 400 fases, 3 estrelas cada."
+  },
+  {
+   "key": "cardles",
+   "name": "Cardles",
+   "pkg": "com.cardles.nesimapps",
+   "icon": "icons/cardles.png",
+   "tr": "Solitaire koleksiyonu: Klondike, Spider, FreeCell, TriPeaks. Günlük meydan okuma.",
+   "en": "Solitaire collection: Klondike, Spider, FreeCell, TriPeaks. New daily challenge.",
+   "es": "Colección de solitarios: Klondike, Spider, FreeCell, TriPeaks. Reto diario.",
+   "pt": "Coleção de paciências: Klondike, Spider, FreeCell, TriPeaks. Desafio diário."
+  },
+  {
+   "key": "cubbles",
+   "name": "Cubbles",
+   "pkg": "com.cubbles.nesimapps",
+   "icon": "icons/cubbles.png",
+   "tr": "Sevimli blok bulmacası: sürükle, temizle, kombo yap. Günlük meydan okuma.",
+   "en": "Cute block puzzle: drag, clear lines, chain combos. New daily challenge.",
+   "es": "Puzle de bloques adorable: arrastra, limpia líneas y encadena combos. Reto diario.",
+   "pt": "Quebra-cabeça de blocos fofo: arraste, limpe linhas e faça combos. Desafio diário."
+  },
+  {
+   "key": "sliplines",
+   "name": "Sliplines",
+   "pkg": "com.sliplines.nesimapps",
+   "icon": "icons/sliplines.png",
+   "tr": "Ok bulmacası: okları tahtadan çıkar. Her gün yeni bulmaca.",
+   "en": "Arrow puzzle: slide every arrow off the board. New daily puzzle.",
+   "es": "Puzle de flechas: saca todas del tablero. Reto diario.",
+   "pt": "Quebra-cabeça de setas: tire todas do tabuleiro. Desafio diário."
+  },
+  {
+   "key": "2048",
+   "name": "2048",
+   "pkg": "com.game2048.nesimapps",
+   "icon": "icons/2048.png",
+   "tr": "Klasik sayı bulmacası. Kaydır, birleştir, 2048'e ulaş.",
+   "en": "The classic number puzzle. Slide, merge, reach 2048.",
+   "es": "El clásico puzle de números. Desliza, combina y llega a 2048.",
+   "pt": "O clássico quebra-cabeça de números. Deslize, combine e chegue ao 2048."
+  },
+  {
+   "key": "tictactoe",
+   "name": "Tic-Tac-Toe",
+   "pkg": "com.tictactoe.nesimapps",
+   "icon": "icons/tictactoe.png",
+   "tr": "Bilgisayara karşı XOX ve dokuz tahtalı Ultimate modu; aynı telefonda 2 kişi de oynayabilir.",
+   "en": "Tic-Tac-Toe against the computer, plus Ultimate with nine boards. Two players on one phone too.",
+   "es": "Tres en raya contra la máquina y el modo Ultimate con nueve tableros. También 2 jugadores en un teléfono.",
+   "pt": "Jogo da velha contra o computador e o modo Ultimate com nove tabuleiros. Também 2 jogadores em um celular."
+  }
+ ]
+}

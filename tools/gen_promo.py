@@ -153,3 +153,21 @@ for key, name, pkg, folder in GAMES:
 data = json.dumps({'v': 1, 'games': out}, ensure_ascii=False, indent=1) + '\n'
 io.open(os.path.join(SITE, 'promo', 'v1', 'games.json'), 'w', encoding='utf-8', newline='\n').write(data)
 print(len(out), 'oyun yazildi')
+
+# Sans Oyunlari'na ozel liste (games_sans.json): genel liste + Tombalings en basta. Tombalings genel listeye GIRMEZ (kullanici karari);
+# yalniz Sans Oyunlari uygulamasi bu dosyayi ceker, diger oyunlar games.json'u kullanmaya devam eder.
+SANS_EXTRA = [('tombalings', 'Tombalings', 'com.tombalings.nesimapps', 'Tombalings',
+               ('Tombala ve Bingo sevimli rakiplere karşı: sayıları işaretle, çinko ve tombalayı ilk sen yap. Gerçek para yok.',
+                'Tombala and Bingo against cute rivals: mark your numbers and call the line and the full house first. No real money.',
+                'Tómbola y Bingo contra rivales simpáticos: marca tus números y canta línea y bingo antes que nadie. Sin dinero real.',
+                'Tômbola e Bingo contra rivais fofos: marque seus números e cante a linha e a cartela cheia primeiro. Sem dinheiro real.'))]
+extra = []
+for key, name, pkg, folder, (tr, en, es, pt) in SANS_EXTRA:
+    for t in (tr, en, es, pt):
+        assert 10 < len(t) < 140, (key, t)
+    Image.open(icon_src(key, folder)).convert('RGBA').resize((192, 192), Image.LANCZOS).save(
+        os.path.join(SITE, 'promo', 'v1', 'icons', f'{key}.png'), optimize=True)
+    extra.append({'key': key, 'name': name, 'pkg': pkg, 'icon': f'icons/{key}.png', 'tr': tr, 'en': en, 'es': es, 'pt': pt})
+data = json.dumps({'v': 1, 'games': extra + out}, ensure_ascii=False, indent=1) + '\n'
+io.open(os.path.join(SITE, 'promo', 'v1', 'games_sans.json'), 'w', encoding='utf-8', newline='\n').write(data)
+print('games_sans.json:', len(extra) + len(out), 'oyun')
