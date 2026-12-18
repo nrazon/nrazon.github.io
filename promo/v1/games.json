@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "okeylings",
+   "name": "Okeylings",
+   "pkg": "com.okeylings.nesimapps",
+   "icon": "icons/okeylings.png",
+   "tr": "Klasik Okey ve 101 Okey tek masada: yüzleri ve adları olan üç sevimli rakibe karşı oyna.",
+   "en": "Classic Okey and 101 Okey at one cozy table, against three friendly rivals with faces and names.",
+   "es": "Okey clásico y Okey 101 en una misma mesa, contra tres rivales simpáticos con cara y nombre.",
+   "pt": "Okey clássico e Okey 101 na mesma mesa, contra três rivais simpáticos com rosto e nome."
+  },
+  {
    "key": "snorelings",
    "name": "Snorelings",
    "pkg": "com.snorelings.nesimapps",

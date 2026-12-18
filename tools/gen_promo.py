@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('okeylings', 'Okeylings', 'com.okeylings.nesimapps', 'Okeylings'),
     ('snorelings', 'Snorelings', 'com.snorelings.nesimapps', 'Snorelings'),
     ('tablelings', 'Tablelings', 'com.tablelings.nesimapps', 'Tablelings'),
     ('knotlings', 'Knotlings', 'com.knotlings.nesimapps', 'Knotlings'),
@@ -38,6 +39,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'okeylings': ('Klasik Okey ve 101 Okey tek masada: yüzleri ve adları olan üç sevimli rakibe karşı oyna.',
+                  'Classic Okey and 101 Okey at one cozy table, against three friendly rivals with faces and names.',
+                  'Okey clásico y Okey 101 en una misma mesa, contra tres rivales simpáticos con cara y nombre.',
+                  'Okey clássico e Okey 101 na mesma mesa, contra três rivais simpáticos com rosto e nome.'),
     'snorelings': (
         'Uyuyan hayvanlarla tahmin gerektirmeyen mayın tarlası: horlamaları say, kimseyi uyandırma.',
         'A cozy no-guess minesweeper with sleeping animals: count the snores and don\'t wake anyone.',
