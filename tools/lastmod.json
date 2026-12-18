@@ -1648,8 +1648,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "c3017ed0b5dc82abb4c1f6c49a644336",
-  "date": "2026-12-17"
+  "hash": "cb4c73537d82ee8b2febc5254b31f68a",
+  "date": "2026-12-18"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "2df0b5b7aaf7a4da86e38e1e6984fb39",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "a3b34a9dae2506beadda7e898fc0e1ad",
-  "date": "2026-12-17"
+  "hash": "2dfe547d74874f0a8760e19edd2b0488",
+  "date": "2026-12-18"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "bc140bd46a4c98936c00916b09791ed1",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "c2cc7b2f6062322d16a5354dd47822a4",
-  "date": "2026-12-17"
+  "hash": "54b3754bcc638df341408a91e04931d8",
+  "date": "2026-12-18"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "f634d7057422b792ed6b0928e9fa739a",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "3ae9bf18b77f677c64dc6ec7b91038da",
-  "date": "2026-12-17"
+  "hash": "7e6529ae0673522c6cbea718e50001a0",
+  "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "115bfa63d2e16eda7a6d6cb7d0aedd3b",
@@ -4840,19 +4840,51 @@
   "date": "2026-12-17"
  },
  "https://nesimapps.com/es/okeylings/": {
-  "hash": "1e6ce71ca19e96b4c124492a86afa8ff",
+  "hash": "f7a9d984cd87de5137ae5f42b14f7595",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/okeylings/": {
-  "hash": "756af1a0b25ec51e73207de77386ace9",
+  "hash": "bb5474c61c2919b14b3d2cd8d595b1d7",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/pt/okeylings/": {
-  "hash": "f1094721a1ceaf85ecd4ebe4d245a013",
+  "hash": "3deb61d0ce7711cce491c378b7f312f5",
   "date": "2026-12-18"
  },
  "https://nesimapps.com/tr/okeylings/": {
-  "hash": "35acc37ae0335975b4f8ae62f7dd246a",
+  "hash": "ccc95bfc82795fff638e82e33195e0c1",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/": {
+  "hash": "decf5745826147bea99587ec228f8765",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/": {
+  "hash": "aa54debbc282b9695b62bbdac2e9e6d2",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/": {
+  "hash": "d6f8b8a114f0a86bb8cae08d72c209c3",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/": {
+  "hash": "49eec5d9d73fb49d03423d44063c76ff",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/": {
+  "hash": "f94dcb26ac0f75ac198f507804c7a5a1",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/": {
+  "hash": "a9832d57f8a66e6d8448c358d0f05de6",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/": {
+  "hash": "a49f7306c3bfdbc362f1d7fce99cf6eb",
+  "date": "2026-12-18"
+ },
+ "https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/": {
+  "hash": "f71abc83b19a6d9082a4f6428baaaa8f",
   "date": "2026-12-18"
  }
 }

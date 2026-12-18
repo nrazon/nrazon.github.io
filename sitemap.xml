@@ -2697,7 +2697,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -2928,6 +2928,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-mahjong-solitario/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-mahjong-paciencia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-mahjong-solitaire/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/</loc>
@@ -3424,7 +3442,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/guides/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3504,6 +3522,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-choose-a-cozy-puzzle-game-for-android/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/guides/how-to-play-2048-strategy/</loc>
     <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-2048-strategy/"/>
@@ -3556,6 +3583,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-brassline-blackjack-ruleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-brassline-blackjack-roleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-brassline-blackjack-roulette-texas-holdem/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/guides/how-to-play-cuelings-pool-game-rules-tips/</loc>
@@ -5169,7 +5205,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -5364,6 +5400,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-mahjong-solitario/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-mahjong-paciencia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-mahjong-solitaire/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-paciencia-klondike/</loc>
@@ -6195,12 +6249,21 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/101-okey-nasil-oynanir-kurallar-acma-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-101-reglas-apertura-y-puntos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-101-regras-abertura-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-101-okey-rules-opening-and-scoring/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/</loc>
@@ -6399,6 +6462,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-ludo-reglas-y-consejos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-ludo-regras-e-dicas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-ludo-rules-and-tips/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-classic-okey-rules-and-scoring/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/klondike-solitaire-nasil-oynanir/</loc>
