@@ -28,3 +28,4 @@ run(os.path.join(T, "gen_cekilis.py"))  # sitemap'ten önce
 run(os.path.join(T, "gen_devtools.py"))  # Dev Tools (gizli, noindex; yalniz devtools/*.html yazar, 13.12.2026)
 run(os.path.join(T, "i18n_split.py"))
 run(os.path.join(T, "inject_cf_beacon.py"))  # Cloudflare Web Analytics: HER sayfa, dil ayirmadan SONRA (9.12.2026)
+run(os.path.join(T, "gen_search.py"))  # arama dizini (18.12.2026): sitemap hazir olduktan ve sayfalar bittikten sonra

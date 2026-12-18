@@ -18,3 +18,33 @@
 @media (max-width:760px) { .bar nav { order:3; width:100%; overflow-x:auto; flex-wrap:nowrap; } .bar nav a { white-space:nowrap; padding:9px 12px; } .barin { padding:8px 14px; } }
 @media (prefers-reduced-motion:no-preference) { body { transition:background .25s, color .25s; } }
 @media (max-width:480px) { .bar nav { gap:0; flex-wrap:wrap; overflow-x:visible; } .bar nav a { font-size:14px; padding:9px 8px; } }
+/* Arama (18.12.2026): üst çubukta büyüteç düğmesi + açılan pencere. Düz yüzeyler, parlama yok. Sınıflar srch- önekli (sitede .sr gibi adlar zaten kullanılıyor). Betik: /search.js, dizin: /search/index-<dil>.json */
+.themebtn, .searchbtn { width:44px; height:44px; border-radius:50%; border:0; background:var(--card); color:var(--text); display:grid; place-items:center; cursor:pointer; box-shadow:var(--shadow); padding:0; }
+.searchbtn[hidden] { display:none; }
+.searchbtn:hover { background:var(--chip); }
+.searchbtn svg { width:22px; height:22px; }
+.searchbtn:focus-visible { outline:3px solid var(--link); outline-offset:2px; }
+.srch-sback { position:fixed; inset:0; z-index:100; background:rgba(8,10,20,.62); display:none; }
+.srch-sback.open { display:block; }
+.srch-sdlg { position:fixed; left:50%; top:max(56px,8vh); transform:translateX(-50%); width:min(680px,94vw); max-height:min(80vh,740px); display:flex; flex-direction:column; background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); overflow:hidden; }
+.srch-stop { display:flex; align-items:center; gap:10px; padding:10px 12px 10px 16px; border-bottom:1px solid var(--line); }
+.srch-stop > svg { width:22px; height:22px; color:var(--dim); flex:none; }
+.srch-sdlg input { flex:1; min-width:0; font:inherit; font-size:18px; color:var(--text); background:transparent; border:0; outline:0; padding:10px 2px; }
+.srch-sdlg input::placeholder { color:var(--dim); }
+.srch-sx { flex:none; min-width:44px; height:44px; border:0; border-radius:12px; background:var(--chip); color:var(--dim); font:inherit; font-size:13px; font-weight:700; cursor:pointer; padding:0 12px; }
+.srch-sx:hover { color:var(--text); }
+.srch-slist { overflow:auto; padding:4px 8px 12px; overscroll-behavior:contain; }
+.srch-sgh { display:flex; align-items:baseline; justify-content:space-between; font-size:12px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--dim); padding:14px 10px 4px; }
+.srch-sgh em { font-style:normal; font-weight:600; letter-spacing:0; text-transform:none; }
+.srch-sr { display:flex; align-items:center; gap:12px; padding:10px 12px; border-radius:12px; color:var(--text); text-decoration:none; }
+.srch-sr:hover, .srch-sr.on { background:var(--chip); }
+.srch-sr img { width:38px; height:38px; border-radius:10px; flex:none; }
+.srch-sr .srch-st { min-width:0; }
+.srch-sr b { display:block; font-weight:750; font-size:16px; line-height:1.3; }
+.srch-sr small { display:block; color:var(--dim); font-size:13.5px; line-height:1.4; margin-top:2px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.srch-sr small.srch-sec { color:var(--link); font-weight:650; }
+.srch-sr mark { background:transparent; color:var(--link); font-weight:900; }
+.srch-smore { display:block; width:100%; text-align:left; border:0; background:transparent; color:var(--link); font:inherit; font-size:14px; font-weight:700; padding:8px 12px; border-radius:10px; cursor:pointer; }
+.srch-smore:hover { background:var(--chip); }
+.srch-sempty { color:var(--dim); padding:22px 14px; font-size:15px; line-height:1.5; }
+@media (max-width:560px) { .srch-sdlg { top:0; width:100vw; max-height:100dvh; height:100dvh; border-radius:0; border-width:0; } .srch-sr small { -webkit-line-clamp:3; } }

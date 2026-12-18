@@ -2,10 +2,10 @@
 """Ortak kabuk: tema başlık betiği, üst çubuk ve tema düğmesi (ana sayfa, oyun sayfaları, rehber ve blog).
 Tema: koyu varsayılan; açık tema [data-theme="light"]; seçim localStorage "theme". CSS: /chrome.css, betik: /theme.js."""
 LANGS = ["tr", "en", "es", "pt", "fr"]
-CHROME_CSS_LINK = '<link rel="stylesheet" href="/chrome.css?v=3">'
+CHROME_CSS_LINK = '<link rel="stylesheet" href="/chrome.css?v=4">'
 THEME_HEAD = ('<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}'
               'catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>')
-THEME_JS = '<script src="/theme.js?v=1" defer></script>'
+THEME_JS = '<script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>'  # arama (18.12.2026): düğme + pencere search.js'te
 THEME_COLOR_META = '<meta name="theme-color" content="#141829">'
 
 NAV = {  # Oyunlar, Uygulamalar, Rehberler, Yazılar, Hakkımda
@@ -18,6 +18,8 @@ NAV = {  # Oyunlar, Uygulamalar, Rehberler, Yazılar, Hakkımda
 DEVTOOLS_HREF = {"en": "/devtools/", "tr": "/devtools/tr/", "es": "/devtools/es/", "pt": "/devtools/pt/", "fr": "/devtools/"}  # fr: Fransızca sayfa yok, İngilizceye
 THEME_LABEL = {"en": "Switch between light and dark theme", "tr": "Açık ve koyu tema arasında geçiş yap",
                "es": "Cambiar entre tema claro y oscuro", "pt": "Alternar entre tema claro e escuro", "fr": "Basculer entre thème clair et sombre"}
+SEARCH_BTN = ('<button type="button" class="searchbtn" data-search-open hidden aria-label="Search" title="Search">'
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>')  # JS açılınca görünür; etiket dili search.js'ten
 MENU_LABEL = {"en": "Menu", "tr": "Menü", "es": "Menú", "pt": "Menu", "fr": "Menu"}
 
 SUN = '<svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
@@ -37,4 +39,4 @@ def bar(nav_html, lang_html, toggle_html, brand_href="/", logo_src="/logo.svg", 
     return (f'<header class="bar"><div class="barin">'
             f'<a class="brand" href="{brand_href}"><img src="{logo_src}" alt="" width="34" height="34"><span>Nesim Apps</span></a>'
             f'<nav aria-label="{nav_label}">{nav_html}</nav>'
-            f'<div class="tools">{lang_html}{toggle_html}</div></div></header>')
+            f'<div class="tools">{SEARCH_BTN}{lang_html}{toggle_html}</div></div></header>')
