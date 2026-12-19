@@ -18,8 +18,15 @@
    "es": "Suelta criaturas adorables, fusiona las iguales y hazlas crecer: un puzle de física.",
    "pt": "Solte criaturas fofas, junte as iguais e faça-as crescer: um quebra-cabeça de física."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-01",
+  "desc_live": {
+   "tr": "Sevimli yaratıkları kutuya bırak, aynıları birleştir ve büyüt: fizikli düşür-birleştir bulmacası.",
+   "en": "Drop cute creatures, merge matching pairs and grow them: a physics drop-and-merge puzzle.",
+   "es": "Suelta criaturas adorables, fusiona las iguales y hazlas crecer: un puzle de física.",
+   "pt": "Solte criaturas fofas, junte as iguais e faça-as crescer: um quebra-cabeça de física."
+  }
  },
  {
   "slug": "okeylings",

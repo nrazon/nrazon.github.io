@@ -12,6 +12,16 @@
    "pt": "Tômbola e Bingo contra rivais fofos: marque seus números e cante a linha e a cartela cheia primeiro. Sem dinheiro real."
   },
   {
+   "key": "gloplings",
+   "name": "Gloplings",
+   "pkg": "com.gloplings.nesimapps",
+   "icon": "icons/gloplings.png",
+   "tr": "Sevimli yaratıkları kutuya bırak, aynıları birleştir ve büyüt: fizikli düşür-birleştir bulmacası.",
+   "en": "Drop cute creatures, merge matching pairs and grow them: a physics drop-and-merge puzzle.",
+   "es": "Suelta criaturas adorables, fusiona las iguales y hazlas crecer: un puzle de física.",
+   "pt": "Solte criaturas fofas, junte as iguais e faça-as crescer: um quebra-cabeça de física."
+  },
+  {
    "key": "okeylings",
    "name": "Okeylings",
    "pkg": "com.okeylings.nesimapps",
