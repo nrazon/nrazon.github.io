@@ -1648,8 +1648,8 @@
   "date": "2026-12-19"
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "11f166ea6a17f6e2a3bd452517ac738e",
-  "date": "2026-12-18"
+  "hash": "f733d4873cf17f9e76309f675ab5f91d",
+  "date": "2026-12-19"
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
   "hash": "87c38b53df8dac56984aa01347e8bade",
@@ -1824,8 +1824,8 @@
   "date": "2026-12-19"
  },
  "https://nesimapps.com/guides/": {
-  "hash": "e681fb3a9a537281227ee37255f4c5a1",
-  "date": "2026-12-18"
+  "hash": "0b8ab351b2f53c048c96019edd86b084",
+  "date": "2026-12-19"
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
   "hash": "f92219b8a5b68f637dec31747ecb844d",
@@ -2124,8 +2124,8 @@
   "date": "2026-12-19"
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "74fcb6df8dea376622d17fd34dbd0233",
-  "date": "2026-12-18"
+  "hash": "f3767b84e3ceb6886721452d1e61ffca",
+  "date": "2026-12-19"
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
   "hash": "bc05065fdbb4ccbbaced0d1f2a289826",
@@ -2368,8 +2368,8 @@
   "date": "2026-12-19"
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "945f4f8f85672a3d56574af41e9c1eb3",
-  "date": "2026-12-18"
+  "hash": "6f12fac35c0ef20fd21769df2d758004",
+  "date": "2026-12-19"
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
   "hash": "046e50c4967ea6348ec0b5cb70d2a43d",
@@ -4908,19 +4908,35 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/es/gloplings/": {
-  "hash": "fba552d0b52169dda9591acd0bd701e7",
+  "hash": "c245e900677b42205525d1c6fe967e9b",
   "date": "2026-12-19"
  },
  "https://nesimapps.com/gloplings/": {
-  "hash": "53cef983fa359122dacb9869ed046443",
+  "hash": "1953cf4cdf3aaff63aadd32547494524",
   "date": "2026-12-19"
  },
  "https://nesimapps.com/pt/gloplings/": {
-  "hash": "3cd6371aa541833810290372d918edce",
+  "hash": "51a87ba02ec6c6f30a98377ddb5a8c55",
   "date": "2026-12-19"
  },
  "https://nesimapps.com/tr/gloplings/": {
-  "hash": "46deb8cef4e9b842904a50cc200cb6c8",
+  "hash": "88e61021f0002f9a0e2e892a91e7cbda",
+  "date": "2026-12-19"
+ },
+ "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/": {
+  "hash": "40d6ec891d63351aa1bf4349eb05d84b",
+  "date": "2026-12-19"
+ },
+ "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/": {
+  "hash": "51cb80b5a9e692de77c4072e3e043b72",
+  "date": "2026-12-19"
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/": {
+  "hash": "d595d8cd5011358c8f94274f62d86b8a",
+  "date": "2026-12-19"
+ },
+ "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/": {
+  "hash": "0b20af55c087686e98dcd254fdb5da7d",
   "date": "2026-12-19"
  }
 }

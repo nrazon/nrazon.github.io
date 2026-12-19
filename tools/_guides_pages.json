@@ -191,6 +191,12 @@
    "tr": "/tr/rehber/klasik-okey-nasil-oynanir-kurallar-ve-puanlama/",
    "es": "/es/guias/como-jugar-okey-clasico-reglas-y-puntuacion/",
    "pt": "/pt/guias/como-jogar-okey-classico-regras-e-pontuacao/"
+  },
+  "gloplings": {
+   "en": "/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+   "tr": "/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+   "es": "/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+   "pt": "/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
   }
  },
  "pages": [
@@ -2659,6 +2665,50 @@
    "hash": "c91cd8f72e73a85f35e4b82921e1975b"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
+   },
+   "default": "en",
+   "hash": "51cb80b5a9e692de77c4072e3e043b72"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
+   },
+   "default": "en",
+   "hash": "0b20af55c087686e98dcd254fdb5da7d"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
+   },
+   "default": "en",
+   "hash": "40d6ec891d63351aa1bf4349eb05d84b"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gloplings-drop-and-merge-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
+   },
+   "default": "en",
+   "hash": "d595d8cd5011358c8f94274f62d86b8a"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2667,7 +2717,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e681fb3a9a537281227ee37255f4c5a1"
+   "hash": "0b8ab351b2f53c048c96019edd86b084"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2678,7 +2728,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "945f4f8f85672a3d56574af41e9c1eb3"
+   "hash": "6f12fac35c0ef20fd21769df2d758004"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2689,7 +2739,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "11f166ea6a17f6e2a3bd452517ac738e"
+   "hash": "f733d4873cf17f9e76309f675ab5f91d"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2700,7 +2750,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "74fcb6df8dea376622d17fd34dbd0233"
+   "hash": "f3767b84e3ceb6886721452d1e61ffca"
   }
  ],
  "index": {
