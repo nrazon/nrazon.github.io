@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-18T11:19:10Z",
+ "uretim": "2026-12-19T10:46:40Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-19",
+   "baslik": "Pinhole Panorama Solargraph",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "ozet_en": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame.",
+   "kredi": "Anna Milovanova",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-18",
    "baslik": "Candidate GRB Lens Pair",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
    "ozet_en": "Explanation: There are 300 million stars in the full resolution version of this image from the Galactic Center. It is one of the first seven images from NASA's Roman Space Telescope released this week. After its launch in August 30, 2026, Roman completed its three-month journey to L2, an Earth-Sun Lagrange point.",
    "kredi": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-09",
-   "baslik": "Gaia Discovers Thousands of Potential Exoplanets",
-   "tur": "video",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "ozet_en": "Explanation: Has someone strung up holiday lights across the Milky Way? Today’s video depicts 963 twinkling lights, each associated with a potential exoplanet found by ESA’s Gaia mission using the transit method.",
-   "kredi": "ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland)",
    "nasa_kaynakli": false
   }
  ],
@@ -178,24 +178,10 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-18",
-   "2027-01-01"
+   "2026-12-19",
+   "2027-01-02"
   ],
   "liste": [
-   {
-    "ad": "(2026 XE5)",
-    "tarih": "2026-Dec-18 01:07",
-    "mesafe_ay": 9.1,
-    "hiz_kms": 7.7,
-    "cap_m": 20
-   },
-   {
-    "ad": "(2025 YN)",
-    "tarih": "2026-Dec-18 06:54",
-    "mesafe_ay": 18.3,
-    "hiz_kms": 13.1,
-    "cap_m": 21
-   },
    {
     "ad": "(2018 FQ4)",
     "tarih": "2026-Dec-19 00:36",
@@ -208,7 +194,7 @@
     "tarih": "2026-Dec-19 07:00",
     "mesafe_ay": 6.2,
     "hiz_kms": 13.0,
-    "cap_m": 56
+    "cap_m": 55
    },
    {
     "ad": "(2026 XC10)",
@@ -216,6 +202,13 @@
     "mesafe_ay": 5.5,
     "hiz_kms": 7.3,
     "cap_m": 15
+   },
+   {
+    "ad": "(2026 YX)",
+    "tarih": "2026-Dec-20 02:30",
+    "mesafe_ay": 12.1,
+    "hiz_kms": 10.4,
+    "cap_m": 38
    },
    {
     "ad": "(2026 XW2)",
@@ -227,9 +220,16 @@
    {
     "ad": "(2026 YF)",
     "tarih": "2026-Dec-21 09:21",
-    "mesafe_ay": 8.4,
+    "mesafe_ay": 8.3,
     "hiz_kms": 9.4,
     "cap_m": 11
+   },
+   {
+    "ad": "(2026 YV)",
+    "tarih": "2026-Dec-21 10:02",
+    "mesafe_ay": 2.7,
+    "hiz_kms": 8.9,
+    "cap_m": 53
    },
    {
     "ad": "(2026 XB3)",
@@ -264,13 +264,41 @@
     "tarih": "2026-Dec-24 00:22",
     "mesafe_ay": 15.3,
     "hiz_kms": 7.5,
-    "cap_m": 28
+    "cap_m": 29
    }
   ],
   "kredi": "NASA/JPL CNEOS"
  },
  "eonet": {
   "liste": [
+   {
+    "baslik": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+    "tur": "Wildfires",
+    "tarih": "2026-12-15",
+    "boylam": -93.939825,
+    "enlem": 29.692123
+   },
+   {
+    "baslik": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+    "tur": "Wildfires",
+    "tarih": "2026-12-15",
+    "boylam": -95.566083,
+    "enlem": 28.91415
+   },
+   {
+    "baslik": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+    "tur": "Wildfires",
+    "tarih": "2026-12-15",
+    "boylam": -95.822778,
+    "enlem": 28.761167
+   },
+   {
+    "baslik": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+    "tur": "Wildfires",
+    "tarih": "2026-12-15",
+    "boylam": -95.271117,
+    "enlem": 29.098483
+   },
    {
     "baslik": "Tropical Cyclone Yani",
     "tur": "Severe Storms",
@@ -321,6 +349,13 @@
     "enlem": 29.15425
    },
    {
+    "baslik": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+    "tur": "Wildfires",
+    "tarih": "2026-12-07",
+    "boylam": -116.191438,
+    "enlem": 44.140261
+   },
+   {
     "baslik": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
     "tur": "Wildfires",
     "tarih": "2026-12-03",
@@ -340,41 +375,6 @@
     "tarih": "2026-12-02",
     "boylam": -83.505467,
     "enlem": 37.0913
-   },
-   {
-    "baslik": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
-    "tur": "Wildfires",
-    "tarih": "2026-12-02",
-    "boylam": -86.753737,
-    "enlem": 31.0263
-   },
-   {
-    "baslik": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
-    "tur": "Wildfires",
-    "tarih": "2026-12-01",
-    "boylam": -118.710841,
-    "enlem": 42.936235
-   },
-   {
-    "baslik": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
-    "tur": "Wildfires",
-    "tarih": "2026-12-01",
-    "boylam": -95.249783,
-    "enlem": 29.156017
-   },
-   {
-    "baslik": "Yasur Volcano, Vanuatu",
-    "tur": "Volcanoes",
-    "tarih": "2026-11-30",
-    "boylam": 169.447,
-    "enlem": -19.532
-   },
-   {
-    "baslik": "Wildfire Dugger, Cleburne, Alabama",
-    "tur": "Wildfires",
-    "tarih": "2026-11-25",
-    "boylam": -85.567703,
-    "enlem": 33.877067
    }
   ],
   "kredi": "NASA EONET"
@@ -382,25 +382,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-17T20:04:38.680320",
-  "MEAN_MOTION": 15.4991044,
-  "ECCENTRICITY": 0.0006976,
-  "INCLINATION": 51.6313,
-  "RA_OF_ASC_NODE": 111.1537,
-  "ARG_OF_PERICENTER": 139.6865,
-  "MEAN_ANOMALY": 220.4642,
+  "EPOCH": "2026-12-19T03:01:34.896576",
+  "MEAN_MOTION": 15.49920572,
+  "ECCENTRICITY": 0.00069193,
+  "INCLINATION": 51.6317,
+  "RA_OF_ASC_NODE": 104.7647,
+  "ARG_OF_PERICENTER": 144.0649,
+  "MEAN_ANOMALY": 216.0806,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60022,
-  "BSTAR": 7.3765e-05,
-  "MEAN_MOTION_DOT": 3.743e-05,
+  "REV_AT_EPOCH": 60042,
+  "BSTAR": 7.0952265e-05,
+  "MEAN_MOTION_DOT": 3.584e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-17",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-17&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-18",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-18&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
