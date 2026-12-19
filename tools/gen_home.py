@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(G, "tools"))
 import site_chrome as SC
 LANGS = ("tr", "en", "es", "pt")
 DATA = json.load(open(os.path.join(G, "tools", "home_data.json"), encoding="utf-8"))
-NO_CARD = set()  # Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
+NO_CARD = {"gloplings"}  # Gloplings: yayin oncesi, ana sayfada kart yok (yayin gunu cikar).  # Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 for _a in DATA:  # yayına çıkınca (status: live) 'çok yakında' içermeyen metin kullanılır
     if _a.get("status") == "live" and _a.get("desc_live"):
         _a["desc"] = _a["desc_live"]
@@ -440,7 +440,7 @@ CODE = '<svg viewBox="0 0 24 24" fill="none" stroke="#6A7CF0" stroke-width="2" s
 def build(preview):
     by = {a["slug"]: a for a in DATA}
     live = [a for a in DATA if a["status"] == "live" and a["slug"] not in NO_CARD]
-    soon = [a for a in DATA if a["status"] == "soon"]
+    soon = [a for a in DATA if a["status"] == "soon" and a["slug"] not in NO_CARD]
     games = [a for a in live if a["cat"] == "games" and a["slug"] not in (HERO_SLUG, "sliplines", "cubbles")]
     apps = [a for a in live if a["cat"] == "apps"]
     hero_app = by[HERO_SLUG]

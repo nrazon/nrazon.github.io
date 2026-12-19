@@ -1,5 +1,27 @@
 [
  {
+  "slug": "gloplings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "gloplings/icon.png",
+  "names": {
+   "tr": "Gloplings",
+   "en": "Gloplings",
+   "es": "Gloplings",
+   "pt": "Gloplings"
+  },
+  "tint": "#7B3FD0",
+  "pkg": "com.gloplings.nesimapps",
+  "desc": {
+   "tr": "Sevimli yaratıkları kutuya bırak, aynıları birleştir ve büyüt: fizikli düşür-birleştir bulmacası.",
+   "en": "Drop cute creatures, merge matching pairs and grow them: a physics drop-and-merge puzzle.",
+   "es": "Suelta criaturas adorables, fusiona las iguales y hazlas crecer: un puzle de física.",
+   "pt": "Solte criaturas fofas, junte as iguais e faça-as crescer: um quebra-cabeça de física."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "okeylings",
   "cat": "games",
   "shelf": "cards",
