@@ -344,3 +344,41 @@ POST = {"tags": ["earthquake"],'id': 'where-earthquake-data-comes-from',
                  'profundidade e magnitude podem variar um pouco.'],
                 ['O app me avisa antes de um terremoto?',
                  'Não. Ele lista terremotos já registrados e não é um sistema de alerta antecipado.']]}}
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K14). Sekiller: tools/blog_figs/deprem_veri_kaynaklari.py
+POST["updated"] = "2026-12-22"
+_DV = {
+    "en": dict(tldr="Earthquake lists come from seismological networks, not from apps, and each agency has its own stations, software and review stage, so two lists can differ by a few tenths of magnitude for a while. Son Depremler shows AFAD (last 30 days) and Kandilli (last 500 events) and is not an early warning system.",
+               head=["", "AFAD", "Kandilli Observatory"], cap="The two sources Son Depremler reads, as described above.",
+               rows=[["How the app gets it", "Public event service", "Public last-earthquakes page"], ["Period available", "Last 30 days, filtered on the phone", "Latest 500 earthquakes, roughly a week"], ["Time zone of the data", "UTC (converted for display)", "Local Turkish time"], ["Magnitude shown", "The record carries a magnitude type", "ML if it exists, otherwise Mw, then MD"]],
+               fig_flow=dict(img="flow.{lang}.webp", alt="Four steps: seismometers, a processing center, the agency list from AFAD, Kandilli, USGS and EMSC, and your app that only displays the published list", cap="An app displays what agencies publish."),
+               fig_steps=dict(img="steps.{lang}.webp", alt="Timeline of one earthquake: minutes later a first automatic estimate or nothing yet, hours later a reviewed location and magnitude, later aftershocks as separate lines", cap="The same earthquake can look different at different moments."),
+               faq=[["Which time zone does each source use?", "AFAD's service provides UTC and Kandilli lists local Turkish time; the app converts both for display."], ["How far back can the app show earthquakes?", "Up to 30 days from AFAD. Kandilli's list holds only the latest 500 earthquakes, roughly a week."]]),
+    "tr": dict(tldr="Deprem listeleri uygulamalardan değil sismolojik ağlardan gelir; her kurumun kendi istasyonları, yazılımı ve inceleme aşaması vardır, bu yüzden iki liste bir süre onda birler kadar büyüklük farkı gösterebilir. Son Depremler AFAD'ı (son 30 gün) ve Kandilli'yi (son 500 olay) gösterir, erken uyarı sistemi değildir.",
+               head=["", "AFAD", "Kandilli Rasathanesi"], cap="Son Depremler'in okuduğu iki kaynak, yukarıda anlatıldığı gibi.",
+               rows=[["Uygulama nasıl alır", "Herkese açık olay servisi", "Herkese açık son depremler sayfası"], ["Ulaşılabilen dönem", "Son 30 gün, telefonda süzülür", "Son 500 deprem, kabaca bir hafta"], ["Verinin saat dilimi", "UTC (gösterim için çevrilir)", "Türkiye yerel saati"], ["Gösterilen büyüklük", "Kayıt bir büyüklük türü taşır", "Varsa ML, yoksa Mw, sonra MD"]],
+               fig_flow=dict(img="flow.{lang}.webp", alt="Dört adım: sismometreler, bir işleme merkezi, AFAD, Kandilli, USGS ve EMSC'nin kurum listesi ve yalnız yayımlanan listeyi gösteren uygulamanız", cap="Bir uygulama, kurumların yayımladığını gösterir."),
+               fig_steps=dict(img="steps.{lang}.webp", alt="Tek bir depremin zaman çizelgesi: dakikalar sonra ilk otomatik tahmin ya da henüz hiçbir şey, saatler sonra incelenmiş yer ve büyüklük, sonra artçılar ayrı satırlar olarak", cap="Aynı deprem farklı anlarda farklı görünebilir."),
+               faq=[["Her kaynak hangi saat dilimini kullanır?", "AFAD servisi UTC verir, Kandilli Türkiye yerel saatini listeler; uygulama ikisini de gösterim için çevirir."], ["Uygulama ne kadar geriye gidebilir?", "AFAD'dan 30 güne kadar. Kandilli'nin listesi yalnız son 500 depremi, kabaca bir haftayı tutar."]]),
+    "es": dict(tldr="Las listas de terremotos vienen de redes sismológicas, no de apps, y cada organismo tiene sus estaciones, su software y su etapa de revisión, por eso dos listas pueden diferir unas décimas de magnitud durante un tiempo. Son Depremler muestra AFAD (últimos 30 días) y Kandilli (últimos 500 eventos) y no es un sistema de alerta temprana.",
+               head=["", "AFAD", "Observatorio Kandilli"], cap="Las dos fuentes que lee Son Depremler, como se describe arriba.",
+               rows=[["Cómo la obtiene la app", "Servicio público de eventos", "Página pública de últimos terremotos"], ["Periodo disponible", "Últimos 30 días, filtrados en el teléfono", "Los últimos 500 terremotos, aproximadamente una semana"], ["Zona horaria del dato", "UTC (se convierte para mostrar)", "Hora local de Turquía"], ["Magnitud mostrada", "El registro trae un tipo de magnitud", "ML si existe, si no Mw y luego MD"]],
+               fig_flow=dict(img="flow.{lang}.webp", alt="Cuatro pasos: sismómetros, un centro de proceso, la lista del organismo de AFAD, Kandilli, USGS y EMSC, y tu app que solo muestra la lista publicada", cap="Una app muestra lo que publican los organismos."),
+               fig_steps=dict(img="steps.{lang}.webp", alt="Línea de tiempo de un terremoto: minutos después una primera estimación automática o nada aún, horas después ubicación y magnitud revisadas, luego las réplicas como líneas separadas", cap="El mismo terremoto puede verse distinto en momentos distintos."),
+               faq=[["¿Qué zona horaria usa cada fuente?", "El servicio de AFAD da UTC y Kandilli lista la hora local de Turquía; la app convierte ambas para mostrarlas."], ["¿Hasta cuándo atrás muestra terremotos la app?", "Hasta 30 días desde AFAD. La lista de Kandilli solo guarda los últimos 500 terremotos, más o menos una semana."]]),
+    "pt": dict(tldr="As listas de terremotos vêm de redes sismológicas, não de aplicativos, e cada órgão tem suas estações, seu software e sua etapa de revisão, por isso duas listas podem diferir algumas décimas de magnitude por um tempo. O Son Depremler mostra AFAD (últimos 30 dias) e Kandilli (últimos 500 eventos) e não é um sistema de alerta antecipado.",
+               head=["", "AFAD", "Observatório Kandilli"], cap="As duas fontes que o Son Depremler lê, como descrito acima.",
+               rows=[["Como o app obtém", "Serviço público de eventos", "Página pública dos últimos terremotos"], ["Período disponível", "Últimos 30 dias, filtrados no telefone", "Os últimos 500 terremotos, cerca de uma semana"], ["Fuso do dado", "UTC (convertido para exibição)", "Hora local da Turquia"], ["Magnitude mostrada", "O registro traz um tipo de magnitude", "ML se existir, senão Mw e depois MD"]],
+               fig_flow=dict(img="flow.{lang}.webp", alt="Quatro passos: sismômetros, um centro de processamento, a lista do órgão de AFAD, Kandilli, USGS e EMSC, e seu app que só mostra a lista publicada", cap="Um app mostra o que os órgãos publicam."),
+               fig_steps=dict(img="steps.{lang}.webp", alt="Linha do tempo de um terremoto: minutos depois uma primeira estimativa automática ou nada ainda, horas depois local e magnitude revisados, depois as réplicas como linhas separadas", cap="O mesmo terremoto pode parecer diferente em momentos diferentes."),
+               faq=[["Qual fuso cada fonte usa?", "O serviço da AFAD dá UTC e o Kandilli lista a hora local da Turquia; o app converte ambos para exibição."], ["Até quando para trás o app mostra terremotos?", "Até 30 dias pela AFAD. A lista do Kandilli guarda só os últimos 500 terremotos, cerca de uma semana."]]),
+}
+for _l, _d in _DV.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[0]["fig"] = _d["fig_flow"]
+    _s[1]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[5]["fig"] = _d["fig_steps"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
