@@ -1,0 +1,5 @@
+# Tum metin dosyalari depoda ve calisma klasorunde LF (uretici betikler LF yazar; autocrlf=true ile CRLF cikmasin)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
