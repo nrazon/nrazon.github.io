@@ -108,3 +108,42 @@ POST = {"tags": ["tools", "algorithms"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K92). Sekiller: tools/blog_figs/json_regex_freeze.py
+POST["updated"] = "2026-12-22"
+_RF = {
+    "en": dict(tldr="The freeze on a 10 MB JSON file was not the editor and not the parser but one regular expression that searched for a 200,000-character line. Replacing it with a loop of indexOf calls cut the longest freeze from 1754 ms to 82 ms. Measure each step on its own before blaming the obvious suspect.",
+               h1=["Measurement (13 MB JSON file)", "Before", "After"], c1="Same input before and after replacing the check.", r1=[["Longest single freeze", "1754 ms", "82 ms"], ["Total time", "2.9 s", "0.9 s"]],
+               h2=["If the text has", "The editor shows", "Copy and download"], c2="The three guards for big text.", r2=[["A single line of 200,000+ characters", "Input: first 3,000 characters; output: first 100,000; with a banner", "Full text"], ["More than 2,000,000 characters, normal lines", "First 20,000 lines and the total line count", "Full text"], ["Anything smaller", "Everything", "Full text"]],
+               fig_ba=dict(img="beforeafter.{lang}.webp", alt="Bar chart: the longest freeze fell from 1754 ms to 82 ms and the total time from 2.9 s to 0.9 s after replacing one regular expression", cap="One regular expression was the cause."),
+               fig_g=dict(img="guards.{lang}.webp", alt="Decision flow: a line of 200,000 characters or more gives a short preview with a banner, more than 2,000,000 characters gives the first 20,000 lines, otherwise everything is shown; copy and download always use the full text", cap="Three cheap guards decide what the editor draws."),
+               faq=[["How big was the speed-up?", "On a 13 MB test file the longest freeze fell from 1754 ms to 82 ms and the total time from 2.9 s to 0.9 s."], ["Is the editor still slow on huge files?", "Loading around 10 MB into it takes roughly 1.6 to 1.9 seconds, which is why big documents show a preview."]]),
+    "tr": dict(tldr="10 MB'lık JSON dosyasındaki donmanın nedeni ne editör ne de ayrıştırıcıydı; 200.000 karakterlik bir satır arayan tek bir düzenli ifadeydi. Onu indexOf döngüsüyle değiştirmek en uzun donmayı 1754 ms'den 82 ms'ye indirdi. Bariz şüpheliyi suçlamadan önce her adımı ayrı ölç.",
+               h1=["Ölçüm (13 MB JSON dosyası)", "Önce", "Sonra"], c1="Denetim değiştirilmeden önce ve sonra aynı girdi.", r1=[["En uzun tek donma", "1754 ms", "82 ms"], ["Toplam süre", "2,9 sn", "0,9 sn"]],
+               h2=["Metinde şu varsa", "Editör gösterir", "Kopyala ve indir"], c2="Büyük metin için üç koruma.", r2=[["200.000+ karakterlik tek satır", "Girdi: ilk 3.000 karakter; çıktı: ilk 100.000; bir bantla", "Metnin tamamı"], ["2.000.000 karakterden uzun, normal satırlar", "İlk 20.000 satır ve toplam satır sayısı", "Metnin tamamı"], ["Daha küçük her şey", "Her şey", "Metnin tamamı"]],
+               fig_ba=dict(img="beforeafter.{lang}.webp", alt="Çubuk grafik: tek bir düzenli ifade değişince en uzun donma 1754 ms'den 82 ms'ye, toplam süre 2,9 sn'den 0,9 sn'ye düştü", cap="Neden tek bir düzenli ifadeydi."),
+               fig_g=dict(img="guards.{lang}.webp", alt="Karar akışı: 200.000 karakter ya da daha uzun satır bantlı kısa önizleme verir, 2.000.000 karakterden uzun metin ilk 20.000 satırı gösterir, aksi hâlde her şey gösterilir; kopyala ve indir her zaman tam metni kullanır", cap="Editörün neyi çizeceğine üç ucuz koruma karar verir."),
+               faq=[["Hızlanma ne kadardı?", "13 MB'lık test dosyasında en uzun donma 1754 ms'den 82 ms'ye, toplam süre 2,9 sn'den 0,9 sn'ye indi."], ["Çok büyük dosyalarda editör hâlâ yavaş mı?", "Yaklaşık 10 MB'ı içine yüklemek kabaca 1,6–1,9 saniye sürer; bu yüzden büyük belgelerde önizleme gösterilir."]]),
+    "es": dict(tldr="La congelación con un JSON de 10 MB no era el editor ni el parser sino una sola expresión regular que buscaba una línea de 200.000 caracteres. Cambiarla por un bucle de indexOf redujo la congelación más larga de 1754 ms a 82 ms. Mide cada paso por separado antes de culpar al sospechoso obvio.",
+               h1=["Medición (archivo JSON de 13 MB)", "Antes", "Después"], c1="La misma entrada antes y después de cambiar la comprobación.", r1=[["Congelación única más larga", "1754 ms", "82 ms"], ["Tiempo total", "2,9 s", "0,9 s"]],
+               h2=["Si el texto tiene", "El editor muestra", "Copiar y descargar"], c2="Las tres protecciones para texto grande.", r2=[["Una sola línea de 200.000+ caracteres", "Entrada: primeros 3.000 caracteres; salida: primeros 100.000; con un aviso", "Texto completo"], ["Más de 2.000.000 de caracteres, líneas normales", "Primeras 20.000 líneas y el total de líneas", "Texto completo"], ["Cualquier cosa menor", "Todo", "Texto completo"]],
+               fig_ba=dict(img="beforeafter.{lang}.webp", alt="Gráfico de barras: al cambiar una expresión regular, la congelación más larga bajó de 1754 ms a 82 ms y el tiempo total de 2,9 s a 0,9 s", cap="Una expresión regular era la causa."),
+               fig_g=dict(img="guards.{lang}.webp", alt="Flujo de decisión: una línea de 200.000 caracteres o más da una vista previa corta con aviso, más de 2.000.000 de caracteres muestra las primeras 20.000 líneas, si no se muestra todo; copiar y descargar usan siempre el texto completo", cap="Tres protecciones baratas deciden qué dibuja el editor."),
+               faq=[["¿Cuánto se aceleró?", "En un archivo de prueba de 13 MB la congelación más larga bajó de 1754 ms a 82 ms y el tiempo total de 2,9 s a 0,9 s."], ["¿Sigue lento el editor con archivos enormes?", "Cargar unos 10 MB tarda entre 1,6 y 1,9 segundos, por eso los documentos grandes muestran una vista previa."]]),
+    "pt": dict(tldr="O travamento com um JSON de 10 MB não era o editor nem o parser, mas uma única expressão regular que procurava uma linha de 200.000 caracteres. Trocá-la por um laço de indexOf reduziu o maior travamento de 1754 ms para 82 ms. Meça cada etapa separadamente antes de culpar o suspeito óbvio.",
+               h1=["Medição (arquivo JSON de 13 MB)", "Antes", "Depois"], c1="A mesma entrada antes e depois de trocar a verificação.", r1=[["Maior travamento isolado", "1754 ms", "82 ms"], ["Tempo total", "2,9 s", "0,9 s"]],
+               h2=["Se o texto tem", "O editor mostra", "Copiar e baixar"], c2="As três proteções para texto grande.", r2=[["Uma única linha de 200.000+ caracteres", "Entrada: primeiros 3.000 caracteres; saída: primeiros 100.000; com um aviso", "Texto completo"], ["Mais de 2.000.000 de caracteres, linhas normais", "Primeiras 20.000 linhas e o total de linhas", "Texto completo"], ["Qualquer coisa menor", "Tudo", "Texto completo"]],
+               fig_ba=dict(img="beforeafter.{lang}.webp", alt="Gráfico de barras: ao trocar uma expressão regular, o maior travamento caiu de 1754 ms para 82 ms e o tempo total de 2,9 s para 0,9 s", cap="Uma expressão regular era a causa."),
+               fig_g=dict(img="guards.{lang}.webp", alt="Fluxo de decisão: uma linha de 200.000 caracteres ou mais dá uma prévia curta com aviso, mais de 2.000.000 de caracteres mostra as primeiras 20.000 linhas, senão mostra tudo; copiar e baixar usam sempre o texto completo", cap="Três proteções baratas decidem o que o editor desenha."),
+               faq=[["Qual foi o ganho de velocidade?", "Num arquivo de teste de 13 MB o maior travamento caiu de 1754 ms para 82 ms e o tempo total de 2,9 s para 0,9 s."], ["O editor ainda é lento com arquivos enormes?", "Carregar cerca de 10 MB leva de 1,6 a 1,9 segundo, por isso documentos grandes mostram uma prévia."]]),
+}
+for _l, _d in _RF.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[5]["fig"] = _d["fig_ba"]
+    _s[5]["table"] = dict(head=_d["h1"], rows=_d["r1"], cap=_d["c1"], rowhead=True)
+    _s[7]["fig"] = _d["fig_g"]
+    _s[7]["table"] = dict(head=_d["h2"], rows=_d["r2"], cap=_d["c2"], rowhead=True)
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
