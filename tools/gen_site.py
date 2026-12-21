@@ -24,7 +24,8 @@ BASE = "https://nesimapps.com"
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
 HIDDEN = set()  # Gloplings 19.12.2026 yayinda: cikarildi. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
 # eski not: Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
-# Capraz tanitim YOK (kullanici karari 10.11.2026): bu uygulama hicbir sayfadaki "Diger oyunlar" listesinde cikmaz, yayinda bile.
+# NO_PROMO = Play incelemesi icin UYGULAMA ICI capraz tanitima girmeyen uygulamalar (kullanici karari 10.11.2026). SITEDE UYGULANMAZ
+# (kullanici karari 21.12.2026): site sayfalarindaki kategori listelerinde bu uygulamalar da gorunur ve kendi sayfalarinda da liste vardir.
 NO_PROMO = {"brassline", "bellvault"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
 NO_STORE_LINK = set()  # Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
@@ -458,7 +459,7 @@ def page(cfg):
                    if name != cfg["name"] and (_grp is None or GROUP.get(SLUG_OF.get(name)) == _grp))
     _more_title = MORE_CAT[_grp] if _grp else SEC['more']
     _all_href = "/#apps" if _grp == "apps" else "/#games"
-    more_block = "" if cfg["slug"] in NO_PROMO else f'''  <section class="block" aria-labelledby="h-more">
+    more_block = f'''  <section class="block" aria-labelledby="h-more">
     <h2 class="h" id="h-more">{multi(_more_title, L)}</h2>
     <div class="more">{more}</div>
     <p class="more-all"><a href="{_all_href}">{multi(ALL_LINK, L)}</a></p>
@@ -941,7 +942,7 @@ for _c in (CARDLES, CUBBLES):
 NAME_EN = {c["slug"]: c["name"] for c in ALL}
 ICON = {c["slug"]: c["icon"] for c in ALL}
 VISIBLE = [c for c in ALL if c["slug"] not in HIDDEN]
-ORDER = [sl for sl in GAME_SLUGS + [c["slug"] for c in VISIBLE if c["slug"] not in GAME_SLUGS] if sl not in NO_PROMO]
+ORDER = [sl for sl in GAME_SLUGS + [c["slug"] for c in VISIBLE if c["slug"] not in GAME_SLUGS] ]
 # "More from me" sırası = ana sayfadaki raf sırası (arcade, puzzle, cards, sonra uygulamalar; raf içinde home_data.json sırası)
 try:
     _hd = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "home_data.json"), encoding="utf-8"))
