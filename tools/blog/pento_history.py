@@ -332,3 +332,41 @@ POST = {"tags": ["history", "game-design"],
         ]
     }
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K11). Sekiller: tools/blog_figs/pento_history.py
+POST["updated"] = "2026-12-22"
+_PE = {
+    "en": dict(tldr="There are exactly 12 pentominoes if turning and flipping count as the same shape. Solomon Golomb named them in 1953, Martin Gardner made them popular in 1957, and together the twelve pieces fill a 6x10 rectangle in 2,339 different ways, but a 3x20 rectangle in only 2.",
+               head=["Rectangle", "Solutions", "How it feels"], cap="Every rectangle has the area 60; solutions that differ only by turning or mirroring the whole rectangle are counted once.",
+               rows=[["6x10", "2,339", "The friendliest: many ways to go right"], ["5x12", "1,010", "Plenty of room, a little tighter"], ["4x15", "368", "Narrow; needs more planning"], ["3x20", "2", "The hardest: only two true answers"]],
+               fig_pieces=dict(img="pieces.{lang}.webp", alt="The twelve pentominoes F, I, L, N, P, T, U, V, W, X, Y and Z, each with its number of positions: 8, 2, 8, 8, 8, 4, 4, 4, 4, 1, 8 and 4", cap="The 12 pieces and how many positions each can take; together 63."),
+               fig_family=dict(img="family.{lang}.webp", alt="Bar chart of polyomino counts: 1 monomino, 1 domino, 2 trominoes, 5 tetrominoes, 12 pentominoes, 35 hexominoes, 108 heptominoes", cap="The counts jump from 12 pentominoes to 35 hexominoes and 108 heptominoes."),
+               faq=[["How many positions do the 12 pentominoes have in total?", "63: X has 1, I has 2, T, U, V, W and Z have 4 each, and F, L, N, P and Y have 8 each."], ["How many hexominoes and heptominoes are there?", "35 hexominoes and 108 heptominoes, when turning and flipping count as the same shape."]]),
+    "tr": dict(tldr="Döndürme ve çevirme aynı sayılırsa tam 12 pentomino vardır. Solomon Golomb onlara 1953'te ad verdi, Martin Gardner 1957'de popüler yaptı; on iki parça birlikte 6x10'luk dikdörtgeni 2.339 farklı şekilde doldurur, 3x20'lik dikdörtgeni ise yalnız 2 şekilde.",
+               head=["Dikdörtgen", "Çözüm sayısı", "Nasıl hissettirir"], cap="Hepsinin alanı 60'tır; yalnız bütün dikdörtgeni döndürerek ya da yansıtarak elde edilen çözümler bir sayılır.",
+               rows=[["6x10", "2.339", "En cana yakını: doğru gitmenin çok yolu var"], ["5x12", "1.010", "Bol yer var, biraz daha sıkı"], ["4x15", "368", "Dar; daha çok plan ister"], ["3x20", "2", "En zoru: yalnız iki gerçek cevap"]],
+               fig_pieces=dict(img="pieces.{lang}.webp", alt="F, I, L, N, P, T, U, V, W, X, Y ve Z on iki pentomino ve konum sayıları: 8, 2, 8, 8, 8, 4, 4, 4, 4, 1, 8 ve 4", cap="12 parça ve her birinin alabileceği konum sayısı; toplam 63."),
+               fig_family=dict(img="family.{lang}.webp", alt="Poliomino sayılarını gösteren çubuk grafik: 1 monomino, 1 domino, 2 tromino, 5 tetromino, 12 pentomino, 35 hexomino, 108 heptomino", cap="Sayılar 12 pentominodan 35 hexomino ve 108 heptomino'ya sıçrar."),
+               faq=[["12 pentominonun toplam kaç konumu var?", "63: X'in 1, I'nın 2, T, U, V, W ve Z'nin her birinin 4, F, L, N, P ve Y'nin her birinin 8 konumu var."], ["Kaç hexomino ve heptomino var?", "Döndürme ve çevirme aynı sayıldığında 35 hexomino ve 108 heptomino."]]),
+    "es": dict(tldr="Hay exactamente 12 pentominós si girar y voltear cuentan como la misma forma. Solomon Golomb los nombró en 1953, Martin Gardner los hizo populares en 1957, y las doce piezas juntas llenan un rectángulo de 6x10 de 2.339 maneras, pero uno de 3x20 de solo 2.",
+               head=["Rectángulo", "Soluciones", "Cómo se siente"], cap="Todos tienen área 60; las soluciones que solo difieren por girar o reflejar el rectángulo entero se cuentan una vez.",
+               rows=[["6x10", "2.339", "El más amable: muchas maneras de acertar"], ["5x12", "1.010", "Mucho espacio, algo más ajustado"], ["4x15", "368", "Estrecho; exige más planificación"], ["3x20", "2", "El más difícil: solo dos respuestas reales"]],
+               fig_pieces=dict(img="pieces.{lang}.webp", alt="Los doce pentominós F, I, L, N, P, T, U, V, W, X, Y y Z con su número de posiciones: 8, 2, 8, 8, 8, 4, 4, 4, 4, 1, 8 y 4", cap="Las 12 piezas y cuántas posiciones puede tomar cada una; en total 63."),
+               fig_family=dict(img="family.{lang}.webp", alt="Gráfico de barras de poliominós: 1 monominó, 1 dominó, 2 trominós, 5 tetrominós, 12 pentominós, 35 hexominós, 108 heptominós", cap="Las cifras saltan de 12 pentominós a 35 hexominós y 108 heptominós."),
+               faq=[["¿Cuántas posiciones tienen en total los 12 pentominós?", "63: la X tiene 1, la I tiene 2, T, U, V, W y Z tienen 4 cada una, y F, L, N, P e Y tienen 8 cada una."], ["¿Cuántos hexominós y heptominós hay?", "35 hexominós y 108 heptominós, cuando girar y voltear cuentan como la misma forma."]]),
+    "pt": dict(tldr="Existem exatamente 12 pentominós se girar e virar contam como a mesma forma. Solomon Golomb os batizou em 1953, Martin Gardner os popularizou em 1957, e as doze peças juntas preenchem um retângulo 6x10 de 2.339 maneiras, mas um 3x20 de apenas 2.",
+               head=["Retângulo", "Soluções", "Como é"], cap="Todos têm área 60; soluções que diferem só por girar ou espelhar o retângulo inteiro contam uma vez.",
+               rows=[["6x10", "2.339", "O mais amigável: muitas maneiras de acertar"], ["5x12", "1.010", "Bastante espaço, um pouco mais apertado"], ["4x15", "368", "Estreito; exige mais planejamento"], ["3x20", "2", "O mais difícil: só duas respostas reais"]],
+               fig_pieces=dict(img="pieces.{lang}.webp", alt="Os doze pentominós F, I, L, N, P, T, U, V, W, X, Y e Z com o número de posições: 8, 2, 8, 8, 8, 4, 4, 4, 4, 1, 8 e 4", cap="As 12 peças e quantas posições cada uma pode assumir; no total 63."),
+               fig_family=dict(img="family.{lang}.webp", alt="Gráfico de barras de poliminós: 1 monominó, 1 dominó, 2 trominós, 5 tetraminós, 12 pentominós, 35 hexaminós, 108 heptaminós", cap="Os números saltam de 12 pentominós para 35 hexaminós e 108 heptaminós."),
+               faq=[["Quantas posições os 12 pentominós têm no total?", "63: o X tem 1, o I tem 2, T, U, V, W e Z têm 4 cada, e F, L, N, P e Y têm 8 cada."], ["Quantos hexaminós e heptaminós existem?", "35 hexaminós e 108 heptaminós, quando girar e virar contam como a mesma forma."]]),
+}
+for _l, _d in _PE.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[2]["fig"] = _d["fig_pieces"]
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[5]["fig"] = _d["fig_family"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
