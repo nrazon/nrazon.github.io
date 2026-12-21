@@ -110,3 +110,42 @@ POST = {"tags": ["tools", "algorithms"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K97). Sekiller: tools/blog_figs/json_big_numbers.py
+POST["updated"] = "2026-12-22"
+_JB = {
+    "en": dict(tldr="JSON.parse turns every number into a 64-bit float, so integers above 9007199254740991 and numbers like 1.10 or 2.50e+3 do not come back as written. A formatter that must change only whitespace has to keep numbers as text, which is what the strict parser in my JSON tool does.",
+               head=["Input", "After JSON.parse and JSON.stringify", "Strict parser (text kept)"], cap="Measured in Node 22.12; the right column is what a text-preserving tool prints.", sg=["Sign lost", "Same"],
+               fig_round=dict(img="roundtrip.{lang}.webp", alt="Two paths for the number 12345678901234567890: through JSON.parse and JSON.stringify it comes back as 12345678901234567000, while a strict parser that keeps the text returns it unchanged", cap="Same input, two paths."),
+               fig_pos=dict(img="position.{lang}.webp", alt="Error positions: trailing comma in an object at line 1 column 8, in an array at line 1 column 6, and a CRLF document where the closing bracket is at line 3 column 1", cap="One error object, line and column counted from one."),
+               box="One-minute check for any JSON formatter: paste 12345678901234567890, 1.10 and 2.50e+3. If the output differs from the input in anything but whitespace, the tool is converting values and should not touch IDs or money.",
+               faq=[["Why does JSON.parse change 9007199254740993?", "It is above 9007199254740991, the largest integer a 64-bit float holds exactly, so it is rounded to 9007199254740992."], ["Does JSON.parse keep 1.10 as 1.10?", "No. It becomes the number 1.1, and JSON.stringify prints 1.1."]]),
+    "tr": dict(tldr="JSON.parse her sayıyı 64 bitlik kayan noktaya çevirir; bu yüzden 9007199254740991'in üstündeki tamsayılar ve 1.10 ya da 2.50e+3 gibi sayılar yazıldığı gibi geri gelmez. Yalnız boşluğu değiştirmesi gereken bir biçimlendirici sayıları metin olarak tutmalıdır; JSON aracımdaki katı ayrıştırıcı bunu yapar.",
+               head=["Girdi", "JSON.parse ve JSON.stringify sonrası", "Katı ayrıştırıcı (metin korunur)"], cap="Node 22.12'de ölçüldü; sağ sütun metni koruyan bir aracın çıktısıdır.", sg=["İşaret kayboldu", "Aynı"],
+               fig_round=dict(img="roundtrip.{lang}.webp", alt="12345678901234567890 sayısı için iki yol: JSON.parse ve JSON.stringify ile 12345678901234567000 olarak döner, metni koruyan katı ayrıştırıcı ise değiştirmeden verir", cap="Aynı girdi, iki yol."),
+               fig_pos=dict(img="position.{lang}.webp", alt="Hata konumları: nesnede sondaki virgül 1. satır 8. sütun, dizide 1. satır 6. sütun ve CRLF'li belgede kapanış parantezi 3. satır 1. sütun", cap="Tek hata nesnesi, satır ve sütun birden başlar."),
+               box="Her JSON biçimlendirici için bir dakikalık sınama: 12345678901234567890, 1.10 ve 2.50e+3 yapıştır. Çıktı girdiden boşluktan başka bir şeyde ayrılıyorsa araç değerleri dönüştürüyordur; kimliklere ya da paraya dokundurma.",
+               faq=[["JSON.parse 9007199254740993'ü neden değiştirir?", "Bir 64 bit kayan noktanın tam tutabildiği en büyük tamsayı olan 9007199254740991'in üstündedir, bu yüzden 9007199254740992'ye yuvarlanır."], ["JSON.parse 1.10'u 1.10 olarak korur mu?", "Hayır. 1.1 sayısı olur ve JSON.stringify 1.1 yazar."]]),
+    "es": dict(tldr="JSON.parse convierte cada número en un float de 64 bits, así que los enteros por encima de 9007199254740991 y números como 1.10 o 2.50e+3 no vuelven como se escribieron. Un formateador que solo debe cambiar espacios tiene que conservar los números como texto, y eso hace el parser estricto de mi herramienta JSON.",
+               head=["Entrada", "Tras JSON.parse y JSON.stringify", "Parser estricto (texto conservado)"], cap="Medido en Node 22.12; la columna derecha es lo que imprime una herramienta que conserva el texto.", sg=["Signo perdido", "Igual"],
+               fig_round=dict(img="roundtrip.{lang}.webp", alt="Dos caminos para el número 12345678901234567890: con JSON.parse y JSON.stringify vuelve como 12345678901234567000, mientras que un parser estricto que conserva el texto lo devuelve sin cambios", cap="La misma entrada, dos caminos."),
+               fig_pos=dict(img="position.{lang}.webp", alt="Posiciones de error: coma final en un objeto en línea 1 columna 8, en un arreglo en línea 1 columna 6, y un documento con CRLF donde el corchete de cierre está en línea 3 columna 1", cap="Un solo objeto de error, línea y columna desde uno."),
+               box="Prueba de un minuto para cualquier formateador JSON: pega 12345678901234567890, 1.10 y 2.50e+3. Si la salida difiere de la entrada en algo más que espacios, la herramienta convierte valores y no debe tocar IDs ni dinero.",
+               faq=[["¿Por qué JSON.parse cambia 9007199254740993?", "Está por encima de 9007199254740991, el mayor entero que un float de 64 bits guarda con exactitud, y se redondea a 9007199254740992."], ["¿JSON.parse conserva 1.10 como 1.10?", "No. Pasa a ser el número 1.1 y JSON.stringify imprime 1.1."]]),
+    "pt": dict(tldr="O JSON.parse converte todo número em float de 64 bits, então inteiros acima de 9007199254740991 e números como 1.10 ou 2.50e+3 não voltam como foram escritos. Um formatador que só deve mudar espaços precisa manter os números como texto, e é isso que o parser estrito da minha ferramenta JSON faz.",
+               head=["Entrada", "Depois de JSON.parse e JSON.stringify", "Parser estrito (texto mantido)"], cap="Medido no Node 22.12; a coluna da direita é o que uma ferramenta que mantém o texto imprime.", sg=["Sinal perdido", "Igual"],
+               fig_round=dict(img="roundtrip.{lang}.webp", alt="Dois caminhos para o número 12345678901234567890: com JSON.parse e JSON.stringify volta como 12345678901234567000, enquanto um parser estrito que mantém o texto o devolve sem mudanças", cap="A mesma entrada, dois caminhos."),
+               fig_pos=dict(img="position.{lang}.webp", alt="Posições de erro: vírgula final em um objeto na linha 1 coluna 8, em um array na linha 1 coluna 6, e um documento com CRLF em que o colchete de fechamento está na linha 3 coluna 1", cap="Um único objeto de erro, linha e coluna a partir de um."),
+               box="Teste de um minuto para qualquer formatador JSON: cole 12345678901234567890, 1.10 e 2.50e+3. Se a saída difere da entrada em algo além de espaços, a ferramenta converte valores e não deve mexer em IDs nem em dinheiro.",
+               faq=[["Por que o JSON.parse muda 9007199254740993?", "Ele está acima de 9007199254740991, o maior inteiro que um float de 64 bits guarda exatamente, e é arredondado para 9007199254740992."], ["O JSON.parse mantém 1.10 como 1.10?", "Não. Vira o número 1.1 e o JSON.stringify imprime 1.1."]]),
+}
+for _l, _d in _JB.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[0]["fig"] = _d["fig_round"]
+    _s[1]["table"] = dict(head=_d["head"], rows=[["12345678901234567890", "12345678901234567000", "12345678901234567890"], ["9007199254740993", "9007199254740992", "9007199254740993"], ["1.10", "1.1", "1.10"], ["2.50e+3", "2500", "2.50e+3"], ["-0.0", "0 (" + _d["sg"][0] + ")", "-0.0"]], cap=_d["cap"], rowhead=True)
+    _s[4]["fig"] = _d["fig_pos"]
+    _s[6]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
