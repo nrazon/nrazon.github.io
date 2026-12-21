@@ -1153,7 +1153,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/devtools/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/"/>
@@ -1198,7 +1198,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/devtools/es/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/"/>
@@ -1269,6 +1269,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/jwt/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/devtools/es/markdown/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/markdown/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/devtools/es/qr/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/qr/"/>
@@ -1323,8 +1332,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/jwt/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/devtools/markdown/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/markdown/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/devtools/pt/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/"/>
@@ -1395,6 +1413,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/jwt/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/devtools/pt/markdown/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/markdown/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/devtools/pt/qr/</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/qr/"/>
@@ -1441,7 +1468,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/devtools/tr/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/"/>
@@ -1510,6 +1537,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/jwt/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/jwt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/jwt/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/devtools/tr/markdown/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/markdown/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/markdown/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/devtools/tr/qr/</loc>

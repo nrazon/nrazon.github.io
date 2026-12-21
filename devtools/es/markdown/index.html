@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visor y editor de Markdown | Nesim Apps</title>
+<meta name="description" content="Arrastra un archivo .md o pega Markdown. Lee, edita e imprime con vista previa en vivo. El documento se procesa en esta pestaña. Las imágenes externas están desactivadas por defecto.">
+<link rel="canonical" href="https://nesimapps.com/devtools/es/markdown/">
+<link rel="alternate" hreflang="en" href="https://nesimapps.com/devtools/markdown/">
+<link rel="alternate" hreflang="tr" href="https://nesimapps.com/devtools/tr/markdown/">
+<link rel="alternate" hreflang="es" href="https://nesimapps.com/devtools/es/markdown/">
+<link rel="alternate" hreflang="pt" href="https://nesimapps.com/devtools/pt/markdown/">
+<link rel="alternate" hreflang="x-default" href="https://nesimapps.com/devtools/markdown/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141829">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nesim Apps">
+<meta property="og:title" content="Visor y editor de Markdown | Nesim Apps">
+<meta property="og:description" content="Arrastra un archivo .md o pega Markdown. Lee, edita e imprime con vista previa en vivo. El documento se procesa en esta pestaña. Las imágenes externas están desactivadas por defecto.">
+<meta property="og:url" content="https://nesimapps.com/devtools/es/markdown/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://nesimapps.com/og-v3.png">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<link rel="stylesheet" href="/chrome.css?v=4">
+<link rel="stylesheet" href="/devtools/assets/devtools.css?v=24">
+<script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
+<link rel="stylesheet" href="/devtools/assets/markdown.css?v=1">
+</head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34"><span>Nesim Apps</span></a><nav aria-label="Menú"><a href="/devtools/es/">Dev Tools</a><a href="/es/">nesimapps.com</a></nav><div class="tools"><button type="button" class="searchbtn" data-search-open hidden aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button><div class="lang" role="navigation" aria-label="Language"><a href="/devtools/markdown/" hreflang="en">EN</a><a href="/devtools/tr/markdown/" hreflang="tr">TR</a><a href="/devtools/es/markdown/" hreflang="es" aria-current="page">ES</a><a href="/devtools/pt/markdown/" hreflang="pt">PT</a></div><button type="button" class="themebtn" data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar entre tema claro y oscuro"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button></div></div></header>
+<main>
+
+<p class="crumbs"><a href="/devtools/es/">Dev Tools</a> › Visor y editor de Markdown</p>
+<h1>Visor y editor de Markdown</h1>
+<p class="lead">Arrastra un archivo .md o pega Markdown. Lee, edita e imprime con vista previa en vivo.</p>
+<p class="privacy">El documento se procesa en esta pestaña. Las imágenes externas están desactivadas por defecto.</p>
+
+<section id="md" data-mode="split">
+  <div class="toolbar md-files">
+    <input hidden id="md-file" type="file" accept=".md,.markdown,.mdown,.txt,text/markdown,text/plain">
+    <button class="btn main" id="md-open">Abrir archivo</button>
+    <button class="btn" id="md-sample">Ejemplo</button>
+    <button class="btn" id="md-clear">Borrar</button>
+    <span id="md-name"></span>
+    <label class="md-switch"><input type="checkbox" role="switch" id="md-images" autocomplete="off">Cargar imágenes externas</label>
+    <details id="md-info"><summary aria-label="Al cargar una imagen, su servidor puede ver tu IP y la URL de la imagen. Usa solo fuentes de confianza.">ⓘ</summary><p>Al cargar una imagen, su servidor puede ver tu IP y la URL de la imagen. Usa solo fuentes de confianza.</p></details>
+  </div>
+  <div class="toolbar md-view">
+    <div class="md-modes"><button class="btn" data-view="source">Código</button><button class="btn" data-view="split">Dividir</button><button class="btn" data-view="preview">Vista previa</button></div>
+    <select id="md-toc" aria-label="Índice"></select>
+    <input id="md-search" type="search" placeholder="Buscar en la vista previa" aria-label="Buscar en la vista previa">
+    <span id="md-count"></span>
+    <button class="btn" aria-label="Tamaño del texto −" id="md-minus">A−</button>
+    <button class="btn" aria-label="Tamaño del texto +" id="md-plus">A+</button>
+    <button class="btn" id="md-focus">Modo lectura</button>
+  </div>
+  <div class="md-panes">
+    <textarea spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" id="md-source" aria-label="Código" placeholder="Pega Markdown o arrastra un archivo…"></textarea>
+    <article id="md-doc" tabindex="0" aria-label="Vista previa" data-empty="Pega Markdown o arrastra un archivo…"></article>
+  </div>
+  <div class="toolbar md-export">
+    <button class="btn" id="md-copy">Copiar texto con formato</button>
+    <button class="btn" id="md-save">Descargar .md</button>
+    <button class="btn" id="md-html">Descargar HTML</button>
+    <button class="btn" id="md-print">Imprimir / PDF</button>
+    <span role="status" id="md-status"></span>
+  </div>
+</section>
+<section class="about"><h2>Sobre esta herramienta</h2>
+<p>Lee archivos README con tablas, tareas, código, notas al pie, fórmulas y diagramas Mermaid. El HTML se muestra como texto.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Guardan mis archivos?</h3>
+<p>No. El editor trabaja en memoria. Descarga los cambios antes de cerrar la pestaña.</p>
+<h3>¿Por qué se ocultan algunas imágenes?</h3>
+<p>Al cargar una imagen, su servidor puede ver tu IP y la URL de la imagen. Usa solo fuentes de confianza.</p>
+<h3>¿Cómo guardo un PDF?</h3>
+<p>Pulsa Imprimir / PDF y elige Guardar como PDF en el navegador.</p>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Visor y editor de Markdown", "url": "https://nesimapps.com/devtools/es/markdown/", "description": "Lee archivos README con tablas, tareas, código, notas al pie, fórmulas y diagramas Mermaid. El HTML se muestra como texto.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Nesim Apps", "url": "https://nesimapps.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Guardan mis archivos?", "acceptedAnswer": {"@type": "Answer", "text": "No. El editor trabaja en memoria. Descarga los cambios antes de cerrar la pestaña."}}, {"@type": "Question", "name": "¿Por qué se ocultan algunas imágenes?", "acceptedAnswer": {"@type": "Answer", "text": "Al cargar una imagen, su servidor puede ver tu IP y la URL de la imagen. Usa solo fuentes de confianza."}}, {"@type": "Question", "name": "¿Cómo guardo un PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Imprimir / PDF y elige Guardar como PDF en el navegador."}}]}]}</script>
+<footer><a href="mailto:nesim.razon@gmail.com">nesim.razon@gmail.com</a> · <a href="/site-privacy.html">Privacy</a></footer>
+</main>
+<script type="application/json" id="i18n">{"name": "Visor y editor de Markdown", "lead": "Arrastra un archivo .md o pega Markdown. Lee, edita e imprime con vista previa en vivo.", "privacy": "El documento se procesa en esta pestaña. Las imágenes externas están desactivadas por defecto.", "open": "Abrir archivo", "sample": "Ejemplo", "clear": "Borrar", "preview": "Vista previa", "split": "Dividir", "source": "Código", "toc": "Índice", "images": "Cargar imágenes externas", "info": "Al cargar una imagen, su servidor puede ver tu IP y la URL de la imagen. Usa solo fuentes de confianza.", "load": "Cargar imagen", "blocked": "Imagen no disponible", "copy": "Copiar", "copyRich": "Copiar texto con formato", "copied": "Copiado", "download": "Descargar", "print": "Imprimir / PDF", "focus": "Modo lectura", "exit": "Salir", "font": "Tamaño del texto", "search": "Buscar en la vista previa", "paste": "Pega Markdown o arrastra un archivo…", "error": "No se pudo completar la acción.", "replace": "¿Reemplazar el texto actual?", "empty": "Sin títulos", "big": "Abre un archivo de texto de hasta 2 MB.", "welcome": "Notas de mi juego", "tasks": "Lista de publicación", "tip": "Prueba el modo lectura.", "q1": "¿Guardan mis archivos?", "a1": "No. El editor trabaja en memoria. Descarga los cambios antes de cerrar la pestaña.", "q2": "¿Por qué se ocultan algunas imágenes?", "q3": "¿Cómo guardo un PDF?", "a3": "Pulsa Imprimir / PDF y elige Guardar como PDF en el navegador.", "about": "Lee archivos README con tablas, tareas, código, notas al pie, fórmulas y diagramas Mermaid. El HTML se muestra como texto."}</script>
+<script type="module" src="/devtools/assets/markdown-page.js?v=1"></script>
+</body>
+</html>

@@ -4216,8 +4216,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/devtools/": {
-  "hash": "7634f6b9b76cf8d9bcbfe0ff6cf3262b",
-  "date": "2026-12-18"
+  "hash": "46c3521e44bf09e398dac55cd0e19bee",
+  "date": "2026-12-21"
  },
  "https://nesimapps.com/devtools/base64/": {
   "hash": "f58c57ad2fc7c069a8be4e814af4e2ca",
@@ -4236,8 +4236,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/devtools/es/": {
-  "hash": "d92176bcc009a6e54d08404fee385646",
-  "date": "2026-12-18"
+  "hash": "0de6da369165e3fa96650c9d2705cd90",
+  "date": "2026-12-21"
  },
  "https://nesimapps.com/devtools/es/base64/": {
   "hash": "a2a3a4ca0129a1c0e1c4fc04fcf738fc",
@@ -4292,8 +4292,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/devtools/pt/": {
-  "hash": "7bb019f945d5c9558eb590ca0d437641",
-  "date": "2026-12-18"
+  "hash": "60606be4ed5b366d21bfd52244d80e2a",
+  "date": "2026-12-21"
  },
  "https://nesimapps.com/devtools/pt/base64/": {
   "hash": "55f4d158cd4a02b2232146efa1663789",
@@ -4344,8 +4344,8 @@
   "date": "2026-12-18"
  },
  "https://nesimapps.com/devtools/tr/": {
-  "hash": "5fd3a88e852f7e91192eed9e544b21e2",
-  "date": "2026-12-18"
+  "hash": "81b55e0357df3f9381e971a65c2a375a",
+  "date": "2026-12-21"
  },
  "https://nesimapps.com/devtools/tr/base64/": {
   "hash": "19cf2ccbf60caf9411844bea27656201",
@@ -4938,5 +4938,21 @@
  "https://nesimapps.com/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/": {
   "hash": "0b20af55c087686e98dcd254fdb5da7d",
   "date": "2026-12-19"
+ },
+ "https://nesimapps.com/devtools/markdown/": {
+  "hash": "ab37927ad373c5de65432bd4a09c8507",
+  "date": "2026-12-21"
+ },
+ "https://nesimapps.com/devtools/tr/markdown/": {
+  "hash": "b2640b1d026cdd890d1c1fec7114fba8",
+  "date": "2026-12-21"
+ },
+ "https://nesimapps.com/devtools/es/markdown/": {
+  "hash": "e3dd932f9544dc0084eff0ee2029823c",
+  "date": "2026-12-21"
+ },
+ "https://nesimapps.com/devtools/pt/markdown/": {
+  "hash": "5fa21626d36a0a671b6978d82602f026",
+  "date": "2026-12-21"
  }
 }

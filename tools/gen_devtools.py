@@ -14,6 +14,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_chrome as SC  # noqa: E402
 import devtools_texts as TX
+import devtools_markdown as MD
 import devtools_seo as SEOX  # noqa: E402
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -128,7 +129,11 @@ UI = {
                    "number": "Número inválido: sem zeros à esquerda, e são necessários dígitos depois de '.', '-' e 'e'.", "ctrl": "Uma quebra de linha ou caractere de controle dentro de uma string deve ser escapado (use \\n).",
                    "escape": "Sequência de escape inválida na string.", "extra": "Há dados inesperados depois do fim do JSON, encontrado {ch}.", "depth": "O JSON está aninhado profundamente demais."}},
 }
+TOOLS.append(("markdown", "M↓", {lang: (u["name"], u["lead"]) for lang, u in MD.UI.items()}, True))
+SEOX.SEO["markdown"] = MD.SEO
 for _l in L:
+    _md = MD.UI[_l]
+    L[_l].update(md_title=_md["name"] + " | Nesim Apps", md_desc=_md["lead"] + " " + _md["privacy"], md_lead=_md["lead"])
     L[_l].update(TX.EXTRA[_l])
 SAMPLE = '{"name":"Nesim Apps","tags":["tools","json"],"nested":{"z":1,"a":[1,2.50,{"ok":true,"none":null}]},"id":12345678901234567890}'
 
@@ -297,6 +302,8 @@ def about_html(lang, tool):
 
 def tool_shell(lang, tool, title_key, desc_key, lead_key, name, main_html, ui, scripts):
     t = L[lang]
+    if tool == "markdown":
+        t = dict(t, privacy=ui["privacy"])
     ui_json = json.dumps(ui, ensure_ascii=False).replace("</", "<\\/")
     body = f"""<body>
 {bar(lang, tool)}
@@ -588,6 +595,13 @@ def diff_page(lang):
     return tool_shell(lang, "diff", "diff_title", "diff_desc", "diff_lead", tool_name(lang, "diff"), main, ui, scripts)
 
 
+def markdown_page(lang):
+    scripts = '<script type="module" src="/devtools/assets/markdown-page.js?v=1"></script>'
+    page = tool_shell(lang, "markdown", "md_title", "md_desc", "md_lead", tool_name(lang, "markdown"),
+                      MD.controls(lang), MD.UI[lang], scripts)
+    return page.replace("</head>", '<link rel="stylesheet" href="/devtools/assets/markdown.css?v=1">\n</head>')
+
+
 def write(path, content):
     full = os.path.join(G, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -609,7 +623,8 @@ def main():
         write(base + "/color/index.html", color_page(lang))
         write(base + "/qr/index.html", qr_page(lang))
         write(base + "/diff/index.html", diff_page(lang))
-        n += 11
+        write(base + "/markdown/index.html", markdown_page(lang))
+        n += 1 + len(TOOLS)
     print("gen_devtools:", n, "sayfa", "(GİZLİ: noindex)" if HIDDEN else "(YAYINDA)")
 
 
