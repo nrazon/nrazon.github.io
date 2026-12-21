@@ -102,3 +102,45 @@ POST = {
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K12). Sekiller: tools/blog_figs/ttt_history.py
+POST["updated"] = "2026-12-22"
+_D5 = {
+    "en": dict(tldr="Tic-Tac-Toe is solved: with perfect play from both sides it always ends in a draw. The whole game has only 255,168 possible games and 5,478 reachable positions, which is why a computer can check it all. Its famous cousins are bigger and mostly harder.",
+               head=["Game", "Board", "To win", "What is known"], cap="The Tic-Tac-Toe family at a glance.",
+               rows=[["Tic-Tac-Toe", "3x3", "3 in a row", "Solved: draw"], ["Misère Tic-Tac-Toe", "3x3", "Avoid making 3 in a row", "Same board, reversed goal"], ["Gomoku", "Large grid (often 15x15)", "5 in a row", "First player has an advantage"], ["Connect Four", "7 columns, 6 rows", "4 in a row", "Solved in 1988: first player wins"], ["Ultimate Tic-Tac-Toe", "3x3 of 3x3 boards", "3 small boards in a row", "Not solved"]],
+               fig_tree=dict(img="tree.{lang}.webp", alt="Bars showing 255,168 complete games, 5,478 reachable positions and 765 positions that differ after rotation and mirroring, plus how the games end: 131,184 X wins, 77,904 O wins, 46,080 draws", cap="Every count here was verified with a short program."),
+               box="Moving first helps in raw numbers: X wins 131,184 of the 255,168 possible games and O wins 77,904. With perfect play, though, none of that matters, because the result is a draw.",
+               fig_fork=dict(img="fork.{lang}.webp", alt="Two boards: X has the top-left and bottom-middle squares, O has the centre and top-right; after X plays the bottom-left corner it threatens to complete both the left column and the bottom row", cap="A fork: X's move at the bottom left creates two threats at once."),
+               faq=[["How many positions does Tic-Tac-Toe have if rotations count as the same?", "765 different positions, once rotated and mirrored boards are treated as one."], ["What is a fork in Tic-Tac-Toe?", "A move that creates two winning threats at once. The opponent can block only one, so the forking player wins."]]),
+    "tr": dict(tldr="XOX çözülmüş bir oyundur: iki taraf da kusursuz oynarsa her zaman beraberlik biter. Oyunun tamamı yalnız 255.168 olası oyun ve 5.478 ulaşılabilir konumdan oluşur; bu yüzden bir bilgisayar hepsini tarayabilir. Ünlü akrabaları daha büyük ve çoğunlukla daha zordur.",
+               head=["Oyun", "Tahta", "Kazanmak için", "Bilinenler"], cap="XOX ailesine bir bakışta.",
+               rows=[["XOX", "3x3", "Yan yana 3", "Çözülmüş: beraberlik"], ["Ters XOX (misère)", "3x3", "Yan yana 3 yapmamak", "Aynı tahta, ters hedef"], ["Gomoku", "Büyük ızgara (çoğunlukla 15x15)", "Yan yana 5", "İlk oyuncunun üstünlüğü var"], ["Connect Four", "7 sütun, 6 satır", "Yan yana 4", "1988'de çözüldü: ilk oyuncu kazanır"], ["Ultimate XOX", "3x3 küçük tahtadan oluşan 3x3", "Yan yana 3 küçük tahta", "Çözülmemiş"]],
+               fig_tree=dict(img="tree.{lang}.webp", alt="255.168 tam oyun, 5.478 ulaşılabilir konum ve döndürme ile yansıtma sonrası 765 farklı konumu gösteren çubuklar; oyunların sonuçları: 131.184 X galibiyeti, 77.904 O galibiyeti, 46.080 beraberlik", cap="Buradaki bütün sayılar kısa bir programla doğrulandı."),
+               box="Önce oynamak ham sayılarda avantaj sağlar: 255.168 olası oyunun 131.184'ünü X, 77.904'ünü O kazanır. Ama kusursuz oyunda bunun önemi kalmaz, çünkü sonuç beraberliktir.",
+               fig_fork=dict(img="fork.{lang}.webp", alt="İki tahta: X'in sol üst ve alt orta karesi, O'nun orta ve sağ üst karesi var; X sol alt köşeyi oynayınca hem sol sütunu hem alt satırı tamamlama tehdidi oluşur", cap="Çatal: X'in sol alttaki hamlesi aynı anda iki tehdit yaratır."),
+               faq=[["Döndürmeler aynı sayılırsa XOX'ta kaç konum vardır?", "765 farklı konum; döndürülmüş ve yansıtılmış tahtalar tek sayılır."], ["XOX'ta çatal nedir?", "Aynı anda iki kazanma tehdidi yaratan hamle. Rakip yalnız birini engelleyebilir, çatalı kuran kazanır."]]),
+    "es": dict(tldr="El tres en raya está resuelto: con juego perfecto de ambos lados siempre termina en empate. Todo el juego tiene solo 255.168 partidas posibles y 5.478 posiciones alcanzables, por eso un ordenador puede revisarlo entero. Sus primos famosos son más grandes y casi siempre más difíciles.",
+               head=["Juego", "Tablero", "Para ganar", "Qué se sabe"], cap="La familia del tres en raya de un vistazo.",
+               rows=[["Tres en raya", "3x3", "3 en línea", "Resuelto: empate"], ["Tres en raya misère", "3x3", "Evitar hacer 3 en línea", "Mismo tablero, objetivo invertido"], ["Gomoku", "Cuadrícula grande (a menudo 15x15)", "5 en línea", "El primer jugador tiene ventaja"], ["Conecta 4", "7 columnas, 6 filas", "4 en línea", "Resuelto en 1988: gana el primer jugador"], ["Tres en raya definitivo (Ultimate)", "3x3 de tableros de 3x3", "3 tableros pequeños en línea", "No resuelto"]],
+               fig_tree=dict(img="tree.{lang}.webp", alt="Barras con 255.168 partidas completas, 5.478 posiciones alcanzables y 765 posiciones distintas tras girar y reflejar, y cómo terminan: 131.184 victorias de X, 77.904 de O y 46.080 empates", cap="Todas las cifras se verificaron con un programa corto."),
+               box="Mover primero ayuda en números brutos: X gana 131.184 de las 255.168 partidas posibles y O gana 77.904. Con juego perfecto, sin embargo, nada de eso importa, porque el resultado es empate.",
+               fig_fork=dict(img="fork.{lang}.webp", alt="Dos tableros: X tiene la casilla superior izquierda y la inferior central, O tiene el centro y la superior derecha; al jugar X la esquina inferior izquierda amenaza completar la columna izquierda y la fila inferior", cap="Una horquilla: la jugada de X abajo a la izquierda crea dos amenazas a la vez."),
+               faq=[["¿Cuántas posiciones tiene el tres en raya si los giros cuentan como iguales?", "765 posiciones distintas, al tratar como una sola los tableros girados y reflejados."], ["¿Qué es una horquilla en el tres en raya?", "Una jugada que crea dos amenazas de victoria a la vez. El rival solo puede bloquear una, así que gana quien hizo la horquilla."]]),
+    "pt": dict(tldr="O jogo da velha está resolvido: com jogo perfeito dos dois lados, sempre termina em empate. O jogo inteiro tem apenas 255.168 partidas possíveis e 5.478 posições alcançáveis, por isso um computador consegue conferir tudo. Seus primos famosos são maiores e quase sempre mais difíceis.",
+               head=["Jogo", "Tabuleiro", "Para vencer", "O que se sabe"], cap="A família do jogo da velha num relance.",
+               rows=[["Jogo da velha", "3x3", "3 em linha", "Resolvido: empate"], ["Jogo da velha misère", "3x3", "Evitar fazer 3 em linha", "Mesmo tabuleiro, objetivo invertido"], ["Gomoku", "Grade grande (muitas vezes 15x15)", "5 em linha", "O primeiro jogador tem vantagem"], ["Ligue 4", "7 colunas, 6 linhas", "4 em linha", "Resolvido em 1988: o primeiro jogador vence"], ["Jogo da velha definitivo (Ultimate)", "3x3 de tabuleiros 3x3", "3 tabuleiros pequenos em linha", "Não resolvido"]],
+               fig_tree=dict(img="tree.{lang}.webp", alt="Barras com 255.168 partidas completas, 5.478 posições alcançáveis e 765 posições diferentes após girar e espelhar, e como terminam: 131.184 vitórias do X, 77.904 do O e 46.080 empates", cap="Todos os números foram conferidos com um programa curto."),
+               box="Jogar primeiro ajuda nos números brutos: o X vence 131.184 das 255.168 partidas possíveis e o O vence 77.904. Com jogo perfeito, porém, nada disso importa, porque o resultado é empate.",
+               fig_fork=dict(img="fork.{lang}.webp", alt="Dois tabuleiros: o X tem a casa superior esquerda e a inferior central, o O tem o centro e a superior direita; ao jogar o X no canto inferior esquerdo, ameaça completar a coluna esquerda e a linha de baixo", cap="Um garfo: a jogada do X embaixo à esquerda cria duas ameaças ao mesmo tempo."),
+               faq=[["Quantas posições o jogo da velha tem se giros contam como iguais?", "765 posições diferentes, tratando tabuleiros girados e espelhados como um só."], ["O que é um garfo no jogo da velha?", "Uma jogada que cria duas ameaças de vitória ao mesmo tempo. O adversário só bloqueia uma, então quem fez o garfo vence."]]),
+}
+for _l, _d in _D5.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[3]["fig"], _s[3]["box"] = _d["fig_tree"], _d["box"]
+    _s[5]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[6]["fig"] = _d["fig_fork"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
