@@ -11,6 +11,7 @@
 import copy
 import datetime
 import hashlib
+from lastmod_util import content_hash
 import html as htmllib
 import json
 import os
@@ -374,7 +375,7 @@ def process_source(rel, plan, guides, registry, pagedata, lastmod, today, guides
         dest = rel if lang == default else posixpath.join(lang, rel)
         write(os.path.join(G, dest), out)
         if not noindex:
-            registry.append({"url": url, "loc": alternates, "lang": lang, "default": default, "hash": hashlib.md5(out.encode("utf-8")).hexdigest(), "slug": slug})
+            registry.append({"url": url, "loc": alternates, "lang": lang, "default": default, "hash": content_hash(out), "slug": slug})
 
 
 def build_plan(sources, pagedata):
@@ -457,7 +458,7 @@ def write_sitemap(lastmod, today):
     for l, d in tool.items():
         p = os.path.join(G, d, "index.html")
         if os.path.exists(p):
-            entries.append({"url": loc[l], "hash": hashlib.md5(read(p).encode("utf-8")).hexdigest(), "loc": loc, "default": "en"})
+            entries.append({"url": loc[l], "hash": content_hash(read(p)), "loc": loc, "default": "en"})
     # Tombala/Bingo araclari (gen_tombala_araclari.py yazar; i18n_split'e GIRMEZ, 18.12.2026): tr<->en ciftleri hreflang'li, bingo yalniz EN
     sys.path.insert(0, TOOLS)
     from gen_tombala_araclari import PAGES as TB_PAGES
@@ -468,7 +469,7 @@ def write_sitemap(lastmod, today):
         loc = {lang: f"{BASE}/{slug}/"}
         if peer:
             loc["en" if lang == "tr" else "tr"] = f"{BASE}/{peer}/"
-        entries.append({"url": loc[lang], "hash": hashlib.md5(read(p).encode("utf-8")).hexdigest(), "loc": loc, "default": "en" if "en" in loc else lang})
+        entries.append({"url": loc[lang], "hash": content_hash(read(p)), "loc": loc, "default": "en" if "en" in loc else lang})
     # Dev Tools (gen_devtools.py yazar; i18n_split'e GIRMEZ): ana sayfa + her arac, 4 dil
     dt_root = os.path.join(G, "devtools")
     dt_dirs = {"en": "devtools", "tr": "devtools/tr", "es": "devtools/es", "pt": "devtools/pt"}
@@ -479,17 +480,20 @@ def write_sitemap(lastmod, today):
             loc = {l: f"{BASE}/{d}/{sub}" for l, d in dt_dirs.items()}
             pth = os.path.join(G, dt_dirs["en"], tid, "index.html")
             if os.path.exists(pth):
-                entries.append({"url": loc["en"], "hash": hashlib.md5(read(pth).encode("utf-8")).hexdigest(), "loc": loc, "default": "en"})
+                entries.append({"url": loc["en"], "hash": content_hash(read(pth)), "loc": loc, "default": "en"})
                 for l in ("tr", "es", "pt"):
-                    entries.append({"url": loc[l], "hash": hashlib.md5(read(os.path.join(G, dt_dirs[l], tid, "index.html")).encode("utf-8")).hexdigest(), "loc": loc, "default": "en"})
+                    entries.append({"url": loc[l], "hash": content_hash(read(os.path.join(G, dt_dirs[l], tid, "index.html"))), "loc": loc, "default": "en"})
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     changed = False
     for e in sorted(entries, key=lambda x: x["url"]):
         h = e.get("hash", "")
         rec = lastmod.get(e["url"])
-        if not rec or rec["hash"] != h:
-            lastmod[e["url"]] = rec = {"hash": h, "date": today}
+        if rec and rec.get("v") != 2:      # 22.12.2026: ozet semasi degisti (tum sayfa -> yalniz icerik); tarih KORUNUR, yalniz yeni hash yazilir
+            lastmod[e["url"]] = rec = {"hash": h, "date": rec["date"], "v": 2}
+            changed = True
+        elif not rec or rec["hash"] != h:
+            lastmod[e["url"]] = rec = {"hash": h, "date": today, "v": 2}
             changed = True
         xml.append("  <url>")
         xml.append(f"    <loc>{htmllib.escape(e['url'])}</loc>")

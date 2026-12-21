@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "32ae43802243218a873e0ef058018767",
+  "hash": "62636df641d55e170b4898f1d2cfbf90",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "a08f3fbe6042c8761302128762d44eb1",
+  "hash": "5a95215dc6fb92be9f204e6b6567afca",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "5a9cf2578a69c7efe80cdb923d356260",
+  "hash": "e2c2c760258785d25bcc579e771e5c4f",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "6db294c35ec1bbada8d0535b877209cb",
+  "hash": "b2308f6d3540bbc41eca1b2af11df839",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -61,7 +61,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "765d5a87f703dffa4b6278f1ff570ade",
+  "hash": "2c6894f6d7f1765983465a1bce354153",
   "slug": "agecalculator"
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -74,7 +74,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "5c026a72a61a756bb1d0ac31c7b9f6bf",
+  "hash": "392330702b615013672cb6773f802d53",
   "slug": "agecalculator"
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -87,7 +87,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "6401ddec3a09ad8891319faa66fe1fbd",
+  "hash": "019f77d38bf226115af4f350823724db",
   "slug": "agecalculator"
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -100,7 +100,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "f3c9fb40ca3083923c1e37e2814397e7",
+  "hash": "9991b9770635671f7eff29144f4a5765",
   "slug": "agecalculator"
  },
  "https://nesimapps.com/anthemcanada/": {
@@ -111,7 +111,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "97006f30be65d37ca45bc46c3fcd7a4a",
+  "hash": "963629077d2e9596b147d48d53090ecc",
   "slug": "anthemcanada"
  },
  "https://nesimapps.com/fr/anthemcanada/": {
@@ -122,7 +122,7 @@
   },
   "lang": "fr",
   "default": "en",
-  "hash": "8ff8316e94aaf7830b0232aa37e9fc69",
+  "hash": "6d39de92be5e5e6bec3063f88eac4414",
   "slug": "anthemcanada"
  },
  "https://nesimapps.com/anthemturkey/": {
@@ -133,7 +133,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "7c613e827932ad00eec6c3b7969e3b4b",
+  "hash": "5558e4a6a65e57a412ea66238f5d2834",
   "slug": "anthemturkey"
  },
  "https://nesimapps.com/tr/anthemturkey/": {
@@ -144,7 +144,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "be0874fa8d1f27e2f888767ed4569c62",
+  "hash": "91f7e923489f44f0ee56dd7a6def1fbe",
   "slug": "anthemturkey"
  },
  "https://nesimapps.com/astrolings/": {
@@ -154,7 +154,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "dfa7980c31a91bf187d3a03528b6d373",
+  "hash": "72fa850d792938731295aefe50c1b16f",
   "slug": "astrolings"
  },
  "https://nesimapps.com/beamies/": {
@@ -167,7 +167,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "eb0c497fe6de476e855c206572bcc43c",
+  "hash": "5c2fba93d9a2a8d694d9b79576b52d09",
   "slug": "beamies"
  },
  "https://nesimapps.com/tr/beamies/": {
@@ -180,7 +180,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "b27c9361f07700b3bffd3696583597d5",
+  "hash": "f8e949e984d430bc120432d24810d7ae",
   "slug": "beamies"
  },
  "https://nesimapps.com/es/beamies/": {
@@ -193,7 +193,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "59affb79f7d139769d0f3378249aa1b9",
+  "hash": "fc7de37f49e30feadb6df863eeea7904",
   "slug": "beamies"
  },
  "https://nesimapps.com/pt/beamies/": {
@@ -206,7 +206,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "9a54e8d7f89fabee289a2694b8edd795",
+  "hash": "4fe75a7b7f112f2d1630d0153bfad835",
   "slug": "beamies"
  },
  "https://nesimapps.com/bellvault/": {
@@ -219,7 +219,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "4d76a84bb083cf54e2a622880a4b1c47",
+  "hash": "4e43d69bb705897b9577498d2c55a0a5",
   "slug": "bellvault"
  },
  "https://nesimapps.com/tr/bellvault/": {
@@ -232,7 +232,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "6ad0aad874f9a5bd8200602508c25c9a",
+  "hash": "c95aba0ca82cc5576e80c37a3943eb36",
   "slug": "bellvault"
  },
  "https://nesimapps.com/es/bellvault/": {
@@ -245,7 +245,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "62968f20ffde9cd52846ecbc220d859d",
+  "hash": "923aa7269183cd023ae9235a3146ce47",
   "slug": "bellvault"
  },
  "https://nesimapps.com/pt/bellvault/": {
@@ -258,7 +258,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "e472f6220685613bb999ba2ab8b02ff6",
+  "hash": "bca468dc4c9011bf57dd0822b087a0ef",
   "slug": "bellvault"
  },
  "https://nesimapps.com/bmicalculator/": {
@@ -271,7 +271,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "cd549c4fe4eb835360a657bc8f3666d2",
+  "hash": "30d7205c3ebe427a0576ce26826c8674",
   "slug": "bmicalculator"
  },
  "https://nesimapps.com/tr/bmicalculator/": {
@@ -284,7 +284,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "4b9123950e6ac70d87e653a76901d772",
+  "hash": "9aef35c23bb0523ab8ad61cc223d71dc",
   "slug": "bmicalculator"
  },
  "https://nesimapps.com/es/bmicalculator/": {
@@ -297,7 +297,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "b49e99fcfdfe16dcce0de773bf04e5d2",
+  "hash": "67c8d036018360362b9b8e539fef1dbb",
   "slug": "bmicalculator"
  },
  "https://nesimapps.com/pt/bmicalculator/": {
@@ -310,7 +310,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "7afbf1085332f88241cb9698f2958a48",
+  "hash": "868ea86e3e3ae023bf3f26e2d9f9003c",
   "slug": "bmicalculator"
  },
  "https://nesimapps.com/brassline/": {
@@ -323,7 +323,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "b7377007c2d95eadb960c03525bc55bd",
+  "hash": "68238083165fa151da3400a6c0ba95a5",
   "slug": "brassline"
  },
  "https://nesimapps.com/tr/brassline/": {
@@ -336,7 +336,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "d23fb40bc89b81154284bf26e502649e",
+  "hash": "0333a3b1257dd8986e67765ca73e043b",
   "slug": "brassline"
  },
  "https://nesimapps.com/es/brassline/": {
@@ -349,7 +349,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "42565821b20d114d569ddf166e652cd7",
+  "hash": "779682fe7d1395366b1f49f609821771",
   "slug": "brassline"
  },
  "https://nesimapps.com/pt/brassline/": {
@@ -362,7 +362,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "a950f5584ae411b7ee00419b354cac50",
+  "hash": "8b6f1a0b3703e29173053494ef3ba604",
   "slug": "brassline"
  },
  "https://nesimapps.com/calisan/": {
@@ -372,7 +372,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "b494426a34f96fce8089f8d9d14a57c3",
+  "hash": "6ccdfaaf7be4e102906c251ec4bbe8d7",
   "slug": "calisan"
  },
  "https://nesimapps.com/cardles/": {
@@ -385,7 +385,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "c162eb681805ddf9d5dba81d385fcc40",
+  "hash": "48443f9c94afac640b8eab5c9d34503e",
   "slug": "cardles"
  },
  "https://nesimapps.com/tr/cardles/": {
@@ -398,7 +398,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "72477e88dcd3f368468fc794f44a6e4f",
+  "hash": "998a6a7c872b6a1976b3370077695234",
   "slug": "cardles"
  },
  "https://nesimapps.com/es/cardles/": {
@@ -411,7 +411,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "dbc1bc045c586def2714e48d694f186b",
+  "hash": "3bb86e7d5219f1e922d85b0a18cc740a",
   "slug": "cardles"
  },
  "https://nesimapps.com/pt/cardles/": {
@@ -424,7 +424,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "97d2f3b5fd5c38834e80a3cc06339ed5",
+  "hash": "de34363815c54a93829de8b0dfdfacb2",
   "slug": "cardles"
  },
  "https://nesimapps.com/cubbles/": {
@@ -437,7 +437,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "670c36659bfdaa27649997e894c74501",
+  "hash": "9475b3c2b56b090ab6913ad775646296",
   "slug": "cubbles"
  },
  "https://nesimapps.com/tr/cubbles/": {
@@ -450,7 +450,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "cff0edf090f354b4bba9ff32cac43291",
+  "hash": "5827d0074b337950d102103e4f100794",
   "slug": "cubbles"
  },
  "https://nesimapps.com/es/cubbles/": {
@@ -463,7 +463,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "d733c219104e820a3d64909df8b22ebb",
+  "hash": "cc9716b931d2e20025519aeb098badaf",
   "slug": "cubbles"
  },
  "https://nesimapps.com/pt/cubbles/": {
@@ -476,7 +476,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "7b286bffdee3101421758085bef95f85",
+  "hash": "e8941c6521801a22561efb678a66aa0e",
   "slug": "cubbles"
  },
  "https://nesimapps.com/cuelings/": {
@@ -489,7 +489,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "257a626d056025b423c18c357f04c7fb",
+  "hash": "174f8fdf55980d50d1349a86c241cf5b",
   "slug": "cuelings"
  },
  "https://nesimapps.com/tr/cuelings/": {
@@ -502,7 +502,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "3be4bca1cf879a32375a22316ec75130",
+  "hash": "436fba06bff0d7a794e1846014404863",
   "slug": "cuelings"
  },
  "https://nesimapps.com/es/cuelings/": {
@@ -515,7 +515,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "4aeb0c425345a9575bad6ab1e3d0d465",
+  "hash": "207f1153f8faf040a6f9f84561a541a6",
   "slug": "cuelings"
  },
  "https://nesimapps.com/pt/cuelings/": {
@@ -528,7 +528,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "dadf559d7c360a371c2e9ad4a84c0dfd",
+  "hash": "08b803803e64712003f1fa48fe5b634a",
   "slug": "cuelings"
  },
  "https://nesimapps.com/dioralings/": {
@@ -541,7 +541,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "190b514fd00bf1788d6b277e0ba16982",
+  "hash": "886eb22667904f91abe89714b265d1fb",
   "slug": "dioralings"
  },
  "https://nesimapps.com/tr/dioralings/": {
@@ -554,7 +554,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "6b02ce69d1ceddba5e6a9147e8786b05",
+  "hash": "0971e60803a28eaa565cba6a5b351995",
   "slug": "dioralings"
  },
  "https://nesimapps.com/es/dioralings/": {
@@ -567,7 +567,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "876c3cfbe26d6ce1fe0e13a8bba86a52",
+  "hash": "a100d59372730a63db5f913befbf8093",
   "slug": "dioralings"
  },
  "https://nesimapps.com/pt/dioralings/": {
@@ -580,7 +580,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "9f6c573338292c1855911b0ab819afab",
+  "hash": "8229f410f77875d480c160886b1f9d90",
   "slug": "dioralings"
  },
  "https://nesimapps.com/flipperlings/": {
@@ -593,7 +593,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "c258dd0d332b72bcda8cad37050ac112",
+  "hash": "c53cbcd74003b6916a34ffe8996c253a",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/tr/flipperlings/": {
@@ -606,7 +606,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "5691b50f59e295d227da585b8feda762",
+  "hash": "ebad9db6f34578da0cbb15bdf6a790b3",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/es/flipperlings/": {
@@ -619,7 +619,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "5c85fc117b9edd30a740395cd589c1cd",
+  "hash": "1f353b31b32741ad61cc234981bb3942",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/pt/flipperlings/": {
@@ -632,7 +632,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "613c837b748ea744e414a8a52b50cf34",
+  "hash": "dd8c2018ea7d3d66d80b1cbaaaf0474a",
   "slug": "flipperlings"
  },
  "https://nesimapps.com/flowlings/": {
@@ -645,7 +645,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "76b63aec4a948382f3bf14e7dafe5c4e",
+  "hash": "04a34498f3cba7d15ddf5e1fe037f26e",
   "slug": "flowlings"
  },
  "https://nesimapps.com/tr/flowlings/": {
@@ -658,7 +658,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "10339294981b393817d25c485589bc4d",
+  "hash": "2a01703d10cf08f4b7591947ca6508de",
   "slug": "flowlings"
  },
  "https://nesimapps.com/es/flowlings/": {
@@ -671,7 +671,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "1830dd50ccc04f676db6cb48bec88840",
+  "hash": "8aded7ed2747e88f54edce477d967623",
   "slug": "flowlings"
  },
  "https://nesimapps.com/pt/flowlings/": {
@@ -684,7 +684,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "de0338f66ed566fca65ca7562cc67145",
+  "hash": "a44847a2debbc170e554b1605bd66616",
   "slug": "flowlings"
  },
  "https://nesimapps.com/game2048/": {
@@ -697,7 +697,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "2ce57df029c36725af0e40f8e1efb41a",
+  "hash": "67b5d795dbbaaf138475b06d777f2842",
   "slug": "game2048"
  },
  "https://nesimapps.com/tr/game2048/": {
@@ -710,7 +710,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "314cd9b27d73b8a361e3d4e006cf9fd4",
+  "hash": "e7f5e52f0119b5c139ac086c4c4f23bd",
   "slug": "game2048"
  },
  "https://nesimapps.com/es/game2048/": {
@@ -723,7 +723,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "3a6c3609f6cdbecef182ee89d07ec068",
+  "hash": "183407904e3b9aea3d3b95055eb4fa83",
   "slug": "game2048"
  },
  "https://nesimapps.com/pt/game2048/": {
@@ -736,7 +736,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "bbc4f9564a7e1755527efe2f03ce3322",
+  "hash": "91169c9fe483548ac503c113bfa9d46b",
   "slug": "game2048"
  },
  "https://nesimapps.com/gloplings/": {
@@ -749,7 +749,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "93df7ef2102723c0a4c7a1dcc1181a50",
+  "hash": "d44b77a49252d22caa728cdb4e87ec1d",
   "slug": "gloplings"
  },
  "https://nesimapps.com/tr/gloplings/": {
@@ -762,7 +762,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "5c07672a2ceec982915033f74d5cb8a7",
+  "hash": "d1d2d81caf4f8e04021f3d6f1c779ee4",
   "slug": "gloplings"
  },
  "https://nesimapps.com/es/gloplings/": {
@@ -775,7 +775,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "7e95dda8f52532e33d2e4ed68cb0d106",
+  "hash": "821c1d9fad7d1b099f0cb43ee1f2ed02",
   "slug": "gloplings"
  },
  "https://nesimapps.com/pt/gloplings/": {
@@ -788,7 +788,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "5f3a304b1bd1a2b7b80391c98ecf33f9",
+  "hash": "99c80381468cd9ff338dd4213407048f",
   "slug": "gloplings"
  },
  "https://nesimapps.com/grumblings/": {
@@ -801,7 +801,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "24c7772fcb1ad13e1a9bd7a50e7a8601",
+  "hash": "38d407ea49a12dabd9c4538b7b171539",
   "slug": "grumblings"
  },
  "https://nesimapps.com/tr/grumblings/": {
@@ -814,7 +814,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "fd49b31e278402c5fdfb78bba37f4780",
+  "hash": "e1b1214594d8dfe19b40b3a9747938ef",
   "slug": "grumblings"
  },
  "https://nesimapps.com/es/grumblings/": {
@@ -827,7 +827,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "25b29fc564432479a6af74098ccddec7",
+  "hash": "29532fa08ff157e08e7a20a898de6d02",
   "slug": "grumblings"
  },
  "https://nesimapps.com/pt/grumblings/": {
@@ -840,7 +840,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "62c929bb3747c876c277d8c3cfe4dd73",
+  "hash": "e81b5f92de17833ccc1312557d910b27",
   "slug": "grumblings"
  },
  "https://nesimapps.com/haftasonum/": {
@@ -850,7 +850,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "1ef70fb65205cd03dc37ecd3c24fddc5",
+  "hash": "fe76de46a32074a2bf3a43919151200a",
   "slug": "haftasonum"
  },
  "https://nesimapps.com/holelings/": {
@@ -863,7 +863,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "16a0bce0b87e3051e0815414e35d018e",
+  "hash": "a312f9deea9820efd47968bcb552fa75",
   "slug": "holelings"
  },
  "https://nesimapps.com/tr/holelings/": {
@@ -876,7 +876,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "b7a4112ec672fda4002a4ce798b399cf",
+  "hash": "835fe0796cf7524ebd82b36f19a27510",
   "slug": "holelings"
  },
  "https://nesimapps.com/es/holelings/": {
@@ -889,7 +889,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "458709153aa4e90f99b4e605990f894d",
+  "hash": "7d18f4cc11ada6b7bbdcbc8b34c8dec0",
   "slug": "holelings"
  },
  "https://nesimapps.com/pt/holelings/": {
@@ -902,7 +902,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "cf6e66c5660d544f680812af7f5beca0",
+  "hash": "4a15c91c8700b382176d66bb7b64acef",
   "slug": "holelings"
  },
  "https://nesimapps.com/knotlings/": {
@@ -915,7 +915,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "420cf2b5e4127aa46df7129eeca38c30",
+  "hash": "08c82e52afbb5825b37bc747bf5c0189",
   "slug": "knotlings"
  },
  "https://nesimapps.com/tr/knotlings/": {
@@ -928,7 +928,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "4b4e316298463d2894e2452b46176e52",
+  "hash": "1b53c854c2774ec6c2836d99304e8199",
   "slug": "knotlings"
  },
  "https://nesimapps.com/es/knotlings/": {
@@ -941,7 +941,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "ae0019be8c52055bcdc5a16341fcc96c",
+  "hash": "60d96efdec06363e721a897ed1177ff6",
   "slug": "knotlings"
  },
  "https://nesimapps.com/pt/knotlings/": {
@@ -954,7 +954,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "a104aef977c72ab39c6b5e2909fcbe28",
+  "hash": "c860591c6e146b08183a614b32ef9ac5",
   "slug": "knotlings"
  },
  "https://nesimapps.com/logiclings/": {
@@ -967,7 +967,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "96da84fec181a4acd3b8839bbd96b3a7",
+  "hash": "863bee8cd0c393b61b761c776f589695",
   "slug": "logiclings"
  },
  "https://nesimapps.com/tr/logiclings/": {
@@ -980,7 +980,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "6951e35210f51d48477a703f9f5e246f",
+  "hash": "95cb9435ce68ac5db97b7412503abe47",
   "slug": "logiclings"
  },
  "https://nesimapps.com/es/logiclings/": {
@@ -993,7 +993,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "ca96dd92d41a88452d0b1e15a299687d",
+  "hash": "6b016a6e6267e1e9c7145c55c5a6263a",
   "slug": "logiclings"
  },
  "https://nesimapps.com/pt/logiclings/": {
@@ -1006,7 +1006,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "51dacf6059b6fd0f7e7c60b5661a7c10",
+  "hash": "cd60511068d35a86a29b1a5fcb64fd26",
   "slug": "logiclings"
  },
  "https://nesimapps.com/lumisprigs/": {
@@ -1019,7 +1019,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "b10248afc35ff88ea52e5ec621926c80",
+  "hash": "5c4e163dcc54aaaade473542f5f40c5c",
   "slug": "lumisprigs"
  },
  "https://nesimapps.com/tr/lumisprigs/": {
@@ -1032,7 +1032,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "a95e3b3ba24da7ce37230d30e0dd7ff2",
+  "hash": "0950b34b222c2d76d2d174ef635489df",
   "slug": "lumisprigs"
  },
  "https://nesimapps.com/es/lumisprigs/": {
@@ -1045,7 +1045,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "1d52ed42cf76a26d40cd8a3ccd896934",
+  "hash": "fb161a76daec51422fe629f1ca4f4b83",
   "slug": "lumisprigs"
  },
  "https://nesimapps.com/pt/lumisprigs/": {
@@ -1058,7 +1058,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "db0de55d4732be0bbbf53c4e191c5ea4",
+  "hash": "a7a8b3ae5589ac81309bd9b1c3bd3b72",
   "slug": "lumisprigs"
  },
  "https://nesimapps.com/medyafobi/": {
@@ -1068,7 +1068,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "6fd56814f59072065dfc36db8051f64a",
+  "hash": "4dc356a8bc0bb04a9e8644795f9a5963",
   "slug": "medyafobi"
  },
  "https://nesimapps.com/nudgelings/": {
@@ -1081,7 +1081,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "d4a729a0696b45aa161f86439e17c163",
+  "hash": "47766dc31d3037b0eb31300378f8c91d",
   "slug": "nudgelings"
  },
  "https://nesimapps.com/tr/nudgelings/": {
@@ -1094,7 +1094,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "7d406ad5082bc324cf65a578a17480e9",
+  "hash": "9e26509765718bd1d1501b612dddeebc",
   "slug": "nudgelings"
  },
  "https://nesimapps.com/es/nudgelings/": {
@@ -1107,7 +1107,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "784be428d499c6f03e1b942e992f5d70",
+  "hash": "10d1bcb55940885cb485f4ab1237a8a2",
   "slug": "nudgelings"
  },
  "https://nesimapps.com/pt/nudgelings/": {
@@ -1120,7 +1120,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "473c3f1d3c1e049ae3f2391a45b1106d",
+  "hash": "32b12acd6415ade4d9cb2a46b07a9db9",
   "slug": "nudgelings"
  },
  "https://nesimapps.com/nuzzlings/": {
@@ -1133,7 +1133,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "99c535f679977b7215d951dc9a4f4574",
+  "hash": "df65b598c757d61bd4f3fb82c5a88cbd",
   "slug": "nuzzlings"
  },
  "https://nesimapps.com/tr/nuzzlings/": {
@@ -1146,7 +1146,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "86b1606e86993f3c99a59d2ff6755c8f",
+  "hash": "4436b5bc2ef3113f0cf36d99da6fd4f6",
   "slug": "nuzzlings"
  },
  "https://nesimapps.com/es/nuzzlings/": {
@@ -1159,7 +1159,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "4c096ca236685d5b9e2c17e3056ef758",
+  "hash": "a205f80fd9d853ee7edece4bf9a60962",
   "slug": "nuzzlings"
  },
  "https://nesimapps.com/pt/nuzzlings/": {
@@ -1172,7 +1172,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "ca459e084c59e29cc349f5870086d3f5",
+  "hash": "bc21a066534d4b6f78c4616ae556b8ab",
   "slug": "nuzzlings"
  },
  "https://nesimapps.com/okeylings/": {
@@ -1185,7 +1185,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "d02fea3372a37826385cd04525d2e131",
+  "hash": "a75bafc3b3645ec155f5ce3f49e80d60",
   "slug": "okeylings"
  },
  "https://nesimapps.com/tr/okeylings/": {
@@ -1198,7 +1198,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "65d2b9441934ab6f9ab246c38eff6c7e",
+  "hash": "9657d861e05b44cec4996289c8afb530",
   "slug": "okeylings"
  },
  "https://nesimapps.com/es/okeylings/": {
@@ -1211,7 +1211,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "d36d8be6466f4aee5004eabb158d8a31",
+  "hash": "9ac8b83b43e57f4f9edd3f7d259eacc2",
   "slug": "okeylings"
  },
  "https://nesimapps.com/pt/okeylings/": {
@@ -1224,7 +1224,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "1c07c919b5ca88cd27af9e48e65d5970",
+  "hash": "04f0bfd8c79eb30d76943805b28667cc",
   "slug": "okeylings"
  },
  "https://nesimapps.com/pathkins/": {
@@ -1237,7 +1237,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "77a855c11b756cee47d6e1d073758031",
+  "hash": "dbdf9eeb9e4a0e25f849f42608f2c58d",
   "slug": "pathkins"
  },
  "https://nesimapps.com/tr/pathkins/": {
@@ -1250,7 +1250,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "dd047e166ce4618888f4af98a3712b9b",
+  "hash": "b03d91c4225367eb017e082b637aba10",
   "slug": "pathkins"
  },
  "https://nesimapps.com/es/pathkins/": {
@@ -1263,7 +1263,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "c9a41cdd2a72889984a254dbe2d77777",
+  "hash": "5e0c34349d3180e9fa3f293d7651a9f1",
   "slug": "pathkins"
  },
  "https://nesimapps.com/pt/pathkins/": {
@@ -1276,7 +1276,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "6d63c40338275e085079c50e2e260564",
+  "hash": "477e5b4b73b907c8b0067283a1312bf0",
   "slug": "pathkins"
  },
  "https://nesimapps.com/pentolings/": {
@@ -1289,7 +1289,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "9248a880fd6b6b86359fb6e82252ad82",
+  "hash": "8affb02365d6849cc90bb68b0ee00fa3",
   "slug": "pentolings"
  },
  "https://nesimapps.com/tr/pentolings/": {
@@ -1302,7 +1302,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "3a6df2ed9b61d2bb6f3221a45bfe774c",
+  "hash": "006619331660272d18d7ccaff7eae1e5",
   "slug": "pentolings"
  },
  "https://nesimapps.com/es/pentolings/": {
@@ -1315,7 +1315,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "7678bb61a1479697a7cb705534ce97f8",
+  "hash": "a757c11b31e2c020cf7581e285664692",
   "slug": "pentolings"
  },
  "https://nesimapps.com/pt/pentolings/": {
@@ -1328,7 +1328,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "545b7ae5d092bc030c92fba96c9079aa",
+  "hash": "faeec5855b5d56ce9fa73a1709d65097",
   "slug": "pentolings"
  },
  "https://nesimapps.com/pinlings/": {
@@ -1341,7 +1341,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "12e1fa1fafe3450c5a1120696f1b9e55",
+  "hash": "223a61875f092db07dbf837d9ce03c70",
   "slug": "pinlings"
  },
  "https://nesimapps.com/tr/pinlings/": {
@@ -1354,7 +1354,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "10ecbe4e9b5f455036e53855ecfe4a27",
+  "hash": "2b23374da16ecaea93afd4e4b679d265",
   "slug": "pinlings"
  },
  "https://nesimapps.com/es/pinlings/": {
@@ -1367,7 +1367,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "ebfc0a061cb2ea5fe2d778fe6f9cdb30",
+  "hash": "1ce5cdea48aa4b6f9386bca75df9025e",
   "slug": "pinlings"
  },
  "https://nesimapps.com/pt/pinlings/": {
@@ -1380,7 +1380,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "83b35093e7060169185f777eac654eb4",
+  "hash": "2727729bb3eb6c8f59a36cc08e515554",
   "slug": "pinlings"
  },
  "https://nesimapps.com/plonklings/": {
@@ -1393,7 +1393,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "206226c4ab54e2f06ba162b87b06ccc2",
+  "hash": "93ab0b3f9020c4177d8f3614c4fc53cf",
   "slug": "plonklings"
  },
  "https://nesimapps.com/tr/plonklings/": {
@@ -1406,7 +1406,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "5a590deac638d7a3dac722724b55460f",
+  "hash": "82914b6b34225025e341c165f5a32c10",
   "slug": "plonklings"
  },
  "https://nesimapps.com/es/plonklings/": {
@@ -1419,7 +1419,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "7de9bb07d8b38970bb9826059e5cc687",
+  "hash": "d02fe2462ce928d77eeb560d861927a2",
   "slug": "plonklings"
  },
  "https://nesimapps.com/pt/plonklings/": {
@@ -1432,7 +1432,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "86eae75ca85babfb640bf300bd9c8b6d",
+  "hash": "401222e7a3037b695d2e2603aee0abd4",
   "slug": "plonklings"
  },
  "https://nesimapps.com/pulselings/": {
@@ -1445,7 +1445,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "1e3bcc2eca6f38b6f90ef1e296b2410a",
+  "hash": "8f43459fb9c3e340185348bf2db3c420",
   "slug": "pulselings"
  },
  "https://nesimapps.com/tr/pulselings/": {
@@ -1458,7 +1458,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "9905848d01356a4349a0e45870f58c2d",
+  "hash": "00fe1052a5bdaa25ad87322fbb724eea",
   "slug": "pulselings"
  },
  "https://nesimapps.com/es/pulselings/": {
@@ -1471,7 +1471,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "2d2e3cc9eab7a51d94f639d5dc8869d1",
+  "hash": "2e16f56ac3e64e8b98169a640a006fe0",
   "slug": "pulselings"
  },
  "https://nesimapps.com/pt/pulselings/": {
@@ -1484,7 +1484,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "ea54c49fcbcce7d79fe288f4dcc61624",
+  "hash": "6501b44c536b509c1e32de18992f6c90",
   "slug": "pulselings"
  },
  "https://nesimapps.com/sansoyunlari/": {
@@ -1494,7 +1494,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "3f5eb851ebef64257c44b3470114f6b5",
+  "hash": "ea7f68298dcd17a8a7f87e2baca7ce3a",
   "slug": "sansoyunlari"
  },
  "https://nesimapps.com/slinglings/": {
@@ -1507,7 +1507,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "ff3b99f19d2f57bb99aaeefeab7d3f36",
+  "hash": "6f062232f225e704d81d183c8d614f58",
   "slug": "slinglings"
  },
  "https://nesimapps.com/tr/slinglings/": {
@@ -1520,7 +1520,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "6adaba9aacabe3d2d203e5b1bf5035d7",
+  "hash": "ea2e0ce746b656d4b600f03c31bf6578",
   "slug": "slinglings"
  },
  "https://nesimapps.com/es/slinglings/": {
@@ -1533,7 +1533,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "f0a2ee5dbcd25e8045e4f40059067431",
+  "hash": "e55df0ca2d0988856581cb2d80bd116b",
   "slug": "slinglings"
  },
  "https://nesimapps.com/pt/slinglings/": {
@@ -1546,7 +1546,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "6e790b72f822c7d84b26097a6a3de62e",
+  "hash": "60535895eb8b774b12b4477ad0f0a91a",
   "slug": "slinglings"
  },
  "https://nesimapps.com/sliplines/": {
@@ -1559,7 +1559,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "243ac4f4dc5e7075f51ed2fe12c194d7",
+  "hash": "51172196e5966e4f047d18a67d2eb550",
   "slug": "sliplines"
  },
  "https://nesimapps.com/tr/sliplines/": {
@@ -1572,7 +1572,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "16a0b42a31a80d32c95724395cfa55a8",
+  "hash": "28d80b730bd889d819d7912ec492a1d3",
   "slug": "sliplines"
  },
  "https://nesimapps.com/es/sliplines/": {
@@ -1585,7 +1585,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "720e2221b4b68bd5aeb90f0effa2285c",
+  "hash": "e823a672e26480fc3d61bb81b9c97268",
   "slug": "sliplines"
  },
  "https://nesimapps.com/pt/sliplines/": {
@@ -1598,7 +1598,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "696d9af91590c6e2057da05934b27c32",
+  "hash": "d267b429e2b6d156e17f5a0e9e771e31",
   "slug": "sliplines"
  },
  "https://nesimapps.com/snorelings/": {
@@ -1611,7 +1611,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "0439b923ba1a0766725b84b7127dfd61",
+  "hash": "ba4a1e4a8ccc5904399866e247ddab5c",
   "slug": "snorelings"
  },
  "https://nesimapps.com/tr/snorelings/": {
@@ -1624,7 +1624,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "efa2fbba96101930b46295673dd22201",
+  "hash": "ba893ba828472674be655741462bdbc9",
   "slug": "snorelings"
  },
  "https://nesimapps.com/es/snorelings/": {
@@ -1637,7 +1637,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "913c2a7aa6ae02aa603db4d5c9753e25",
+  "hash": "bb80df1978480b99032e192b6a4c2ce1",
   "slug": "snorelings"
  },
  "https://nesimapps.com/pt/snorelings/": {
@@ -1650,7 +1650,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "718faa3bd94cbfa5dbaa7ca60ff35cc9",
+  "hash": "805c3ff1c3caa38dde4d3fbfbfa1cabd",
   "slug": "snorelings"
  },
  "https://nesimapps.com/snowlings/": {
@@ -1663,7 +1663,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "892dc910f4e7f3729e7842ae7699a7df",
+  "hash": "df424185a3ae655f1b4a16b3b9b4629a",
   "slug": "snowlings"
  },
  "https://nesimapps.com/tr/snowlings/": {
@@ -1676,7 +1676,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "6ca41718ec240d01cad43d1aab535c8b",
+  "hash": "f0218a42df2fdebc7b7b7506ba777175",
   "slug": "snowlings"
  },
  "https://nesimapps.com/es/snowlings/": {
@@ -1689,7 +1689,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "43ff9405577bf63c5fc420c92f1078a7",
+  "hash": "bb703c17fffdbcd42546737172cf0990",
   "slug": "snowlings"
  },
  "https://nesimapps.com/pt/snowlings/": {
@@ -1702,7 +1702,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "3906a01cd3df8c1d71968f125d3c0d91",
+  "hash": "1d71f7d35a95d1afce7bb6ed67f51776",
   "slug": "snowlings"
  },
  "https://nesimapps.com/sondepremler/": {
@@ -1713,7 +1713,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "8a028b2295195f8e1af399e30595ad19",
+  "hash": "b25d872677f7fd364adb906646596e1e",
   "slug": "sondepremler"
  },
  "https://nesimapps.com/tr/sondepremler/": {
@@ -1724,7 +1724,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "e7012b84b1a2df136cb51afeed95646b",
+  "hash": "e0ec806ded3c26104e48ed8057bcc4c7",
   "slug": "sondepremler"
  },
  "https://nesimapps.com/tablelings/": {
@@ -1737,7 +1737,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "759b01c55bfe864d32da846c97213623",
+  "hash": "e3f75dd4045bfd3ec8f0cbf1b720e474",
   "slug": "tablelings"
  },
  "https://nesimapps.com/tr/tablelings/": {
@@ -1750,7 +1750,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "f6674b57e5dfbb21d0301cbb2fd6fdc5",
+  "hash": "2384f65ec51f2ba9b756c0bd53f1db0b",
   "slug": "tablelings"
  },
  "https://nesimapps.com/es/tablelings/": {
@@ -1763,7 +1763,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "027674365966c2cbb85b5b28e1cc6bf8",
+  "hash": "1391eeb016c3359fb153ad9938d95254",
   "slug": "tablelings"
  },
  "https://nesimapps.com/pt/tablelings/": {
@@ -1776,7 +1776,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "f85986dd5370a8f95e1d7d16cbea54b5",
+  "hash": "5b38e2f82d5fb63b8753c838197d52af",
   "slug": "tablelings"
  },
  "https://nesimapps.com/tictactoe/": {
@@ -1789,7 +1789,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "2dce933d1dc9f923eabb9f9d1bc11e31",
+  "hash": "e53f7c3f39dca80bf685e85ea2559b85",
   "slug": "tictactoe"
  },
  "https://nesimapps.com/tr/tictactoe/": {
@@ -1802,7 +1802,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "68141b9669b11a45b36aa1a20d0497eb",
+  "hash": "5b2e68bc147b7e2b04226325004756cb",
   "slug": "tictactoe"
  },
  "https://nesimapps.com/es/tictactoe/": {
@@ -1815,7 +1815,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "319be105e4c9dfd3ea7f4ff9101d748b",
+  "hash": "6c4baeee67a3f1aca36584521fa241cc",
   "slug": "tictactoe"
  },
  "https://nesimapps.com/pt/tictactoe/": {
@@ -1828,7 +1828,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "389b8ffcd33687523c1c21277328e09c",
+  "hash": "7b9cbf28467be37fea3b984e7a7b8157",
   "slug": "tictactoe"
  },
  "https://nesimapps.com/tilelings/": {
@@ -1841,7 +1841,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "232c8317d2bb4b8f8ff17f1054e36c2c",
+  "hash": "6a177d39f95257abfcbd610230b3a7c0",
   "slug": "tilelings"
  },
  "https://nesimapps.com/tr/tilelings/": {
@@ -1854,7 +1854,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "d2e4e3efcf0761bc8a20d2af49c8c521",
+  "hash": "6fab36ca42003b14594590794bbb1039",
   "slug": "tilelings"
  },
  "https://nesimapps.com/es/tilelings/": {
@@ -1867,7 +1867,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "f20ee2289e6f96be56874433fc88f87f",
+  "hash": "ca801c53a5e0b853981ca9eb9d06b2d8",
   "slug": "tilelings"
  },
  "https://nesimapps.com/pt/tilelings/": {
@@ -1880,7 +1880,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "1773bd17c0f5694a835582324b2a30d7",
+  "hash": "0cd1727a0e80b302993b62fc9ecc8f1a",
   "slug": "tilelings"
  },
  "https://nesimapps.com/tombalings/": {
@@ -1893,7 +1893,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "c803fd94d3d042e755c342e87bde87ef",
+  "hash": "970132485259efe786650228504dc540",
   "slug": "tombalings"
  },
  "https://nesimapps.com/tr/tombalings/": {
@@ -1906,7 +1906,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "61ec63196873a0f67bde92eec218f4c0",
+  "hash": "03f03725a82a307304c5b256494ad86f",
   "slug": "tombalings"
  },
  "https://nesimapps.com/es/tombalings/": {
@@ -1919,7 +1919,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "ae7a8131976ea996e4a2809e0ee9981d",
+  "hash": "e77a3914ae9cf866b3feb0a7cfd5aecf",
   "slug": "tombalings"
  },
  "https://nesimapps.com/pt/tombalings/": {
@@ -1932,7 +1932,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "b1eff195c449333cf7a6b7cb84ec442d",
+  "hash": "062f6311247161143e113e3d2c496d41",
   "slug": "tombalings"
  },
  "https://nesimapps.com/turksail/": {
@@ -1942,7 +1942,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "656340abd13a90e19ead75fd061a876c",
+  "hash": "abc7a7411fbeff9cbe9a39f47e9c52ae",
   "slug": "turksail"
  },
  "https://nesimapps.com/uzaygunlugu/": {
@@ -1952,7 +1952,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "4c8416d817bda4c7164cf67e6bc3b4f3",
+  "hash": "19b7ffb67fdbeaaed2797b153984ce23",
   "slug": "uzaygunlugu"
  },
  "https://nesimapps.com/whereami/": {
@@ -1965,7 +1965,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "58bb6cadc5b5b8ad986565ff20aef269",
+  "hash": "9ef796005a97c08f9599549e1bc9967a",
   "slug": "whereami"
  },
  "https://nesimapps.com/tr/whereami/": {
@@ -1978,7 +1978,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "47c7c5c1399250d58b1df6715278c8ad",
+  "hash": "38f306dd44a3602a895f6cb3cfa8af66",
   "slug": "whereami"
  },
  "https://nesimapps.com/es/whereami/": {
@@ -1991,7 +1991,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "60d5620500cc19e13681376dceab2dbd",
+  "hash": "b4f116f039efba6b77da946d4b83c301",
   "slug": "whereami"
  },
  "https://nesimapps.com/pt/whereami/": {
@@ -2004,7 +2004,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "2f10ae228ed1e741d39bddb836afd934",
+  "hash": "f069c93d743beb497bcba62eb6302738",
   "slug": "whereami"
  }
 }

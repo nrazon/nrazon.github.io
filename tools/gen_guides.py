@@ -4,6 +4,7 @@
 # Yan ürün: tools/_guides_pages.json (i18n_split.py: oyun detay sayfalarına rehber bağlantısı + sitemap), guides.css.
 # Kullanım: py -3 tools/gen_guides.py   (build_site.py çağırır). Yeni rehber = tools/guides/ içine dosya + GUIDE_MODULES listesine ekle.
 import hashlib
+from lastmod_util import content_hash
 import html as H
 import importlib.util
 import json
@@ -335,7 +336,7 @@ def main():
             out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "guides")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
             by_app[g["app"]].setdefault(lang, f"/{DIRS[lang]}/{c['slug']}/")  # uygulama sayfasına ilk rehber bağlanır
-            pages.append({"url": canon, "loc": alternates, "default": "en", "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
+            pages.append({"url": canon, "loc": alternates, "default": "en", "hash": content_hash(out)})
 
     # dizin sayfaları
     newest = sorted(guides, key=lambda q: (q["date"], guides.index(q)), reverse=True)  # dizin: en yeni rehber en üstte (18.12.2026; blog dizini gibi)
@@ -358,7 +359,7 @@ def main():
                 f'    <ul class="gcards" data-list data-first="12" data-step="12">{items}</ul>\n    {more_btn(ui["more"], max(len(guides) - 12, 0))}\n  </div>')
         out = head(lang, t["idx_title"], t["idx_desc"], canon, alternates, f"{BASE}/og-v3.png", list_ld, "#7FB2FF").replace('content="article"', 'content="website"').replace(*IDX_LINK) + page_shell(lang, alternates, body, "guides")
         write(f"{DIRS[lang]}/index.html", out)
-        pages.append({"url": canon, "loc": alternates, "default": "en", "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
+        pages.append({"url": canon, "loc": alternates, "default": "en", "hash": content_hash(out)})
 
     json.dump({"by_app": by_app, "pages": pages, "index": index_urls}, open(os.path.join(TOOLS, "_guides_pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"gen_guides: {len(guides)} rehber x {len(LANGS)} dil + dizinler")

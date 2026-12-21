@@ -2,6 +2,7 @@
 # Blog / "Yazılar" üreticisi: tools/blog/*.py (POST sözlüğü, rehberlerle aynı biçim, app None olabilir, faq isteğe bağlı).
 # Kullanım: py -3 tools/gen_blog.py (build_site.py gen_guides'tan sonra çağırır). Yeni yazı = tools/blog/ içine dosya + BLOG_MODULES listesine ekle.
 import hashlib
+from lastmod_util import content_hash
 import importlib.util
 import json
 import os
@@ -174,7 +175,7 @@ def main():
                     f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
             out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "blog")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
-            pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
+            pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": content_hash(out)})
 
     alternates = {l: url(l) for l in LANGS}
     newest_first = sorted(posts, key=lambda q: (q["date"], posts.index(q)), reverse=True)  # blog dizini: en yeni yazi en üstte (16.11.2026)
@@ -204,7 +205,7 @@ def main():
                 f'    <ul class="gcards" data-list data-first="13" data-step="12">{items}</ul>\n    {more_btn(ui["more"], max(len(shown) - 13, 0))}\n  </div>')
         out = head(lang, b["idx_title"], b["idx_desc"], canon, alternates, f"{BASE}/og-v3.png", list_ld, "#7FB2FF").replace('content="article"', 'content="website"').replace(*GG.IDX_LINK) + page_shell(lang, alternates, body, "blog")
         write(f"{DIRS[lang]}/index.html", out)
-        pages.append({"url": canon, "loc": alternates, "default": "en", "hash": hashlib.md5(out.encode("utf-8")).hexdigest()})
+        pages.append({"url": canon, "loc": alternates, "default": "en", "hash": content_hash(out)})
 
     json.dump({"pages": pages, "index": index_urls}, open(os.path.join(TOOLS, "_blog_pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"gen_blog: {len(posts)} yazı x {len(LANGS)} dil + dizinler")
