@@ -9,7 +9,7 @@ POST = {"tags": ["tools"],
         "sections": [
             {"h": "Why simple subtraction is not enough", "p": ["If someone was born in 1995 and it is 2026, the quick answer is 31. That is only correct if their birthday has already passed this year. Before the birthday they are still 30. And if you want months and days, you need more than the year.", "Exact age means counting complete years first, then complete months after the last birthday, then the days left over. It sounds fiddly, but it is the same idea as telling the time: you count whole units first and leave the remainder to the smaller unit."]},
             {"h": "The hand method, step by step", "ul": ["Write the birth date and today's date as day, month, year.", "Subtract the years. This gives a first guess for the age in years.", "Subtract the months. If the result is negative, take one year away from the years and add 12 to the months.", "Subtract the days. If the result is negative, take one month away from the months and add the number of days in the month before today's month.", "Repeat the month check if borrowing a month made the months negative again."], "p2": ["The last point is where most mistakes happen. You borrow the length of the month that comes just before the current month, because that is the month you are completing."]},
-            {"h": "Worked example one: no borrowing problem", "p": ["Born on 14 August 1995, and today is 10 November 2026. Years: 2026 minus 1995 is 31. Months: 11 minus 8 is 3. Days: 10 minus 14 is minus 4, which is negative, so we borrow a month. Months become 2, and we add the length of October, 31 days, to the days: 31 minus 4 is 27.", "The result is 31 years, 2 months and 27 days. You can check it by counting forward. From 14 August 1995 add 31 years to reach 14 August 2026, add 2 months to reach 14 October 2026, and then 27 more days to reach 10 November 2026."]},
+            {"h": "Worked example one: borrowing only in the days", "p": ["Born on 14 August 1995, and today is 10 November 2026. Years: 2026 minus 1995 is 31. Months: 11 minus 8 is 3. Days: 10 minus 14 is minus 4, which is negative, so we borrow a month. Months become 2, and we add the length of October, 31 days, to the days: 31 minus 4 is 27.", "The result is 31 years, 2 months and 27 days. You can check it by counting forward. From 14 August 1995 add 31 years to reach 14 August 2026, add 2 months to reach 14 October 2026, and then 27 more days to reach 10 November 2026."]},
             {"h": "Worked example two: borrowing twice", "p": ["Born on 25 December 1990, and today is 10 November 2026. Years: 2026 minus 1990 is 36. Months: 11 minus 12 is minus 1, so we take one year away, giving 35 years, and add 12 months, giving 11. Days: 10 minus 25 is minus 15, so we take one month away, giving 10 months, and add 31 days for October: 31 minus 15 is 16.", "The result is 35 years, 10 months and 16 days. Notice that this person turns 36 on 25 December, which is about six weeks away, so the answer of 35 is correct for today."]},
             {"h": "How many days until the next birthday", "p": ["Take the next birthday date and count the days from today. For someone born on 20 May, with today being 10 November 2026, the next birthday is 20 May 2027. Count the rest of November (30 minus 10 is 20), then December 31, January 31, February 28, March 31, April 30 and finally 20 days in May: 20 + 31 + 31 + 28 + 31 + 30 + 20 = 191 days.", "The age they will turn is simply the year of the next birthday minus the birth year. For a person born in 1990, the 2027 birthday is their 37th. If the date falls in a leap year, February has 29 days and you must add one more."]},
             {"h": "Month lengths and end-of-month dates", "p": ["Months have 28, 29, 30 or 31 days, and that creates edge cases. What is one month after 31 January? There is no 31 February, so calendars usually land on the last day of February, the 28th (or the 29th in a leap year). If you count from 31 January to 1 March in an ordinary year, one common convention gives 1 month and 1 day: one month takes you to 28 February, and one more day reaches 1 March.", "Other methods may give an answer that is a day or two different in cases like this. Neither is a mistake, they follow slightly different conventions. For everyday use, such as a child's age or a work anniversary, the difference is invisible; it only matters if you compare tools on the 29th, 30th or 31st of a month."]},
@@ -102,3 +102,57 @@ POST = {"tags": ["tools"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K6). Sekiller: tools/blog_figs/how_to_calculate_age_exact.py
+POST["updated"] = "2026-12-22"
+_MN = {"en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+       "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
+       "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+       "pt": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]}
+_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+_FEB = {"en": "28 (29 in a leap year)", "tr": "28 (artık yılda 29)", "es": "28 (29 en año bisiesto)", "pt": "28 (29 em ano bissexto)"}
+
+
+def _borrow_rows(lang):
+    rows = []
+    for i, name in enumerate(_MN[lang]):
+        j = (i - 1) % 12
+        rows.append([name, _MN[lang][j], _FEB[lang] if j == 1 else str(_DAYS[j])])
+    return rows
+
+
+_D4 = {
+    "en": dict(tldr="To get an exact age, subtract years, months and days in turn, and whenever a result is negative borrow from the next larger unit. For days, borrow the length of the month just before today's month. Check the answer by adding it back to the birth date: you must land on today.",
+               head=["If today is in", "Borrow the length of", "Days"], cap="Which month to borrow from when the days come out negative.",
+               fig_borrow=dict(img="borrow.{lang}.webp", alt="Column subtraction of day, month and year for a birth date of 14 August 1995 and today 10 November 2026, with one month borrowed from the months into the days", cap="The first worked example as a column subtraction."),
+               fig_fwd=dict(img="forward.{lang}.webp", alt="Timeline from 14 August 1995, adding 31 years, 2 months and 27 days to reach 10 November 2026", cap="Counting forward proves the answer: 31 years, 2 months and 27 days."),
+               box="Quick check: add your result back to the birth date, years first, then months, then days. If you land exactly on today's date, the calculation is right.",
+               faq=[["How old is someone born on 14 August 1995 on 10 November 2026?", "31 years, 2 months and 27 days."], ["How can I check an age calculation?", "Add the result to the birth date in the order years, months, days. You should arrive exactly at today's date."]]),
+    "tr": dict(tldr="Tam yaşı bulmak için yılları, ayları ve günleri sırayla çıkar; sonuç eksi çıkarsa bir üst birimden ödünç al. Günler için bugünün ayından hemen önceki ayın uzunluğunu ödünç al. Cevabı doğum tarihine geri ekleyerek sına: bugüne varmalısın.",
+               head=["Bugün şu ayda ise", "Şu ayın uzunluğunu ödünç al", "Gün"], cap="Günler eksi çıkınca hangi aydan ödünç alınacağı.",
+               fig_borrow=dict(img="borrow.{lang}.webp", alt="Doğum tarihi 14 Ağustos 1995, bugün 10 Kasım 2026 için gün, ay ve yıl sütun çıkarması; aylardan günlere bir ay ödünç alınmış", cap="Birinci çözülmüş örnek, sütun çıkarması olarak."),
+               fig_fwd=dict(img="forward.{lang}.webp", alt="14 Ağustos 1995'ten başlayıp 31 yıl, 2 ay ve 27 gün ekleyerek 10 Kasım 2026'ya ulaşan zaman çizelgesi", cap="İleri saymak sonucu kanıtlar: 31 yıl, 2 ay, 27 gün."),
+               box="Hızlı kontrol: sonucu doğum tarihine geri ekle; önce yılları, sonra ayları, sonra günleri. Tam bugünün tarihine varıyorsan hesap doğrudur.",
+               faq=[["14 Ağustos 1995 doğumlu biri 10 Kasım 2026'da kaç yaşındadır?", "31 yıl, 2 ay ve 27 gün."], ["Yaş hesabını nasıl doğrularım?", "Sonucu doğum tarihine yıl, ay, gün sırasıyla ekle. Tam bugünün tarihine varmalısın."]]),
+    "es": dict(tldr="Para obtener la edad exacta, resta años, meses y días por turno y, cuando un resultado sea negativo, pide prestado a la unidad mayor. Para los días, pide prestada la duración del mes anterior al de hoy. Comprueba el resultado sumándolo a la fecha de nacimiento: debes llegar a hoy.",
+               head=["Si hoy es en", "Pide prestada la duración de", "Días"], cap="De qué mes pedir prestado cuando los días salen negativos.",
+               fig_borrow=dict(img="borrow.{lang}.webp", alt="Resta en columnas de día, mes y año para nacimiento el 14 de agosto de 1995 y hoy 10 de noviembre de 2026, con un mes prestado de los meses a los días", cap="El primer ejemplo resuelto como resta en columnas."),
+               fig_fwd=dict(img="forward.{lang}.webp", alt="Línea de tiempo desde el 14 de agosto de 1995 que suma 31 años, 2 meses y 27 días hasta el 10 de noviembre de 2026", cap="Contar hacia delante demuestra el resultado: 31 años, 2 meses y 27 días."),
+               box="Comprobación rápida: suma el resultado a la fecha de nacimiento, primero años, luego meses y luego días. Si llegas exactamente a la fecha de hoy, el cálculo es correcto.",
+               faq=[["¿Qué edad tiene alguien nacido el 14 de agosto de 1995 el 10 de noviembre de 2026?", "31 años, 2 meses y 27 días."], ["¿Cómo compruebo un cálculo de edad?", "Suma el resultado a la fecha de nacimiento en el orden años, meses, días. Debes llegar exactamente a la fecha de hoy."]]),
+    "pt": dict(tldr="Para obter a idade exata, subtraia anos, meses e dias em sequência e, quando um resultado ficar negativo, peça emprestado à unidade maior. Para os dias, peça emprestada a duração do mês anterior ao de hoje. Confira somando o resultado à data de nascimento: você deve chegar a hoje.",
+               head=["Se hoje é em", "Peça emprestada a duração de", "Dias"], cap="De qual mês pedir emprestado quando os dias ficam negativos.",
+               fig_borrow=dict(img="borrow.{lang}.webp", alt="Subtração em colunas de dia, mês e ano para nascimento em 14 de agosto de 1995 e hoje 10 de novembro de 2026, com um mês emprestado dos meses para os dias", cap="O primeiro exemplo resolvido como subtração em colunas."),
+               fig_fwd=dict(img="forward.{lang}.webp", alt="Linha do tempo de 14 de agosto de 1995 somando 31 anos, 2 meses e 27 dias até 10 de novembro de 2026", cap="Contar para a frente prova o resultado: 31 anos, 2 meses e 27 dias."),
+               box="Conferência rápida: some o resultado à data de nascimento, primeiro os anos, depois os meses, depois os dias. Se chegar exatamente à data de hoje, o cálculo está certo.",
+               faq=[["Quantos anos tem quem nasceu em 14 de agosto de 1995 em 10 de novembro de 2026?", "31 anos, 2 meses e 27 dias."], ["Como conferir um cálculo de idade?", "Some o resultado à data de nascimento na ordem anos, meses, dias. Você deve chegar exatamente à data de hoje."]]),
+}
+for _l, _d in _D4.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[1]["table"] = dict(head=_d["head"], rows=_borrow_rows(_l), cap=_d["cap"], rowhead=True)
+    _s[2]["fig"], _s[2]["fig2"] = _d["fig_borrow"], _d["fig_fwd"]
+    _s[7]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
