@@ -98,3 +98,54 @@ POST = {"tags": ["tools"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K8). Sekiller: tools/blog_figs/leap_day_birthday_age.py
+POST["updated"] = "2026-12-22"
+_L = {
+    "en": dict(yn=("Yes", "No"), dash="not needed", leap="Leap year", no="Not a leap year", head=["Year", "Divisible by 4", "By 100", "By 400", "Result"], cap="The three-question rule applied to seven years. The 100 and 400 checks only matter for century years.",
+               tldr="A leapling is as old as the years completed since birth, like everyone else. In years without 29 February the birthday is celebrated on 28 February or 1 March: both are used and the choice is personal. A year is a leap year if it divides by 4, except century years, which need to divide by 400.",
+               box="Upcoming leap days: 29 February 2028, 2032, 2036, 2040 and 2044. The longest wait is across a century year: after 2096 the next 29 February is in 2104, because 2100 is not a leap year.",
+               fig_cycle=dict(img="cycle.{lang}.webp", alt="Four year boxes: three with 365 days and one with 366 days, totalling 1,461 days; only the fourth contains 29 February", cap="One day in 1,461 is 29 February."),
+               fig_flow=dict(img="flow.{lang}.webp", alt="Flowchart: divisible by 4? no means not a leap year; yes then divisible by 100? no means leap year; yes then divisible by 400? yes means leap year, no means not", cap="The leap year test as three questions."),
+               faq=[["When is the next 29 February?", "29 February 2028, then 2032, 2036 and 2040."], ["Is 2100 a leap year?", "No. 2100 divides by 100 but not by 400, so February 2100 has 28 days."]]),
+    "tr": dict(yn=("Evet", "Hayır"), dash="gerekmez", leap="Artık yıl", no="Artık yıl değil", head=["Yıl", "4'e bölünür mü", "100'e", "400'e", "Sonuç"], cap="Üç soruluk kuralın yedi yıla uygulanışı. 100 ve 400 sorguları yalnız yüzyıl yıllarında önem taşır.",
+               tldr="Leapling, herkes gibi doğumdan bu yana tamamlanan yıl kadar yaşındadır. 29 Şubat olmayan yıllarda doğum günü 28 Şubat ya da 1 Mart'ta kutlanır: ikisi de kullanılır ve seçim kişiseldir. Bir yıl 4'e bölünüyorsa artık yıldır; yalnız yüzyıl yıllarının 400'e de bölünmesi gerekir.",
+               box="Gelecek artık günler: 29 Şubat 2028, 2032, 2036, 2040 ve 2044. En uzun bekleme yüzyıl yılında olur: 2096'dan sonraki 29 Şubat 2104'tedir, çünkü 2100 artık yıl değildir.",
+               fig_cycle=dict(img="cycle.{lang}.webp", alt="Dört yıl kutusu: üçü 365 gün, biri 366 gün, toplam 1.461 gün; yalnız dördüncüsünde 29 Şubat var", cap="1.461 günün yalnız biri 29 Şubat'tır."),
+               fig_flow=dict(img="flow.{lang}.webp", alt="Akış şeması: 4'e bölünmüyorsa artık yıl değil; bölünüyorsa 100'e bölünmüyorsa artık yıl; bölünüyorsa 400'e bölünüyorsa artık yıl, bölünmüyorsa değil", cap="Artık yıl sınaması, üç soru."),
+               faq=[["Bir sonraki 29 Şubat ne zaman?", "29 Şubat 2028, sonra 2032, 2036 ve 2040."], ["2100 artık yıl mı?", "Hayır. 2100, 100'e bölünür ama 400'e bölünmez; bu yüzden Şubat 2100 28 gündür."]]),
+    "es": dict(yn=("Sí", "No"), dash="no hace falta", leap="Año bisiesto", no="No es bisiesto", head=["Año", "Divisible por 4", "Por 100", "Por 400", "Resultado"], cap="La regla de tres preguntas aplicada a siete años. Las comprobaciones de 100 y 400 solo importan en los años de siglo.",
+               tldr="Un leapling tiene tantos años como años completos desde su nacimiento, como todos. En los años sin 29 de febrero el cumpleaños se celebra el 28 de febrero o el 1 de marzo: se usan ambos y la elección es personal. Un año es bisiesto si es divisible por 4, salvo los años de siglo, que también deben ser divisibles por 400.",
+               box="Próximos días bisiestos: 29 de febrero de 2028, 2032, 2036, 2040 y 2044. La espera más larga es al cruzar un año de siglo: después de 2096 el siguiente 29 de febrero es en 2104, porque 2100 no es bisiesto.",
+               fig_cycle=dict(img="cycle.{lang}.webp", alt="Cuatro cajas de años: tres de 365 días y una de 366 días, 1.461 en total; solo la cuarta contiene el 29 de febrero", cap="Un día de cada 1.461 es 29 de febrero."),
+               fig_flow=dict(img="flow.{lang}.webp", alt="Diagrama de flujo: si no es divisible por 4 no es bisiesto; si lo es y no es divisible por 100 es bisiesto; si lo es por 100 y por 400 es bisiesto, y si no, no", cap="La prueba del año bisiesto en tres preguntas."),
+               faq=[["¿Cuándo es el próximo 29 de febrero?", "El 29 de febrero de 2028, luego 2032, 2036 y 2040."], ["¿Es 2100 año bisiesto?", "No. 2100 es divisible por 100 pero no por 400, así que febrero de 2100 tiene 28 días."]]),
+    "pt": dict(yn=("Sim", "Não"), dash="não precisa", leap="Ano bissexto", no="Não é bissexto", head=["Ano", "Divisível por 4", "Por 100", "Por 400", "Resultado"], cap="A regra de três perguntas aplicada a sete anos. As checagens de 100 e 400 só importam em anos de século.",
+               tldr="Um leapling tem tantos anos quanto os anos completos desde o nascimento, como todo mundo. Nos anos sem 29 de fevereiro o aniversário é comemorado em 28 de fevereiro ou 1º de março: ambos são usados e a escolha é pessoal. Um ano é bissexto se for divisível por 4, exceto os anos de século, que também precisam ser divisíveis por 400.",
+               box="Próximos dias bissextos: 29 de fevereiro de 2028, 2032, 2036, 2040 e 2044. A espera mais longa atravessa um ano de século: depois de 2096 o próximo 29 de fevereiro é em 2104, porque 2100 não é bissexto.",
+               fig_cycle=dict(img="cycle.{lang}.webp", alt="Quatro caixas de anos: três com 365 dias e uma com 366 dias, 1.461 no total; só a quarta contém o 29 de fevereiro", cap="Um dia em 1.461 é 29 de fevereiro."),
+               fig_flow=dict(img="flow.{lang}.webp", alt="Fluxograma: se não é divisível por 4, não é bissexto; se é e não é divisível por 100, é bissexto; se é por 100 e por 400, é bissexto, senão não", cap="O teste do ano bissexto em três perguntas."),
+               faq=[["Quando é o próximo 29 de fevereiro?", "Em 29 de fevereiro de 2028, depois 2032, 2036 e 2040."], ["2100 é ano bissexto?", "Não. 2100 é divisível por 100, mas não por 400, então fevereiro de 2100 tem 28 dias."]]),
+}
+
+
+def _leap_rows(d):
+    y, n = d["yn"], d["dash"]
+    rows = []
+    for yr in (1900, 2000, 2024, 2026, 2028, 2100, 2400):
+        d4, d100, d400 = yr % 4 == 0, yr % 100 == 0, yr % 400 == 0
+        lp = d4 and (not d100 or d400)
+        rows.append([str(yr), y[0] if d4 else y[1], (y[0] if d100 else y[1]) if d4 else n, (y[0] if d400 else y[1]) if d4 and d100 else n, d["leap"] if lp else d["no"]])
+    return rows
+
+
+for _l, _d in _L.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[1]["table"] = dict(head=_d["head"], rows=_leap_rows(_d), cap=_d["cap"], rowhead=True)
+    _s[2]["fig"] = _d["fig_cycle"]
+    _s[2]["box"] = _d["box"]
+    _s[6]["fig"] = _d["fig_flow"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
