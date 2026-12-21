@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ios">#iOS</a><a href="/es/blog/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/xcodegen-compose-resources-kmp.webp" width="1200" height="630" alt="">
     <p class="lead">Programo en Windows y compilo iOS en la nube. Eso significa que nunca abro Xcode, así que un proyecto mantenido a mano sería un archivo que no puedo inspeccionar. Mi solución es guardar en git una descripción corta en texto y generar el proyecto en la máquina de compilación.</p>
+    
     <h2 id="s1">Un YAML en lugar de un proyecto</h2>
     <p>XcodeGen lee project.yml y escribe el .xcodeproj. El archivo enumera el código Swift, los paquetes (anuncios, consentimiento y Firebase), los ajustes de compilación, los valores de Info.plist y los scripts. El proyecto generado y el Info.plist no se suben al repositorio.</p>
     <p>Los cambios se leen en un diff. No hay conflictos en un archivo escrito por una máquina y una app nueva empieza copiando un YAML y cambiando los identificadores.</p>

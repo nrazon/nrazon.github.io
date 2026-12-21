@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
     <img class="cover" src="/blog/covers/store-screenshots-without-a-phone.webp" width="1200" height="630" alt="">
     <p class="lead">Meus apps de iPhone compartilham as telas com as versões Android, escritas uma única vez em Compose. A App Store Connect pede capturas de 1206x2622 pixels, e eu trabalho em um notebook com Windows, sem um iPhone sobrando para isso e com uma quantidade limitada de minutos de build na nuvem que prefiro gastar em builds de verdade. Então deixo os testes unitários desenharem as telas. Veja como funciona, o que quebrou e o que essas imagens realmente são.</p>
+    
     <h2 id="s1">A ideia: deixar um teste unitário desenhar a tela</h2>
     <p>O Robolectric executa código Android na JVM do desktop e, com o modo gráfico nativo, consegue desenhar o Compose em um bitmap real. O Roborazzi salva esse bitmap como PNG. Assim, uma captura de tela vira um teste: preparo a tela, clico até o estado que quero, capturo o nó raiz e pronto. Sem emulador, sem celular, sem serviço de build.</p>
     <p>Um único qualificador define o tamanho: w402dp-h874dp-xxhdpi. É uma tela de 402 por 874 dp com três pixels por dp, o que dá exatamente 1206x2622 pixels, o tamanho que a App Store Connect pede. Conferi os arquivos de saída em vez de confiar na aritmética.</p>

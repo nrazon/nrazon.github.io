@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/lint-newapi-fatal-old-android.webp" width="1200" height="630" alt="">
     <p class="lead">Una de mis apps empezó a cerrarse en Android 11 y versiones anteriores después de una publicación. El código compilaba, las pruebas unitarias pasaban y en mi propio móvil funcionaba sin problema. La causa fue un único método que no existe en las versiones antiguas de Android. Aquí cuento qué pasó, por qué la compilación no dijo nada y el ajuste de lint que ahora exijo en todas mis apps.</p>
+    
     <h2 id="s1">El fallo que solo tenían los móviles antiguos</h2>
     <p>El 30 de noviembre de 2026 revisé los informes de fallos de mi juego de sala de cartas y encontré un cierre inesperado que solo aparecía en Android 11 y anteriores. El lugar era un pequeño texto de cuenta atrás que muestra cuánto falta para las próximas fichas diarias. Daba formato al tiempo restante en horas y minutos, y para los minutos llamaba a Duration.toMinutesPart().</p>
     <p>Según mis notas, ese método necesita la API 31. En un móvil con Android 12 o posterior funciona. En uno más antiguo el método sencillamente no existe, y la app se cierra en el momento en que aparece la cuenta atrás, justo después de que el jugador recoge sus fichas diarias. Es un mal sitio para un fallo, porque afecta a quien acaba de volver a jugar.</p>

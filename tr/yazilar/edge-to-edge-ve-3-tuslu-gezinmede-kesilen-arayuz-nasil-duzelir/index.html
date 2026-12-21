@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/edge-to-edge-three-button-navigation-clipped-ui.webp" width="1200" height="630" alt="">
     <p class="lead">Uygulaman SDK 35&#x27;i hedefleyince sistem onu durum çubuğunun ve gezinme çubuğunun arkasına çizer. Hareketli gezinmede çoğu zaman sorun görünmez. Üç tuşlu bir telefonda son satır çubuğun altında kalabilir ya da alttaki bir satır kaybolabilir. Kendi uygulamalarımdan üç gerçek hatayı, her birinin çözümünü ve şimdi kullandığım test rutinini anlatıyorum.</p>
+    
     <h2 id="s1">Edge-to-edge neyi değiştirdi</h2>
     <p>Android belgeleri, uygulama SDK 35&#x27;i hedefleyip Android 15 veya üstünde çalıştığında edge-to-edge&#x27;in zorunlu olduğunu söylüyor. Pencere bütün ekrana yayılır ve sistem çubuklarının arkasına çizilir. Eski Android sürümlerinde aynı görünümü etkinlikte enableEdgeToEdge() çağırarak alırsın. Benim uygulamalarım SDK 36&#x27;yı hedefliyor, yani güncel bir telefonda bu seçenek değil.</p>
     <p>Belgeler ayrıca şunu da hatırlatıyor: uygulaman zaten edge-to-edge değilse, SDK 35&#x27;e geçince bazı bölümleri örtülebilir ve inset&#x27;leri sen ele almak zorunda kalırsın. Yani bu iş, hedef SDK&#x27;yı yükselttiğin gün başlayan bir bakım işidir.</p>

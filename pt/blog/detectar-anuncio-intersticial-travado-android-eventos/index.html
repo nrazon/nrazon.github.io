@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ads">#Anúncios</a><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/ad-lifecycle-events.webp" width="1200" height="630" alt="">
     <p class="lead">Um jogador escreveu que, depois de um anúncio intersticial, o jogo parou de responder aos toques. Não havia falha no Crashlytics, nem ANR, e não conseguíamos reproduzir nos nossos próprios celulares. Este texto explica como adicionamos um pequeno registro do ciclo de vida em torno dos anúncios em tela cheia do AdMob, como os dados se parecem e o que fizemos com eles. É uma história de depuração, não uma receita que sirva para todo aplicativo.</p>
+    
     <h2 id="s1">O relato que não tinha rastreamento de pilha</h2>
     <p>O relato veio de um único usuário com um celular Redmi com HyperOS e Android 13. No fim de uma fase apareceu um anúncio em tela cheia. Quando ele acabou, o jogo parecia normal, mas ignorava o jogador. Os toques pareciam cair em outro lugar: o painel da Play Store abria sozinho e o botão da próxima fase não fazia nada. O jogador contou que já tinha acontecido uma vez com o mesmo tipo de anúncio.</p>
     <p>Visto de fora, parece um travamento, mas o aplicativo não estava travado. A thread principal funcionava e nada lançava exceção. É exatamente por isso que as ferramentas habituais ficaram em silêncio.</p>

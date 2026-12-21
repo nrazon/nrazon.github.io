@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/ice-sliding-puzzle-bfs-solver-and-level-generation.webp" width="1200" height="630" alt="">
     <p class="lead">Um pinguim no gelo não consegue parar onde quer. Ele desliza até algo bloqueá-lo. Essa única regra cria um quebra-cabeça profundo e, ao mesmo tempo, um que o computador resolve com pouquíssimo código. No Snowlings, meu app de calendário de inverno, o jogo de gelo encontra a solução mais curta com uma busca em largura (BFS), e o gerador de fases usa essa mesma busca para descartar tabuleiros ruins. Veja como funciona, com os números reais do código.</p>
+    
     <h2 id="s1">Uma regra: deslize até algo te parar</h2>
     <p>Um movimento é uma direção: para cima, para baixo, para a esquerda ou para a direita. O pinguim segue nessa direção até não poder mais. Não existe outra escolha. Cada célula de uma fase é um caractere:</p>
     <ul><li>. é gelo comum. O pinguim desliza por cima.</li><li># é uma pedra ou um boneco de neve. Bloqueia o caminho.</li><li>G é o presente. Ao chegar, o pinguim para e a fase é vencida.</li><li>O é um monte de neve. O pinguim para sobre ele e o jogo continua dali.</li><li>C é gelo rachado. Você pode atravessá-lo uma vez. Depois ele vira água e age como uma parede.</li><li>As setas ^ v &lt; &gt; viram o deslize assim que o pinguim entra nelas.</li></ul>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/uuid-v4-vs-v7-read-time-from-guid.webp" width="1200" height="630" alt="">
     <p class="lead">Um GUID parece uma sequência de 32 caracteres aleatórios, mas uma de suas versões esconde o milissegundo exato em que foi criada. O UUID v7 coloca um carimbo de tempo no início e, quando você sabe onde ele está, pode lê-lo com uma calculadora. Este artigo explica a diferença entre v4 e v7, decodifica um exemplo real passo a passo e trata de duas armadilhas de ordem de bytes que pegam quem programa em C# e SQL Server. Você pode testar tudo o que está aqui com a ferramenta de GUID que roda no seu navegador: <a href="https://nesimapps.com/devtools/pt/guid/">https://nesimapps.com/devtools/pt/guid/</a> .</p>
+    
     <h2 id="s1">O que um GUID realmente é</h2>
     <p>GUID e UUID são a mesma coisa: 128 bits escritos como 32 dígitos hexadecimais nos grupos 8-4-4-4-12. A Microsoft diz GUID e os padrões dizem UUID. O décimo terceiro dígito hexadecimal é a versão, e o primeiro dígito do quarto grupo (8, 9, a ou b) marca a variante. Esses poucos bits dizem como os demais foram gerados.</p>
     <p>A versão 4 é a que a maioria conhece. Fora os bits de versão e variante, tudo é aleatório: 122 bits aleatórios no total, como a RFC 9562 descreve na seção 5.4. A Microsoft documenta que Guid.NewGuid() no .NET cria um UUID de versão 4 com 122 bits de entropia. Um valor v4 não carrega informação: você não sabe quando ele foi criado, e dois valores gerados com um segundo de diferença parecem totalmente sem relação.</p>

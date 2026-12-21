@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/blender-command-line-traps.webp" width="1200" height="630" alt="">
     <p class="lead">Oyunlarımın görsellerini, programı açmadan çalışan Blender betikleriyle üretiyorum. Hızlı ve tekrarlanabilir, ama elle çalışırken gördüğün ekrandan birkaç şey farklı davranıyor. Bunlar karşılaştığım tuzaklar ve artık betiklerimde duran çözümleri: solmuş renkler, düğümlerle kurulan bir toon görünüm, sırayı umursamayan bir boolean ve sprite setlerini sürümler halinde tutma alışkanlığı.</p>
+    
     <h2 id="s1">Kurulum: bir betik, arka planda çalıştırma, bir PNG</h2>
     <p>Blender 5.3 komut satırından arka plan kipinde bir betikle çalışır; tek bir komut bütün sahneyi kurar ve çizer. Her betik fabrika ayarlarından boş bir sahneyle başlar, böylece önceki oturumdan hiçbir şey sızmaz. Benim makinemde tek bir parçanın 768 piksellik şeffaf PNG&#x27;si işlemcili yol izleyiciyle yaklaşık yedi saniye sürüyor; bu da bir değişiklikten sonra bütün bir seti yeniden çizmeyi pratik kılıyor.</p>
     <p>Betik yazmanın nedeni tekrarlanabilirliktir. Renkler, kamera, ışıklar ve boyutlar sürüm denetimindeki bir dosyada sayılardır; bir ince ayar tek satırlık değişikliktir ve setteki her varlık tutarlı kalır. Bedeli, sonucu ancak çizimden sonra görmen; ilk tuzak da burada.</p>

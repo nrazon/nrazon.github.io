@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/ios-build-number-stuck-at-one.webp" width="1200" height="630" alt="">
     <p class="lead">Cada envio ao App Store Connect precisa de um número de build maior que o anterior. Nosso pipeline na nuvem continuava produzindo um pacote com número de build 1, não importava o que mudássemos. Foram necessárias três tentativas para descobrir o motivo. Esta é a história e a correção, para quem compila apps iOS a partir de um projeto Xcode gerado sem ter um Mac próprio.</p>
+    
     <h2 id="s1">O sintoma</h2>
     <p>A etapa de envio falhou com um erro dizendo que a versão do pacote deve ser maior que a enviada anteriormente. O primeiro envio de um app sempre funciona, então o problema só aparece a partir do segundo build. O número exibido para o build na loja era 1 todas as vezes.</p>
     <p>Há dois números em jogo. A versão de marketing, como 1.0, é a que as pessoas veem. O número de build, CFBundleVersion, só precisa aumentar a cada envio da mesma versão de marketing.</p>

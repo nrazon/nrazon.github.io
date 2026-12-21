@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D9302C; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/webview-data-uri-images.webp" width="1200" height="630" alt="">
     <p class="lead">Um app antigo meu mostra algumas páginas HTML embutidas com imagens, entre elas uma com setenta logotipos. Ao levá-lo para o Compose Multiplatform, as duas plataformas precisavam desenhar as mesmas páginas a partir dos mesmos arquivos. Transformar as imagens em data URI simplificou tudo.</p>
+    
     <h2 id="s1">O problema dos caminhos relativos</h2>
     <p>As páginas são trechos HTML comuns, com etiquetas de imagem que citam um arquivo ao lado. No app antigo de Android esses arquivos ficavam na pasta de assets e dava para apontar a visualização web para ela.</p>
     <p>Num módulo do Compose Multiplatform os arquivos ficam nos recursos compartilhados e são lidos por uma função que devolve bytes. Eu não queria depender de onde cada plataforma guarda esses arquivos, nem escrever duas maneiras diferentes de transformar o nome de um recurso num endereço de arquivo.</p>

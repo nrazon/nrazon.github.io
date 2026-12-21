@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kmp-number-formatting.webp" width="1200" height="630" alt="">
     <p class="lead">Al llevar una aplicación Android a Kotlin Multiplatform, mostrar números parece sencillo: unos decimales y un separador de miles. Después descubres que las dos herramientas de Java en las que confiabas no existen en el código común y que, además, nunca redondearon igual. Esto es lo que aprendí al trasladar el formateo de una aplicación existente y cómo lo reconstruí para que Android e iOS escriban exactamente el texto de antes.</p>
+    
     <h2 id="s1">Lo que desaparece en el código común</h2>
     <p>El código Kotlin común se compila para todas las plataformas, así que no puede llamar a clases de Java. Eso elimina java.text.NumberFormat, que mi aplicación usaba para importes con separador de miles, y String.format, que usaba para todo lo que lleva un número fijo de decimales. Cada plataforma tiene sus propias clases, y podrías llamarlas mediante una interfaz pequeña con una implementación para Android y otra para iOS.</p>
     <p>No tomé ese camino. Dos implementaciones significan dos formas de redondear, dos conjuntos de reglas regionales y un resultado que depende de la versión del sistema operativo. La aplicación muestra valores calculados, y una diferencia en el último dígito entre el teléfono antiguo y el nuevo de una persona es justo lo que destruye la confianza. Quería una sola función compartida con un solo comportamiento.</p>

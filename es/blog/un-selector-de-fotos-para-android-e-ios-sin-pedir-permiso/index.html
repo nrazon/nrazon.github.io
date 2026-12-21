@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/photo-picker-multiplatform.webp" width="1200" height="630" alt="">
     <p class="lead">La función de tarjetas de felicitación permite al jugador poner su propia foto en una tarjeta. Queríamos que funcionara en Android y en iPhone, que no pidiera ningún permiso y que la imagen se quedara en el dispositivo. Los selectores de fotos del sistema lo hacen posible. Lo interesante es el pequeño contrato compartido que esconde dos implementaciones muy distintas.</p>
+    
     <h2 id="s1">El contrato compartido</h2>
     <p>El código común ve una función: elegir una imagen y llamar de vuelta con los bytes de una foto, o con nada si el jugador canceló o algo falló. La implementación por defecto simplemente no devuelve nada, así que una plataforma sin selector no es un problema. A su lado hay una función esperada que convierte bytes en un mapa de bits que Compose puede dibujar, con una implementación real distinta en cada plataforma.</p>
     <p>La promesa del contrato importa más que su tipo. Haga lo que haga la plataforma por dentro, los bytes que llegan son un JPEG cuyo lado más largo mide como máximo 1600 píxeles. El código común nunca tiene que preocuparse por resoluciones de cámara, indicadores de rotación ni memoria.</p>

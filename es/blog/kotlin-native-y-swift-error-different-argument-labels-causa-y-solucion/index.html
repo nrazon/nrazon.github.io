@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ios">#iOS</a><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/kotlin-native-swift-argument-labels.webp" width="1200" height="630" alt="">
     <p class="lead">En Android todo compiló. Luego la compilación de iOS cayó con un error de Swift sobre etiquetas de argumentos, y la etiqueta de la queja tenía un extraño guion bajo al final. Este artículo cuenta lo que pasó en tres de nuestras apps de Kotlin Multiplatform, la condición exacta que lo provoca, la que no lo provoca, y la forma barata de evitarlo para siempre.</p>
+    
     <h2 id="s1">El error que solo aparece en un Mac</h2>
     <p>En las primeras compilaciones de iOS de una pequeña app de utilidades, la parte Kotlin compiló sin quejas y la parte Swift no. La compilación corría en un Mac en la nube, así que localmente no había nada que revisar. El mensaje decía que dos elementos tenían etiquetas de argumento distintas, y el método señalado era showInterstitial. Swift esperaba la etiqueta onDone con un guion bajo al final, mientras que nuestro código Swift la había escrito sin él.</p>
     <p>Un guion bajo al final de una etiqueta es el tipo de detalle que solo notas tras mirar el registro un buen rato. Resultó ser toda la historia.</p>

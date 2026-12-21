@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/cloud-save-max-merge.webp" width="1200" height="630" alt="">
     <p class="lead">Os jogadores trocam de telefone e reinstalam apps, e esperam que as estrelas vão com eles. Queríamos salvamento na nuvem no nosso jogo novo desde a primeira versão, no Android e no iPhone, sem servidor e sem diálogo de conflito. O truque é uma regra de mesclagem tão simples que cabe em uma linha e uma peça compartilhada de Kotlin que as duas plataformas chamam.</p>
+    
     <h2 id="s1">Dois armazenamentos, um formato</h2>
     <p>No Android o progresso fica nos Jogos salvos do Play Games. No iPhone fica no armazenamento chave-valor do iCloud. Tecnicamente não têm nada em comum, então o código compartilhado não toca em nenhum dos dois. Ele só sabe transformar o progresso em um pequeno bloco de texto, ler um bloco de volta e mesclar dois.</p>
     <p>O bloco tem uma entrada por linha no formato chave, uma barra vertical e um inteiro, ordenadas pela chave. Entram as estrelas das portas, as estrelas das fases, as portas desbloqueadas e um contador total. O leitor ignora tudo o que não entende, inclusive números negativos, então um bloco danificado nunca consegue derrubar o jogo.</p>

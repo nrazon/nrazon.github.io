@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/daily-puzzle-same-for-everyone.webp" width="1200" height="630" alt="">
     <p class="lead">Muchos juegos de puzles ofrecen un reto diario idéntico para todos los jugadores, de modo que puedes comparar tu puntuación con tus amigos. Parece que haría falta un servidor que reparta el puzle. No hace falta. Aquí explicamos cómo lo hacemos en nuestros propios juegos y dónde están los límites.</p>
+    
     <h2 id="s1">La idea: la fecha es el puzle</h2>
     <p>Un ordenador no puede producir por sí solo números realmente aleatorios. Un generador de números aleatorios es una receta: le das un número inicial, llamado semilla, y produce una secuencia larga que parece aleatoria. Lo importante es que la misma semilla siempre produce exactamente la misma secuencia.</p>
     <p>Ahí está todo el truco. Si cada móvil convierte la fecha de hoy en un número y lo usa como semilla, todos los móviles construyen la misma mezcla, las mismas piezas o la misma disposición. Nadie tiene que enviar nada. La fecha funciona como un secreto compartido que todos ya tienen.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/url-inspection-api-sitemap-audit.webp" width="1200" height="630" alt="">
     <p class="lead">Os relatórios do Search Console só mostram páginas que já tiveram impressões, então não dizem quais páginas o Google não indexou de todo. A API de inspeção de URL diz. Usei-a para verificar com um script as 381 URLs do meu sitemap: 329 estavam indexadas e 52 não. Aqui conto como a verificação funciona, o que significam as respostas e o que fiz depois.</p>
+    
     <h2 id="s1">Por que os relatórios normais não bastam</h2>
     <p>O relatório de desempenho lista as consultas e páginas que apareceram na busca. Uma página com zero impressões simplesmente não aparece, e essa é a página sobre a qual você mais quer saber. Em um site de apenas algumas semanas, a maioria das páginas está nesse grupo.</p>
     <h2 id="s2">Como funciona a chamada da API</h2>

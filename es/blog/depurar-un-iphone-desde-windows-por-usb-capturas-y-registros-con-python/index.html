@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/iphone_usb_windows.webp" width="1200" height="630" alt="">
     <p class="lead">En Android, adb facilita hacer una captura o leer un registro de un teléfono en tu mesa. No esperaba algo así para un iPhone en Windows, pero existe un camino: el paquete de controladores de Apple y una herramienta de Python de código abierto. Esta es la configuración que funcionó en un iPhone 7 con iOS 15.8, las trampas en el orden en que las encontré y un fallo real que resolví con ella.</p>
+    
     <h2 id="s1">Qué necesitas</h2>
     <ul><li>La app Apple Devices de la Microsoft Store. Trae el controlador USB para iPhone y winget puede instalarla.</li><li>Python 3 y el paquete pymobiledevice3.</li><li>Un teléfono con cable, la pantalla desbloqueada y el aviso de confianza aceptado en el teléfono.</li></ul>
     <h2 id="s2">El orden de instalación importa</h2>

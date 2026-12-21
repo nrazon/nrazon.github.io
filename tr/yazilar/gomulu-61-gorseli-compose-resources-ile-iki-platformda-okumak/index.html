@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3A5BC7; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#compose">#Jetpack Compose</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/compose-resources-61-embedded-images.webp" width="1200" height="630" alt="">
     <p class="lead">Uzay uygulamam içinde 61 seçilmiş görselle geliyor; böylece ağ olmadan da çalışıyor. Kotlin Multiplatform projesinde aynı kodun bunları Android&#x27;de de iOS&#x27;ta da yüklemesi gerekir. Bu yazı bunu çalıştıran üç parçayı gösteriyor: baytları okuyan Compose Resources, baytları görüntüye çeviren tek bir expect ve actual işlevi ve ekranın aynı görseli iki kez çözmesini önleyen küçük bir önbellek.</p>
+    
     <h2 id="s1">Görseller neden files klasöründe?</h2>
     <p>Compose Resources&#x27;ın görseller için özel bir yeri var: drawable klasörü; yoğunluk ve tema yönetimi otomatik. Benim görsellerim farklı. Sabit boyutlu fotoğraflar, tek tek seçildiler ve orijinal JPEG baytlarının olduğu gibi kalmasını istiyorum. Bu yüzden ortak kaynakların files klasöründeler: kart kimliğiyle adlandırılmış dosyalar, örneğin k001.jpg, ve başka bir dosya gibi okunuyorlar.</p>
     <p>O klasördeki her şey aynı Gradle düzeniyle hem Android uygulamasına hem iOS paketine konuyor; yükleme kodunu bir kez yazıyorum. 61 görsel toplam yaklaşık beş megabayt tutuyor, uzun kenarları kabaca 640 ile 1.000 piksel arasında. Derleme sırasında farklı ekranlar için ölçeklenmiyorlar; her yerde benzer boyutta gösterilen bir kart için bu kabul edilebilir.</p>

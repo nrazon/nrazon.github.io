@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/daily-puzzle-same-for-everyone.webp" width="1200" height="630" alt="">
     <p class="lead">Muitos jogos de quebra-cabeça oferecem um desafio diário idêntico para todos os jogadores, para que você compare sua pontuação com a dos amigos. Parece que seria preciso um servidor para distribuir o quebra-cabeça. Não é preciso. Aqui explicamos como fazemos nos nossos jogos e quais são os limites.</p>
+    
     <h2 id="s1">A ideia: a data é o quebra-cabeça</h2>
     <p>Um computador não consegue produzir sozinho números realmente aleatórios. Um gerador de números aleatórios é uma receita: você dá a ele um número inicial, chamado semente, e ele produz uma sequência longa que parece aleatória. O ponto importante é que a mesma semente sempre produz exatamente a mesma sequência.</p>
     <p>Esse é todo o truque. Se cada celular transforma a data de hoje em um número e o usa como semente, todos os celulares montam o mesmo embaralhamento, as mesmas peças ou a mesma disposição. Ninguém precisa enviar nada. A data funciona como um segredo compartilhado que todos já têm.</p>

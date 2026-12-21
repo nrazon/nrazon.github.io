@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#F2C14E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/beamies-solver-difficulty-curve.webp" width="1200" height="630" alt="">
     <p class="lead">Ninguém desenhou à mão as 400 fases do Beamies. Um solucionador mede o quanto cada uma é difícil, uma subida as torna mais duras e um teste reproduz cada solução guardada antes de o jogo ser publicado. Este artigo segue essa cadeia: por que minhas primeiras fases eram fáceis demais, o que significa um movimento aqui, como dois solucionadores diferentes fazem dois trabalhos diferentes e onde o pacote pronto ainda fica aquém do próprio plano.</p>
+    
     <h2 id="s1">Simples demais, e os números concordavam</h2>
     <p>Beamies é um quebra-cabeça em que você desliza um portal de teletransporte pelo tabuleiro e ele leva para casa os alienígenas da mesma cor. O portal avança uma casa por vez. Só pode passar por cima de alienígenas da própria cor; outras cores, outros portais e paredes o bloqueiam, e ele some quando a capacidade enche. Quando o último alienígena vai embora, a fase termina. Meu primeiro gerador colocava as peças ao acaso, resolvia o resultado e ficava com o melhor de muitas tentativas.</p>
     <p>Funcionou, e joguei até a fase 334. Meu veredito foi que estava bom, mas fácil demais, do tipo que um jogador comum terminaria em poucas horas. Os números concordavam. O mínimo de arrastos necessários para terminar uma fase, que o jogo chama de par, ficava quase sempre entre 4 e 10, e o solucionador resolvia expandindo apenas de 7 a 40 estados. Adicionar mais portais não aumentava o par. Escolher o melhor entre muitos arranjos aleatórios não cria profundidade. Só escolhe o melhor dos rasos.</p>

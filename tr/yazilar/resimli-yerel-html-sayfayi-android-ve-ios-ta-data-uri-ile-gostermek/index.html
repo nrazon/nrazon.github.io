@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D9302C; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/webview-data-uri-images.webp" width="1200" height="630" alt="">
     <p class="lead">Eski bir uygulamam resimli birkaç gömülü HTML sayfası gösteriyor; bunlardan birinde yetmiş logo var. Uygulamayı Compose Multiplatform&#x27;a taşırken iki platformun da aynı dosyalardan aynı sayfaları çizmesi gerekiyordu. Resimleri data URI&#x27;ye çevirmek bunu kolaylaştırdı.</p>
+    
     <h2 id="s1">Göreli resim yollarının sorunu</h2>
     <p>Sayfalar, yanlarındaki bir dosyanın adını veren resim etiketleri olan sıradan HTML parçaları. Eski Android uygulamasında bu dosyalar assets klasöründeydi ve web görünümü oraya yöneltilebiliyordu.</p>
     <p>Compose Multiplatform modülünde dosyalar ortak kaynaklarda duruyor ve bayt döndüren bir fonksiyonla okunuyor. Her platformun bunları diskte nerede tuttuğuna bağımlı olmak ya da bir kaynak adını dosya adresine çevirmenin iki ayrı yolunu yazmak istemedim.</p>

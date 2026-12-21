@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kmp-what-stays-platform-specific.webp" width="1200" height="630" alt="">
     <p class="lead">Cuando pasé dos apps pequeñas a Kotlin Multiplatform, la mayor parte del código fue al módulo compartido y una lista corta no. Esa lista es útil: muestra dónde las plataformas realmente se diferencian y decidió qué salió en la primera versión de iOS. Este artículo recorre la estructura, las piezas que siguieron siendo nativas y las razones para dejar tres funciones fuera de iOS al principio.</p>
+    
     <h2 id="s1">La estructura: un módulo compartido y dos capas finas</h2>
     <p>Cada app pasó a tener tres partes. Un módulo compartido contiene el código Kotlin para ambas plataformas. Una capa de Android contiene lo que solo Android puede hacer. Una capa de iOS, un pequeño proyecto Swift generado a partir de un archivo de proyecto, contiene lo que solo iOS puede hacer y aloja las pantallas compartidas.</p>
     <p>En el módulo compartido puse la lógica de dominio, el contenido y todas las pantallas. En una app eso significa los cálculos astronómicos y de fechas, el banco de textos con su ensamblador y una pequeña rutina de resumen en Kotlin puro, y todas las pantallas. Los archivos de texto pasaron a los recursos compartidos, de modo que ambas plataformas leen los mismos datos.</p>

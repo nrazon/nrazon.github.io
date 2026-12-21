@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kotlin-multiplatform-deterministic-random-xorshift-levels.webp" width="1200" height="630" alt="">
     <p class="lead">Meu app de quebra-cabeças de inverno compartilha uma só base de código Kotlin entre Android e iOS, e seus níveis são gerados, não guardados. Se as duas plataformas tirassem números aleatórios diferentes da mesma semente, um amigo com iPhone veria um quebra-cabeça de porta diferente do que eu vejo no Android. A solução é pequena: um gerador aleatório de 20 linhas que vive no código compartilhado. Vou mostrar como ele funciona, como cada nível recebe sua semente e como o resultado é verificado e mantido fora da thread principal.</p>
+    
     <h2 id="s1">O problema: uma semente, dois níveis diferentes</h2>
     <p>Níveis gerados só fazem sentido se a semente decidir tudo. O nível 14 de um jogo de ordenar deve ser o mesmo quebra-cabeça para todos os jogadores, em todos os dispositivos, hoje e depois da próxima atualização. Em uma plataforma é fácil. Com duas, fica frágil.</p>
     <p>O código comum do Kotlin não pode usar java.util.Random, porque essa classe existe só na JVM. A fonte padrão, Random.Default, não aceita semente. O Kotlin também tem um Random(seed) com semente, mas preferi não depender de um detalhe de biblioteca para algo que define meus níveis. Se uma atualização mudasse o algoritmo, todos os níveis do app mudariam em silêncio.</p>

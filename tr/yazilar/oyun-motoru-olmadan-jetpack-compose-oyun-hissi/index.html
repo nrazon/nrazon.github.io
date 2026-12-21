@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2F9BFF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#compose">#Jetpack Compose</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/compose-game-juice.webp" width="1200" height="630" alt="">
     <p class="lead">Cubbles, blokların yüzü olan bir blok yerleştirme bulmacası ve cazibesinin neredeyse tamamı geri bildirimden geliyor: yaylanarak oturan bir parça, dalga gibi eriyen bir satır, serinle birlikte büyüyen ses ve titreşim. Bunların hiçbiri oyun motoru istemiyor. Bu yazı işin düz Jetpack Compose ile nasıl yapıldığını, sayıları, kestirme yolları ve başka iki oyunumuzun aynı sorunu nasıl farklı çözdüğünü anlatıyor.</p>
+    
     <h2 id="s1">Bir bulmaca neden motor istemez</h2>
     <p>8&#x27;e 8&#x27;lik bir tahta, tepsideki üç parça ve bir sürükleme hareketi fizik motoru, sahne ağacı ya da oyun döngüsü kütüphanesi istemez. İstediği şey bir saat ve çizim yeteneğidir. Compose ikisini de verir: üzerine boyayacağın bir Canvas ve zamanı okuyacağın bir kare geri çağrısı. Aşağıdakilerin hepsi bu ikisinin üstünde duruyor.</p>
     <h2 id="s2">Tek Canvas, tek saat</h2>

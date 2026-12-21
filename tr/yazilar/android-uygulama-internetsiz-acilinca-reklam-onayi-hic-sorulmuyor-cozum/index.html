@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#ads">#Reklamlar</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/ump-consent-offline-retry.webp" width="1200" height="630" alt="">
     <p class="lead">Bir Android uygulaması ilk kez internetsiz açılırsa Google UMP onay isteği başarısız olur, onay alınmaz ve reklam SDK&#x27;sı o oturum boyunca hiç başlamaz. Uygulama çökmez, fark edeceğin bir hata da yazılmaz; reklamlar sadece hiç çıkmaz. Bunu 29 Kasım 2026&#x27;da oyunlarımdan birinde buldum, küçük bir yeniden deneme kalıbıyla düzelttim ve sonra yayın öncesi denetim betiğime bir kural olarak ekledim.</p>
+    
     <h2 id="s1">Tam olarak ne ters gidiyor</h2>
     <p>Reklam katmanım Google&#x27;ın önerdiği sırayı izliyor. Önce uygulama, Kullanıcı Mesajlaşma Platformu&#x27;ndan (UMP) güncel onay bilgisini ister. Onay formu gerekiyorsa gösterilir. Kütüphane reklam istenebileceğini bildirdiğinde ise uygulama reklam SDK&#x27;sını başlatır ve bir şeyler yüklemeye girişir.</p>
     <p>Bu sıranın gizli bir bağımlılığı var: ilk adım ağa ihtiyaç duyuyor. İlk açılış internetsiz olursa onay bilgisi güncellemesi başarısız olur. “Reklam isteyebilir miyim?” sorusunu yanıtlayan yöntem sürekli false döner; bu yüzden reklam SDK&#x27;sı o oturumda hiç başlatılmaz. Sonradan reklam isteyen her çağrı, tekrar tekrar hazır bir şey bulamaz.</p>

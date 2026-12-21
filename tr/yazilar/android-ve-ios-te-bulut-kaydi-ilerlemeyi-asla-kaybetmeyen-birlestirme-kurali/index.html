@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/cloud-save-max-merge.webp" width="1200" height="630" alt="">
     <p class="lead">Oyuncular telefon değiştirir, uygulamaları silip yeniden kurar ve yıldızlarının yanlarında gelmesini bekler. Yeni oyunumuzda bulut kaydını ilk sürümden, hem Android&#x27;de hem iPhone&#x27;da, sunucusuz ve çakışma penceresi olmadan istedik. Hile, tek satıra sığacak kadar basit bir birleştirme kuralı ve iki platformun da çağırdığı ortak bir Kotlin parçasıdır.</p>
+    
     <h2 id="s1">İki depo, tek biçim</h2>
     <p>Android&#x27;de ilerleme Play Games kayıtlı oyunlarında durur. iPhone&#x27;da iCloud anahtar-değer deposunda durur. Teknik olarak ikisinin ortak hiçbir yanı yoktur; bu yüzden ortak kod ikisine de dokunmaz. Yalnızca ilerlemeyi küçük bir metin bloğuna çevirmeyi, bir bloğu geri okumayı ve iki bloğu birleştirmeyi bilir.</p>
     <p>Blokta her satırda bir kayıt vardır: anahtar, dikey çizgi ve tam sayı; anahtara göre sıralıdır. Kapı yıldızları, bölüm yıldızları, açılmış kapılar ve bir toplam sayaç içeri girer. Okuyucu anlamadığı her şeyi, negatif sayılar dahil, atlar; bozuk bir blok oyunu asla çökertemez.</p>

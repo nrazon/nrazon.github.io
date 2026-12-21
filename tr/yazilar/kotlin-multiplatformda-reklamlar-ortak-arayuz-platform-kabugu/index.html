@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#ads">#Reklamlar</a></p>
     <img class="cover" src="/blog/covers/ads-in-kotlin-multiplatform-shared-interface-platform-shell.webp" width="1200" height="630" alt="">
     <p class="lead">Reklamlar, Kotlin Multiplatform uygulamasında paylaşılamayan kısımdır; çünkü SDK&#x27;lar her tarafta yerel. Paylaşılabilen ise etrafındaki her şey: reklamın ne zaman gösterileceği, reklam yoksa ne olacağı ve ekranların neyi bilmesine izin verildiği. Küçük Android ve iOS uygulamalarımın bu işi nasıl böldüğünü, koddan gerçek adlarla anlatıyorum.</p>
+    
     <h2 id="s1">Ortak kodda tek bir küçük arayüz</h2>
     <p>Slinglings&#x27;te ortak modülde GameServices adlı tek bir arayüz var. Ortak Compose ekranları yalnız bu arayüzü bilir, AdMob&#x27;dan haberleri yoktur. Üyeleri birkaç gruba ayrılır.</p>
     <p>Güncel uygulamayı global bir tutucu saklar: Services.impl, başlangıçta NoServices olur; bu nesnede reklam yoktur ve ödüllü reklam istenince ödül hemen verilir. Android etkinliği onCreate içinde bunu AndroidServices ile değiştirir; o da AdMob, UMP, Play Billing ve Firebase Analytics&#x27;i sarar. Her yöntemi tek kural biçimlendirir: geri çağrı her zaman çalışır. Hazır reklam yoksa onDone hemen çağrılır, yani oyun hiçbir zaman reklam beklemez.</p>

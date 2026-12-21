@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3FA34D; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/golf-par-bot-126-holes.webp" width="1200" height="630" alt="">
     <p class="lead">El par de un hoyo de minigolf se demuestra dejando que un bot busque el menor número de golpes que meten la bola con la física real del juego, y guardando lo que encuentra. En Holelings, mi juego de minigolf con vista cenital, ningún hoyo llega al jugador si el bot no lo ha resuelto. Cuento cómo funciona el solucionador, cómo se generaron y filtraron los 126 hoyos y qué prueba comprueba que el juego realmente se vuelve más difícil.</p>
+    
     <h2 id="s1">Qué significa par en este juego</h2>
     <p>En Holelings, el par es el menor número de golpes que encontró mi bot. No es una estimación de diseñador ni un número que yo haya escrito. El comentario del código lo dice claro: el par es una cota superior, porque el bot busca en una cuadrícula discreta de ángulos y potencias, y una persona que apunta de forma continua a veces puede mejorarlo.</p>
     <p>El juego tiene 14 recorridos de 9 hoyos, es decir, 126 hoyos en total. Hacerlos a mano habría significado 126 suposiciones sobre la dificultad. Quería números que pudiera comprobar, así que el árbitro pasó a ser el bot.</p>

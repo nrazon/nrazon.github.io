@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/saved-games-merge-never-backwards.webp" width="1200" height="630" alt="">
     <p class="lead">Saved Games basit görünür: kaydı aç, oku, yaz. Zor olan, iki telefonun farklı miktarda oynamış olmasıdır. Ben oyun ilerlemesini küçük bir metin olarak tutuyorum ve yalnızca ileri gidebilen kurallarla birleştiriyorum. Bu yazıda biçimi, birleştirme kurallarını, eşitlemenin ne zaman çalıştığını ve yeni kurulumda bulut kaydını sessizce işlemez bırakan kurulum hatalarını anlatıyorum.</p>
+    
     <h2 id="s1">Tek bir küçük metin kaydı</h2>
     <p>Play Games Saved Games adı olan bir kayıt (snapshot) tutar; bu, açıklaması olan bir bayt dizisinden ibarettir. Küçük oyunlarımda bütün ilerleme &quot;progress&quot; adlı tek bir kayda sığıyor. Veritabanı ya da ekran görüntüsü saklamıyorum, yalnızca birkaç satır metin. Her satır bir anahtar, bir tür harfi ve bir değerdir: sayaç, bayrak ya da kimlik kümesi. Ayarlar ve yarım kalmış turlar bilerek dışarıda bırakılır.</p>
     <p>Bu kadar küçük tutmanın iki yararı var. Her eşitlemede okumak ve yazmak ucuz, ve kafada tutması kolay. Bir değer metinde yoksa eşitleme onu bozamaz.</p>

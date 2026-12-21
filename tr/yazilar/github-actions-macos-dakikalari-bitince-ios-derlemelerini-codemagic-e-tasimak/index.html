@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/github-actions-macos-minutes-to-codemagic.webp" width="1200" height="630" alt="">
     <p class="lead">iOS uygulamalarımı Windows dizüstünden derliyorum, yani her derleme kiralık bir Mac&#x27;te çalışıyor. Bir süre bu Mac GitHub Actions&#x27;tan geldi. Sonra ücretsiz kredi bitmeye yaklaştı ve yeni işleri Codemagic&#x27;e aldım. İşte gerçek rakamlar, iki hattın farkları ve dakikaların tükenmesini önleyen alışkanlıklar.</p>
+    
     <h2 id="s1">Kota neden önemli: her dakika aynı değil</h2>
     <p>GitHub Actions&#x27;ta ücretsiz hak dakika değil, para olarak verilir. GitHub&#x27;ın faturalandırma belgelerine göre Free planda özel depolar için ayda 12 dolarlık işlem kredisi var ve bir macOS makinesi dakikada 0,062 dolar tutuyor. Linux 2 çekirdekli makine 0,006 dolar; yani bir macOS dakikası yaklaşık on kat pahalı. GitHub ayrıca her işi tam dakikaya yuvarlıyor.</p>
     <p>Basit hesap: 12&#x27;yi 0,062&#x27;ye bölünce ayda yaklaşık 193 macOS dakikası çıkıyor. Deneylerin ilk tam günü bunun 54 dakikasını, yani 3,35 doları yedi. 14 Kasım&#x27;da kredi yaklaşık yüzde 90 dolmuştu ve yeni uygulamaların başka yerde derlenmesine karar verdim.</p>

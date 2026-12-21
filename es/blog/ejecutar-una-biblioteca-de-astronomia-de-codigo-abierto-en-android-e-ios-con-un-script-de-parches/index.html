@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#6A5ACD; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#astronomy">#Astronomía</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/astronomy-engine-multiplatform.webp" width="1200" height="630" alt="">
     <p class="lead">Nuestra app de horóscopo y Luna necesita astronomía de verdad: dónde está la Luna, cuándo cambia la fase, cuándo parece que un planeta retrocede. Para eso usamos un motor de código abierto, y funcionaba en Android. Cuando pasamos la app a Kotlin Multiplatform para iPhone, el motor no vino con nosotros. Así lo hicimos funcionar en ambas plataformas sin cambiar un solo cálculo.</p>
+    
     <h2 id="s1">El problema: un artefacto solo para JVM</h2>
     <p>El motor se publica como una biblioteca de Kotlin, y la versión ya hecha del repositorio central de Maven funciona solo en la máquina virtual de Java. Eso va bien en Android y no sirve en el código compartido, que también debe compilar para iPhone. No queríamos reescribir miles de líneas de matemática orbital, ni llamar a una biblioteca distinta en cada plataforma, porque dos motores pueden dar horas de fases lunares ligeramente distintas.</p>
     <h2 id="s2">Usar el código fuente, no el paquete</h2>

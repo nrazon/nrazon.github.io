@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/gravity-slingshot-puzzle-solver-and-reliable-hints.webp" width="1200" height="630" alt="">
     <p class="lead">Yerçekimi bulmacasında oyuncu sapanı geri çeker, gezegenler uçuşu büker. Kazanılamayan tek bir bölüm ya da biraz yanlış gösteren tek bir ipucu, oyuncunun oyuna güvenini bitirir. Slinglings için bir çözücü, bir bölüm üreticisi ve bir ipucu denetimi nasıl kurdum, koddan ve testlerden gerçek rakamlarla anlatıyorum.</p>
+    
     <h2 id="s1">Her yerde kullanılan tek fizik adımı</h2>
     <p>Her şey tek bir kurala dayanıyor: oyun kendisiyle asla çelişmemeli. Her adımda tüm gezegenlerin çekimi kuryenin hızına eklenir, sonra kurye bu hızla ilerler. Adım saniyenin 1/120&#x27;sine sabittir; yani bir uçuş, birbirinin aynı küçük adımlardan oluşan bir listedir ve aynı girdi her zaman aynı yolu çizer. Uçuş 960 adımda, yani 8 saniyede kesilir.</p>
     <ul><li>Güncelleme: vx += ax * DT, sonra x += vx * DT; DT = 1/120 sn.</li><li>Çekim: G * kütle / (uzaklığın karesi + 3&#x27;ün karesi) üzeri 1,5, çarpı gezegene olan fark. Eklenen 3, yakın mesafede çekimin patlamasını önler.</li><li>Sınır: 960 adım = 8 saniye; sonra uçuş zaman aşımı sayılır.</li></ul>

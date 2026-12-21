@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ads">#Anúncios</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
     <img class="cover" src="/blog/covers/dependency-insight-ads-crash.webp" width="1200" height="630" alt="">
     <p class="lead">Chegou um relatório de falha com um erro sobre um nome de pacote de destino nulo, e na pilha não havia nada do meu próprio código. A classe pertencia a uma biblioteca que eu nunca coloquei em nenhum arquivo de build. Antes de decidir se devia me preocupar, queria saber exatamente como essa biblioteca entrou no app. Um único comando do Gradle responde a isso, e a resposta também diz se uma atualização poderia ajudar.</p>
+    
     <h2 id="s1">O relatório</h2>
     <p>No início de dezembro de 2026, o console de falhas mostrou uma entrada nova em dois dos meus apps pequenos: um utilitário, o Age Calculator 2.0.2, e um de resultados de loteria, o Şans Oyunları 4.0.3. A mensagem dizia que um nome de pacote de destino era nulo. Os primeiros quadros estavam em uma classe chamada HsdpShimActivity, dentro de um pacote que começa com com.google.android.play.</p>
     <p>Primeiro procuro nomes assim no meu próprio código. Nada apareceu, e nenhum arquivo Gradle meu menciona algo chamado hsdp. Então ou o relatório errava sobre a origem, ou a classe veio como dependência de outra coisa. Presumi a segunda e fui prová-la.</p>

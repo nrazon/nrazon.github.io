@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#ios">#iOS</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/cloud-save-max-merge.webp" width="1200" height="630" alt="">
     <p class="lead">Los jugadores cambian de teléfono y reinstalan apps, y esperan que sus estrellas los acompañen. Queríamos guardado en la nube en nuestro juego nuevo desde la primera versión, en Android y en iPhone, sin servidor y sin diálogo de conflicto. El truco es una regla de fusión tan simple que cabe en una línea y una pieza compartida de Kotlin a la que llaman ambas plataformas.</p>
+    
     <h2 id="s1">Dos almacenes, un formato</h2>
     <p>En Android el progreso vive en las Partidas guardadas de Play Games. En iPhone vive en el almacén clave-valor de iCloud. Técnicamente no tienen nada en común, así que el código compartido no toca ninguno. Solo sabe convertir el progreso en un pequeño bloque de texto, leer un bloque de vuelta y fusionar dos.</p>
     <p>El bloque tiene una entrada por línea con la forma clave, una barra vertical y un entero, ordenadas por clave. Entran las estrellas de puertas, las estrellas de niveles, las puertas desbloqueadas y un contador total. El lector omite todo lo que no entiende, incluidos los números negativos, así que un bloque dañado nunca puede hacer fallar el juego.</p>

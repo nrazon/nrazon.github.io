@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#C8553A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/grumblings-300-levels-solver-gate.webp" width="1200" height="630" alt="">
     <p class="lead">Grumblings es un laberinto por turnos en el que unos monstruos gruñones te persiguen, y sus 300 niveles se generaron en un ordenador y solo se aceptaron si un solucionador encontraba una salida. Este artículo trata de lo que hay entre las reglas y el archivo publicado: por qué basta una búsqueda en anchura sencilla, cómo el solucionador actúa de puerta, de dónde salen los umbrales de estrellas y cómo las mismas reglas funcionan en JavaScript en la demo del sitio sin desviarse de la aplicación.</p>
+    
     <h2 id="s1">Las reglas, con exactitud</h2>
     <p>El héroe da un paso en una de las cuatro direcciones, o espera. Después cada monstruo se mueve un paso, y luego cada monstruo se mueve un paso más. Con dos monstruos el orden es el monstruo A, el B, el A y el B. Cada monstruo tiene un eje preferido, primero horizontal o primero vertical. Avanza una casilla hacia el héroe por ese eje. Si ese paso está bloqueado, prueba con el otro eje. Si también está bloqueado, se queda donde está. Un paso bloqueado significa una pared o una casilla ocupada por otro monstruo.</p>
     <p>Te atrapan en el instante en que cualquier monstruo entra en tu casilla, y los pasos de monstruo que faltaban se omiten. Si tu propio movimiento llega a la salida, ganas ahí mismo y los monstruos no se mueven. Un movimiento contra una pared o fuera del tablero no está permitido y no cuenta como turno.</p>

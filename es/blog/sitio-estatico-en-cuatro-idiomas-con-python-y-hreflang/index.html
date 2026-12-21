@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/static-site-four-languages.webp" width="1200" height="630" alt="">
     <p class="lead">Mi web reúne páginas de apps, guías y artículos en inglés, turco, español y portugués. No hay ningún generador de sitios detrás, solo scripts de Python y alojamiento estático. Así encajan las piezas y estos son los detalles que importaron para los buscadores.</p>
+    
     <h2 id="s1">Una sola orden lo construye todo</h2>
     <p>Un script ejecuta a los demás en un orden fijo: la página de inicio, las fichas de las apps, las guías, el blog, una pequeña herramienta de sorteo y por último el separador de idiomas. Si un paso falla, la construcción se detiene ahí.</p>
     <p>Antes de empezar borra por completo las carpetas de idiomas generadas. Suena drástico, pero garantiza que una página renombrada no deje una copia antigua en las carpetas traducidas. Las páginas en inglés de la raíz no se limpian así. Todo lo que hay en esas carpetas puede volver a generarse desde las fuentes, así que no se pierde nada valioso.</p>

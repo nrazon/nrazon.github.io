@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/ios_without_mac.webp" width="1200" height="630" alt="">
     <p class="lead">Windows&#x27;ta geliştirme yapıyorum ve Mac&#x27;im yok, ama küçük Android oyunum 2048&#x27;in App Store&#x27;da da olmasını istedim. Meğer masanda Mac olmasına gerek yokmuş; her derleme için birkaç dakikalığına bulutta bir Mac yeterli. İşte bir derlemeyi dizüstümden TestFlight&#x27;a ve bir gün içinde App Store incelemesine götüren hat ve yolda yediğim tuzaklar.</p>
+    
     <h2 id="s1">Projenin şekli</h2>
     <p>Oyun zaten Kotlin ve Jetpack Compose ile yazılmıştı, ben de onu Kotlin Multiplatform ve Compose Multiplatform&#x27;a taşıdım. Ortak bir modülde artık oyun kuralları, ekranlar, kayıtlı oyun, metinler ve yazı tipi duruyor. Android uygulaması bunun etrafında ince bir kabuk, küçük bir Swift uygulaması da iOS kabuğu.</p>
     <p>Platformlar arasında farklı olan her şey tek bir küçük arayüzün arkasında: banner reklam, liderlik tablosu, puan isteme penceresi, paylaşma. Android bunu zaten kullandığı SDK&#x27;larla uyguluyor. iOS&#x27;ta Swift tarafı Google Mobile Ads SDK&#x27;sı ve Game Center ile uyguluyor. Bir ayrıntı daha: Android Gradle Plugin 9 ile Android uygulama eklentisi ve Kotlin Multiplatform eklentisi artık aynı modülde duramıyor, bu yüzden ortak kod kendi kütüphane modülünde.</p>

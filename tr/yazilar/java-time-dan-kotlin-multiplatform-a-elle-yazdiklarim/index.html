@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#6A5ACD; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/kmp-dates-without-java-time.webp" width="1200" height="630" alt="">
     <p class="lead">Burç ve ay uygulamam Android için java.time, org.json ve Türkçe Locale ile yazılmıştı. Ortak Kotlin kodunda bunların hiçbiri yok. Her parçanın yerine ne koyduğumu, hangilerini kendim yazdığımı ve kullanıcının eskisiyle birebir aynı metni gördüğünü nasıl doğruladığımı anlatıyorum.</p>
+    
     <h2 id="s1">Taşınamayan üç Android alışkanlığı</h2>
     <p>Kotlin Multiplatform projesinde ortak kaynak kümesindeki kod java paketlerini içe aktaramaz. Derleyici bunu hemen söyler ama düzeltilecek yerlerin listesi beklenenden uzundur. Tarihler bunların en belirgini. Daha az göze çarpanlar ise Locale&#x27;den gelen Türkçe ay ve gün adları, sayıları sıfırla dolduran String.format çağrıları ve org.json ile okunan JSON dosyaları. org.json Android ile birlikte gelir, iOS&#x27;ta yoktur.</p>
     <p>Tarihler için java.time yerine kotlinx-datetime, anlar için kotlin.time.Instant, org.json yerine de kotlinx-serialization kullandım. Geri kalan her şey için küçük bir tarih yardımcıları dosyası yazdım. Dosya yüz satırın altında ve uygulamanın Türkçe tarihin nasıl göründüğünü bildiği tek yer orası.</p>

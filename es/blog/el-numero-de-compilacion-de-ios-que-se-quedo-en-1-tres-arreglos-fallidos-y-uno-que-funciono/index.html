@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/ios-build-number-stuck-at-one.webp" width="1200" height="630" alt="">
     <p class="lead">Cada subida a App Store Connect necesita un número de compilación mayor que el anterior. Nuestra canalización en la nube seguía produciendo un paquete con número de compilación 1, cambiáramos lo que cambiáramos. Hicieron falta tres intentos para descubrir por qué. Esta es la historia y la solución, para quien compile apps de iOS desde un proyecto de Xcode generado sin tener un Mac propio.</p>
+    
     <h2 id="s1">El síntoma</h2>
     <p>El paso de subida falló con un error que decía que la versión del paquete debe ser mayor que la subida anteriormente. La primera subida de una app siempre funciona, así que el problema solo aparece desde la segunda compilación. El número mostrado para la compilación en la tienda era 1 cada vez.</p>
     <p>Intervienen dos números. La versión de marketing, como 1.0, es la que ven las personas. El número de compilación, CFBundleVersion, solo tiene que aumentar con cada subida de la misma versión de marketing.</p>

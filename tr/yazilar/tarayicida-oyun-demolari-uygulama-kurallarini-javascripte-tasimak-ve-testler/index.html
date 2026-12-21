@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/web-game-demo-ports.webp" width="1200" height="630" alt="">
     <p class="lead">Ekran görüntüsü bir oyunun nasıl göründüğünü gösterir. Küçük, oynanabilir bir tahta ise hamle yapmanın nasıl bir his olduğunu gösterir. Üç Android oyunumun tarayıcı sürümünü sayfalarına ekledim: XOX, 2048 ve Grumblings adlı sıra tabanlı bir labirent. İlginç olan çizmek değildi; web sürümünün uygulamayla aynı kurallarla oynadığından emin olmaktı.</p>
+    
     <h2 id="s1">Neden bir kopya yazmak</h2>
     <p>Uygulamalar Kotlin ile yazılı. Site ise düz statik dosyalar; sunucu yok, HTML yazan birkaç Python betiğinden başka derleme adımı yok. Kotlin oyun mantığını web için derlemek mümkündü, ama soruna göre çok büyük bir araç zinciri ve indirme boyutu getirirdi. Bu üç oyunun kuralları küçük, bu yüzden her birini düz JavaScript ile yeniden yazdım.</p>
     <p>Bu seçimin açık bir bedeli var: aynı kuralların iki uygulaması zamanla birbirinden ayrılabilir. Oyunu web&#x27;de öğrenip uygulamada farklı davranış gören ziyaretçi yanıltılmış olur. O yüzden kopya ancak bir şey onu denetliyorsa kabul edilebilir; yazının geri kalanı o şeyi anlatıyor.</p>

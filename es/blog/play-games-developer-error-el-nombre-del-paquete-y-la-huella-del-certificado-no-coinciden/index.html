@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/play-games-developer-error-fingerprint.webp" width="1200" height="630" alt="">
     <p class="lead">Mi versión de prueba interna mostró el error de Play Games “package name and certificate fingerprint do not match” (DEVELOPER_ERROR), y los botones de clasificación y logros no hacían nada. El SHA-1 que había registrado era correcto y aun así estaba mal. El certificado que realmente firmó la versión en mi teléfono era otro, el de la lista de claves de firma anteriores de Play Console. Cuento cómo lo encontré y la solución.</p>
+    
     <h2 id="s1">Cómo se ve el error</h2>
     <p>El juego compila, se instala desde la pista de pruebas internas y arranca. El inicio de sesión de Play Games falla, los botones de clasificación y logros no responden, y en logcat aparece un bloque que empieza por APP NOT CORRECTLY CONFIGURED TO USE GOOGLE PLAY GAME SERVICES, con el estado DEVELOPER_ERROR y la queja de que el nombre del paquete y la huella del certificado no coinciden.</p>
     <p>El mensaje es exacto, pero fácil de interpretar mal. No dice que falte tu credencial. Dice que el nombre del paquete junto con el certificado de la app que se está ejecutando no coincide con ningún cliente OAuth de tu configuración de Play Games. Por tanto, la pregunta no es cuál es mi SHA-1, sino qué certificado firmó la app en este teléfono.</p>

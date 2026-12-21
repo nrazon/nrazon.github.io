@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/kmp-nullable-platform-capability.webp" width="1200" height="630" alt="">
     <p class="lead">Ortak Kotlin ekranı er geç yalnızca bir platformda hazır olan bir şeye ihtiyaç duyar: satın alma, fotoğraf seçici, bulut kaydı. Olağan cevap expect/actual. Kendi uygulamalarımda daha küçük bir cevap buldum: ortak koda bir arayüz verirsin, platform yapamıyorsa özellik null olur. Gerçek kodda nasıl göründüğünü ve nerede yetmediğini anlatıyorum.</p>
+    
     <h2 id="s1">Sorun: yalnızca bir tarafta var olan özellik</h2>
     <p>Astrolings, bir Android ve bir iOS uygulamasının tek Compose arayüzünü paylaştığı bir Kotlin Multiplatform projesi. iOS&#x27;a taşırken Android sürümü zaten reklamları kaldırma satın alımı satıyordu. iOS&#x27;un ilk sürümünde ise bu ürün mağazada henüz tanımlı değildi.</p>
     <p>Ortak ekranın yine de bir profil sayfası çizmesi gerekiyordu ve o sayfada reklamları kaldır düğmesi var. Asıl soru şuydu: ortak kod, bu düğmenin bu platformda olmaması gerektiğini nasıl öğrenir? Ekranlara serpiştirilmiş platform adı denetimleri istemedim; sessizce hiçbir şey yapmayan sahte bir satın alma da istemedim.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/app-store-link-storefront.webp" width="1200" height="630" alt="">
     <p class="lead">Um dos meus apps, um app de resultados de loteria para a Turquia, está na App Store desde 2018. Neste mês ele finalmente ganhou uma versão moderna para iPhone. Depois disso duas coisas me surpreenderam: o link da loja não funcionava para a maioria das pessoas e a página já aprovada ainda mostrava as capturas antigas de 2018. As duas tinham causas simples. Isto é o que eu vi, e tudo o que segue é o que aconteceu no meu caso, não uma regra geral sobre como a Apple funciona.</p>
+    
     <h2 id="s1">O link que mostrava &quot;não encontrado&quot;</h2>
     <p>Eu precisava do link da loja para o formulário &quot;vincule seu app&quot; de uma rede de anúncios, e também queria colocá-lo no meu site. Usei a forma genérica, apps.apple.com/app/id&lt;ID&gt;. No meu próprio celular funcionava. Ao testar de outros lugares, e quando o formulário da rede de anúncios tentou encontrar o app, ele dizia que o app não foi encontrado.</p>
     <p>Pelo que pude ver, esse link genérico envia cada visitante para a loja da própria região. Meu app estava disponível apenas na loja da Turquia. Para um visitante cuja região de loja era outra, a página a que chegava não tinha esse app, então ele recebia um 404.</p>

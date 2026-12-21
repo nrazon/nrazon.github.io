@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7C3AED; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#game-design">#Design de jogos</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/daily-puzzle-leaderboard-score-stars-first.webp" width="1200" height="630" alt="">
     <p class="lead">Um quebra-cabeça diário é igual para todos, então um ranking é o passo natural. Mas um ranking aceita um único número e o resultado de um quebra-cabeça costuma ser mais de uma coisa. Aqui explicamos a regra que escolhemos para o quebra-cabeça diário de boliche do Pinlings, por que ela funciona e o erro que cometemos primeiro: o jogador não via o número.</p>
+    
     <h2 id="s1">O problema: um ranking quer um único número</h2>
     <p>O quebra-cabeça diário do Pinlings mostra uma disposição de pinos em pé e um número limitado de arremessos. Você derruba os pinos e ganha uma, duas ou três estrelas, conforme os arremessos que usou. É um bom resultado para o jogador, mas um dado pobre para um ranking.</p>
     <p>Os rankings do Play Games aceitam um único número inteiro por jogador, e o número maior fica mais acima. Três estrelas são iguais para todos que resolvem o quebra-cabeça com perfeição, então a tabela seria um longo empate. Precisávamos de um segundo ingrediente para separar as pessoas e de um jeito de colocar os dois em um só inteiro.</p>

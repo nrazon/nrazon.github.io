@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/kmp_agp9_traps.webp" width="1200" height="630" alt="">
     <p class="lead">Pasé un pequeño juego en Compose a Kotlin Multiplatform para que también funcione en iPhone. La parte de Kotlin fue fácil, la configuración de la compilación no. Estas son las siete trampas que encontré con Android Gradle Plugin 9 y Compose Multiplatform, en el orden en que las encontré, y las comprobaciones que me dijeron que nada más había cambiado.</p>
+    
     <h2 id="s1">1. El plugin de aplicación y el multiplataforma ya no comparten módulo</h2>
     <p>Con Android Gradle Plugin 9, el plugin de Kotlin Multiplatform no se puede aplicar a un módulo que también usa el plugin de aplicación Android. El código compartido necesita su propio módulo de biblioteca con el nuevo plugin de biblioteca Android para multiplataforma. El módulo de la app sigue siendo una aplicación Android normal y depende de él. La guía de migración de Kotlin pide además un Gradle reciente, 9.1 o superior.</p>
     <h2 id="s2">2. Pruebas unitarias que dejan de ejecutarse en silencio</h2>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3FA34D; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/golf-par-bot-126-holes.webp" width="1200" height="630" alt="">
     <p class="lead">O par de um buraco de minigolfe se prova deixando um bot procurar o menor número de tacadas que colocam a bola no buraco com a física real do jogo, e guardando o que ele encontra. No Holelings, meu jogo de minigolfe com vista de cima, nenhum buraco chega ao jogador se o bot não o resolveu. Conto como o solucionador funciona, como os 126 buracos foram gerados e filtrados e qual teste confirma que o jogo realmente fica mais difícil.</p>
+    
     <h2 id="s1">O que par significa neste jogo</h2>
     <p>No Holelings, o par é o menor número de tacadas que o meu bot encontrou. Não é um palpite de designer nem um número que eu digitei. O comentário do código diz com clareza: o par é um limite superior, porque o bot procura em uma grade discreta de ângulos e forças, e uma pessoa que mira de forma contínua às vezes consegue superá-lo.</p>
     <p>O jogo tem 14 percursos de 9 buracos, ou seja, 126 buracos no total. Fazê-los à mão significaria 126 palpites sobre a dificuldade. Eu queria números que pudesse conferir, então o bot virou o árbitro.</p>

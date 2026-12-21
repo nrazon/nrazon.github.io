@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#tools">#Herramientas y calculadoras</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/uuid-v4-vs-v7-read-time-from-guid.webp" width="1200" height="630" alt="">
     <p class="lead">Un GUID parece una cadena de 32 caracteres aleatorios, pero una de sus versiones esconde el milisegundo exacto en que se creó. El UUID v7 pone una marca de tiempo al principio y, cuando sabes dónde está, puedes leerla con una calculadora. Este artículo explica la diferencia entre v4 y v7, decodifica un ejemplo real paso a paso y cubre dos trampas de orden de bytes que afectan a quienes programan en C# y SQL Server. Puedes probar todo lo que se cuenta aquí con la herramienta de GUID que funciona en tu navegador: <a href="https://nesimapps.com/devtools/es/guid/">https://nesimapps.com/devtools/es/guid/</a> .</p>
+    
     <h2 id="s1">Qué es realmente un GUID</h2>
     <p>GUID y UUID son lo mismo: 128 bits escritos como 32 dígitos hexadecimales en grupos 8-4-4-4-12. Microsoft dice GUID y los estándares dicen UUID. El decimotercer dígito hexadecimal es la versión, y el primer dígito del cuarto grupo (8, 9, a o b) marca la variante. Esos pocos bits indican cómo se generaron los demás.</p>
     <p>La versión 4 es la que más gente conoce. Salvo los bits de versión y variante, todo es aleatorio: 122 bits aleatorios en total, como describe la RFC 9562 en su sección 5.4. Microsoft documenta que Guid.NewGuid() en .NET crea un UUID de versión 4 con 122 bits de entropía. Un valor v4 no lleva información: no puedes saber cuándo se creó, y dos valores generados con un segundo de diferencia parecen totalmente ajenos.</p>

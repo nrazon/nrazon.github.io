@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/lint-newapi-fatal-old-android.webp" width="1200" height="630" alt="">
     <p class="lead">Uygulamalarımdan biri bir sürümden sonra Android 11 ve daha eski cihazlarda çökmeye başladı. Kod derleniyordu, birim testleri geçiyordu ve kendi telefonumda sorunsuz çalışıyordu. Sebep, eski Android sürümlerinde bulunmayan tek bir yöntemdi. Burada ne olduğunu, derlemenin neden sessiz kaldığını ve artık her uygulamada zorunlu tuttuğum tek lint ayarını anlatıyorum.</p>
+    
     <h2 id="s1">Yalnızca eski telefonların yaşadığı çökme</h2>
     <p>30 Kasım 2026&#x27;da kart odası oyunumun çökme raporlarına baktım ve yalnızca Android 11 ve altında görünen bir çökme buldum. Yer, bir sonraki günlük jetona ne kadar kaldığını gösteren küçük bir geri sayım yazısıydı. Kalan süreyi saat ve dakika olarak biçimlendiriyordu ve dakika için Duration.toMinutesPart() çağırıyordu.</p>
     <p>Notlarıma göre bu yöntem API 31 gerektiriyor. Android 12 ve üstü bir telefonda çalışıyor. Daha eski bir telefonda yöntem hiç yok ve uygulama, geri sayımın göründüğü anda, yani oyuncu günlük jetonunu aldıktan hemen sonra kapanıyor. Çökme için kötü bir yer; oynamak için yeni dönmüş insanlara denk geliyor.</p>

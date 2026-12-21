@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#5A4FD0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/duplicate-dictionary-key-crash-turkish-phones.webp" width="1200" height="630" alt="">
     <p class="lead">No emulador estava tudo certo. Todas as telas abriam e meus testes manuais passavam. Um celular configurado em turco fechava assim que o jogo iniciava. A diferença não era o modelo nem a versão do Android, e sim o idioma e a forma como monto a tabela de traduções.</p>
+    
     <h2 id="s1">Como funciona a tabela</h2>
     <p>Meus jogos usam um pequeno dicionário escrito em Kotlin. A chave é o próprio texto em inglês e o valor tem três textos: turco, espanhol e português. A função t(&quot;Resume&quot;) devolve a tradução do idioma atual.</p>
     <p>O mapa é construído de forma preguiçosa, na primeira consulta, a partir de uma lista longa de entradas. Ao montar, ele confere se nenhuma chave aparece duas vezes e para com uma exceção se aparecer. É proposital: sem essa conferência, a segunda entrada sobrescreveria a primeira em silêncio.</p>

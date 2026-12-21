@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF5C7A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#health">#Saúde</a></p>
     <img class="cover" src="/blog/covers/camera-pulse-signal.webp" width="1200" height="630" alt="">
     <p class="lead">O Pulselings estima a pulsação em repouso a partir da cor da ponta de um dedo iluminada pelo flash do celular. O sinal é minúsculo e os modos de falha são muitos, então a maior parte do trabalho não é achar os batimentos, e sim decidir quando não confiar neles. Este texto percorre o processo do aplicativo com os números do código. É uma nota de engenharia, não uma afirmação médica: o aplicativo não é um dispositivo médico.</p>
+    
     <h2 id="s1">O sinal bruto</h2>
     <p>Cada quadro da câmera é reduzido ao valor vermelho médio da imagem. Com o flash atravessando a ponta do dedo, esse número sobe e desce muito levemente a cada batimento, porque o volume de sangue muda quanta luz é absorvida. Mais sangue significa que chega menos vermelho ao sensor, então a onda útil está de cabeça para baixo: o código a inverte no fim do filtro e os batimentos viram picos.</p>
     <p>Os quadros não chegam em ritmo uniforme e, em alguns celulares, a taxa muda durante a medição. Por isso o primeiro passo é reamostrar as amostras irregulares numa grade fixa de 30 Hz com interpolação linear. Tudo o que vem depois pode supor amostras igualmente espaçadas.</p>

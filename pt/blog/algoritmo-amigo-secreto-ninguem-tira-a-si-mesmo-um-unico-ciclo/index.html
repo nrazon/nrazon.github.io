@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/secret-santa-draw-single-cycle-algorithm.webp" width="1200" height="630" alt="">
     <p class="lead">Um sorteio de amigo secreto parece simples: cada um tira um nome. Aí alguém tira o próprio, duas pessoas se presenteiam mutuamente e um casal se tira entre si quando queria surpreender outra pessoa. Este artigo explica o algoritmo da minha página de sorteio gratuita: montar um único ciclo, respeitar as exclusões, usar um plano B quando não há ciclo e conferir o resultado com testes.</p>
+    
     <h2 id="s1">O sorteio ingênuo e onde ele falha</h2>
     <p>A primeira ideia é um chapéu: cada pessoa, na sua vez, tira do chapéu um nome aleatório que não seja o seu. Ele falha de forma silenciosa. Quando a última pessoa chega ao chapéu, o único nome que sobrou pode ser o dela. Em uma simulação de 100.000 sorteios com 10 pessoas, de 7 a 8 em cada 100 travaram assim.</p>
     <p>A segunda ideia é embaralhar todos os nomes, conferir se ninguém tirou a si mesmo e embaralhar de novo se alguém tirou. Sempre termina em um resultado válido, mas desperdiça trabalho. Um embaralhamento em que ninguém fica no próprio lugar se chama desarranjo (derangement), e com 10 pessoas foram necessárias 2,7 tentativas em média na mesma simulação.</p>

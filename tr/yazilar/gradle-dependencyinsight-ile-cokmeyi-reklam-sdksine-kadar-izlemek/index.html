@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ads">#Reklamlar</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/dependency-insight-ads-crash.webp" width="1200" height="630" alt="">
     <p class="lead">Hedef paket adının boş olduğunu söyleyen bir çökme raporu geldi ve yığın izinde kendi kodumdan tek satır yoktu. Sınıf, hiçbir derleme dosyama yazmadığım bir kütüphaneye aitti. Endişelenip endişelenmeyeceğime karar vermeden önce o kütüphanenin uygulamaya tam olarak nasıl girdiğini bilmek istedim. Tek bir Gradle komutu bunu yanıtlıyor ve yanıt, güncellemenin işe yarayıp yaramayacağını da söylüyor.</p>
+    
     <h2 id="s1">Rapor</h2>
     <p>Aralık 2026 başında çökme konsolunda küçük uygulamalarımdan ikisinde yeni bir kayıt göründü: bir yardımcı uygulama olan Age Calculator 2.0.2 ve bir çekiliş sonuçları uygulaması olan Şans Oyunları 4.0.3. Mesaj, bir hedef paket adının boş olduğunu söylüyordu. En üstteki kareler, com.google.android.play ile başlayan bir paketin içindeki HsdpShimActivity adlı sınıftaydı.</p>
     <p>Böyle adları önce kendi kodumda ararım. Hiçbir şey çıkmadı ve hiçbir Gradle dosyamda hsdp diye bir şey geçmiyor. Yani ya rapor kaynağı yanlış gösteriyordu ya da sınıf başkasının bağımlılığı olarak gelmişti. İkincisini varsayıp kanıtlamaya çalıştım.</p>

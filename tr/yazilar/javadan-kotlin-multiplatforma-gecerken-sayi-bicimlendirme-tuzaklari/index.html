@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kmp-number-formatting.webp" width="1200" height="630" alt="">
     <p class="lead">Bir Android uygulamasını Kotlin Multiplatform&#x27;a taşırken sayıları göstermek kolay iş gibi durur: birkaç ondalık basamak ve binlik ayırıcı yeter. Sonra güvendiğin iki Java aracının ortak kodda bulunmadığını, üstelik baştan beri aynı şekilde yuvarlamadığını görürsün. Var olan bir uygulamanın biçimlendirme kodunu taşırken öğrendiklerimi ve Android ile iOS&#x27;un eski metni birebir yazması için nasıl yeniden kurduğumu anlatıyorum.</p>
+    
     <h2 id="s1">Ortak kodda neler kayboluyor</h2>
     <p>Ortak Kotlin kodu her hedef için derlenir, bu yüzden Java sınıflarını çağıramaz. Uygulamamın para tutarlarını binlik ayırıcıyla yazmak için kullandığı java.text.NumberFormat ve sabit ondalıklı her şey için kullandığı String.format böylece elden gider. Her platformun kendi biçimlendirme sınıfları var; küçük bir arayüz tanımlayıp biri Android, biri iOS için iki uygulama yazabilirsin.</p>
     <p>Ben o yolu seçmedim. İki platform uygulaması iki yuvarlama davranışı, iki yerel ayar kuralı seti ve işletim sistemi sürümüne bağlı bir sonuç demektir. Uygulama insanlara hesaplanmış değerler gösteriyor; eski telefonla yeni telefon arasında son basamakta çıkan bir fark güveni tam da oradan bozar. Ortak kodda tek davranışlı tek bir fonksiyon istedim.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
     <img class="cover" src="/blog/covers/bing-geturlinfo-throttle.webp" width="1200" height="630" alt="">
     <p class="lead">Meu script de relatórios já perguntava ao Google, página por página, quais endereços do meu site estavam no índice. O comentário de um leitor me levou a fazer a mesma pergunta sobre o Bing. A API para webmasters tem um método para isso, mas a resposta é mais limitada do que eu esperava, e a primeira tentativa rápida deixou meus pedidos bloqueados por horas.</p>
+    
     <h2 id="s1">O que o GetUrlInfo devolve</h2>
     <p>GetUrlInfo é um método da API do Bing Webmaster. Você envia sua chave, o endereço do site como está registrado na ferramenta e o endereço de uma página. A resposta descreve o que o Bing sabe sobre essa única página.</p>
     <p>Para o meu objetivo, dois campos importam: a data em que o Bing descobriu o endereço e a data do último rastreamento. Um endereço que o Bing nunca viu não gera erro. Ele volta com uma data de preenchimento, 1º de janeiro do ano um. Se você ler as datas sem pensar nisso, uma página desconhecida parece uma página descoberta há muitíssimo tempo.</p>

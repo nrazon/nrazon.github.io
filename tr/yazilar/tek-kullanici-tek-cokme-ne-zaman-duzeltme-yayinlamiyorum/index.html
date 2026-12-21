@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/crash-one-user-when-not-to-release.webp" width="1200" height="630" alt="">
     <p class="lead">Tekrarlayan bir çökme raporu acil hissettirir. Bu rapor küçük uygulamalarımdan biri olan bir marş çalardan geldi ve tamamı tek bir telefondandı. İnceledikten sonra hiçbir şey yayınlamamaya karar verdim. Gerekçem ve kararımı neyin değiştireceği aşağıda.</p>
+    
     <h2 id="s1">Raporlar ne diyordu</h2>
     <p>Mesaj &quot;Context.startForegroundService() did not then call Service.startForeground()&quot; idi. Beş çökme olayı ve iki ANR vardı; Android 11 yüklü tek bir Samsung Galaxy telefon, uygulama arka planda. Servis, sesi bildirimle birlikte çalan bir Media3 MediaSessionService.</p>
     <p>İki ANR ayrı sorunlar değildi. Uygulama kapanırken çökme raporlayıcısının kendi işleyicisi ana iş parçacığını bekletmişti.</p>

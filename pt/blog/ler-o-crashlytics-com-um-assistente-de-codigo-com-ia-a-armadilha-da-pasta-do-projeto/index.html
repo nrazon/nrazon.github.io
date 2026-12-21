@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/firebase-mcp-crashlytics-project-folder.webp" width="1200" height="630" alt="">
     <p class="lead">Se o seu assistente de código com IA está conectado ao servidor MCP do Firebase mas não enxerga nenhuma ferramenta do Crashlytics, a causa provavelmente é a pasta do projeto e não um login quebrado. O servidor liga as ferramentas de acordo com os SDKs do Firebase que encontra na pasta para a qual aponta. Se você apontar para um app Android que usa o Crashlytics, as ferramentas aparecem. Aqui conto como descobri isso e o que verifico antes de confiar em um relatório.</p>
+    
     <h2 id="s1">O sintoma</h2>
     <p>Pedi ao assistente que olhasse os relatórios de falhas de alguns apps. Ele conseguia listar apps e ler detalhes do projeto, mas não havia nenhuma ferramenta do Crashlytics. Reconectar o servidor e entrar de novo não mudou nada, e o login estava certo, pois outras ferramentas do Firebase funcionavam.</p>
     <h2 id="s2">A causa: as ferramentas seguem a pasta do projeto</h2>

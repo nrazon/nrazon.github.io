@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/gravity-slingshot-puzzle-solver-and-reliable-hints.webp" width="1200" height="630" alt="">
     <p class="lead">En un puzle de gravedad, el jugador estira la honda y los planetas curvan el vuelo. Un solo nivel imposible, o una pista que apunta un poco mal, y el jugador deja de confiar en el juego. Así construí un resolvedor, un generador de niveles y una auditoría de pistas para Slinglings, con los números reales del código y de las pruebas.</p>
+    
     <h2 id="s1">Un solo paso de física, usado en todas partes</h2>
     <p>Todo se apoya en una regla: el juego nunca debe contradecirse a sí mismo. En cada paso, la atracción de todos los planetas se suma a la velocidad del mensajero y luego este avanza con esa velocidad. El paso es fijo, de 1/120 de segundo, así que un vuelo es una lista de pasos pequeños idénticos y la misma entrada siempre dibuja el mismo camino. El vuelo se corta a los 960 pasos, es decir, 8 segundos.</p>
     <ul><li>Actualización: vx += ax * DT, luego x += vx * DT, con DT = 1/120 s.</li><li>Atracción: G * masa / (distancia al cuadrado + 3 al cuadrado) elevado a 1,5, por la diferencia hasta el planeta. El 3 añadido evita que la atracción se dispare a corta distancia.</li><li>Límite: 960 pasos = 8 segundos; después el vuelo cuenta como tiempo agotado.</li></ul>

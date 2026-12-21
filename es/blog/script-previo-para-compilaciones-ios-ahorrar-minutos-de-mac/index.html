@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ios">#iOS</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/ios-preflight-script.webp" width="1200" height="630" alt="">
     <p class="lead">Desarrollo en Windows y compilo mis aplicaciones de iPhone en un Mac alquilado en la nube con un cupo mensual limitado. Cada compilación que falla por un motivo conocido es un desperdicio. Por eso escribí un pequeño script en Python que lee los archivos del proyecto y rechaza los errores que ya cometí una vez.</p>
+    
     <h2 id="s1">Por qué revisar antes de compilar</h2>
     <p>Mi plan gratuito del servicio de compilación ofrece 500 minutos de macOS al mes y una compilación tarda entre ocho y diez minutos. Una sola línea que falte en un archivo de ajustes puede costar una parte apreciable del mes, sobre todo si el error solo aparece al subir, cuando toda la compilación ya ha terminado.</p>
     <p>El script no intenta sustituir la compilación. En Windows no puede enlazar un framework ni compilar Swift. Solo lee archivos de texto y responde a una pregunta: ¿hay aquí algo que ya sé que fallará o que será rechazado?</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#tools">#Herramientas y calculadoras</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/json-parse-big-numbers-strict-parser.webp" width="1200" height="630" alt="">
     <p class="lead">Pegas un documento JSON con un ID largo en un formateador y el ID vuelve cambiado, sin ninguna advertencia. La causa no es el formateador, sino el propio JSON.parse. Al construir la herramienta JSON de mi pequeña caja de herramientas para desarrolladores, escribí mi propio parser estricto para evitarlo. Puedes probar el resultado en <a href="https://nesimapps.com/devtools/es/json/">https://nesimapps.com/devtools/es/json/</a> mientras lees.</p>
+    
     <h2 id="s1">Qué hace JSON.parse con un número largo</h2>
     <p>El texto JSON no limita el tamaño de los números, pero JavaScript lee cada número JSON como un valor de coma flotante de 64 bits. Ese tipo solo representa enteros con exactitud hasta 9007199254740991 (Number.MAX_SAFE_INTEGER). Por encima de ese valor, enteros vecinos empiezan a colapsar en el mismo valor.</p>
     <p>Lo medí en Node 22. JSON.parse(&#x27;12345678901234567890&#x27;) devuelve 12345678901234567000. Al volver a escribirlo con JSON.stringify sale el mismo número incorrecto. Otro ejemplo: 9007199254740993 vuelve como 9007199254740992. Nada lanza un error. El programa simplemente sigue con otro valor.</p>

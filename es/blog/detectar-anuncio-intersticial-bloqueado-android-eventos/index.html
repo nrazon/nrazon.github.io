@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ads">#Anuncios</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/ad-lifecycle-events.webp" width="1200" height="630" alt="">
     <p class="lead">Un jugador escribió que, tras un anuncio intersticial, el juego dejó de responder a los toques. No había ningún fallo en Crashlytics, ningún ANR y no podíamos reproducirlo en nuestros propios móviles. Esta entrada explica cómo añadimos un pequeño registro del ciclo de vida alrededor de los anuncios a pantalla completa de AdMob, qué aspecto tienen los datos y qué hicimos con ellos. Es una historia de depuración, no una receta válida para todas las aplicaciones.</p>
+    
     <h2 id="s1">El aviso que no tenía traza de pila</h2>
     <p>El aviso llegó de un solo usuario con un teléfono Redmi con HyperOS y Android 13. Al final de un nivel apareció un anuncio a pantalla completa. Cuando terminó, el juego parecía normal, pero no hacía caso al jugador. Los toques parecían caer en otro sitio: el panel de Play Store se abría solo y el botón del siguiente nivel no hacía nada. El jugador contó que ya le había pasado una vez con el mismo tipo de anuncio.</p>
     <p>Visto desde fuera parece un bloqueo, pero la aplicación no estaba bloqueada. El hilo principal funcionaba y nada lanzaba una excepción. Por eso las herramientas habituales no dijeron nada.</p>

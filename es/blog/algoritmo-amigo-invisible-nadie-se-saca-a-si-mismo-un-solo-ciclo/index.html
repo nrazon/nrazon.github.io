@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/secret-santa-draw-single-cycle-algorithm.webp" width="1200" height="630" alt="">
     <p class="lead">Un sorteo de amigo invisible parece trivial: cada uno saca un nombre. Luego alguien saca el suyo, dos personas se regalan mutuamente y una pareja se saca entre sí cuando quería sorprender a otra persona. Este artículo explica el algoritmo de mi página de sorteo gratuita: construir un solo ciclo, respetar las exclusiones, recurrir a un plan B si no hay ciclo y comprobar el resultado con pruebas.</p>
+    
     <h2 id="s1">El sorteo ingenuo y dónde falla</h2>
     <p>La primera idea es un sombrero: cada persona, por turnos, saca un nombre al azar que no sea el suyo. Falla de forma silenciosa. Cuando la última persona llega al sombrero, el único nombre que queda puede ser el suyo. En una simulación de 100.000 sorteos con 10 personas, entre 7 y 8 de cada 100 se atascaron así.</p>
     <p>La segunda idea es mezclar todos los nombres, comprobar que nadie se tocó a sí mismo y volver a mezclar si alguien lo hizo. Siempre termina en un resultado válido, pero gasta trabajo. Una mezcla en la que nadie queda en su sitio se llama desarreglo (derangement), y con 10 personas hicieron falta 2,7 intentos de media en la misma simulación.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/ice-sliding-puzzle-bfs-solver-and-level-generation.webp" width="1200" height="630" alt="">
     <p class="lead">Un pingüino sobre el hielo no puede parar donde quiere. Se desliza hasta que algo lo detiene. Esa única regla crea un puzle profundo y, a la vez, uno que un ordenador resuelve con muy poco código. En Snowlings, mi app de calendario de invierno, el juego de hielo halla la solución más corta con una búsqueda en anchura (BFS), y el generador de niveles usa esa misma búsqueda para descartar tableros malos. Así funciona, con los números reales del código.</p>
+    
     <h2 id="s1">Una regla: desliza hasta que algo te pare</h2>
     <p>Un movimiento es una dirección: arriba, abajo, izquierda o derecha. El pingüino sigue en esa dirección hasta que no puede más. No hay otra decisión. Cada celda de un nivel es un carácter:</p>
     <ul><li>. es hielo normal. El pingüino se desliza por encima.</li><li># es una roca o un muñeco de nieve. Corta el paso.</li><li>G es el regalo. Al llegar, el pingüino se detiene y se gana el nivel.</li><li>O es un montón de nieve. El pingüino se detiene sobre él y el juego sigue desde ahí.</li><li>C es hielo agrietado. Puedes cruzarlo una vez. Después se convierte en agua y actúa como una pared.</li><li>Las flechas ^ v &lt; &gt; giran el deslizamiento en cuanto el pingüino entra en ellas.</li></ul>

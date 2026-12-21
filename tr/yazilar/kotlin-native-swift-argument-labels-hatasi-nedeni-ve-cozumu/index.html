@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/kotlin-native-swift-argument-labels.webp" width="1200" height="630" alt="">
     <p class="lead">Android&#x27;de her şey derlendi. Sonra iOS derlemesi, argüman etiketleriyle ilgili bir Swift hatasıyla düştü ve şikâyet ettiği etiketin sonunda tuhaf bir alt çizgi vardı. Bu yazı, üç Kotlin Multiplatform uygulamamızda ne olduğunu, hatayı tam olarak neyin tetiklediğini, neyin tetiklemediğini ve bundan ucuz yoldan kalıcı olarak nasıl kaçınılacağını anlatıyor.</p>
+    
     <h2 id="s1">Yalnızca Mac&#x27;te görünen hata</h2>
     <p>Küçük bir araç uygulamasının ilk iOS derlemelerinde Kotlin tarafı sorunsuz derlendi, Swift tarafı derlenmedi. Derleme bulutta bir Mac&#x27;te çalıştığı için elimizde yerel olarak kurcalayacak bir şey yoktu. Mesaj, iki şeyin farklı argüman etiketine sahip olduğunu söylüyordu ve işaret ettiği metot showInterstitial idi. Swift, sonunda alt çizgi olan onDone etiketini bekliyordu; bizim Swift kodumuz ise onDone&#x27;ı düz yazmıştı.</p>
     <p>Bir etiketin sonundaki alt çizgi, günlüğe bir süre bakmadan fark etmeyeceğin türden bir ayrıntıdır. Bütün hikâye bundan ibaret çıktı.</p>

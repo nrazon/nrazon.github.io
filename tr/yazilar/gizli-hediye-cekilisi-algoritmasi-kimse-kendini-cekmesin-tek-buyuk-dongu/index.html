@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/secret-santa-draw-single-cycle-algorithm.webp" width="1200" height="630" alt="">
     <p class="lead">Gizli hediye çekilişi basit görünür: herkes bir isim çeker. Sonra biri kendi adını çeker, iki kişi birbirine hediye verir, bir çift de başkasını şaşırtmak isterken birbirini çeker. Bu yazı ücretsiz çekiliş sayfamın arkasındaki algoritmayı anlatıyor: tek büyük döngü kur, yasak çiftlere uy, döngü yoksa yedek yola geç ve sonucu testlerle doğrula.</p>
+    
     <h2 id="s1">Naif çekiliş ve takıldığı yer</h2>
     <p>İlk fikir bir şapkadır: herkes sırayla şapkadan kendi adı olmayan rastgele bir isim çeker. Sessiz bir yerden bozulur. Son kişi şapkaya geldiğinde kalan tek isim kendi adı olabilir. 10 kişiyle yaptığım 100.000 çekilişlik benzetimde yüzde 7-8 oranında çekiliş böyle takıldı.</p>
     <p>İkinci fikir tüm isimleri karıştırıp kimsenin kendini çekmediğine bakmak, biri çekmişse yeniden karıştırmaktır. Bu her zaman geçerli bir sonuca varır ama emek harcar. Kimsenin kendine düşmediği karıştırmaya düzensizlik (derangement) denir; aynı benzetimde 10 kişi için ortalama 2,7 deneme gerekti.</p>

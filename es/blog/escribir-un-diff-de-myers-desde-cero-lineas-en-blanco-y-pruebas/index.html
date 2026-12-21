@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/myers-diff-from-scratch.webp" width="1200" height="630" alt="">
     <p class="lead">Necesitaba una página para comparar textos que funcionara por completo en el navegador. Podía usar un editor de fusión ya hecho, pero quería prometer algo concreto: si añades una línea vacía al principio, solo se marca esa línea. Así que escribí el motor yo. Puedes probarlo en <a href="https://nesimapps.com/devtools/es/diff/">https://nesimapps.com/devtools/es/diff/</a> .</p>
+    
     <h2 id="s1">Qué calcula en realidad un diff</h2>
     <p>Un diff es la lista más corta de borrados e inserciones que convierte un texto en otro. Lo demás no cambia. El algoritmo de Myers, de 1986, encuentra esa lista recorriendo una cuadrícula: un texto en cada eje, pasos en diagonal para líneas iguales y pasos horizontales y verticales para las ediciones. Explora caminos con cero ediciones, luego una, luego dos, hasta llegar a la esquina opuesta.</p>
     <p>Su coste crece con la longitud del texto por el número de diferencias, así que dos archivos largos casi iguales se comparan muy rápido.</p>

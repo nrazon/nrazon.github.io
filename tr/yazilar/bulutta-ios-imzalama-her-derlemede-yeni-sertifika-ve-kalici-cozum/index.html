@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/cloud-signing-new-certificate-every-build.webp" width="1200" height="630" alt="">
     <p class="lead">iPhone derlemelerimiz bulutta çalışıyor, çünkü Windows&#x27;ta geliştiriyoruz. İlk çalışan hat uygulamayı otomatik imzalıyordu ve işe yaradı, ta ki yaramayana kadar. Her çalıştırma geliştirici hesabında sessizce bir sertifika daha üretti ve bir gün derlemeler eksik özel anahtar hatasıyla düşmeye başladı. Bu yazı olanı ve onun yerine koyduğumuz düzeni anlatıyor.</p>
+    
     <h2 id="s1">Belirti: biriken sertifikalar</h2>
     <p>Arşiv adımında bulut yönetimli imzalamayla derleme, ihtiyacı olanı App Store Connect API&#x27;sinden ister. Bizde bu, her derlemede Created via API notlu yeni bir Apple Development sertifikası demekti. Hızla birikirler. Hesap, bir türde en fazla kaç sertifika tutabileceğini sınırlar; biz bu sınıra yaklaşık on birde vardık.</p>
     <p>Sonra ikinci hata çıktı: arşiv adımı özel anahtarın kurulu olmadığından yakındı. Makinede eşleşen özel anahtarı olmayan sertifika işe yaramaz ve yeni bir derleme makinesinde, önceki bir makinenin ürettiği sertifikanın anahtarı hiçbir zaman bulunmaz.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2F9BFF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#compose">#Jetpack Compose</a><a href="/es/blog/#game-design">#Diseño de juegos</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/compose-game-juice.webp" width="1200" height="630" alt="">
     <p class="lead">Cubbles es un puzle de colocar bloques con caras simpáticas, y casi todo su encanto es respuesta al jugador: una pieza que se asienta con un rebote, una fila que se deshace en ola, un sonido y una vibración que crecen con tu racha. Nada de eso necesita un motor de juego. Esta entrada explica cómo se hace con Jetpack Compose a secas, qué números se usan, dónde están los atajos y cómo otros dos juegos nuestros resuelven el mismo problema de otra manera.</p>
+    
     <h2 id="s1">Por qué un puzle no necesita motor</h2>
     <p>Un tablero de 8 por 8, tres piezas en una bandeja y un gesto de arrastre no necesitan física, un grafo de escena ni un marco de bucle de juego. Necesitan un reloj y una forma de dibujar. Compose da las dos cosas: un Canvas donde pintar y una llamada por fotograma de la que leer el tiempo. Todo lo que sigue se apoya en esas dos piezas.</p>
     <h2 id="s2">Un Canvas, un reloj</h2>

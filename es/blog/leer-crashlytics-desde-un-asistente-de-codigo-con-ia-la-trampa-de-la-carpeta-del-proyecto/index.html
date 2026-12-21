@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/firebase-mcp-crashlytics-project-folder.webp" width="1200" height="630" alt="">
     <p class="lead">Si tu asistente de código con IA está conectado al servidor MCP de Firebase pero no ve ninguna herramienta de Crashlytics, la causa probablemente es la carpeta del proyecto y no un inicio de sesión roto. El servidor activa las herramientas según los SDK de Firebase que encuentra en la carpeta a la que apunta. Si lo apuntas a una app Android que usa Crashlytics, las herramientas aparecen. Aquí cuento cómo lo descubrí y qué compruebo antes de fiarme de un informe.</p>
+    
     <h2 id="s1">El síntoma</h2>
     <p>Le pedí al asistente que revisara los informes de fallos de varias apps. Podía listar apps y leer detalles del proyecto, pero no había ninguna herramienta de Crashlytics. Reconectar el servidor e iniciar sesión de nuevo no cambió nada, y el inicio de sesión estaba bien, porque otras herramientas de Firebase funcionaban.</p>
     <h2 id="s2">La causa: las herramientas siguen a la carpeta del proyecto</h2>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/play-billing-stopwatch-crash.webp" width="1200" height="630" alt="">
     <p class="lead">Si Crashlytics muestra una IllegalStateException con el mensaje “This stopwatch is already running” procedente de la biblioteca Play Billing, te has topado con un error conocido de la versión 8.0.0 que aparece cuando la reconexión automática del servicio está activada. Google lo marcó como corregido desde la 8.1.0 y yo pasé mi app a la 8.3.0. Aquí cuento cómo se veía el fallo, cómo lo relacioné con la biblioteca y qué revisar en tu proyecto.</p>
+    
     <h2 id="s1">Cómo se veía el fallo</h2>
     <p>Reviso Crashlytics en cada versión nueva. Para nuestro juego de Mahjong Tilelings el informe era diminuto: dos eventos de un solo usuario, solo en la versión 1.1.0, y todo lo demás del panel estaba limpio. La excepción era una IllegalStateException con el texto “This stopwatch is already running”. Los primeros marcos de la pila estaban en clases ofuscadas de la biblioteca Billing, en la devolución de llamada que se ejecuta cuando se desconecta el servicio de facturación.</p>
     <p>Dos eventos de una sola persona se ignoran con facilidad. Yo no los ignoré, porque un fallo dentro de una biblioteca que no controlas suele ser un error y no mala suerte, y puede afectar a más gente más adelante.</p>

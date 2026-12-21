@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF5C7A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#health">#Sağlık</a></p>
     <img class="cover" src="/blog/covers/camera-pulse-signal.webp" width="1200" height="630" alt="">
     <p class="lead">Pulselings, telefon flaşıyla aydınlatılan bir parmak ucunun renginden dinlenik nabzı tahmin eder. Sinyal çok küçüktür ve yanlış gidebilecek çok şey vardır; bu yüzden işin çoğu atımları bulmak değil, ne zaman onlara güvenmemek gerektiğine karar vermektir. Bu yazı uygulamadaki hattı, koddaki sayılarla gösteriyor. Bir mühendislik notudur, tıbbi iddia değildir: uygulama bir tıbbi cihaz değildir.</p>
+    
     <h2 id="s1">Ham sinyal</h2>
     <p>Her kamera karesi, görüntünün ortalama kırmızı değerine indirilir. Flaş parmak ucundan geçerken bu sayı her kalp atımıyla çok az artıp azalır; çünkü kan hacmi, ne kadar ışığın soğurulduğunu değiştirir. Daha çok kan, sensöre daha az kırmızı ulaşması demektir; bu yüzden işe yarayan dalga baş aşağıdır: kod bunu filtrenin sonunda ters çevirir ve atımlar tepe olur.</p>
     <p>Kareler eşit aralıkla gelmez; bazı telefonlarda hız ölçüm sırasında da değişir. Bu yüzden ilk adım, düzensiz örnekleri doğrusal ara değerlemeyle sabit 30 Hz&#x27;lik bir ızgaraya yeniden örneklemektir. Bundan sonrası eşit aralıklı örnek varsayabilir.</p>

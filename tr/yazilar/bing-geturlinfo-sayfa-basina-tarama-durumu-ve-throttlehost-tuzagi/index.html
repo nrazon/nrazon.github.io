@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/bing-geturlinfo-throttle.webp" width="1200" height="630" alt="">
     <p class="lead">Raporlama betiğim sitemin hangi adreslerinin dizinde olduğunu Google&#x27;a zaten tek tek soruyordu. Bir okurun yorumu aynı soruyu Bing için de sormama yol açtı. Webmaster API&#x27;sinde bunun için bir yöntem var, ama cevap beklediğimden dar ve ilk hızlı denemem isteklerimin saatlerce engellenmesiyle sonuçlandı.</p>
+    
     <h2 id="s1">GetUrlInfo ne döndürüyor</h2>
     <p>GetUrlInfo, Bing Webmaster API&#x27;sinin bir yöntemi. API anahtarını, araçta kayıtlı olduğu biçimiyle site adresini ve tek bir sayfa adresini gönderiyorsun. Cevap, Bing&#x27;in o tek sayfa hakkında ne bildiğini anlatıyor.</p>
     <p>Benim amacım için iki alan önemli: Bing&#x27;in adresi keşfettiği tarih ve en son taradığı tarih. Bing&#x27;in hiç görmediği bir adres hata üretmiyor. Yer tutucu bir tarihle dönüyor: bir yılının ocak ayının biri. Tarihleri bunu düşünmeden okursan bilinmeyen bir sayfa, çok uzun zaman önce keşfedilmiş gibi görünür.</p>

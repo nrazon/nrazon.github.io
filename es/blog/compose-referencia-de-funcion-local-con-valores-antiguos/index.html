@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF8A3D; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#compose">#Jetpack Compose</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/compose-stale-function-reference.webp" width="1200" height="630" alt="">
     <p class="lead">En mi juego de encontrar diferencias, la primera imagen funcionaba. Después de pulsar Siguiente, la segunda ignoraba todos los toques. Salir de la pantalla y volver lo arreglaba. La causa era una expresión muy corta, ::tap, y el motivo se puede reproducir en una prueba unitaria sencilla.</p>
+    
     <h2 id="s1">El síntoma</h2>
     <p>Cada escena tiene un conjunto de diferencias. La pantalla guarda la lista de las encontradas con remember y el identificador de la escena como clave, así que una escena nueva empieza vacía. El manejador de toques era una función local dentro del composable y se pasaba al componente de imagen como ::tap. Un registro sencillo mostró lo raro: el toque llegaba a la escena nueva, pero el manejador que se ejecutaba creía que ya estaban todas las diferencias y lo ignoraba.</p>
     <p>Ese estado era de la escena anterior. La pantalla nueva dibujaba las imágenes nuevas mientras el manejador viejo respondía a los toques.</p>

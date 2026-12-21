@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/how-puzzle-levels-are-generated.webp" width="1200" height="630" alt="">
     <p class="lead">Desenhar à mão um jogo de quebra-cabeça com 300 ou 400 fases levaria meses, e uma única fase impossível de resolver destrói a confiança do jogador. Deixamos o computador construir as fases e depois provamos que cada uma pode ser resolvida. É assim que isso funciona nos nossos jogos.</p>
+    
     <h2 id="s1">Dois programas: um gerador e um resolvedor</h2>
     <p>Quase todo quebra-cabeça gerado precisa de dois pedaços de código. O gerador propõe uma fase: uma disposição de paredes, peças ou dicas. O resolvedor joga a fase sozinho e informa se ela pode ser concluída, em quantos movimentos e, às vezes, de quantas maneiras diferentes.</p>
     <p>O mais importante dos dois é o resolvedor. O gerador pode ser descuidado, porque tudo o que ele produz é verificado. Uma fase só entra no jogo se o resolvedor confirmar que ela funciona. Em vários dos nossos jogos, o resolvedor é uma simples busca em largura sobre todas as posições que o quebra-cabeça pode alcançar, lenta em um quebra-cabeça grande, mas exata em um tabuleiro pequeno.</p>

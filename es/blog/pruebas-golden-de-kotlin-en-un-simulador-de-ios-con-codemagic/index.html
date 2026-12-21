@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ios">#iOS</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/kotlin-golden-tests-ios-simulator-codemagic.webp" width="1200" height="630" alt="">
     <p class="lead">Hace unas semanas escribí que Snowlings construye el mismo nivel a partir de la misma semilla en Android y en iOS. Aquel artículo describía una prueba de valores guardados como algo que convenía añadir. La añadí seis días después, pero durante mucho tiempo solo se ejecutó en la JVM. Esto es lo que pasó cuando por fin la ejecuté en un simulador de iOS en CI, y lo que el resultado verde dice y no dice.</p>
+    
     <h2 id="s1">Dos clases de prueba en código común</h2>
     <p>Las pruebas están en commonTest, así que el mismo código fuente se compila para cada destino. RngGoldenTest tiene tres pruebas. La primera saca cuatro números de cada una de cinco semillas fijas y los compara con valores guardados. La segunda revisa las funciones auxiliares del generador: ocho llamadas a nextInt(6) con la semilla 42, tres valores de nextFloat con la misma semilla y la mezcla de los números del 0 al 9 con la semilla 7. La tercera comprueba que seedOf(&quot;sort&quot;, 14, 0) y seedOf(&quot;door&quot;, 2026, 1) siguen devolviendo los mismos dos valores Long.</p>
     <p>Los números esperados de esta clase no salieron del propio código Kotlin. Un comentario del archivo dice que se calcularon con una implementación aparte del generador en Python, así que la prueba compara Kotlin con una referencia externa y no con su propia salida anterior.</p>

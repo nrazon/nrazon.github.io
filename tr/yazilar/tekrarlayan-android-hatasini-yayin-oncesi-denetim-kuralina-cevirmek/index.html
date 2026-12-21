@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/prerelease-static-audit.webp" width="1200" height="630" alt="">
     <p class="lead">Bunu, her uygulamanın kaynağında hatayı önleyen kalıbı arayan küçük ve yalnız okuyan bir betiğe çevirirsin; betik hata bildirdiği sürece de sürüm çıkarmazsın. Ben bunu tek bir Python dosyasıyla 39 uygulama klasörü için yapıyorum ve en önemli kısmı, böyle bir betiğin neyi kanıtlayamayacağı konusunda dürüst olmak.</p>
+    
     <h2 id="s1">Neden bir not yetmedi</h2>
     <p>Bir belgedeki not, aynı hata unuttuğun bir uygulamada çıkana kadar işe yarar. Sürüm sorunlarımın birkaçı tek seferlik hata değildi; ortak bir başlangıçtan büyümüş uygulamalarda tekrar eden aynı hataydı. Eski Android sürümlerinde bulunmayan bir çağrı, oyunlarımdan birini Android 11 ve altında çökertti. Bir faturalama kütüphanesi sürümü, adını kronometreden alan bir çökmeye yol açtı. İnternetsiz ilk açılışta başarısız olan bir onay isteği, bütün oturum boyunca hiç reklam gösterilmemesi demekti.</p>
     <p>Her seferinde canımı yakan uygulamayı düzeltip bir ders yazdım, sonra diğer uygulamalardan hangisinde aynı açık var diye sormak zorunda kaldım. Cevap hafızamdaydı ve hafızam en çok sürüm gününde zayıf. Üstelik tek kişilik bir geliştirici olarak benim dışımda kontrol eden kimse yok; o yüzden denetimi kişiye değil, bir dosyaya emanet etmek istedim. Bu yüzden 1 Aralık 2026&#x27;da her uygulamanın her sürümünün aynı denetimden geçmesine, tekrar eden her yeni hatanın da yazılı listeye ve betiğe birlikte eklenmesine karar verdim.</p>

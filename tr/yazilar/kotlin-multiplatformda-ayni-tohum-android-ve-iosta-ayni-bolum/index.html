@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kotlin-multiplatform-deterministic-random-xorshift-levels.webp" width="1200" height="630" alt="">
     <p class="lead">Kış bulmaca uygulamam Android ve iOS arasında tek Kotlin kod tabanını paylaşıyor ve bölümleri saklamıyor, üretiyor. İki platform aynı tohumdan farklı rastgele sayılar çekseydi, iPhone&#x27;lu bir arkadaş benim Android&#x27;de gördüğümden farklı bir kapı bulmacası görürdü. Çözüm küçük: ortak kodda yaşayan 20 satırlık bir rastgele sayı üreteci. Nasıl çalıştığını, her bölümün tohumunu nasıl aldığını, sonucun nasıl doğrulandığını ve ana iş parçacığının dışında nasıl üretildiğini anlatıyorum.</p>
+    
     <h2 id="s1">Sorun: tek tohum, iki farklı bölüm</h2>
     <p>Üretilen bölümler ancak her şeyi tohum belirliyorsa anlamlıdır. Bir sıralama oyununun 14. bölümü, her oyuncu için, her cihazda, bugün ve bir sonraki güncellemeden sonra da aynı bulmaca olmalıdır. Tek platformda bu kolay. İki platformda kırılgan hale gelir.</p>
     <p>Ortak Kotlin kodu java.util.Random&#x27;ı hiç kullanamaz, çünkü o sınıf yalnızca JVM&#x27;de vardır. Varsayılan rastgele kaynak olan Random.Default ise tohumlanamaz. Kotlin&#x27;in tohumlanabilir bir Random(seed) sınıfı da var, ama bölümlerimi belirleyen bir şeyi bir kütüphane ayrıntısına bağlamak istemedim. Bir güncelleme algoritmasını değiştirseydi, uygulamadaki her bölüm sessizce değişirdi.</p>

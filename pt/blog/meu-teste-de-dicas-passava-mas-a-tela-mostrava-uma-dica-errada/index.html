@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#game-design">#Design de jogos</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/hint-test-vs-screen.webp" width="1200" height="630" alt="">
     <p class="lead">Um jogador me avisou que, em alguns níveis do meu quebra-cabeça de estilingue, a dica não coletava todos os selos, embora meus testes dissessem que todas as dicas estavam certas. Os dois tinham razão: o teste conferia um tiro e a tela mostrava outro. Esta é a história dessa diferença no Slinglings 1.1.1, da correção e da única regra que tirei dela.</p>
+    
     <h2 id="s1">O aviso</h2>
     <p>Slinglings é um quebra-cabeça de física em que você puxa um estilingue para trás e os planetas curvam o voo de um pequeno mensageiro espacial. Cada nível guarda uma dica: um ângulo e uma potência que vencem o nível. Um jogador usou o botão de dica nos níveis 1212 e 1218, deu exatamente o tiro que a dica mostrava e não coletou todos os selos. Coletar todos os selos é o que dá o resultado completo de três estrelas, então, para esse jogador, a dica tinha deixado de servir, sem avisar, para uma partida perfeita.</p>
     <p>Minha primeira reação foi abrir os testes de auditoria, e estavam verdes. Eu até tinha escrito, poucos dias antes, que a dica permite tirar três estrelas. Essa frase se mostrou errada, e o motivo é a parte útil.</p>

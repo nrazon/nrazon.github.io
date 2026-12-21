@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/blender-command-line-traps.webp" width="1200" height="630" alt="">
     <p class="lead">Hago el arte de mis juegos con scripts de Blender que se ejecutan sin abrir el programa. Es rápido y repetible, pero algunas cosas se comportan distinto de la pantalla que ves al trabajar a mano. Estas son las trampas con las que me topé, con las soluciones que ya están en mis scripts: colores desvaídos, un aspecto toon construido con nodos, un booleano que ignora el orden y la costumbre de guardar los sets de sprites por versiones.</p>
+    
     <h2 id="s1">La configuración: un script, una ejecución en segundo plano, un PNG</h2>
     <p>Blender 5.3 se ejecuta desde la línea de comandos en modo de segundo plano con un script, así que un solo comando construye toda la escena y la renderiza. Cada script parte de los ajustes de fábrica con una escena vacía, de modo que nada de una sesión anterior se filtra. En mi equipo, un PNG transparente de 768 píxeles de una sola pieza tarda unos siete segundos con el trazador de rutas por CPU, lo que hace práctico volver a renderizar un set entero tras un cambio.</p>
     <p>La razón para usar scripts es la repetibilidad. Los colores, la cámara, las luces y los tamaños son números en un archivo bajo control de versiones, así que un retoque es un cambio de una línea y todos los activos de un set se mantienen coherentes. El coste es que solo ves el resultado después del render, y ahí está la primera trampa.</p>

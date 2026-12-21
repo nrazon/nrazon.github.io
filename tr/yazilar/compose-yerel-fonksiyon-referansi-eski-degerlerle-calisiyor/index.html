@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF8A3D; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#compose">#Jetpack Compose</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/compose-stale-function-reference.webp" width="1200" height="630" alt="">
     <p class="lead">Farkı bul oyunumda ilk resim sorunsuz çalışıyordu. Sıradaki düğmesinden sonra ikinci resim bütün dokunuşları yok saydı. Ekrandan çıkıp geri girince düzeliyordu. Sebep kısacık bir ifadeydi: ::tap. Neden bozulduğu da düz bir birim testiyle kolayca gösterilebiliyor.</p>
+    
     <h2 id="s1">Belirti</h2>
     <p>Her sahnenin bir fark kümesi var. Ekran, bulunanların listesini sahne kimliğine bağlı remember ile tutuyor, yani yeni sahne boş listeyle başlıyor. Dokunma işleyicisi composable içinde tanımlı yerel bir fonksiyondu ve resim bileşenine ::tap olarak geçiriliyordu. Küçük bir günlük işin tuhaf yanını gösterdi: dokunuş yeni sahneye geliyordu ama çalışan işleyici bütün farkların bulunduğunu sanıyor ve dokunuşu yok sayıyordu.</p>
     <p>O durum önceki sahneye aitti. Yeni ekran yeni resimleri çiziyor, dokunuşlara ise eski işleyici cevap veriyordu.</p>

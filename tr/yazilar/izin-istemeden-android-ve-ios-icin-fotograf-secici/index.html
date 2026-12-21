@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/photo-picker-multiplatform.webp" width="1200" height="630" alt="">
     <p class="lead">Tebrik kartı özelliğimiz oyuncunun kartın üstüne kendi fotoğrafını koymasına izin verir. Android&#x27;de ve iPhone&#x27;da çalışmasını, hiçbir izin istememesini ve resmin cihazda kalmasını istedik. Sistem fotoğraf seçicileri bunu mümkün kılıyor. İlginç olan kısım, iki çok farklı uygulamayı gizleyen küçük ortak sözleşmedir.</p>
+    
     <h2 id="s1">Ortak sözleşme</h2>
     <p>Ortak kod tek bir fonksiyon görür: bir resim seç, sonra resmin baytlarıyla ya da oyuncu vazgeçtiyse ya da bir şey ters gittiyse hiçbiriyle geri çağır. Varsayılan uygulama yalnızca hiçbir şey döndürür; yani seçicisi olmayan bir platform sorun değildir. Yanında, baytları Compose&#x27;un çizebileceği bir bit eşleme yapan bir beklenen fonksiyon durur; her platformda ayrı gerçek bir uygulaması vardır.</p>
     <p>Sözleşmenin vaadi, türünden daha önemlidir. Platform içeride ne yaparsa yapsın, gelen baytlar en uzun kenarı en fazla 1600 piksel olan bir JPEG&#x27;dir. Ortak kodun kamera çözünürlüklerini, dönüş bayraklarını ya da belleği hiç düşünmesi gerekmez.</p>

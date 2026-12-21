@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#tools">#Herramientas y calculadoras</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/qr-code-turkish-characters-emoji-utf8.webp" width="1200" height="630" alt="">
     <p class="lead">Hice un pequeño generador de códigos QR para mis herramientas de desarrollo y el primer texto de prueba en turco salió mal al escanearlo. Algunas letras se habían convertido en otros caracteres y una había desaparecido por completo. La biblioteca estaba bien; el problema era su codificador de texto por defecto. En este artículo explico qué falló, la solución de una línea y cómo lo demostré con 24 códigos leídos de vuelta por un decodificador independiente. Puedes probar la herramienta de este artículo aquí: <a href="https://nesimapps.com/devtools/es/qr/">https://nesimapps.com/devtools/es/qr/</a></p>
+    
     <h2 id="s1">Lo que vi al escanear el primer código</h2>
     <p>El texto de prueba era una frase en turco con las letras ç, ğ, ı, ö, ş, ü y una İ mayúscula, seguida de un emoji. El código QR tenía un aspecto perfectamente normal y todos los móviles lo escaneaban sin quejarse. Pero el texto que salía no era el que había entrado.</p>
     <p>Ese detalle importa. Un código QR que no se puede escanear se nota enseguida. Uno que se escanea bien y dice algo distinto es mucho peor, porque nada te avisa de que debes buscar un error.</p>

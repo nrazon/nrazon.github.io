@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/saved-games-merge-never-backwards.webp" width="1200" height="630" alt="">
     <p class="lead">Saved Games parece simple: abrir una instantánea, leerla, escribirla. Lo difícil es lo que pasa cuando dos teléfonos han jugado cantidades distintas. Guardo el progreso como un texto pequeño y lo fusiono con reglas que solo pueden avanzar. Este artículo explica el formato, las reglas de fusión, cuándo se sincroniza y los errores de configuración que dejaron el guardado en la nube sin hacer nada, en silencio, en una instalación nueva.</p>
+    
     <h2 id="s1">Una instantánea pequeña de texto</h2>
     <p>Play Games Saved Games guarda una instantánea con nombre, que no es más que bytes con una descripción. En mis juegos pequeños todo el progreso cabe en una sola instantánea llamada progress. No guardo una base de datos ni una captura, solo unas líneas de texto. Cada línea es una clave, una letra de tipo y un valor: un contador, una bandera o un conjunto de identificadores. Los ajustes y las partidas a medias se dejan fuera a propósito.</p>
     <p>Mantenerlo tan pequeño tiene dos ventajas. Leer y escribir en cada sincronización es barato y es fácil razonar sobre ello. Si un valor no está en el texto, la sincronización no puede romperlo.</p>

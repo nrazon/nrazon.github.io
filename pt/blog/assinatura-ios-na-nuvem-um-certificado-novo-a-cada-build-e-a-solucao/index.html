@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/cloud-signing-new-certificate-every-build.webp" width="1200" height="630" alt="">
     <p class="lead">Nossos builds para iPhone rodam na nuvem, porque desenvolvemos no Windows. O primeiro pipeline que funcionou assinava o app automaticamente e deu certo, até deixar de dar. Cada execução criava em silêncio mais um certificado na conta de desenvolvedor, e um dia os builds passaram a falhar por falta da chave privada. Isto é o que acontecia e a configuração que a substituiu.</p>
+    
     <h2 id="s1">O sintoma: certificados se acumulando</h2>
     <p>Com a assinatura gerenciada na nuvem durante a etapa de arquivamento, o build pede à API do App Store Connect o que precisa. No nosso caso isso significava um novo certificado Apple Development, com a nota Created via API, a cada build. Eles se acumulam rápido. A conta tem um limite de certificados de cada tipo, e chegamos a ele por volta do décimo primeiro.</p>
     <p>Depois apareceu a segunda falha: a etapa de arquivamento reclamava que a chave privada não estava instalada. Um certificado sem a chave privada correspondente na máquina não serve para nada, e uma máquina de build nova nunca tem a chave de um certificado criado por uma máquina anterior.</p>

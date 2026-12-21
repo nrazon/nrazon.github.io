@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/cloud-signing-new-certificate-every-build.webp" width="1200" height="630" alt="">
     <p class="lead">Nuestras compilaciones para iPhone se ejecutan en la nube, porque desarrollamos en Windows. La primera canalización que funcionó firmaba la app automáticamente y fue bien, hasta que dejó de ir bien. Cada ejecución creaba en silencio un certificado más en la cuenta de desarrollador, y un día las compilaciones empezaron a fallar por una clave privada ausente. Esto es lo que pasaba y la configuración que lo sustituyó.</p>
+    
     <h2 id="s1">El síntoma: certificados que se acumulan</h2>
     <p>Con la firma gestionada en la nube durante el paso de archivado, la compilación pide a la API de App Store Connect lo que necesita. En nuestro caso eso significaba un certificado Apple Development nuevo, con la nota Created via API, en cada compilación. Se acumulan rápido. La cuenta tiene un límite de certificados de cada tipo y lo alcanzamos hacia el undécimo.</p>
     <p>Después apareció el segundo fallo: el paso de archivado se quejaba de que la clave privada no estaba instalada. Un certificado sin su clave privada en la máquina no sirve de nada, y una máquina de compilación nueva nunca tiene la clave de un certificado que creó otra máquina anterior.</p>

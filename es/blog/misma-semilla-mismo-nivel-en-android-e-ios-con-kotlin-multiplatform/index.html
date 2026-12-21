@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kotlin-multiplatform-deterministic-random-xorshift-levels.webp" width="1200" height="630" alt="">
     <p class="lead">Mi app de puzles de invierno comparte una sola base de código Kotlin entre Android e iOS, y sus niveles se generan, no se guardan. Si las dos plataformas sacaran números aleatorios distintos de la misma semilla, un amigo con iPhone vería un puzle de puerta diferente al que veo yo en Android. La solución es pequeña: un generador aleatorio de 20 líneas que vive en el código compartido. Te cuento cómo funciona, cómo recibe su semilla cada nivel y cómo se verifica y se mantiene fuera del hilo principal.</p>
+    
     <h2 id="s1">El problema: una semilla, dos niveles distintos</h2>
     <p>Los niveles generados solo tienen sentido si la semilla lo decide todo. El nivel 14 de un juego de ordenar debe ser el mismo puzle para todos los jugadores, en todos los dispositivos, hoy y después de la próxima actualización. En una sola plataforma es fácil. Con dos se vuelve frágil.</p>
     <p>El código común de Kotlin no puede usar java.util.Random, porque esa clase existe solo en la JVM. La fuente por defecto, Random.Default, no admite semilla. Kotlin también tiene un Random(seed) con semilla, pero preferí no depender de un detalle de biblioteca para algo que define mis niveles. Si una actualización cambiara su algoritmo, todos los niveles de la app cambiarían en silencio.</p>

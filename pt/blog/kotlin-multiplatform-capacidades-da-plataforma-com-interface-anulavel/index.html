@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/kmp-nullable-platform-capability.webp" width="1200" height="630" alt="">
     <p class="lead">Cedo ou tarde uma tela compartilhada em Kotlin precisa de algo que só uma plataforma tem: uma compra, um seletor de fotos, um salvamento na nuvem. A resposta comum é expect/actual. Nos meus próprios apps encontrei uma menor: dar ao código comum uma interface e deixar a propriedade ser nula quando a plataforma não consegue fazer aquilo. Mostro como isso fica em código real e onde deixa de servir.</p>
+    
     <h2 id="s1">O problema: um recurso que existe só de um lado</h2>
     <p>Meu app Astrolings é um projeto Kotlin Multiplatform com um app Android e outro iOS que compartilham uma única interface Compose. Quando o levei para o iOS, a versão Android já vendia uma compra para remover anúncios. Na primeira versão, a do iOS ainda não tinha esse produto definido na loja.</p>
     <p>A tela compartilhada ainda precisava desenhar uma página de perfil, e essa página tem um botão de remover anúncios. A pergunta real era: como o código comum descobre que esse botão não deve existir nesta plataforma? Eu não queria verificações do nome da plataforma espalhadas pelas telas, nem uma compra falsa que não faz nada em silêncio.</p>

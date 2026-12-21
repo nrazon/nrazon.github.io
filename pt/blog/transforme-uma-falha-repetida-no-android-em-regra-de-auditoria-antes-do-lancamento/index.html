@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/prerelease-static-audit.webp" width="1200" height="630" alt="">
     <p class="lead">Você a transforma em um pequeno script que só lê e que procura, no código de cada app, o padrão que evita a falha, e não lança enquanto o script relatar um erro. Eu faço isso com um único arquivo Python para 39 pastas de apps, e a parte mais importante é ser honesto sobre o que um script assim não consegue provar.</p>
+    
     <h2 id="s1">Por que uma anotação não bastou</h2>
     <p>Uma anotação em um documento funciona até a mesma falha aparecer em um app de que você se esqueceu. Vários dos meus problemas de lançamento não foram erros isolados. Foram o mesmo erro repetido em apps que cresceram a partir de uma base comum. Uma chamada que não existe em versões antigas do Android derrubou um dos meus jogos no Android 11 e anteriores. Uma versão da biblioteca de cobrança causou uma falha cujo nome faz referência a um cronômetro. Uma solicitação de consentimento que falha em uma primeira abertura sem internet significou que nenhum anúncio apareceu durante a sessão inteira.</p>
     <p>Toda vez, corrigi o app que doeu, escrevi uma lição e depois precisei perguntar qual dos outros apps tinha a mesma lacuna. A resposta morava na minha memória, e minha memória é pior no dia do lançamento. Por isso, em 1 de dezembro de 2026, decidi que cada versão de cada app passa pela mesma verificação, e que toda nova falha repetida é adicionada à lista escrita e ao script ao mesmo tempo.</p>

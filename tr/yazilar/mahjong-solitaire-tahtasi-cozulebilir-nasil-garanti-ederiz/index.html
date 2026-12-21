@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/mahjong-solvable.webp" width="1200" height="630" alt="">
     <p class="lead">Her Mahjong Solitaire tahtası çözülebilir mi? Taşlar rastgele dizilirse hayır; ama başlangıç dağıtımı için çözüm garanti edilebilir: önce boş konumlar üzerinde hayali bir oyun oynanır, sonra eşleşen resimler bu hamle sırası boyunca dağıtılır. Tilelings her dağıtımı böyle kurar; garanti başlangıç içindir, sonradan yapacağın her hamle için değil.</p>
+    
     <h2 id="s1">Rastgele dağıtımın sorunu</h2>
     <p>Tahta yapmanın bariz yolu taşları alıp karıştırmak ve yerleşime dizmektir. Hızlıdır ve birçok basit oyun böyle yapar. Sorun şu ki Mahjong Solitaire bir engelleme oyunudur. Taşlar birbirinin üstünde ve yanında durur, bir taş yalnızca serbestse çıkabilir. İki aynı taş yanlış yerlere düşerse, örneğin biri tam diğerinin üstüne, hiçbiri asla kaldırılamaz. Rastgele bir dağıtım böyle tuzaklar içerebilir ve kimse fark etmez.</p>
     <p>Karıştırıp tahtanın çözülüp çözülemediğini sınayabilir, olmazsa yeniden karıştırabilirsin. Bu işe yarar, ama sınamak telefonda yavaş olabilecek bir arama problemidir ve sonucun ne kadar zor olacağı üzerinde hiç denetim vermez. Biz başka bir yol seçtik.</p>

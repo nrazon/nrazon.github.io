@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3F8F4E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#health">#Saúde</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/health-connect-source-split.webp" width="1200" height="630" alt="">
     <p class="lead">Meu jogo de caminhada precisa de um único número por dia: quantos passos o jogador deu. O Health Connect oferece uma chamada pronta para isso, o total diário agregado, e ela parecia a escolha óbvia. Nas minhas próprias medições não foi suficiente, porque em alguns dias deu um valor menor que o registrado só pelo relógio. Este artigo descreve como leio os registros brutos de passos, como monto o total diário por fonte e o que fiz diante de sincronizações tardias e de um banco de dados travado.</p>
+    
     <h2 id="s1">O que vi no total agregado</h2>
     <p>Vários apps podem gravar passos no Health Connect ao mesmo tempo: o contador do próprio telefone, um app de saúde, o app de um relógio. A chamada agregada precisa transformar todos em um só número, e faz isso com suas próprias regras sobre qual fonte vence. Não encontrei como perguntar a ela qual fonte escolheu.</p>
     <p>Nas minhas medições no meu próprio telefone, em alguns dias o total agregado ficou claramente abaixo do total que eu obtinha dos registros do relógio. Em um segundo telefone que só tinha uma fonte relevante, o agregado e os registros brutos coincidiam. Não posso dizer o que o Health Connect faz por dentro. Só posso dizer que, para um jogo que premia a caminhada, um total que deixa o relógio de fora sem avisar não é aceitável, então parei de confiar nele. No código, o agregado simplesmente nunca é chamado.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/store-screenshots-without-a-phone.webp" width="1200" height="630" alt="">
     <p class="lead">iPhone uygulamalarım ekranlarını Android sürümleriyle paylaşıyor; bir kez Compose ile yazılmış durumdalar. App Store Connect 1206x2622 piksellik ekran görüntüleri istiyor; ben ise Windows dizüstüyle çalışıyorum, bu iş için ayıracak bir iPhone&#x27;um yok ve gerçek derlemelere harcamayı tercih ettiğim sınırlı bir bulut derleme dakikam var. Bu yüzden ekranları birim testlerine çizdiriyorum. İşte nasıl çalıştığı, nelerin bozulduğu ve bu görüntülerin dürüstçe ne olduğu.</p>
+    
     <h2 id="s1">Fikir: ekranı bir birim testi çizsin</h2>
     <p>Robolectric, Android kodunu masaüstü JVM&#x27;de çalıştırır; yerel grafik moduyla Compose&#x27;u gerçek bir bit eşlemeye çizebilir. Roborazzi bu bit eşlemi PNG olarak kaydeder. Yani ekran görüntüsü bir teste dönüşür: ekranı kur, istediğim duruma tıkla, kök düğümü yakala, bitti. Emülatör yok, telefon yok, derleme servisi yok.</p>
     <p>Boyutu tek bir nitelik belirliyor: w402dp-h874dp-xxhdpi. Bu, dp başına üç piksellik 402 x 874 dp bir ekran; sonuç tam 1206x2622 piksel, yani App Store Connect&#x27;in istediği boyut. Hesaba güvenmek yerine çıktı dosyalarına baktım.</p>

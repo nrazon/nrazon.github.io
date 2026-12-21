@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3FA34D; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/golf-par-bot-126-holes.webp" width="1200" height="630" alt="">
     <p class="lead">Bir mini golf deliğinin parını, oyunun gerçek fiziğinde topu sokan en az vuruşu bir botun aramasına izin vererek ve bulduğunu kaydederek kanıtlarsın. Üstten görünümlü mini golf oyunum Holelings&#x27;te hiçbir delik, bot onu çözmeden oyuncuya ulaşmıyor. Çözücünün nasıl çalıştığını, 126 deliğin nasıl üretilip süzüldüğünü ve oyunun gerçekten zorlaştığını hangi testin denetlediğini anlatıyorum.</p>
+    
     <h2 id="s1">Bu oyunda par ne demek</h2>
     <p>Holelings&#x27;te par, botumun bulduğu en az vuruş sayısıdır. Tasarımcının tahmini değil, elle yazdığım bir sayı da değil. Kodun yorumu bunu açıkça söylüyor: par bir üst sınırdır, çünkü bot ayrık bir açı ve güç ızgarasında arar; sürekli nişan alan bir insan bazen botu geçebilir.</p>
     <p>Oyunda 9&#x27;ar delikli 14 parkur var, yani toplam 126 delik. Bunları elle yapmak, zorluk hakkında 126 tahmin yürütmek demekti. Denetleyebileceğim sayılar istedim, bu yüzden hakem bot oldu. Bot aynı zamanda oyundaki ipucunu da besler: ampul düğmesine basınca topun o anki konumundan aynı aramayı çalıştırır ve ilk vuruşu gösterir. Yani par&#x27;ı hesaplayan kod ile oyuncuya yardım eden kod aynıdır.</p>

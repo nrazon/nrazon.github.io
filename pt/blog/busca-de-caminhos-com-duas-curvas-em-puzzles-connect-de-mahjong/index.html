@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/mahjong-connect-two-turn-path-finding.webp" width="1200" height="630" alt="">
     <p class="lead">Em um puzzle Connect você pode remover duas peças iguais se um caminho vazio as liga com no máximo duas curvas. Ou seja, no máximo três trechos retos. A verificação roda a cada toque, a cada dica e a cada embaralhada, então precisa ser pequena e correta. Aqui explico como funciona o buscador de caminhos do Tilelings, caso a caso, com os casos de borda que pedem cuidado.</p>
+    
     <h2 id="s1">A regra em uma imagem</h2>
     <p>Pegue duas peças, A e B. Um caminho é uma cadeia de trechos horizontais e verticais que começa em A, termina em B e passa só por células vazias. As duas células das pontas são as próprias peças, então não contam como bloqueadas. No máximo duas curvas significa no máximo três trechos.</p>
     <p>Isso dá exatamente quatro formas para testar, da mais simples à mais complexa.</p>

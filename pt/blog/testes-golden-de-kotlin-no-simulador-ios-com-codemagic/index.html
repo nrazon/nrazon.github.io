@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/kotlin-golden-tests-ios-simulator-codemagic.webp" width="1200" height="630" alt="">
     <p class="lead">Algumas semanas atrás escrevi que o Snowlings monta o mesmo nível a partir da mesma semente no Android e no iOS. Aquele artigo descrevia um teste de valores guardados como algo que valia a pena acrescentar. Acrescentei seis dias depois, mas por muito tempo ele só rodava na JVM. Isto é o que aconteceu quando finalmente o rodei num simulador de iOS no CI, e o que o resultado verde diz e não diz.</p>
+    
     <h2 id="s1">Duas classes de teste no código comum</h2>
     <p>Os testes ficam em commonTest, então o mesmo código-fonte é compilado para cada destino. RngGoldenTest tem três testes. O primeiro tira quatro números de cada uma de cinco sementes fixas e os compara com valores guardados. O segundo verifica as funções auxiliares do gerador: oito chamadas a nextInt(6) com a semente 42, três valores de nextFloat com a mesma semente e o embaralhamento dos números de 0 a 9 com a semente 7. O terceiro confirma que seedOf(&quot;sort&quot;, 14, 0) e seedOf(&quot;door&quot;, 2026, 1) continuam devolvendo os mesmos dois valores Long.</p>
     <p>Os números esperados desta classe não vieram do próprio código Kotlin. Um comentário no arquivo diz que eles foram calculados com uma implementação separada do gerador em Python, então o teste compara o Kotlin com uma referência externa e não com a sua própria saída antiga.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/qr-code-turkish-characters-emoji-utf8.webp" width="1200" height="630" alt="">
     <p class="lead">Geliştirici araçlarım için küçük bir QR kod üretici yaptım ve ilk Türkçe deneme metni okutunca yanlış çıktı. Bazı harfler başka karakterlere dönüşmüş, biri tamamen kaybolmuştu. Kütüphane sağlamdı; sorun varsayılan metin kodlayıcısındaydı. Bu yazıda neyin ters gittiğini, tek satırlık çözümü ve bağımsız bir çözücüyle geri okunan 24 kodla bunu nasıl kanıtladığımı anlatıyorum. Yazıdaki aracı buradan deneyebilirsin: <a href="https://nesimapps.com/devtools/tr/qr/">https://nesimapps.com/devtools/tr/qr/</a></p>
+    
     <h2 id="s1">İlk kodu okutunca ne gördüm</h2>
     <p>Deneme metni; ç, ğ, ı, ö, ş, ü harflerini ve büyük İ&#x27;yi içeren bir Türkçe cümleydi, sonunda da bir emoji vardı. QR kodun kendisi tamamen normal görünüyordu ve her telefon hiçbir şikâyet etmeden okudu. Ama çıkan metin, girdiğim metin değildi.</p>
     <p>Bu ayrıntı önemli. Okunmayan bir QR kodu fark etmek kolaydır. Sorunsuz okunup yanlış şey söyleyen bir QR kodu ise çok daha kötüdür, çünkü hata aramanı söyleyen hiçbir şey yoktur.</p>

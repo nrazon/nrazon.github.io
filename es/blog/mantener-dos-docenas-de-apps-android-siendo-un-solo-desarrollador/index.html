@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/solo-dev-portfolio.webp" width="1200" height="630" alt="">
     <p class="lead">Mantengo yo solo unas dos docenas de apps y juegos Android pequeños: una mezcla de juegos de puzles y utilidades cotidianas. Eso solo funciona porque casi todo lo que se repite se copia de un patrón conocido y probado, o se saca de la app por completo. Esta entrada describe los patrones que han sobrevivido y los hábitos que los rodean.</p>
+    
     <h2 id="s1">La regla de fondo: escribirlo una vez y copiar la forma</h2>
     <p>Con una sola app te puedes permitir ser ingenioso. Con dos docenas, cada caso especial que inventas es un caso especial que olvidarás. Por eso cada función que aparece en más de una app tiene una implementación de referencia, y las apps nuevas la copian en lugar de reinventarla. La referencia vive en uno de los juegos más recientes, y la siguiente app parte de ese archivo, con su prueba incluida.</p>
     <p>Copiar no es elegante, y una biblioteca compartida quedaría más ordenada sobre el papel. En la práctica las apps difieren en nombres de paquete, configuración de anuncios y pantallas, se publican según su propio calendario, y un módulo compartido obligaría a publicar todas a la vez cada vez que cambiara. Copiar un archivo pequeño y bien probado mantiene cada app independiente. Cuando el patrón mejora, las apps antiguas reciben el cambio en su próxima versión natural, sin prisas.</p>

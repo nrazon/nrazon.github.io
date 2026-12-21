@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#ads">#Anúncios</a></p>
     <img class="cover" src="/blog/covers/ads-in-kotlin-multiplatform-shared-interface-platform-shell.webp" width="1200" height="630" alt="">
     <p class="lead">Anúncios são a parte de um app Kotlin Multiplatform que não dá para compartilhar, porque os SDKs são nativos em cada lado. O que dá para compartilhar é tudo em volta deles: quando mostrar um anúncio, o que acontece se não houver nenhum e o que cada tela pode saber. É assim que meus apps pequenos de Android e iOS dividem esse trabalho, com nomes reais do código.</p>
+    
     <h2 id="s1">Uma interface pequena no código compartilhado</h2>
     <p>No Slinglings, o módulo compartilhado tem uma interface chamada GameServices. As telas Compose compartilhadas conhecem só essa interface e nada de AdMob. Seus membros se dividem em alguns grupos.</p>
     <p>Um contêiner global guarda a implementação atual: Services.impl começa como NoServices, um objeto sem anúncios que, quando se pede um anúncio premiado, entrega a recompensa na hora. A activity do Android o substitui no onCreate por AndroidServices, que envolve AdMob, UMP, Play Billing e Firebase Analytics. Uma regra molda cada método: o callback sempre dispara. Se não há anúncio pronto, onDone é chamado imediatamente, então o jogo nunca espera por um anúncio.</p>

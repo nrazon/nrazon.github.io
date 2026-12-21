@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/mahjong-connect-two-turn-path-finding.webp" width="1200" height="630" alt="">
     <p class="lead">En un puzle Connect puedes quitar dos fichas iguales si un camino vacío las une con como máximo dos giros. Es decir, tres tramos rectos como mucho. La comprobación se ejecuta en cada toque, en cada pista y en cada barajado, así que debe ser pequeña y correcta. Aquí explico cómo funciona el buscador de caminos de Tilelings, caso por caso, con los casos límite que piden cuidado.</p>
+    
     <h2 id="s1">La regla en una imagen</h2>
     <p>Toma dos fichas, A y B. Un camino es una cadena de tramos horizontales y verticales que empieza en A, termina en B y pasa solo por celdas vacías. Las dos celdas de los extremos son las propias fichas, así que no cuentan como bloqueadas. Como máximo dos giros significa como máximo tres tramos.</p>
     <p>Eso da exactamente cuatro formas que probar, de la más simple a la más compleja.</p>

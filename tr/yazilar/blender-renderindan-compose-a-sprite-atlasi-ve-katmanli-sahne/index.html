@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#compose">#Jetpack Compose</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/sprite-atlas-layered-scene.webp" width="1200" height="630" alt="">
     <p class="lead">Üzerinde çalıştığım yürüyüş oyunu üç boyutlu görünüyor ama yalnız düz resim çiziyor. Parçaları Blender üretiyor, bir Python betiği paketliyor, Compose bir araya getiriyor. Render&#x27;dan ekrandaki kareye giden yolu ve onu şekillendiren sayıları anlatıyorum.</p>
+    
     <h2 id="s1">Kuralları farklı iki klasör</h2>
     <p>Ham render&#x27;lar git&#x27;in dışında duruyor. Bugün o klasör dört yüz megabayta yakın PNG dosyası ve Blender betiklerinden yeniden üretilebiliyor. Uygulamayla giden klasör ise depoda: beş yüzden az dosyada yaklaşık yirmi bir megabayt.</p>
     <p>İkisini tek bir Python betiği bağlıyor. Çıktı klasörünü silip ham render&#x27;lardan baştan kuruyor; bu da onu dürüst tutuyor: kaynağı kalmamış hiçbir şey uygulamada kalmıyor. Bedeli, tam bir çalıştırmanın benim bilgisayarımda yirmi dakika civarında sürmesi; yarıda kesilirse klasörü git&#x27;ten geri almak gerekiyor.</p>

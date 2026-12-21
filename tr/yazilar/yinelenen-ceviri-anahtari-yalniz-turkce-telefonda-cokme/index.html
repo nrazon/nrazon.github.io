@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#5A4FD0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/duplicate-dictionary-key-crash-turkish-phones.webp" width="1200" height="630" alt="">
     <p class="lead">Emülatörde her şey yolundaydı. Bütün ekranlar açılıyor, elle yaptığım denemeler geçiyordu. Dili Türkçe olan bir telefon ise oyun açılır açılmaz çöktü. Fark telefonun modelinde ya da Android sürümünde değildi. Fark dildeydi, bir de çeviri tablomu nasıl kurduğumda.</p>
+    
     <h2 id="s1">Çeviri tablosu nasıl çalışıyor</h2>
     <p>Oyunlarımda Kotlin ile yazılmış küçük bir sözlük var. Anahtar İngilizce metnin kendisi, değer ise üç dizge: Türkçe, İspanyolca ve Portekizce. t(&quot;Resume&quot;) çağrısı geçerli dildeki karşılığı döndürüyor.</p>
     <p>Sözlük tembel kuruluyor, yani uzun bir girdi listesinden ilk aramada oluşuyor. Kurulurken hiçbir anahtarın iki kez yazılmadığını denetliyor, yazılmışsa istisna fırlatıp duruyor. Bu bilerek konmuş bir denetim: olmasaydı aynı anahtarın iki girdisi sessizce birbirinin üzerine yazardı.</p>

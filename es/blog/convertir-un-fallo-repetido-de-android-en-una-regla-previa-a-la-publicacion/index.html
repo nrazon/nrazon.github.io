@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/prerelease-static-audit.webp" width="1200" height="630" alt="">
     <p class="lead">Lo conviertes en un pequeño script que solo lee y que busca en el código de cada app el patrón que evita el fallo, y no publicas mientras el script informe de un error. Yo lo hago con un único archivo de Python para 39 carpetas de apps, y lo más importante es ser honesto sobre lo que un script así no puede demostrar.</p>
+    
     <h2 id="s1">Por qué una nota no bastó</h2>
     <p>Una nota en un documento sirve hasta que el mismo fallo aparece en una app que habías olvidado. Varios de mis problemas de publicación no fueron errores aislados. Fueron el mismo error repetido en apps que crecieron a partir de una base común. Una llamada que no existe en versiones antiguas de Android hizo fallar uno de mis juegos en Android 11 y anteriores. Una versión de la biblioteca de facturación provocó un fallo cuyo nombre alude a un cronómetro. Una solicitud de consentimiento que falla en un primer arranque sin conexión significó que no apareciera ningún anuncio durante toda la sesión.</p>
     <p>Cada vez corregí la app que dolió, escribí una lección y luego tuve que preguntarme cuál de las otras apps tenía el mismo hueco. La respuesta vivía en mi memoria, y mi memoria es peor el día de la publicación. Por eso, el 1 de diciembre de 2026 decidí que cada versión de cada app pasa por la misma comprobación, y que todo fallo repetido nuevo se añade a la lista escrita y al script a la vez.</p>

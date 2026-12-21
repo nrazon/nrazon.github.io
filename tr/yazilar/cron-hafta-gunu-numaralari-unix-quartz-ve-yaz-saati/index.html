@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a></p>
     <img class="cover" src="/blog/covers/cron-next-run-daylight-saving.webp" width="1200" height="630" alt="">
     <p class="lead">Bir ifadenin sonraki çalışma zamanlarını gösteren bir cron açıklayıcısı yaptım. İki konu göründüğünden az açık çıktı: hafta günü rakamının ne anlama geldiği ve yılda iki gece saat atladığında ne olduğu. Kendi ifadenizi <a href="https://nesimapps.com/devtools/tr/cron/">https://nesimapps.com/devtools/tr/cron/</a> adresinde deneyebilirsiniz.</p>
+    
     <h2 id="s1">İki lehçe</h2>
     <p>Klasik Unix cron beş alanlıdır: dakika, saat, ayın günü, ay ve haftanın günü. Java&#x27;da ve birçok zamanlayıcıda kullanılan Quartz ise altı ya da yedi alanlıdır: başa saniye gelir, sona yıl eklenebilir.</p>
     <p>Tuzak hafta günü. Unix&#x27;te 0 Pazar demektir, yani 2 Salıdır. Quartz&#x27;ta 1 Pazar demektir, yani 2 Pazartesidir. Bir sistemden diğerine kopyalanan ifade yine ayrıştırılır ve yanlış gün çalışır. MON ya da TUE yazmak bu soruyu ortadan kaldırır.</p>

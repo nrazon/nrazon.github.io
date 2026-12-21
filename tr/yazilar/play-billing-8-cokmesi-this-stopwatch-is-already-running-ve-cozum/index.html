@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/play-billing-stopwatch-crash.webp" width="1200" height="630" alt="">
     <p class="lead">Crashlytics&#x27;te Play Billing Kitaplığı&#x27;ndan gelen ve mesajı “This stopwatch is already running” olan bir IllegalStateException görüyorsan, 8.0.0 sürümündeki bilinen bir hataya denk geldin demektir; otomatik hizmet yeniden bağlanması açıkken ortaya çıkıyor. Google hatayı 8.1.0 ve sonrasında düzeltildi olarak işaretledi, ben de uygulamamı 8.3.0&#x27;a taşıdım. Çökmenin nasıl göründüğünü, kitaplığa nasıl bağladığımı ve kendi projende neye bakman gerektiğini anlatıyorum.</p>
+    
     <h2 id="s1">Çökme nasıl görünüyordu</h2>
     <p>Her yeni sürümde Crashlytics&#x27;e bakıyorum. Mahjong oyunumuz Tilelings için rapor çok küçüktü: yalnızca 1.1.0 sürümünde, tek kullanıcıdan iki olay; panodaki diğer her şey temizdi. İstisna, “This stopwatch is already running” metinli bir IllegalStateException&#x27;dı. Yığının en üstü, faturalama hizmeti bağlantısı koptuğunda çalışan geri çağrıda, karartılmış Billing Kitaplığı sınıflarındaydı.</p>
     <p>Tek kişiden iki olay kolayca görmezden gelinir. Ben gelmedim, çünkü kontrol etmediğin bir kitaplığın içindeki çökme çoğu zaman talihsizlik değil hatadır ve ileride daha fazla kişiyi vurabilir.</p>

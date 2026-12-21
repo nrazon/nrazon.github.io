@@ -76,6 +76,35 @@ def lk(x):
     return re.sub(r'(https://nesimapps\.com/[A-Za-z0-9/_-]+)', r'<a href="\1">\1</a>', esc(x))
 
 
+LBL = {"en": {"upd": "Updated", "tldr": "In short"}, "tr": {"upd": "Güncellendi", "tldr": "Kısaca"},
+       "es": {"upd": "Actualizado", "tldr": "En resumen"}, "pt": {"upd": "Atualizado", "tldr": "Em resumo"}}
+
+
+def _img_size(rel):
+    """blog/img/<yazi-id>/<dosya> boyutu (width/height yazilir: sayfa kaymasi olmasin)."""
+    from PIL import Image
+    with Image.open(os.path.join(G, rel)) as im:
+        return im.size
+
+
+def block_fig(pid, fg, lang):
+    """Bolumde "fig": {"img": "dosya.webp", "alt": "...", "cap": "..."} -> /blog/img/<yazi-id>/dosya.webp (metinsiz gorsel 4 dilde ortak, alt/altyazi dile gore)."""
+    rel = f"blog/img/{pid}/{fg['img'].replace('{lang}', lang)}"
+    w, h = _img_size(rel)
+    cap = f'<figcaption>{lk(fg["cap"])}</figcaption>' if fg.get("cap") else ""
+    return f'<figure class="pic"><img src="/{rel}" width="{w}" height="{h}" alt="{esc(fg["alt"])}" loading="lazy">{cap}</figure>'
+
+
+def block_table(tb):
+    """Bolumde "table": {"head": [...], "rows": [[...]], "cap": "..."}; hucre metni lk() ile (adresler baglanti olur)."""
+    cap = f'<caption>{lk(tb["cap"])}</caption>' if tb.get("cap") else ""
+    head = "<thead><tr>" + "".join(f'<th scope="col">{lk(x)}</th>' for x in tb["head"]) + "</tr></thead>"
+    rows = "".join("<tr>" + "".join((f'<th scope="row">{lk(x)}</th>' if i == 0 and tb.get("rowhead") else f"<td>{lk(x)}</td>") for i, x in enumerate(r)) + "</tr>" for r in tb["rows"])
+    for r in tb["rows"]:
+        assert len(r) == len(tb["head"]), f"tablo satir/sutun sayisi tutmuyor: {r}"
+    return f'<div class="tbl"><table>{cap}{head}<tbody>{rows}</tbody></table></div>'
+
+
 def tag_links(tags, lang, index_url):
     return '<p class="tags">' + "".join(f'<a href="{index_url}#{tg}">#{esc(TAGLABEL[tg][lang])}</a>' for tg in tags) + "</p>"
 
@@ -124,7 +153,7 @@ def main():
             feat = os.path.join(G, p["app"], f"feature-{lang}.png") if app else ""
             og_image = f"{BASE}/blog/covers/{p['id']}.webp"
             art = {"@type": "BlogPosting", "headline": c["title"], "description": c["desc"], "inLanguage": lang, "mainEntityOfPage": canon, "image": og_image,
-                   "datePublished": p["date"], "dateModified": p["date"],
+                   "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
                    "author": {"@type": "Person", "name": "Nesim Razon", "url": BASE + "/", "sameAs": GG.SOCIAL},
                    "publisher": {"@type": "Person", "name": "Nesim Razon", "url": BASE + "/"}}
             ptags = p.get("tags", [])
@@ -150,10 +179,18 @@ def main():
                 sec.append(f'<h2 id="s{si}">{esc(s["h"])}</h2>')
                 for x in s.get("p", []):
                     sec.append(f"<p>{lk(x)}</p>")
+                if s.get("fig"):
+                    sec.append(block_fig(p["id"], s["fig"], lang))
+                if s.get("table"):
+                    sec.append(block_table(s["table"]))
                 if s.get("ul"):
                     sec.append("<ul>" + "".join(f"<li>{lk(i)}</li>" for i in s["ul"]) + "</ul>")
+                if s.get("box"):
+                    sec.append(f'<aside class="box">{lk(s["box"])}</aside>')
                 for x in s.get("p2", []):
                     sec.append(f"<p>{lk(x)}</p>")
+                if s.get("fig2"):
+                    sec.append(block_fig(p["id"], s["fig2"], lang))
             cta = ""
             if app:
                 name = app["names"]["en"]
@@ -172,7 +209,7 @@ def main():
             if faq:
                 toc_items.append(("faq", t["faq"]))
             body = (f'  <div class="artgrid">{toc_html(lang, toc_items)}\n  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › <a href="{index_urls[lang]}">{esc(b["crumb"])}</a></nav>\n'
-                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
+                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}{(" · " + LBL[lang]["upd"] + " " + p["updated"]) if p.get("updated") else ""}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    {('<aside class="tldr"><b>' + LBL[lang]["tldr"] + '</b> ' + lk(c["tldr"]) + '</aside>') if c.get("tldr") else ""}\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
             out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "blog")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
             pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": content_hash(out)})

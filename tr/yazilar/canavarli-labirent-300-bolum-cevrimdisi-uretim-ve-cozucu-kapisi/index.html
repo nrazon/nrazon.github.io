@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#C8553A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/grumblings-300-levels-solver-gate.webp" width="1200" height="630" alt="">
     <p class="lead">Grumblings, huysuz canavarların seni kovaladığı sıra tabanlı bir labirent oyunu; 300 bölümünün hepsi bilgisayarda üretildi ve yalnızca bir çözücü çıkış yolu bulduysa kabul edildi. Bu yazı kurallarla gönderilen dosya arasındaki kısmı anlatıyor: sade bir genişlik öncelikli aramanın neden yettiği, çözücünün kapı görevini nasıl gördüğü, yıldız eşiklerinin nereden geldiği ve web sitesindeki demonun aynı kuralları JavaScript&#x27;te uygulamadan sapmadan nasıl çalıştırdığı.</p>
+    
     <h2 id="s1">Kurallar, tam olarak</h2>
     <p>Kahraman dört yönden birinde bir adım atar ya da bekler. Sonra her canavar bir adım atar, ardından her canavar bir adım daha atar. İki canavarla sıra şöyledir: A canavarı, B canavarı, A canavarı, B canavarı. Her canavarın tercih ettiği bir eksen vardır: önce yatay ya da önce dikey. Canavar o eksende kahramana doğru bir hücre ilerler. Bu adım engellenmişse diğer ekseni dener. O da engelliyse yerinde durur. Engel, duvar ya da başka bir canavarın bulunduğu hücre demektir.</p>
     <p>Herhangi bir canavar senin hücrene girdiği anda yakalanırsın ve sırası gelecek canavar adımları atlanır. Kendi hamlen çıkışa varırsa orada kazanırsın ve canavarlar hiç oynamaz. Duvara ya da tahtanın dışına hamle geçerli değildir ve tur sayılmaz.</p>

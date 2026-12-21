@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/uuid-v4-vs-v7-read-time-from-guid.webp" width="1200" height="630" alt="">
     <p class="lead">Bir GUID 32 rastgele karakter gibi görünür, ama bir sürümü kendisinin oluşturulduğu milisaniyeyi saklar. UUID v7 en başa bir zaman damgası koyar ve nerede olduğunu bilince onu hesap makinesiyle okuyabilirsin. Bu yazı v4 ile v7 arasındaki farkı anlatıyor, gerçek bir örneği adım adım çözüyor ve C# ile SQL Server geliştiricilerini yakalayan iki bayt sırası tuzağını ele alıyor. Yazıdaki her şeyi tarayıcında çalışan GUID aracıyla deneyebilirsin: <a href="https://nesimapps.com/devtools/tr/guid/">https://nesimapps.com/devtools/tr/guid/</a> .</p>
+    
     <h2 id="s1">GUID aslında nedir</h2>
     <p>GUID ile UUID aynı şeydir: 128 bit, 8-4-4-4-12 gruplarında 32 onaltılık basamak olarak yazılır. Microsoft GUID der, standartlar UUID der. On üçüncü basamak sürümdür; dördüncü grubun ilk basamağı (8, 9, a veya b) ise varyantı gösterir. Bu birkaç bit, diğer bitlerin nasıl üretildiğini söyler.</p>
     <p>Çoğu kişinin bildiği v4&#x27;tür. Sürüm ve varyant bitleri dışında her şey rastgeledir: RFC 9562&#x27;nin 5.4 bölümünde anlatıldığı gibi toplam 122 rastgele bit. Microsoft, .NET&#x27;te Guid.NewGuid() çağrısının 122 bit entropili bir sürüm 4 UUID ürettiğini belgeliyor. v4 değeri hiçbir bilgi taşımaz. Ne zaman üretildiğini anlayamazsın ve bir saniye arayla üretilen iki değer birbiriyle tamamen ilgisiz görünür.</p>

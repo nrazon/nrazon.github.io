@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/play-console-active-devices-zero.webp" width="1200" height="630" alt="">
     <p class="lead">Se você lê os relatórios em massa de instalações do Google Play por conta própria e um painel de repente diz que um app tem 0 dispositivos ativos, olhe a data. O dia mais recente do arquivo costuma trazer zero na coluna Active Device Installs porque o Google ainda não o calculou. As instalações e desinstalações desse dia estão preenchidas, o que faz o zero parecer um dado real. Aqui conto o que vi e a regra que uso agora.</p>
+    
     <h2 id="s1">O que vi</h2>
     <p>Meu relatório semanal lê o arquivo de resumo de instalações de cada app. Vários apps mostraram de repente zero dispositivos ativos. No arquivo o dia anterior estava normal e o estranho era a última linha. Por exemplo, um app utilitário foi de 370 no dia anterior para 0 na última linha, um app de loteria de 2.710 para 0 e um jogo pequeno de 10 para 0. Nessa mesma última linha as instalações e desinstalações diárias não estavam vazias.</p>
     <p>Como meu relatório simplesmente pegava a última linha, mostrou zero. Os apps novos com poucos usuários pareciam os mais suspeitos, porque algumas instalações e um zero na mesma linha pareciam contraditórios.</p>

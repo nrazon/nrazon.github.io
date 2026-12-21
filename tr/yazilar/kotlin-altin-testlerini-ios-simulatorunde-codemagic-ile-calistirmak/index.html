@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/kotlin-golden-tests-ios-simulator-codemagic.webp" width="1200" height="630" alt="">
     <p class="lead">Birkaç hafta önce Snowlings&#x27;in Android ve iOS&#x27;ta aynı tohumdan aynı bölümü kurduğunu yazmıştım. O yazıda sabit değer testini &quot;eklenmesi gereken&quot; bir şey olarak anlatmıştım. Testi altı gün sonra ekledim ama uzun süre yalnızca JVM&#x27;de koştu. Bu yazı onu sonunda CI&#x27;da iOS simülatöründe çalıştırdığımda ne olduğunu ve yeşil sonucun neyi söyleyip neyi söylemediğini anlatıyor.</p>
+    
     <h2 id="s1">Ortak kodda duran iki test sınıfı</h2>
     <p>Testler commonTest içinde durur; yani aynı kaynak her hedef için derlenir. RngGoldenTest üç testten oluşur. Birincisi, sabit beş tohumun her birinden dört sayı çekip saklanan değerlerle karşılaştırır. İkincisi üretecin üstündeki yardımcıları sınar: 42 tohumundan sekiz nextInt(6) çağrısı, aynı tohumdan üç nextFloat değeri ve 7 tohumuyla 0&#x27;dan 9&#x27;a sayıların karıştırılması. Üçüncüsü seedOf(&quot;sort&quot;, 14, 0) ve seedOf(&quot;door&quot;, 2026, 1) çağrılarının hâlâ aynı iki Long değerini döndürdüğünü doğrular.</p>
     <p>Bu sınıftaki beklenen sayılar Kotlin kodunun kendisinden gelmedi. Dosyadaki bir yorum, değerlerin üretecin ayrı bir Python uygulamasıyla hesaplandığını söylüyor; yani test Kotlin&#x27;i kendi eski çıktısıyla değil, dışarıdaki bir referansla karşılaştırıyor.</p>

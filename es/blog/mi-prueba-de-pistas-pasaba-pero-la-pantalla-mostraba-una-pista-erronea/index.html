@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#game-design">#Diseño de juegos</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/hint-test-vs-screen.webp" width="1200" height="630" alt="">
     <p class="lead">Un jugador me avisó de que en algunos niveles de mi puzle de tirachinas la pista no recogía todos los sellos, aunque mis pruebas decían que todas las pistas estaban bien. Los dos tenían razón: la prueba comprobaba un disparo y la pantalla mostraba otro. Esta es la historia de ese desajuste en Slinglings 1.1.1, de su arreglo y de la única regla que saqué de ello.</p>
+    
     <h2 id="s1">El aviso</h2>
     <p>Slinglings es un puzle de física en el que se tira hacia atrás de un tirachinas y los planetas curvan el vuelo de un pequeño mensajero espacial. Cada nivel guarda una pista: un ángulo y una potencia que ganan el nivel. Un jugador usó el botón de pista en los niveles 1212 y 1218, disparó exactamente lo que mostraba la pista y no consiguió todos los sellos. Recoger todos los sellos es lo que da el resultado completo de tres estrellas, así que para ese jugador la pista había dejado de servir, sin avisar, para una partida perfecta.</p>
     <p>Mi primera reacción fue abrir las pruebas de auditoría, y estaban en verde. Incluso había escrito unos días antes que la pista permite sacar tres estrellas. Esa frase resultó ser falsa, y el motivo es la parte útil.</p>

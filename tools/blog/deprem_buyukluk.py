@@ -360,3 +360,81 @@ POST = {"tags": ["earthquake"],'id': 'earthquake-magnitude-vs-intensity',
                  'dos edifícios.'],
                 ['Por que um terremoto raso é sentido com mais força?',
                  'Porque o foco está mais perto da superfície: as ondas percorrem menos caminho e chegam com mais força.']]}}
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K2). Sekiller: tools/blog_figs/deprem_buyukluk.py
+POST["updated"] = "2026-12-22"
+_DEEPEN = {
+    "en": dict(
+        tldr="Magnitude is one number for the earthquake itself: how much energy it released at the source. Intensity is how strongly one particular place shook, so a single earthquake has one magnitude and many intensities.",
+        fig_energy=dict(img="energy.{lang}.webp", alt="Bar chart: relative energy released grows from 1 at magnitude 4 to 32, 1,000, 31,623 and 1,000,000 at magnitude 8", cap="Each step of one magnitude unit releases about 32 times more energy."),
+        table_energy=dict(head=["Magnitude difference", "Ground motion on a seismogram", "Energy released"],
+                          rows=[["0.5", "about 3 times", "about 6 times"], ["1.0", "10 times", "about 32 times"], ["2.0", "100 times", "1,000 times"], ["3.0", "1,000 times", "about 32,000 times"]],
+                          cap="How much bigger one earthquake is than another, by the difference in their magnitudes."),
+        fig_rings=dict(img="rings.{lang}.webp", alt="Diagram: concentric rings around an epicenter, with higher intensity numbers near the center and lower ones farther away, all for a single magnitude 6.0 earthquake", cap="One magnitude, different intensity at every distance (schematic)."),
+        table_mmi=dict(head=["Intensity (MMI)", "Usual name", "What people notice"],
+                       rows=[["I", "Not felt", "Recorded only by instruments"], ["II–III", "Weak", "Felt by a few people indoors; hanging objects may swing"], ["IV", "Light", "Felt by many indoors; dishes and windows rattle"],
+                             ["V", "Moderate", "Felt by nearly everyone; small objects move or fall"], ["VI", "Strong", "Felt by all; furniture shifts; light damage"],
+                             ["VII", "Very strong", "Little damage in well-built structures, considerable damage in poorly built ones"], ["VIII–IX", "Severe to violent", "Heavy damage, especially to poor construction; some buildings collapse"],
+                             ["X–XII", "Extreme", "Most masonry buildings destroyed; ground cracks; destruction total at XII"]],
+                       cap="Simplified Modified Mercalli (MMI) descriptions. Other scales (MSK, EMS-98) use similar Roman-numeral steps.", rowhead=True),
+        box="A real example: for the 6 February 2023 Kahramanmaraş earthquake, AFAD reported a moment magnitude of 7.7 and the USGS reported 7.8. Two agencies, two estimates for the same single event: both are magnitudes, and a difference of a tenth is normal. How strongly each city shook was a different thing, the intensity.",
+        faq=[["Can a smaller earthquake do more damage than a bigger one?", "Yes. A shallow earthquake close to a town with weak buildings can cause higher intensity there than a bigger but deeper or more distant one."],
+             ["Why do two agencies report different magnitudes for the same earthquake?", "Each uses its own stations and method, and early values are often revised. Differences are usually a few tenths, such as 7.7 and 7.8 for the 2023 Kahramanmaraş earthquake."]]),
+    "tr": dict(
+        tldr="Büyüklük, depremin kendisi için tek bir sayıdır: kaynakta ne kadar enerji açığa çıktığını söyler. Şiddet ise belirli bir yerin ne kadar sarsıldığını anlatır; yani tek bir depremin tek büyüklüğü, ama çok sayıda şiddeti olur.",
+        fig_energy=dict(img="energy.{lang}.webp", alt="Sütun grafiği: açığa çıkan göreli enerji büyüklük 4'te 1 iken 32, 1.000, 31.623 ve büyüklük 8'de 1.000.000'a çıkıyor", cap="Büyüklükte bir birim artış, yaklaşık 32 kat daha fazla enerji demektir."),
+        table_energy=dict(head=["Büyüklük farkı", "Sismografta yer hareketi", "Açığa çıkan enerji"],
+                          rows=[["0,5", "yaklaşık 3 kat", "yaklaşık 6 kat"], ["1,0", "10 kat", "yaklaşık 32 kat"], ["2,0", "100 kat", "1.000 kat"], ["3,0", "1.000 kat", "yaklaşık 32.000 kat"]],
+                          cap="İki deprem arasındaki büyüklük farkına göre, birinin ötekinden ne kadar büyük olduğu."),
+        fig_rings=dict(img="rings.{lang}.webp", alt="Şema: merkez üssünün etrafında halkalar; tek bir büyüklük 6,0 depremi için merkezde yüksek, uzaklaştıkça düşük şiddet değerleri", cap="Tek büyüklük, her uzaklıkta farklı şiddet (şematik)."),
+        table_mmi=dict(head=["Şiddet (MMI)", "Olağan adı", "İnsanlar ne fark eder"],
+                       rows=[["I", "Hissedilmez", "Yalnız aletler kaydeder"], ["II–III", "Zayıf", "İç mekânda birkaç kişi hisseder; asılı eşyalar sallanabilir"], ["IV", "Hafif", "İç mekânda çoğu kişi hisseder; tabaklar ve camlar titrer"],
+                             ["V", "Orta", "Hemen herkes hisseder; küçük eşyalar kayar ya da düşer"], ["VI", "Kuvvetli", "Herkes hisseder; mobilya kayar; hafif hasar"],
+                             ["VII", "Çok kuvvetli", "Sağlam yapılarda az, kötü yapılmış yapılarda önemli hasar"], ["VIII–IX", "Şiddetli, yıkıcı", "Özellikle zayıf yapılarda ağır hasar; bazı binalar yıkılır"],
+                             ["X–XII", "Aşırı", "Yığma yapıların çoğu yıkılır; zeminde yarıklar; XII'de tam yıkım"]],
+                       cap="Değiştirilmiş Mercalli (MMI) tanımlarının sadeleştirilmiş hâli. MSK ve EMS-98 gibi diğer ölçekler de benzer Romen rakamı basamakları kullanır.", rowhead=True),
+        box="Gerçek bir örnek: 6 Şubat 2023 Kahramanmaraş depreminde AFAD moment büyüklüğünü 7,7, USGS ise 7,8 olarak bildirdi. Aynı tek olay için iki kurum, iki tahmin: ikisi de büyüklüktür ve onda birlik fark normaldir. Her şehrin ne kadar şiddetli sarsıldığı ise başka bir şeydi: şiddet.",
+        faq=[["Küçük bir deprem, büyük bir depremden daha fazla hasar verebilir mi?", "Evet. Zayıf yapıların olduğu bir kente yakın sığ bir deprem, orada daha büyük ama daha derin ya da daha uzak bir depremden yüksek şiddet yaratabilir."],
+             ["İki kurum aynı deprem için neden farklı büyüklük bildirir?", "Her kurum kendi istasyonlarını ve yöntemini kullanır, ilk değerler de çoğu zaman düzeltilir. Fark genelde onda birler düzeyindedir; 2023 Kahramanmaraş depreminde 7,7 ve 7,8 gibi."]]),
+    "es": dict(
+        tldr="La magnitud es un único número para el propio sismo: cuánta energía liberó en su origen. La intensidad es cuánto se sacudió un lugar concreto, así que un solo sismo tiene una magnitud y muchas intensidades.",
+        fig_energy=dict(img="energy.{lang}.webp", alt="Gráfico de barras: la energía liberada relativa pasa de 1 en magnitud 4 a 32, 1.000, 31.623 y 1.000.000 en magnitud 8", cap="Cada paso de una unidad de magnitud libera unas 32 veces más energía."),
+        table_energy=dict(head=["Diferencia de magnitud", "Movimiento del suelo en el sismógrafo", "Energía liberada"],
+                          rows=[["0,5", "unas 3 veces", "unas 6 veces"], ["1,0", "10 veces", "unas 32 veces"], ["2,0", "100 veces", "1.000 veces"], ["3,0", "1.000 veces", "unas 32.000 veces"]],
+                          cap="Cuánto mayor es un sismo que otro según la diferencia entre sus magnitudes."),
+        fig_rings=dict(img="rings.{lang}.webp", alt="Esquema: anillos concéntricos alrededor de un epicentro, con intensidades altas cerca del centro y bajas lejos, para un único sismo de magnitud 6,0", cap="Una magnitud, una intensidad distinta a cada distancia (esquema)."),
+        table_mmi=dict(head=["Intensidad (MMI)", "Nombre habitual", "Qué notan las personas"],
+                       rows=[["I", "No se siente", "Solo la registran los instrumentos"], ["II–III", "Débil", "La sienten pocas personas en interiores; los objetos colgantes pueden oscilar"], ["IV", "Leve", "La sienten muchos en interiores; vajilla y ventanas vibran"],
+                             ["V", "Moderada", "La siente casi todo el mundo; objetos pequeños se mueven o caen"], ["VI", "Fuerte", "La sienten todos; los muebles se desplazan; daños leves"],
+                             ["VII", "Muy fuerte", "Poco daño en construcciones sólidas, daño considerable en las mal construidas"], ["VIII–IX", "Severa a violenta", "Daños graves, sobre todo en construcción deficiente; algunos edificios colapsan"],
+                             ["X–XII", "Extrema", "Se destruye la mayoría de las construcciones de mampostería; grietas en el suelo; destrucción total en XII"]],
+                       cap="Descripciones simplificadas de la escala de Mercalli modificada (MMI). Otras escalas (MSK, EMS-98) usan escalones parecidos en números romanos.", rowhead=True),
+        box="Un ejemplo real: en el terremoto de Kahramanmaraş del 6 de febrero de 2023, AFAD informó una magnitud de momento de 7,7 y el USGS de 7,8. Dos organismos, dos estimaciones del mismo evento: ambas son magnitudes y una diferencia de una décima es normal. Cuánto se sacudió cada ciudad era otra cosa: la intensidad.",
+        faq=[["¿Puede un sismo menor causar más daño que uno mayor?", "Sí. Un sismo superficial cercano a una ciudad con edificios débiles puede producir allí una intensidad mayor que otro más grande pero más profundo o lejano."],
+             ["¿Por qué dos organismos informan magnitudes distintas del mismo sismo?", "Cada uno usa sus propias estaciones y su método, y los primeros valores suelen revisarse. La diferencia suele ser de unas décimas, como 7,7 y 7,8 en el terremoto de Kahramanmaraş de 2023."]]),
+    "pt": dict(
+        tldr="A magnitude é um número único para o próprio terremoto: quanta energia ele liberou na origem. A intensidade é o quanto um lugar específico tremeu, então um único terremoto tem uma magnitude e muitas intensidades.",
+        fig_energy=dict(img="energy.{lang}.webp", alt="Gráfico de barras: a energia liberada relativa passa de 1 na magnitude 4 para 32, 1.000, 31.623 e 1.000.000 na magnitude 8", cap="Cada passo de uma unidade de magnitude libera cerca de 32 vezes mais energia."),
+        table_energy=dict(head=["Diferença de magnitude", "Movimento do solo no sismógrafo", "Energia liberada"],
+                          rows=[["0,5", "cerca de 3 vezes", "cerca de 6 vezes"], ["1,0", "10 vezes", "cerca de 32 vezes"], ["2,0", "100 vezes", "1.000 vezes"], ["3,0", "1.000 vezes", "cerca de 32.000 vezes"]],
+                          cap="Quanto um terremoto é maior que outro, pela diferença entre suas magnitudes."),
+        fig_rings=dict(img="rings.{lang}.webp", alt="Esquema: anéis concêntricos ao redor de um epicentro, com intensidades altas perto do centro e baixas mais longe, para um único terremoto de magnitude 6,0", cap="Uma magnitude, uma intensidade diferente a cada distância (esquema)."),
+        table_mmi=dict(head=["Intensidade (MMI)", "Nome usual", "O que as pessoas notam"],
+                       rows=[["I", "Não sentido", "Registrado só por instrumentos"], ["II–III", "Fraco", "Sentido por poucas pessoas em ambientes fechados; objetos pendurados podem balançar"], ["IV", "Leve", "Sentido por muitos em ambientes fechados; louças e janelas vibram"],
+                             ["V", "Moderado", "Sentido por quase todos; objetos pequenos se movem ou caem"], ["VI", "Forte", "Sentido por todos; móveis se deslocam; danos leves"],
+                             ["VII", "Muito forte", "Pouco dano em construções sólidas, dano considerável nas mal construídas"], ["VIII–IX", "Severo a violento", "Danos graves, sobretudo em construção ruim; alguns edifícios desabam"],
+                             ["X–XII", "Extremo", "A maioria das construções de alvenaria é destruída; rachaduras no solo; destruição total em XII"]],
+                       cap="Descrições simplificadas da escala de Mercalli modificada (MMI). Outras escalas (MSK, EMS-98) usam degraus parecidos em algarismos romanos.", rowhead=True),
+        box="Um exemplo real: no terremoto de Kahramanmaraş de 6 de fevereiro de 2023, a AFAD informou magnitude de momento 7,7 e o USGS informou 7,8. Dois órgãos, duas estimativas do mesmo evento: ambas são magnitudes e uma diferença de um décimo é normal. O quanto cada cidade tremeu era outra coisa: a intensidade.",
+        faq=[["Um terremoto menor pode causar mais dano que um maior?", "Sim. Um terremoto raso perto de uma cidade com construções fracas pode produzir ali uma intensidade maior do que outro maior, porém mais profundo ou distante."],
+             ["Por que dois órgãos informam magnitudes diferentes para o mesmo terremoto?", "Cada um usa suas próprias estações e seu método, e os primeiros valores costumam ser revistos. A diferença costuma ser de alguns décimos, como 7,7 e 7,8 no terremoto de Kahramanmaraş de 2023."]]),
+}
+for _l, _d in _DEEPEN.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[2]["fig"], _s[2]["table"] = _d["fig_energy"], _d["table_energy"]
+    _s[3]["fig"], _s[3]["table"] = _d["fig_rings"], _d["table_mmi"]
+    _s[5]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]

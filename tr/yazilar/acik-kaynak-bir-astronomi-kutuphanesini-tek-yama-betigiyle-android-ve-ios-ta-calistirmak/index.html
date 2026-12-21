@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#6A5ACD; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#astronomy">#Astronomi</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/astronomy-engine-multiplatform.webp" width="1200" height="630" alt="">
     <p class="lead">Burç ve Ay uygulamamız gerçek astronomiye ihtiyaç duyar: Ay nerede, evre ne zaman değişir, bir gezegen ne zaman geriye gidiyormuş gibi görünür. Bunun için açık kaynak bir motor kullanıyoruz ve Android&#x27;de çalışıyordu. Uygulamayı iPhone için Kotlin Multiplatform&#x27;a taşıyınca motor yanımıza gelmedi. Bu yazı, tek bir hesabı değiştirmeden onu iki platformda nasıl çalıştırdığımızı anlatıyor.</p>
+    
     <h2 id="s1">Sorun: yalnızca JVM&#x27;e özel bir paket</h2>
     <p>Motor bir Kotlin kütüphanesi olarak yayınlanıyor ve merkezi Maven deposundaki hazır sürüm yalnızca Java sanal makinesinde çalışıyor. Bu, Android&#x27;de sorun değil; ama iPhone için de derlenmesi gereken ortak kodda işe yaramıyor. Binlerce satırlık yörünge matematiğini yeniden yazmak da, her platformda farklı bir kütüphane çağırmak da istemedik; çünkü iki motor Ay evresi saatlerinde birbirinden azıcık farklı sonuç verebilir.</p>
     <h2 id="s2">Paketi değil kaynağı kullan</h2>

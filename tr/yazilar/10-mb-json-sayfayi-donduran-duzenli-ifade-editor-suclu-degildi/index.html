@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/json-editor-freeze-regex-culprit.webp" width="1200" height="630" alt="">
     <p class="lead">Tarayıcıda çalışan JSON biçimlendiricim 10 MB&#x27;lık bir dosyada gözle görülür şekilde donuyordu ve suçlunun kod editörü bileşeni olduğundan emindim. Değildi. Asıl neden zararsız görünen tek bir düzenli ifadeydi. Bu yazı ölçüm hikâyesi, çözüm ve çıkardığım kural. Sonucu kendin görmek istersen bu yazıdaki aracı <a href="https://nesimapps.com/devtools/tr/json/">https://nesimapps.com/devtools/tr/json/</a> adresinden deneyebilirsin.</p>
+    
     <h2 id="s1">Belirti</h2>
     <p>Araç tamamen tarayıcıda çalışır. JSON dosyasını yapıştırır ya da açarsın, ayrıştırılıp biçimlendirilir ve sonuç bir editörde görünür. Küçük dosyalarda anında olur. 10 MB civarı bir dosyada iş bittikten sonra sayfa bir süre yanıt vermiyordu ve bu takılma bozuk hissettirecek kadar uzundu.</p>
     <p>Ayrıştırma bir worker&#x27;da çalışır, yani sayfayı kilitleyemez. Bu zaten ayrıştırıcıdan uzağı gösteriyordu. Donma, sonuç arayüze verilirken yaşanıyordu.</p>

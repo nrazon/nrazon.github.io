@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF5C7A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#health">#Salud</a></p>
     <img class="cover" src="/blog/covers/flash-strength-multi-phone-testing.webp" width="1200" height="630" alt="">
     <p class="lead">Una app de cámara que funciona en tu propio móvil te dice muy poco. Cuando la señal viene de una yema iluminada por el flash, pequeñas diferencias de hardware deciden si la app funciona o no. Este artículo cuenta lo que aprendí probando una misma app en tres móviles de la familia, qué funciones de flash de Android usé y una rutina que puedes reutilizar con cualquier app de cámara. La app es una herramienta de bienestar que no es un dispositivo médico, así que aquí no hay nada sobre diagnóstico.</p>
+    
     <h2 id="s1">Por qué importa el nivel del flash</h2>
     <p>En una app de dedo sobre la cámara, el flash es la fuente de luz. La cámara ve la luz que ha atravesado la yema, y los cambios diminutos de esa luz son la señal. Si la luz es muy tenue, la imagen sale oscura y con ruido. Si es demasiado fuerte, la imagen se satura, los valores llegan al tope y los cambios pequeños desaparecen.</p>
     <p>También hay un lado humano. En las pruebas de mi prototipo, la potencia máxima del flash resultaba incómoda para el dedo, e incluso un nivel bajo calienta si el dedo se queda mucho tiempo sobre el flash. Por eso la respuesta correcta es el nivel más bajo que aún da una imagen utilizable, no el más brillante.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/crash-one-user-when-not-to-release.webp" width="1200" height="630" alt="">
     <p class="lead">Um relatório de falha que se repete parece urgente. Este veio de um dos meus apps pequenos, um tocador de hinos, e tudo partiu de um único celular. Depois de olhar, decidi não lançar nada. Eis o raciocínio, inclusive o que me faria mudar de ideia.</p>
+    
     <h2 id="s1">O que diziam os relatórios</h2>
     <p>A mensagem era &quot;Context.startForegroundService() did not then call Service.startForeground()&quot;. Eram cinco falhas e dois ANRs, um único Samsung Galaxy com Android 11, com o app em segundo plano. O serviço é um MediaSessionService do Media3 que toca o áudio com uma notificação.</p>
     <p>Os dois ANRs não eram problemas separados. Eram o próprio tratador do coletor de falhas segurando a thread principal enquanto o app caía.</p>

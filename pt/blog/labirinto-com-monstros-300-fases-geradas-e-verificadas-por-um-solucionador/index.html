@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#C8553A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/grumblings-300-levels-solver-gate.webp" width="1200" height="630" alt="">
     <p class="lead">Grumblings é um labirinto por turnos em que monstros mal-humorados perseguem você, e todas as suas 300 fases foram geradas em um computador e só aceitas se um solucionador encontrasse uma saída. Este artigo trata do que fica entre as regras e o arquivo publicado: por que uma busca em largura simples basta, como o solucionador funciona como portão, de onde vêm os limites das estrelas e como as mesmas regras rodam em JavaScript na demo do site sem se afastar do aplicativo.</p>
+    
     <h2 id="s1">As regras, com exatidão</h2>
     <p>O herói dá um passo em uma das quatro direções, ou espera. Depois cada monstro se move um passo, e em seguida cada monstro se move mais um passo. Com dois monstros a ordem é o monstro A, o B, o A e o B. Cada monstro tem um eixo preferido, primeiro horizontal ou primeiro vertical. Ele avança uma casa em direção ao herói por esse eixo. Se esse passo estiver bloqueado, tenta o outro eixo. Se este também estiver bloqueado, fica onde está. Um passo bloqueado significa uma parede ou uma casa ocupada por outro monstro.</p>
     <p>Você é pego no instante em que qualquer monstro entra na sua casa, e os passos de monstro que faltavam são ignorados. Se o seu próprio movimento chega à saída, você vence ali mesmo e os monstros não se movem. Um movimento contra uma parede ou para fora do tabuleiro não é permitido e não conta como turno.</p>

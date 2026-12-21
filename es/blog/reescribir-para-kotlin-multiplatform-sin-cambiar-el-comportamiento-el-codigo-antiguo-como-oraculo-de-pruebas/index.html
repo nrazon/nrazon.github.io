@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/rewrite-parity-oracle.webp" width="1200" height="630" alt="">
     <p class="lead">Pasé dos pequeñas aplicaciones de lectura RSS y una aplicación del espacio a Kotlin Multiplatform para que también funcionaran en iOS. Eso significaba reescribir código que dependía de clases de Android y de Java. No quería que ningún usuario actual notara la diferencia, así que dejé la implementación antigua en las fuentes de pruebas y la hice discutir con la nueva. Así fue.</p>
+    
     <h2 id="s1">Qué hubo que reescribir</h2>
     <p>El código común de Kotlin no puede llamar a clases de Android ni de Java, y iOS no tiene ninguna de ellas. El analizador RSS usaba XmlPullParser, la limpieza de texto usaba HtmlCompat, las fechas pasaban por SimpleDateFormat y la aplicación del espacio barajaba sus tarjetas diarias con java.util.Random. Las cuatro cosas tenían que convertirse en Kotlin plano que compile en ambas plataformas.</p>
     <p>Una reescritura así es el lugar clásico para introducir cambios silenciosos: un título que pierde un acento, una fecha que se desplaza una hora, una lista en otro orden. Nada de eso provoca un cierre inesperado, así que nadie lo nota hasta que un usuario escribe una reseña.</p>

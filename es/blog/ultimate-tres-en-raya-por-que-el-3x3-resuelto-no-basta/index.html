@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4CC9C0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#game-design">#Diseño de juegos</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/ultimate-ttt-not-solved.webp" width="1200" height="630" alt="">
     <p class="lead">El tres en raya normal es un empate resuelto, así que resulta tentador pensar que una versión con nueve tableros es solo nueve veces más trabajo. No lo es. La regla extra que une los tableros cambia por completo el carácter del juego y hace mucho más difícil construir un rival de ordenador. Aquí cuento cómo funciona, qué tan grande es de verdad y qué hicimos en nuestra propia aplicación.</p>
+    
     <h2 id="s1">Qué significa «resuelto» en el juego pequeño</h2>
     <p>Un juego está resuelto cuando se conoce el resultado con juego perfecto de ambos lados. En el 3x3 ese resultado es un empate. Solo hay 5.478 posiciones distintas que pueden aparecer en el tablero si se juega desde la cuadrícula vacía y se para al haber ganador o tablero lleno. Volví a comprobar esa cifra con un guion corto antes de escribir esto, y coincide.</p>
     <p>Un programa puede mirar todas esas posiciones en un parpadeo. Por eso un rival perfecto para el juego pequeño es fácil: prueba todas las continuaciones y supone que tú siempre encuentras tu mejor respuesta. Nada de esto se traslada solo al juego grande, y entender por qué es lo primero.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/gravity-slingshot-puzzle-solver-and-reliable-hints.webp" width="1200" height="630" alt="">
     <p class="lead">Em um quebra-cabeça de gravidade, o jogador puxa o estilingue e os planetas curvam o voo. Uma única fase impossível, ou uma dica que aponta um pouco errado, e o jogador perde a confiança no jogo. Foi assim que construí um resolvedor, um gerador de fases e uma auditoria de dicas para Slinglings, com os números reais do código e dos testes.</p>
+    
     <h2 id="s1">Um único passo de física, usado em todo lugar</h2>
     <p>Tudo se apoia em uma regra: o jogo nunca pode contradizer a si mesmo. A cada passo, a atração de todos os planetas é somada à velocidade do mensageiro e depois ele avança com essa velocidade. O passo é fixo, de 1/120 de segundo, então um voo é uma lista de passos pequenos idênticos e a mesma entrada sempre desenha o mesmo caminho. O voo é cortado após 960 passos, ou seja, 8 segundos.</p>
     <ul><li>Atualização: vx += ax * DT, depois x += vx * DT, com DT = 1/120 s.</li><li>Atração: G * massa / (distância ao quadrado + 3 ao quadrado) elevado a 1,5, vezes a diferença até o planeta. O 3 somado evita que a atração dispare a curta distância.</li><li>Limite: 960 passos = 8 segundos; depois o voo conta como tempo esgotado.</li></ul>

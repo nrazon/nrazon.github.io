@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#FF5C7A; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#health">#Salud</a></p>
     <img class="cover" src="/blog/covers/camera-pulse-signal.webp" width="1200" height="630" alt="">
     <p class="lead">Pulselings estima el pulso en reposo a partir del color de la yema de un dedo iluminada por el flash del móvil. La señal es diminuta y los modos de fallo son muchos, así que la mayor parte del trabajo no consiste en encontrar los latidos, sino en decidir cuándo no fiarse de ellos. Este texto recorre el proceso de la aplicación con las cifras del código. Es una nota de ingeniería, no una afirmación médica: la aplicación no es un dispositivo médico.</p>
+    
     <h2 id="s1">La señal en bruto</h2>
     <p>Cada fotograma de la cámara se reduce al valor rojo medio de la imagen. Con el flash atravesando la yema del dedo, este número sube y baja muy ligeramente con cada latido, porque el volumen de sangre cambia cuánta luz se absorbe. Más sangre significa que llega menos rojo al sensor, así que la onda útil está al revés: el código la invierte al final del filtro y los latidos pasan a ser picos.</p>
     <p>Los fotogramas no llegan a ritmo uniforme y, en algunos móviles, la frecuencia cambia durante la medición. Por eso el primer paso es remuestrear las muestras irregulares en una rejilla fija de 30 Hz con interpolación lineal. Todo lo que sigue puede suponer muestras equiespaciadas.</p>

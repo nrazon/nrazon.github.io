@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/blender-code-mascot.webp" width="1200" height="630" alt="">
     <p class="lead">Soy desarrollador, no artista 3D. Nunca he esculpido un personaje con el ratón. Aun así, los compañeros del juego de caminar que estoy preparando son pequeñas criaturas como juguetes de arcilla renderizadas en 3D. Se construyen por completo con scripts de Python que Blender ejecuta desde la línea de órdenes, y lo digo claramente: escribí esos scripts con ayuda de un asistente de inteligencia artificial. Así funciona el proceso y esto aprendí.</p>
+    
     <h2 id="s1">La idea: describir el personaje con código</h2>
     <p>Blender puede ejecutar un archivo de Python sin abrir su ventana. Dentro de ese archivo, el módulo bpy puede hacer lo que yo haría a mano: crear formas, darles materiales, colocar luces y cámara y generar una imagen.</p>
     <p>Así un personaje se convierte en una función. Una llamada hace el cuerpo, la siguiente la barriga, luego los ojos, las orejas y los pies, cada uno con posición, tamaño y color. Nada queda guardado en un archivo de proyecto que solo yo pudiera abrir y entender. Si una criatura necesita ojos más grandes, cambia un número y el script vuelve a generar todos los fotogramas.</p>

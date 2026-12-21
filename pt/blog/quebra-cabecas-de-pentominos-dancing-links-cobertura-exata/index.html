@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#12A594; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#generation">#Geração de níveis</a></p>
     <img class="cover" src="/blog/covers/pentomino-dlx.webp" width="1200" height="630" alt="">
     <p class="lead">Como criar níveis de pentominós que com certeza têm solução? As peças são colocadas lado a lado para formar o contorno, de modo que a resposta existe por construção; depois a figura é tratada como um problema de cobertura exata e percorrida com o Algoritmo X e os Dancing Links de Donald Knuth. É assim que o Pentolings cria e verifica seus 150 níveis de Encaixar e encontra as dicas, e aqui mostramos com um exemplo minúsculo.</p>
+    
     <h2 id="s1">Um quebra-cabeça de pentominós é um problema de cobertura exata</h2>
     <p>Veja um nível como uma lista de regras. Cada peça precisa ser usada exatamente uma vez. Cada quadrado da forma precisa ser coberto exatamente uma vez. Nada pode se sobrepor e nada pode sobrar. Um problema feito de regras assim se chama problema de cobertura exata, e muitos quebra-cabeças acabam sendo exatamente isso, do sudoku ao planejamento de horários.</p>
     <p>Para que um computador o resolva, escrevemos o problema como uma tabela. Cada coluna é uma regra: uma coluna para cada peça e uma coluna para cada quadrado da forma. Cada linha é uma jogada possível: uma peça específica, girada de um jeito específico e colocada em um lugar específico. A linha marca as colunas que cumpre: a coluna da própria peça e os cinco quadrados que ela cobriria. O quebra-cabeça está resolvido quando você escolhe linhas de modo que cada coluna seja marcada exatamente uma vez.</p>

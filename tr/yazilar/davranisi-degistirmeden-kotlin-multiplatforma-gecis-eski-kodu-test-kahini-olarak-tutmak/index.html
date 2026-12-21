@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/rewrite-parity-oracle.webp" width="1200" height="630" alt="">
     <p class="lead">İki küçük RSS okuyucu uygulamayı ve bir uzay uygulamasını iOS&#x27;ta da çalışsın diye Kotlin Multiplatform&#x27;a taşıdım. Bu, Android ve Java sınıflarına yaslanan kodu yeniden yazmak demekti. Mevcut hiçbir kullanıcının bir fark görmesini istemedim; bu yüzden eski uygulamayı test kaynaklarında tuttum ve yenisiyle tartıştırdım. Süreç şöyle işledi.</p>
+    
     <h2 id="s1">Neyin yeniden yazılması gerekti</h2>
     <p>Ortak Kotlin kodu Android ya da Java sınıflarını çağıramaz, iOS&#x27;ta da bunların hiçbiri yoktur. RSS ayrıştırıcısı XmlPullParser, metin temizliği HtmlCompat kullanıyordu, tarihler SimpleDateFormat&#x27;tan geçiyordu ve uzay uygulaması günlük kartlarını java.util.Random ile karıştırıyordu. Dördü de iki platformda derlenen düz Kotlin&#x27;e dönüşmek zorundaydı.</p>
     <p>Böyle bir yeniden yazım sessiz değişikliklerin klasik yeridir: aksanını kaybeden bir başlık, bir saat kayan bir tarih, farklı sırada gelen bir liste. Bunların hiçbiri çökme yaratmaz, bu yüzden bir kullanıcı yorum yazana kadar kimse fark etmez.</p>

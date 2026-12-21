@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/json-editor-freeze-regex-culprit.webp" width="1200" height="630" alt="">
     <p class="lead">Meu formatador de JSON no navegador travava de forma perceptível com um arquivo de 10 MB, e eu tinha certeza de que a culpa era do componente do editor de código. Não era. A causa real era uma única expressão regular de aparência inofensiva. Este artigo conta como medi, a correção e a regra que tirei disso. Se quiser ver o resultado, você pode experimentar a ferramenta deste artigo em <a href="https://nesimapps.com/devtools/pt/json/">https://nesimapps.com/devtools/pt/json/</a> .</p>
+    
     <h2 id="s1">O sintoma</h2>
     <p>A ferramenta funciona inteiramente no navegador. Você cola ou abre um arquivo JSON, ele é analisado e formatado, e o resultado aparece em um editor. Com arquivos pequenos é instantâneo. Com um arquivo de cerca de 10 MB a página deixava de responder por um momento depois de o trabalho terminar, e a pausa era longa o bastante para parecer quebrada.</p>
     <p>A análise roda em um worker, então não pode bloquear a página. Isso já apontava para longe do analisador. O travamento acontecia quando o resultado era entregue à interface.</p>

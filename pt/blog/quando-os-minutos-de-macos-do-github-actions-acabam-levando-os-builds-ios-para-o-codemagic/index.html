@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/github-actions-macos-minutes-to-codemagic.webp" width="1200" height="630" alt="">
     <p class="lead">Compilo meus apps de iOS a partir de um notebook com Windows, então cada build roda em um Mac alugado. Por um tempo esse Mac veio do GitHub Actions. Depois o crédito gratuito chegou perto do fim e passei o trabalho novo para o Codemagic. Aqui estão os números reais, as diferenças entre os dois fluxos e os hábitos que evitam ficar sem minutos.</p>
+    
     <h2 id="s1">Por que a cota importa: um minuto não é um minuto</h2>
     <p>No GitHub Actions o que é gratuito é dinheiro, não minutos. Segundo a documentação de cobrança do GitHub, o plano Free inclui 12 USD de computação por mês para repositórios privados, e um runner de macOS custa 0,062 USD por minuto. Um runner Linux de 2 núcleos custa 0,006 USD, então um minuto de macOS é cerca de dez vezes mais caro. O GitHub também arredonda cada job para o minuto inteiro.</p>
     <p>Conta simples: 12 dividido por 0,062 dá cerca de 193 minutos de macOS por mês. Meu primeiro dia completo de testes gastou 54 deles, ou seja, 3,35 USD. Em 14 de novembro o crédito estava perto de 90 por cento usado e decidi que os apps novos seriam compilados em outro lugar.</p>

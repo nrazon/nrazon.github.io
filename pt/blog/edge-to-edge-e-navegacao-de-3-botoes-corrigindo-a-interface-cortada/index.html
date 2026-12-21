@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/edge-to-edge-three-button-navigation-clipped-ui.webp" width="1200" height="630" alt="">
     <p class="lead">Quando o seu app mira o SDK 35, o sistema o desenha atrás da barra de status e da barra de navegação. Com gestos, quase sempre parece bem. Em um celular com três botões, a última linha pode ficar sob a barra ou uma linha inferior pode sumir. Aqui estão três bugs reais dos meus próprios apps, a correção de cada um e a rotina de testes que uso agora.</p>
+    
     <h2 id="s1">O que o edge-to-edge mudou</h2>
     <p>A documentação do Android diz que o edge-to-edge é obrigatório quando o app mira o SDK 35 e roda no Android 15 ou superior. A janela ocupa a tela inteira e é desenhada atrás das barras do sistema. Em versões anteriores do Android, você obtém o mesmo visual chamando enableEdgeToEdge() na activity. Meus apps miram o SDK 36, então em um celular atual isso não é opcional.</p>
     <ul><li>O sistema não move o seu conteúdo. Seu layout precisa ler os insets, as áreas cobertas pela interface do sistema, e reservar o próprio espaço.</li><li>Com enableEdgeToEdge() a barra de gestos é transparente, mas a barra de três botões recebe por padrão uma camada translúcida.</li><li>Assim, a mesma tela pode ficar certa com gestos e errada com três botões: uma barra de verdade fica por cima da sua última linha.</li></ul>

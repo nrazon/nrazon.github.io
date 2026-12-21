@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#F2C14E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/beamies-solver-difficulty-curve.webp" width="1200" height="630" alt="">
     <p class="lead">Nadie dibujó a mano los 400 niveles de Beamies. Un solucionador mide lo difícil que es cada uno, una escalada los endurece y una prueba reproduce cada solución guardada antes de publicar el juego. Este artículo sigue esa cadena: por qué mis primeros niveles eran demasiado fáciles, qué significa aquí un movimiento, cómo dos solucionadores distintos hacen dos trabajos distintos y en qué se queda corto el paquete terminado frente a su propio plan.</p>
+    
     <h2 id="s1">Demasiado simple, y las cifras coincidían</h2>
     <p>Beamies es un puzle en el que deslizas una puerta de teletransporte por un tablero y ella lleva a casa a los alienígenas de su mismo color. La puerta avanza una casilla cada vez. Solo puede pasar sobre alienígenas de su color; otros colores, otras puertas y las paredes la bloquean, y desaparece cuando se llena su capacidad. Cuando se va el último alienígena, el nivel termina. Mi primer generador colocaba las piezas al azar, resolvía el resultado y se quedaba con lo mejor de muchos intentos.</p>
     <p>Funcionó, y jugué hasta el nivel 334. Mi veredicto fue que estaba bien pero era demasiado fácil, de esos juegos que un jugador normal termina en unas pocas horas. Las cifras coincidían. El mínimo de arrastres necesarios para terminar un nivel, que el juego llama par, estaba casi siempre entre 4 y 10, y el solucionador lo resolvía expandiendo solo de 7 a 40 estados. Añadir más puertas no subía el par. Elegir lo mejor entre muchas disposiciones al azar no crea profundidad. Solo elige lo mejor de lo superficial.</p>

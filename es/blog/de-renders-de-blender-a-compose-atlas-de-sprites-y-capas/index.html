@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#compose">#Jetpack Compose</a><a href="/es/blog/#game-design">#Diseño de juegos</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/sprite-atlas-layered-scene.webp" width="1200" height="630" alt="">
     <p class="lead">El juego de caminar que estoy haciendo parece tridimensional, pero solo dibuja imágenes planas. Blender genera las piezas, un script de Python las empaqueta y Compose las junta. Este es el camino de un render a un fotograma en pantalla, con las cifras que lo condicionaron.</p>
+    
     <h2 id="s1">Dos carpetas con reglas distintas</h2>
     <p>Los renders originales quedan fuera de git. Hoy esa carpeta son casi cuatrocientos megabytes de archivos PNG y puede volver a generarse con los scripts de Blender. La carpeta que viaja con la app sí está en el repositorio: unos veintiún megabytes en menos de quinientos archivos.</p>
     <p>Un único script de Python las conecta. Borra la carpeta de salida y la reconstruye desde los renders, lo que la mantiene honesta: nada permanece en la app si ya no tiene origen. El precio es que una pasada completa dura unos veinte minutos en mi ordenador, así que si se interrumpe hay que recuperar la carpeta desde git.</p>

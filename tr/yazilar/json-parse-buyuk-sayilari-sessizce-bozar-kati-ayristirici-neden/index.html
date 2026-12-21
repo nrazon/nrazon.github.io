@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#tools">#Araçlar ve hesaplayıcılar</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/json-parse-big-numbers-strict-parser.webp" width="1200" height="630" alt="">
     <p class="lead">Uzun bir kimlik içeren JSON belgesini bir biçimlendiriciye yapıştırıyorsun ve kimlik hiçbir uyarı olmadan değişmiş olarak geri geliyor. Suçlu biçimlendirici değil, JSON.parse&#x27;ın kendisi. Küçük geliştirici araç çantam için JSON aracını yaparken bundan kaçınmak için kendi katı ayrıştırıcımı yazdım. Okurken sonucu <a href="https://nesimapps.com/devtools/tr/json/">https://nesimapps.com/devtools/tr/json/</a> adresinden deneyebilirsin.</p>
+    
     <h2 id="s1">JSON.parse uzun bir sayıya ne yapar</h2>
     <p>JSON metninde sayılar için boyut sınırı yoktur, ama JavaScript her JSON sayısını 64 bitlik kayan noktalı bir değere okur. Bu tür tam sayıları ancak 9007199254740991 (Number.MAX_SAFE_INTEGER) değerine kadar birebir tutar. Bunun üstünde komşu tam sayılar aynı değerde birleşmeye başlar.</p>
     <p>Node 22&#x27;de ölçtüm. JSON.parse(&#x27;12345678901234567890&#x27;) sonucu 12345678901234567000 oluyor. JSON.stringify ile geri yazınca aynı yanlış sayı çıkıyor. Bir örnek daha: 9007199254740993, 9007199254740992 olarak geri geliyor. Hiçbir şey hata vermez. Program farklı bir değerle devam eder.</p>

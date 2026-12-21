@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#ads">#Anuncios</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/ump-consent-offline-retry.webp" width="1200" height="630" alt="">
     <p class="lead">Cuando una app de Android se abre por primera vez sin internet, la solicitud de consentimiento de Google UMP falla, no se obtiene el consentimiento y el SDK de anuncios no arranca durante toda esa sesión. No hay cierre inesperado ni un error que se note; simplemente los anuncios nunca aparecen. Lo encontré en uno de mis juegos el 29 de noviembre de 2026, lo arreglé con un pequeño patrón de reintento y después lo convertí en una regla de mi script de auditoría previo a cada versión.</p>
+    
     <h2 id="s1">Qué falla exactamente</h2>
     <p>Mi capa de anuncios sigue el orden que recomienda Google. Primero la app pide a la Plataforma de Mensajes de Usuario (UMP) la información de consentimiento actual. Si hace falta un formulario, se muestra. Solo cuando la biblioteca indica que se pueden solicitar anuncios, la app inicializa el SDK de anuncios y empieza a cargar contenido.</p>
     <p>Ese orden tiene una dependencia oculta: el primer paso necesita red. Si el primer arranque ocurre sin conexión, la actualización de la información de consentimiento falla. El método que responde a “¿puedo solicitar anuncios?” sigue devolviendo falso, así que el SDK de anuncios no se inicia en esa sesión. Cada llamada posterior que quiere un anuncio vuelve a encontrar que no hay nada listo.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/store-screenshots-without-a-phone.webp" width="1200" height="630" alt="">
     <p class="lead">Mis apps de iPhone comparten sus pantallas con las versiones de Android, escritas una sola vez en Compose. App Store Connect pide capturas de 1206x2622 píxeles, y yo trabajo en un portátil con Windows, sin un iPhone libre para esto y con una cantidad limitada de minutos de compilación en la nube que prefiero gastar en compilaciones de verdad. Así que dejo que las pruebas unitarias dibujen las pantallas. Así funciona, qué se rompió y qué son realmente estas imágenes.</p>
+    
     <h2 id="s1">La idea: que una prueba unitaria dibuje la pantalla</h2>
     <p>Robolectric ejecuta código Android en la JVM de escritorio y, con el modo gráfico nativo, puede dibujar Compose en un mapa de bits real. Roborazzi guarda ese mapa de bits como PNG. Así, una captura se convierte en una prueba: preparo la pantalla, hago clic hasta el estado que quiero, capturo el nodo raíz y listo. Sin emulador, sin teléfono, sin servicio de compilación.</p>
     <p>Un solo calificador fija el tamaño: w402dp-h874dp-xxhdpi. Es una pantalla de 402 por 874 dp con tres píxeles por dp, lo que da exactamente 1206x2622 píxeles, el tamaño que pide App Store Connect. Comprobé los archivos de salida en lugar de fiarme de la aritmética.</p>

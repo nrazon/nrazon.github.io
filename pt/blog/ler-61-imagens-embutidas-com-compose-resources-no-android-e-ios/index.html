@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3A5BC7; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#compose">#Jetpack Compose</a><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/compose-resources-61-embedded-images.webp" width="1200" height="630" alt="">
     <p class="lead">Meu app do espaço vem com 61 imagens selecionadas dentro do aplicativo, então funciona sem rede. Em um projeto Kotlin Multiplatform, o mesmo código precisa carregá-las no Android e no iOS. Este artigo mostra as três peças que fazem isso funcionar: o Compose Resources para ler os bytes, uma função expect e actual para transformar bytes em imagem e um cache minúsculo que impede a tela de decodificar a mesma imagem duas vezes.</p>
+    
     <h2 id="s1">Por que as imagens ficam na pasta files</h2>
     <p>O Compose Resources tem um lugar especial para imagens, a pasta drawable, com tratamento automático de densidade e tema. As minhas imagens são diferentes. São fotografias de tamanho fixo, escolhidas uma a uma, e quero que os bytes originais do JPEG fiquem intactos. Por isso ficam na pasta files dos recursos compartilhados, como arquivos nomeados com o identificador do cartão, por exemplo k001.jpg, e são lidas como qualquer outro arquivo.</p>
     <p>Tudo o que está nessa pasta é empacotado no app Android e no pacote iOS pela mesma configuração do Gradle, então escrevo o código de carregamento uma só vez. As 61 imagens ocupam cerca de cinco megabytes no total e medem aproximadamente de 640 a 1.000 pixels no lado maior. Elas não são redimensionadas na compilação para telas diferentes, o que é aceitável para um cartão exibido num tamanho parecido em todo lugar.</p>

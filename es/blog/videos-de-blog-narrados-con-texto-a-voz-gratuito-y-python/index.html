@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/narrated-videos-tts-python.webp" width="1200" height="630" alt="">
     <p class="lead">Convierto cada artículo del blog en un vídeo narrado de YouTube con un solo script: una voz de texto a voz gratuita lee el artículo, Python dibuja un diagrama para cada sección y ffmpeg lo junta todo. Sin cámara, sin micrófono, sin programa de edición. Esta entrada explica el proceso, la trampa de la pronunciación que más tiempo me llevó y las decisiones que mantienen los vídeos honestos.</p>
+    
     <h2 id="s1">El proceso en un párrafo</h2>
     <p>El script carga el artículo desde el mismo archivo que genera la página del blog. Para cada frase crea un archivo de voz con el servicio gratuito de voz neuronal de Microsoft al que se accede mediante un paquete de Python, luego dibuja un fotograma con el diagrama de la sección y el subtítulo actual con Pillow, y por último ffmpeg une fotogramas y audio en un vídeo de 1920 por 1080 a 30 fotogramas por segundo. Una segunda función hace la miniatura de 1280 por 720.</p>
     <h2 id="s2">Una voz, un idioma</h2>

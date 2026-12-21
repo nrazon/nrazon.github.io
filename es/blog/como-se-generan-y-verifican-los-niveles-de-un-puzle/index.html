@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/how-puzzle-levels-are-generated.webp" width="1200" height="630" alt="">
     <p class="lead">Dibujar a mano un juego de puzles de 300 o 400 niveles llevaría meses, y un solo nivel imposible de resolver rompe la confianza del jugador. Dejamos que el ordenador construya los niveles y después demostramos que cada uno se puede resolver. Así funciona en nuestros propios juegos.</p>
+    
     <h2 id="s1">Dos programas: un generador y un solucionador</h2>
     <p>Casi todo puzle generado necesita dos piezas de código. El generador propone un nivel: una disposición de muros, piezas o pistas. El solucionador juega el nivel por sí solo e informa de si se puede terminar, en cuántos movimientos y, a veces, de cuántas maneras distintas.</p>
     <p>El más importante de los dos es el solucionador. El generador puede ser descuidado, porque todo lo que produce se comprueba. Un nivel solo entra en el juego si el solucionador confirma que funciona. En varios de nuestros juegos el solucionador es una simple búsqueda en anchura sobre todas las posiciones que puede alcanzar el puzle, lenta en un puzle grande pero exacta en un tablero pequeño.</p>

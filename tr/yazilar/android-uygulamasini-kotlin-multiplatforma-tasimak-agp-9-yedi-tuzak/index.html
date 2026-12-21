@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#compose">#Jetpack Compose</a></p>
     <img class="cover" src="/blog/covers/kmp_agp9_traps.webp" width="1200" height="630" alt="">
     <p class="lead">Küçük bir Compose oyununu iPhone&#x27;da da çalışsın diye Kotlin Multiplatform&#x27;a taşıdım. Kotlin kısmı kolaydı, derleme düzeni değildi. Android Gradle Plugin 9 ve Compose Multiplatform ile karşılaştığım yedi tuzak, karşılaştığım sırayla, ve başka hiçbir şeyin değişmediğini söyleyen kontroller.</p>
+    
     <h2 id="s1">1. Uygulama eklentisi ve çok platformlu eklenti artık aynı modülde durmuyor</h2>
     <p>Android Gradle Plugin 9 ile Kotlin Multiplatform eklentisi, Android uygulama eklentisini de kullanan bir modüle uygulanamıyor. Ortak kodun, çok platformlu yeni Android kütüphane eklentisini kullanan kendi kütüphane modülüne ihtiyacı var. Uygulama modülü normal bir Android uygulaması olarak kalıyor ve ona bağlanıyor. Kotlin geçiş kılavuzu ayrıca yeni bir Gradle, 9.1 ya da üstü istiyor.</p>
     <h2 id="s2">2. Sessizce çalışmayı bırakan birim testleri</h2>

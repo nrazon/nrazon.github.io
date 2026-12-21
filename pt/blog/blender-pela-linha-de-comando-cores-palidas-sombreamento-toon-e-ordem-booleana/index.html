@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#game-design">#Design de jogos</a></p>
     <img class="cover" src="/blog/covers/blender-command-line-traps.webp" width="1200" height="630" alt="">
     <p class="lead">Faço a arte dos meus jogos com scripts do Blender que rodam sem abrir o programa. É rápido e repetível, mas algumas coisas se comportam diferente da tela que você vê ao trabalhar à mão. Estas são as armadilhas em que caí, com as correções que já estão nos meus scripts: cores desbotadas, uma aparência toon montada com nós, um booleano que ignora a ordem e o hábito de guardar os conjuntos de sprites em versões.</p>
+    
     <h2 id="s1">A configuração: um script, execução em segundo plano, um PNG</h2>
     <p>O Blender 5.3 roda pela linha de comando em modo de segundo plano com um script, então um único comando monta toda a cena e a renderiza. Cada script parte das configurações de fábrica com uma cena vazia, de modo que nada de uma sessão anterior vaza. Na minha máquina, um PNG transparente de 768 pixels de uma única peça leva cerca de sete segundos com o rastreador de caminhos por CPU, o que torna prático renderizar de novo um conjunto inteiro depois de uma mudança.</p>
     <p>O motivo de usar scripts é a repetibilidade. Cores, câmera, luzes e tamanhos são números num arquivo sob controle de versão, então um ajuste é uma mudança de uma linha e todos os recursos de um conjunto continuam coerentes. O custo é que você só vê o resultado depois da renderização, e é aí que está a primeira armadilha.</p>

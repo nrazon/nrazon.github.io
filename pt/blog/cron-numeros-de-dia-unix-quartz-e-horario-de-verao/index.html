@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#algorithms">#Algoritmos</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
     <img class="cover" src="/blog/covers/cron-next-run-daylight-saving.webp" width="1200" height="630" alt="">
     <p class="lead">Fiz um explicador de cron que mostra as próximas execuções de uma expressão. Duas coisas se mostraram menos óbvias do que parecem: o que significa um número de dia da semana e o que acontece nas duas noites do ano em que o relógio pula. Dá para testar a sua em <a href="https://nesimapps.com/devtools/pt/cron/">https://nesimapps.com/devtools/pt/cron/</a> .</p>
+    
     <h2 id="s1">Dois dialetos</h2>
     <p>O cron clássico do Unix tem cinco campos: minuto, hora, dia do mês, mês e dia da semana. O Quartz, usado em Java e em muitos agendadores, tem seis ou sete: os segundos vêm primeiro e pode haver um ano no fim.</p>
     <p>A armadilha é o dia da semana. No Unix, 0 é domingo, então 2 é terça. No Quartz, 1 é domingo, então 2 é segunda. Uma expressão copiada de um sistema para outro continua válida e roda no dia errado. Escrever MON ou TUE acaba com a dúvida.</p>

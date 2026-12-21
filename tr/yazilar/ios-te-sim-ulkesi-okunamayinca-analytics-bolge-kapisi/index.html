@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#ios">#iOS</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/ios-analytics-region-gate.webp" width="1200" height="630" alt="">
     <p class="lead">Uygulamalarımızdan ikisi, onay formu gerekmesin diye kullanım istatistiklerini yalnızca Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışındaki cihazlarda toplar. Android&#x27;de bunu denetlemek kolaydır. iPhone&#x27;da SIM ve ağ ülkesi okunamaz; aynı kuralın başka sinyallere ihtiyacı vardı. Bu yazı kuralın Kotlin Multiplatform&#x27;da bir kez nasıl yazıldığını ve emin olamadığında ne yaptığını anlatıyor. Kendi tasarım tercihimizi anlatır, hukuki tavsiye değildir.</p>
+    
     <h2 id="s1">Kural tek cümlede</h2>
     <p>Analitik yalnızca cihazın kısıtlı bölgelerin dışında olduğundan emin olduğumuzda açıktır. Herhangi bir sinyal kısıtlı bir ülkeyi gösteriyorsa kapalıdır. Hiçbir sinyal bilinmiyorsa kapalıdır. Emin olmamak her zaman kapalı demektir.</p>
     <p>Kural ortak kodda durur; böylece Android ile iPhone birbirinden ayrılamaz. Bazıları eksik olabilen istenen sayıda ülke kodu alan ve toplamanın izinli olup olmadığını döndüren bir fonksiyondur.</p>

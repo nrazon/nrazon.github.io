@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/ios_without_mac.webp" width="1200" height="630" alt="">
     <p class="lead">Desarrollo en Windows y no tengo un Mac, pero quería mi pequeño juego Android 2048 en la App Store. Resulta que no hace falta un Mac en tu mesa, solo uno en la nube durante unos minutos por compilación. Este es el flujo que llevó una compilación de mi portátil a TestFlight y a la revisión de la App Store en un día, y las trampas que encontré por el camino.</p>
+    
     <h2 id="s1">La forma del proyecto</h2>
     <p>El juego ya estaba escrito en Kotlin con Jetpack Compose, así que lo pasé a Kotlin Multiplatform con Compose Multiplatform. Un módulo compartido contiene ahora las reglas del juego, las pantallas, la partida guardada, los textos y la fuente. La app Android es una carcasa fina a su alrededor, y una pequeña app en Swift es la carcasa de iOS.</p>
     <p>Todo lo que difiere entre plataformas está detrás de una interfaz pequeña: anuncios de banner, clasificación, aviso para valorar, compartir. Android la implementa con los SDK que ya usaba. En iOS, el lado Swift la implementa con el SDK de Google Mobile Ads y Game Center. Un detalle más: con Android Gradle Plugin 9, el plugin de aplicación Android y el de Kotlin Multiplatform ya no pueden compartir módulo, así que el código compartido vive en su propio módulo de biblioteca.</p>

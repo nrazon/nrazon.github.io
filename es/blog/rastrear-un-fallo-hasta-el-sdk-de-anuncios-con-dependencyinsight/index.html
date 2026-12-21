@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#ads">#Anuncios</a><a href="/es/blog/#tools">#Herramientas y calculadoras</a></p>
     <img class="cover" src="/blog/covers/dependency-insight-ads-crash.webp" width="1200" height="630" alt="">
     <p class="lead">Llegó un informe de fallo con un error sobre un nombre de paquete de destino nulo, y en la traza no había nada de mi propio código. La clase pertenecía a una librería que nunca puse en ningún archivo de compilación. Antes de decidir si debía preocuparme, quería saber exactamente cómo había entrado esa librería en la app. Un solo comando de Gradle responde a eso, y la respuesta también dice si una actualización podría ayudar.</p>
+    
     <h2 id="s1">El informe</h2>
     <p>A principios de diciembre de 2026, la consola de fallos mostró una entrada nueva en dos de mis apps pequeñas: una utilidad, Age Calculator 2.0.2, y una de resultados de lotería, Şans Oyunları 4.0.3. El mensaje decía que un nombre de paquete de destino era nulo. Los primeros fotogramas estaban en una clase llamada HsdpShimActivity, dentro de un paquete que empieza por com.google.android.play.</p>
     <p>Primero busco nombres así en mi propio código. No salió nada, y ningún archivo Gradle mío menciona algo llamado hsdp. Así que o el informe se equivocaba sobre el origen, o la clase llegó como dependencia de otro. Supuse lo segundo y me puse a demostrarlo.</p>

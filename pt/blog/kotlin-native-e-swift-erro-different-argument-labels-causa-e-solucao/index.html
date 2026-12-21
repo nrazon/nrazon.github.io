@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#tools">#Ferramentas e calculadoras</a></p>
     <img class="cover" src="/blog/covers/kotlin-native-swift-argument-labels.webp" width="1200" height="630" alt="">
     <p class="lead">No Android tudo compilou. Depois a compilação do iOS caiu com um erro do Swift sobre rótulos de argumentos, e o rótulo da reclamação tinha um estranho sublinhado no final. Este artigo conta o que aconteceu em três dos nossos apps de Kotlin Multiplatform, a condição exata que dispara o erro, a que não dispara, e o jeito barato de evitá-lo de vez.</p>
+    
     <h2 id="s1">O erro que só aparece em um Mac</h2>
     <p>Nas primeiras compilações de iOS de um pequeno app utilitário, a parte Kotlin compilou sem reclamar e a parte Swift não. A compilação rodava em um Mac na nuvem, então não havia nada para investigar localmente. A mensagem dizia que dois elementos tinham rótulos de argumento diferentes, e o método apontado era showInterstitial. O Swift esperava o rótulo onDone com um sublinhado no final, enquanto nosso código Swift o tinha escrito sem ele.</p>
     <p>Um sublinhado no fim de um rótulo é o tipo de detalhe que você só percebe depois de encarar o log por um tempo. Acabou sendo a história inteira.</p>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/firebase-mcp-crashlytics-project-folder.webp" width="1200" height="630" alt="">
     <p class="lead">Yapay zekâ kod asistanın Firebase MCP sunucusuna bağlı ama hiçbir Crashlytics aracını göremiyorsa, neden büyük olasılıkla bozuk bir oturum değil, proje klasörüdür. Sunucu araçları, işaret ettiği klasörde bulduğu Firebase SDK&#x27;larına göre açar. Crashlytics kullanan bir Android uygulama klasörüne yönlendirirsen araçlar çıkar. Bunu nasıl bulduğumu ve bir rapora güvenmeden önce yaptığım kontrolleri anlatıyorum.</p>
+    
     <h2 id="s1">Belirti</h2>
     <p>Asistandan birkaç uygulamanın çökme raporlarına bakmasını istedim. Uygulamaları listeleyebiliyor ve proje ayrıntılarını okuyabiliyordu ama hiç Crashlytics aracı yoktu. Sunucuyu yeniden bağlamak ve tekrar giriş yapmak bir şey değiştirmedi; giriş sağlamdı, çünkü diğer Firebase araçları çalışıyordu.</p>
     <h2 id="s2">Neden: araçlar proje klasörünü izler</h2>

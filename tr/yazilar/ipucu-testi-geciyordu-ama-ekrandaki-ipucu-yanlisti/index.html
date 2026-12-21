@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#D84225; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a><a href="/tr/yazilar/#algorithms">#Algoritmalar</a></p>
     <img class="cover" src="/blog/covers/hint-test-vs-screen.webp" width="1200" height="630" alt="">
     <p class="lead">Bir oyuncu, sapan bulmacamın birkaç bölümünde ipucunun tüm pulları toplamadığını bildirdi; oysa testlerim her ipucunun sağlam olduğunu söylüyordu. İkisi de haklıydı: test bir atışı denetliyordu, ekran başka bir atışı gösteriyordu. Slinglings 1.1.1&#x27;deki bu açığın, düzeltmesinin ve ondan çıkardığım tek kuralın hikâyesi bu.</p>
+    
     <h2 id="s1">Bildirim</h2>
     <p>Slinglings, sapanı geriye çekip gezegenlerin küçük bir uzay kuryesinin uçuşunu büktüğü bir fizik bulmacası. Her bölümde kayıtlı bir ipucu var: bölümü kazandıran bir açı ve güç. Bir oyuncu 1212 ve 1218. bölümlerde ipucu düğmesini kullandı, ipucunun gösterdiği atışı aynen yaptı ve tüm pulları toplayamadı. Tüm pulları toplamak üç yıldızlı tam sonucu belirliyor; yani o oyuncu için ipucu, kusursuz bir tur için ipucu olmaktan sessizce çıkmıştı.</p>
     <p>İlk işim denetim testlerini açmak oldu; hepsi yeşildi. Hatta birkaç gün önce ipucunun üç yıldız aldırdığını yazmıştım. Bu cümlenin yanlış çıkması ve nedeni, işin öğretici kısmı.</p>

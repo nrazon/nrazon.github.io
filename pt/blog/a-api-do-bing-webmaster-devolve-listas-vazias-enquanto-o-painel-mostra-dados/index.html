@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/bing-webmaster-api-empty-lists.webp" width="1200" height="630" alt="">
     <p class="lead">Algumas semanas depois de lançar um site, o painel do Bing Webmaster Tools mostrava palavras-chave de busca, páginas e links de entrada, mas a API devolvia listas vazias para as mesmas coisas. Só uma parte da API tinha dados. Se o seu próprio painel construído sobre essa API parece vazio, isto é o que encontrei, quais chamadas funcionaram e como preenchi a lacuna com honestidade.</p>
+    
     <h2 id="s1">A discrepância</h2>
     <p>No painel do Bing, a página Search Performance listava seis palavras-chave, três páginas e uma divisão por país e dispositivo. A página Backlinks mostrava dois domínios que linkam e vinte páginas que linkam. Meu relatório, que chama a API, mostrava um punhado de totais e um gráfico e nada mais, e suspeitei do meu próprio código.</p>
     <h2 id="s2">Testei cada chamada à mão</h2>

@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#game-design">#Design de jogos</a><a href="/pt/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/web-game-demo-ports.webp" width="1200" height="630" alt="">
     <p class="lead">Uma captura de tela mostra como é o visual de um jogo. Um tabuleiro pequeno e jogável mostra como é fazer uma jogada. Coloquei nas páginas versões para navegador de três dos meus jogos Android: jogo da velha, 2048 e um labirinto por turnos chamado Grumblings. O interessante não foi desenhá-los, e sim garantir que a versão web siga as mesmas regras do aplicativo.</p>
+    
     <h2 id="s1">Por que escrever uma versão separada</h2>
     <p>Os aplicativos são escritos em Kotlin. O site são arquivos estáticos simples, sem servidor e sem outra etapa de construção além de alguns scripts em Python que escrevem HTML. Compilar a lógica em Kotlin para a web seria possível, mas traria uma cadeia de ferramentas e um tamanho de download bem maiores que o problema. As regras desses três jogos são pequenas, então as reescrevi em JavaScript puro.</p>
     <p>Essa escolha tem um custo claro: duas implementações das mesmas regras podem se afastar com o tempo. Quem aprende o jogo na web e encontra outro comportamento no aplicativo foi enganado. A cópia só é aceitável se algo a fiscaliza, e o resto deste texto é sobre esse algo.</p>

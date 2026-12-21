@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#6A5ACD; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/kmp-dates-without-java-time.webp" width="1200" height="630" alt="">
     <p class="lead">Meu aplicativo de horóscopo e lua foi escrito para Android com java.time, org.json e um Locale turco. O código compartilhado do Kotlin não tem nada disso. Conto o que substituiu cada peça, o que eu mesmo escrevi e como conferi que o usuário vê exatamente o mesmo texto de antes.</p>
+    
     <h2 id="s1">Três hábitos do Android que não viajam</h2>
     <p>O código do conjunto de fontes comum de um projeto Kotlin Multiplatform não pode importar pacotes java. O compilador avisa logo, mas a lista de lugares é maior do que se espera. As datas são o óbvio. Menos óbvios são os nomes turcos de meses e dias que vinham do Locale, as chamadas a String.format que completavam números com zeros e os arquivos JSON lidos com org.json, um conjunto de classes que vem com o Android e não com o iOS.</p>
     <p>Troquei java.time por kotlinx-datetime para datas e kotlin.time.Instant para instantes, e org.json por kotlinx-serialization. Para todo o resto escrevi um pequeno arquivo de funções de data. Ele tem menos de cem linhas e é o único lugar em que o aplicativo sabe como é uma data em turco.</p>

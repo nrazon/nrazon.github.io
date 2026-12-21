@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#android">#Android</a><a href="/pt/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kmp-number-formatting.webp" width="1200" height="630" alt="">
     <p class="lead">Ao levar um aplicativo Android para o Kotlin Multiplatform, mostrar números parece simples: algumas casas decimais e um separador de milhar. Depois você descobre que as duas ferramentas de Java em que confiava não existem no código comum e que, além disso, nunca arredondaram da mesma forma. Isto é o que aprendi ao migrar a formatação de um aplicativo existente e como a reconstruí para que Android e iOS escrevam exatamente o texto antigo.</p>
+    
     <h2 id="s1">O que desaparece no código comum</h2>
     <p>O código Kotlin comum é compilado para todas as plataformas, por isso não pode chamar classes do Java. Isso tira de cena java.text.NumberFormat, que meu aplicativo usava para valores com separador de milhar, e String.format, que usava para tudo com número fixo de casas. Cada plataforma tem suas próprias classes, e você poderia chamá-las por uma interface pequena com uma implementação para Android e outra para iOS.</p>
     <p>Não segui esse caminho. Duas implementações significam dois jeitos de arredondar, dois conjuntos de regras regionais e um resultado que depende da versão do sistema. O aplicativo mostra valores calculados, e uma diferença no último dígito entre o telefone antigo e o novo de alguém é justamente o que destrói a confiança. Eu queria uma única função compartilhada com um único comportamento.</p>

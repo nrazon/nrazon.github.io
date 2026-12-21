@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3F8F4E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#health">#Sağlık</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/health-connect-source-split.webp" width="1200" height="630" alt="">
     <p class="lead">Yürüyüş oyunumun her gün için tek bir sayıya ihtiyacı var: oyuncu kaç adım attı. Health Connect bunun için hazır bir çağrı sunuyor, günlük toplam (aggregate), ve ilk bakışta en doğru seçim gibi görünüyordu. Kendi ölçümlerimde yetmedi, çünkü bazı günlerde yalnızca saatin kaydettiğinin altında bir sayı verdi. Bu yazıda ham adım kayıtlarını nasıl okuduğumu, günlük toplamı kaynak bazında nasıl kurduğumu ve geç senkron ile kilitli veritabanı için ne yaptığımı anlatıyorum.</p>
+    
     <h2 id="s1">Günlük toplamda ne gördüm</h2>
     <p>Birden fazla uygulama aynı anda Health Connect&#x27;e adım yazabilir: telefonun kendi sayacı, bir sağlık uygulaması, bir saat uygulaması. Toplam çağrısı hepsini tek sayıya çevirmek zorunda ve bunu hangi kaynağın öne geçeceğine dair kendi kurallarıyla yapıyor. Hangi kaynağı seçtiğini ona sormanın bir yolunu bulamadım.</p>
     <p>Kendi telefonumdaki ölçümlerimde, bazı günlerde bu toplam saatin kayıtlarından elde ettiğim toplamın belirgin biçimde altındaydı. Anlamlı tek kaynağı olan ikinci bir telefonda toplam ile ham kayıtlar uyuşuyordu. Health Connect&#x27;in içeride ne yaptığını söyleyemem. Söyleyebileceğim şu: yürümeyi ödüllendiren bir oyun için saati sessizce dışarıda bırakan bir toplam kabul edilebilir değil, bu yüzden ona güvenmeyi bıraktım. Kodda aggregate hiç çağrılmıyor.</p>

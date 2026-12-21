@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#4A5BB0; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#algorithms">#Algoritmos</a><a href="/es/blog/#generation">#Generación de niveles</a><a href="/es/blog/#game-design">#Diseño de juegos</a></p>
     <img class="cover" src="/blog/covers/mahjong-solvable.webp" width="1200" height="630" alt="">
     <p class="lead">¿Se puede resolver cualquier tablero de Mahjong Solitario? No si las fichas se colocan al azar, pero sí se puede garantizar una solución para el reparto inicial: primero se juega una partida ficticia sobre posiciones vacías y después se reparten los dibujos por parejas siguiendo esa secuencia de jugadas. Así construye Tilelings cada reparto; la garantía cubre el inicio, no todas las jugadas que hagas después.</p>
+    
     <h2 id="s1">El problema de los repartos aleatorios</h2>
     <p>La forma obvia de hacer un tablero es coger las fichas, mezclarlas y colocarlas en el diseño. Es rápido y es lo que hacen muchos juegos sencillos. El problema es que el Mahjong Solitario es un juego de bloqueos. Las fichas están unas encima de otras y unas al lado de otras, y una ficha solo puede salir cuando está libre. Si dos fichas idénticas acaban en los lugares equivocados, por ejemplo una justo encima de la otra, ninguna podrá quitarse jamás. Un reparto aleatorio puede contener esas trampas sin que nadie lo note.</p>
     <p>Podrías mezclar y comprobar si el tablero tiene solución, y volver a mezclar si no. Funciona, pero comprobarlo es un problema de búsqueda que puede ser lento en un móvil y no te da ningún control sobre lo difícil que saldrá. Elegimos otro camino.</p>

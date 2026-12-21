@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a></p>
     <img class="cover" src="/blog/covers/ios-preflight-script.webp" width="1200" height="630" alt="">
     <p class="lead">Desenvolvo no Windows e compilo meus aplicativos de iPhone num Mac alugado na nuvem, com uma cota mensal limitada. Cada build que falha por um motivo conhecido é desperdício. Por isso escrevi um pequeno script em Python que lê os arquivos do projeto e barra os erros que já cometi uma vez.</p>
+    
     <h2 id="s1">Por que verificar antes de compilar</h2>
     <p>Meu plano gratuito no serviço de build oferece 500 minutos de macOS por mês, e um build leva de oito a dez minutos. Uma única linha faltando num arquivo de configuração pode custar uma parte considerável do mês, principalmente quando o erro só aparece no envio, depois que o build inteiro terminou.</p>
     <p>O script não tenta substituir o build. No Windows ele não consegue ligar um framework nem compilar Swift. Ele só lê arquivos de texto e responde a uma pergunta: há aqui algo que eu já sei que vai falhar ou ser recusado?</p>

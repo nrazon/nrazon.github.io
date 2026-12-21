@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7C3AED; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#game-design">#Diseño de juegos</a><a href="/es/blog/#algorithms">#Algoritmos</a></p>
     <img class="cover" src="/blog/covers/daily-puzzle-leaderboard-score-stars-first.webp" width="1200" height="630" alt="">
     <p class="lead">Un puzle diario es igual para todos, así que una clasificación es el paso natural. Pero una clasificación admite un solo número y el resultado de un puzle suele ser más de una cosa. Aquí explicamos la regla que elegimos para el puzle diario de bolos de Pinlings, por qué funciona y el error que cometimos primero: el jugador no veía el número.</p>
+    
     <h2 id="s1">El problema: una clasificación quiere un solo número</h2>
     <p>El puzle diario de Pinlings muestra una disposición de bolos en pie y un número limitado de lanzamientos. Derribas los bolos y ganas una, dos o tres estrellas según los lanzamientos que hayas usado. Es un buen resultado para el jugador, pero un dato pobre para una clasificación.</p>
     <p>Las clasificaciones de Play Games aceptan un único número entero por jugador, y el número mayor queda más arriba. Tres estrellas son iguales para todos los que resuelven el puzle a la perfección, así que la tabla sería un larguísimo empate. Necesitábamos un segundo ingrediente para separar a la gente y una forma de meter ambos en un solo entero.</p>

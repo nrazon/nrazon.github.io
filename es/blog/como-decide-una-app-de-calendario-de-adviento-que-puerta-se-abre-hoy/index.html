@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#devlog">#Notas de desarrollo</a><a href="/es/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/advent-calendar-door-logic.webp" width="1200" height="630" alt="">
     <p class="lead">Un calendario de adviento parece sencillo: una puerta por día. Hacer que se comporte bien con cualquier tipo de jugador no lo es. Alguien instala el 17 de diciembre. Alguien viaja entre zonas horarias. Alguien se olvida durante una semana. Así resuelve todo eso el calendario de puzles de invierno de nuestra app Snowlings, con una pieza pequeña y pura de lógica de fechas y sin servidor.</p>
+    
     <h2 id="s1">El año se corta en cuatro fases</h2>
     <p>La pantalla del calendario depende solo de la fecha de hoy, y la fecha corresponde a una de cuatro fases. Noviembre es una vista previa, con una única puerta de prueba, para que la app no esté vacía antes de la temporada. Diciembre es el adviento propiamente dicho: una puerta nueva cada día. Enero y febrero son el modo invierno, donde todas las puertas quedan abiertas y se pueden volver a jugar. De marzo a octubre la app está en calma.</p>
     <p>Un detalle pequeño con mucho efecto es el año de temporada. De enero a octubre pertenecen a la temporada del diciembre anterior, así que el árbol decorado sigue ahí en primavera, y solo noviembre inicia una temporada nueva. El progreso se guarda por año de temporada y por puerta, de modo que un diciembre nuevo empieza con las puertas vacías sin tocar las estrellas del año pasado.</p>

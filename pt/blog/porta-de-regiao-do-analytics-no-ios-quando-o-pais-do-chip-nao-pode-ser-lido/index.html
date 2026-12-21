@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/pt/blog/#devlog">#Notas de desenvolvimento</a><a href="/pt/blog/#ios">#iOS</a><a href="/pt/blog/#android">#Android</a></p>
     <img class="cover" src="/blog/covers/ios-analytics-region-gate.webp" width="1200" height="630" alt="">
     <p class="lead">Dois dos nossos apps coletam estatísticas de uso apenas em dispositivos fora do Espaço Econômico Europeu, do Reino Unido e da Suíça, para não precisar de formulário de consentimento. No Android é fácil verificar. No iPhone o país do chip e da rede não pode ser lido, então a mesma regra precisou de outros sinais. Aqui se conta como a regra é escrita uma vez em Kotlin Multiplatform e o que ela faz quando há dúvida. Descreve uma decisão de design própria, não é aconselhamento jurídico.</p>
+    
     <h2 id="s1">A regra em uma frase</h2>
     <p>A análise só fica ativada quando temos certeza de que o dispositivo está fora das regiões restritas. Se qualquer sinal aponta para um país restrito, fica desativada. Se nenhum sinal é conhecido, fica desativada. Na dúvida, sempre desativada.</p>
     <p>A regra vive no código comum, então Android e iPhone não podem divergir. É uma função que recebe qualquer número de códigos de país, alguns dos quais podem faltar, e devolve se a coleta é permitida.</p>

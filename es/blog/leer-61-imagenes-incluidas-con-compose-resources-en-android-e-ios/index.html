@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3A5BC7; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#compose">#Jetpack Compose</a><a href="/es/blog/#android">#Android</a><a href="/es/blog/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/compose-resources-61-embedded-images.webp" width="1200" height="630" alt="">
     <p class="lead">Mi app del espacio incluye 61 imágenes seleccionadas dentro de la aplicación, así que funciona sin red. En un proyecto de Kotlin Multiplatform, el mismo código debe cargarlas en Android y en iOS. Este artículo muestra las tres piezas que lo hacen posible: Compose Resources para leer los bytes, una función expect y actual para convertir bytes en imagen, y una caché diminuta que evita que la pantalla decodifique dos veces la misma imagen.</p>
+    
     <h2 id="s1">Por qué las imágenes están en la carpeta files</h2>
     <p>Compose Resources tiene un lugar especial para imágenes, la carpeta drawable, con manejo automático de densidad y tema. Mis imágenes son distintas. Son fotografías de tamaño fijo, elegidas una por una, y quiero que los bytes originales del JPEG queden intactos. Por eso están en la carpeta files de los recursos compartidos, como archivos con el nombre del identificador de la tarjeta, por ejemplo k001.jpg, y se leen como cualquier otro archivo.</p>
     <p>Todo lo que hay en esa carpeta se empaqueta en la app de Android y en el paquete de iOS con la misma configuración de Gradle, así que escribo el código de carga una sola vez. Las 61 imágenes ocupan unos cinco megabytes en total y miden aproximadamente entre 640 y 1.000 píxeles en el lado largo. No se escalan en la compilación para distintas pantallas, algo aceptable para una tarjeta que se muestra con tamaño parecido en todas partes.</p>

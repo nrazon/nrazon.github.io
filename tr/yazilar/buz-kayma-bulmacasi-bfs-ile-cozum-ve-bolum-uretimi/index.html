@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#2E6FBF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/ice-sliding-puzzle-bfs-solver-and-level-generation.webp" width="1200" height="630" alt="">
     <p class="lead">Buzdaki bir penguen istediği yerde duramaz. Bir şey önünü kesene kadar kayar. Bu tek kural derin bir bulmaca doğurur ve bilgisayarın çok az kodla çözebildiği bir bulmaca da olur. Kış takvimi uygulamam Snowlings’te buz oyunu en kısa çözümü genişlik öncelikli aramayla (BFS) bulur; bölüm üretici de kötü tahtaları elemek için aynı aramayı kullanır. Nasıl çalıştığını koddaki gerçek sayılarla anlatıyorum.</p>
+    
     <h2 id="s1">Tek kural: bir şey durdurana kadar kay</h2>
     <p>Bir hamle bir yöndür: yukarı, aşağı, sola ya da sağa. Penguen o yöne gidebildiği kadar gider. Başka seçim yoktur. Bölümün her hücresi tek bir karakterdir:</p>
     <ul><li>. düz buzdur. Penguen üzerinden kayar.</li><li># kaya ya da kardan adamdır. Yolu keser.</li><li>G hediyedir. Oraya varmak pengueni durdurur ve bölümü kazandırır.</li><li>O kar yığınıdır. Penguen üzerinde durur ve oyun oradan devam eder.</li><li>C çatlak buzdur. Üzerinden bir kez geçebilirsin. Sonra suya dönüşür ve duvar gibi davranır.</li><li>^ v &lt; &gt; okları penguen girdiği anda kaymanın yönünü çevirir.</li></ul>

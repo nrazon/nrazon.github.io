@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#F2C14E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#algorithms">#Algoritmalar</a><a href="/tr/yazilar/#generation">#Bölüm üretimi</a><a href="/tr/yazilar/#game-design">#Oyun tasarımı</a></p>
     <img class="cover" src="/blog/covers/beamies-solver-difficulty-curve.webp" width="1200" height="630" alt="">
     <p class="lead">Beamies&#x27;in 400 bölümünü kimse elle çizmedi. Bir çözücü her bölümün ne kadar zor olduğunu ölçüyor, bir tırmanma algoritması onu zorlaştırıyor ve oyun yayına çıkmadan bir test saklı her çözümü yeniden oynatıyor. Bu yazı o zinciri izliyor: ilk bölümlerim neden fazla kolaydı, burada hamle ne demek, iki ayrı çözücü iki ayrı işi nasıl yapıyor ve bitmiş paket kendi planının neresinde eksik kalıyor.</p>
+    
     <h2 id="s1">Fazla basit, ve sayılar da aynı şeyi söyledi</h2>
     <p>Beamies&#x27;te bir ışınlama kapısını tahtada kaydırırsın ve kapı kendi renginden uzaylıları eve ışınlar. Kapı her seferinde bir hücre ilerler. Yalnızca kendi renginden uzaylıların üstünden geçebilir; başka renkler, başka kapılar ve duvarlar yolunu keser; kapasitesi dolunca da kaybolur. Son uzaylı gidince bölüm biter. İlk üreticim parçaları rastgele yerleştiriyor, sonucu çözüyor ve çok sayıda denemenin en iyisini tutuyordu.</p>
     <p>İşe yaradı ve ben 334. bölüme kadar oynadım. Kararım şuydu: güzel ama fazla kolay, sıradan bir oyuncunun birkaç saatte bitireceği türden. Sayılar da aynı fikirdeydi. Bir bölümü bitirmek için gereken en az sürükleme sayısı, yani oyunun par dediği değer, çoğunlukla 4 ile 10 arasındaydı ve çözücü yalnızca 7 ile 40 durum genişleterek yolu buluyordu. Kapı eklemek par&#x27;ı artırmıyordu. Rastgele düzenlerin en iyisini seçmek derinlik üretmez; yalnızca sığ olanların en iyisini seçer.</p>

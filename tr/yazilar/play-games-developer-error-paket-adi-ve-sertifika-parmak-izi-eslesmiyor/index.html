@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#devlog">#Geliştirici notları</a></p>
     <img class="cover" src="/blog/covers/play-games-developer-error-fingerprint.webp" width="1200" height="630" alt="">
     <p class="lead">Dahili test sürümüm Play Games&#x27;te “package name and certificate fingerprint do not match” (DEVELOPER_ERROR) hatasını verdi; liderlik ve başarım düğmeleri hiçbir şey yapmadı. Kaydettiğim SHA-1 doğruydu ve yine de yanlıştı. Telefondaki sürümü gerçekte imzalayan sertifika başkaydı; Play Console&#x27;da önceki uygulama imzalama anahtarları listesinde duruyordu. Nasıl bulduğumu ve çözümü anlatıyorum.</p>
+    
     <h2 id="s1">Hata nasıl görünüyor</h2>
     <p>Oyun derleniyor, dahili test kanalından kuruluyor ve açılıyor. Play Games girişi başarısız oluyor, liderlik ve başarım düğmeleri sessiz kalıyor, logcat&#x27;te APP NOT CORRECTLY CONFIGURED TO USE GOOGLE PLAY GAME SERVICES ile başlayan bir blok, DEVELOPER_ERROR durumu ve paket adı ile sertifika parmak izinin eşleşmediği şikâyeti çıkıyor.</p>
     <p>Mesaj doğru ama yanlış okunmaya açık. Kimlik bilgin eksik demiyor. Çalışan uygulamanın paket adı ile sertifikasının, Play Games yapılandırmandaki hiçbir OAuth istemcisiyle eşleşmediğini söylüyor. Yani cevaplanacak soru SHA-1&#x27;imin ne olduğu değil, bu telefondaki uygulamayı hangi sertifikanın imzaladığı.</p>

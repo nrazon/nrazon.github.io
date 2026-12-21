@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#3F8F4E; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/es/blog/#android">#Android</a><a href="/es/blog/#health">#Salud</a><a href="/es/blog/#devlog">#Notas de desarrollo</a></p>
     <img class="cover" src="/blog/covers/health-connect-source-split.webp" width="1200" height="630" alt="">
     <p class="lead">Mi juego de caminar necesita un solo número al día: cuántos pasos dio el jugador. Health Connect ofrece una llamada lista para eso, el total diario agregado, y parecía la opción obvia. En mis propias mediciones no bastó, porque algunos días dio un valor menor que el que había registrado solo el reloj. Este artículo describe cómo leo en su lugar los registros de pasos sin procesar, cómo construyo el total diario por fuente y qué hice ante las sincronizaciones tardías y una base de datos bloqueada.</p>
+    
     <h2 id="s1">Lo que vi en el total agregado</h2>
     <p>Varias apps pueden escribir pasos en Health Connect a la vez: el contador del propio teléfono, una app de salud, la app de un reloj. La llamada agregada tiene que convertirlas en un solo número, y lo hace con sus propias reglas sobre qué fuente gana. No encontré cómo preguntarle qué fuente eligió.</p>
     <p>En mis mediciones en mi propio teléfono, algunos días el total agregado quedó claramente por debajo del que obtenía con los registros del reloj. En un segundo teléfono que solo tenía una fuente relevante, el agregado y los registros sin procesar coincidían. No puedo decir qué hace Health Connect por dentro. Solo puedo decir que, para un juego que premia caminar, un total que deja fuera al reloj sin avisar no es aceptable, así que dejé de fiarme de él. En el código, el agregado simplemente nunca se llama.</p>

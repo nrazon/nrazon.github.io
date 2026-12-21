@@ -30,7 +30,7 @@
 <link rel="stylesheet" href="/chrome.css?v=4">
 <style>:root { --accent:#7FB2FF; }</style>
 <link rel="stylesheet" href="/landing.css?v=13">
-<link rel="stylesheet" href="/guides.css?v=11">
+<link rel="stylesheet" href="/guides.css?v=13">
 <script src="/theme.js?v=1" defer></script><script src="/search.js?v=1" defer></script>
 <script src="/site.js?v=1" defer></script>
 <script src="/analytics.js?v=5" defer></script>
@@ -47,6 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#devlog">#Geliştirici notları</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/ios-build-number-stuck-at-one.webp" width="1200" height="630" alt="">
     <p class="lead">App Store Connect&#x27;e her yükleme, öncekinden yüksek bir derleme numarası ister. Bulut hattımız, ne değiştirirsek değiştirelim, derleme numarası 1 olan bir paket üretmeye devam etti. Nedenini bulmak üç deneme sürdü. Bu yazı hikâyeyi ve çözümü anlatıyor; Mac&#x27;i olmadan üretilmiş bir Xcode projesinden iOS uygulaması derleyen herkes için.</p>
+    
     <h2 id="s1">Belirti</h2>
     <p>Yükleme adımı, paket sürümünün daha önce yüklenenden yüksek olması gerektiğini söyleyen bir hatayla başarısız oldu. Bir uygulamanın ilk yüklemesi her zaman çalışır; bu yüzden sorun ikinci derlemeden itibaren görünür. Mağaza tarafında derleme için gösterilen numara her seferinde 1&#x27;di.</p>
     <p>İki numara söz konusudur. 1.0 gibi pazarlama sürümü insanların gördüğüdür. Derleme numarası olan CFBundleVersion yalnızca aynı pazarlama sürümünün her yüklemesiyle artmak zorundadır.</p>
