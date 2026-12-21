@@ -94,3 +94,48 @@ POST = {"tags": ["health"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K13). Sekiller: tools/blog_figs/bmi_nedir.py
+POST["updated"] = "2026-12-22"
+_B = {
+    "en": dict(tldr="BMI is weight in kilograms divided by height in metres squared, and the WHO calls 18.5 to 24.9 the normal band for adults. It is a screening number, not a diagnosis: it cannot tell fat from muscle, and one centimetre of height or a couple of kilograms can move it by a few tenths.",
+               head=["Height", "Lowest normal weight (BMI 18.5)", "Highest normal weight (BMI 24.9)"], cap="Normal-band weights for common heights, from weight = BMI x height squared.", cm="cm", kg="kg", dec=".",
+               fig_scale=dict(img="scale.{lang}.webp", alt="Colour scale of WHO adult BMI categories from thinness through normal, overweight and three obesity classes, with the examples 22.9 and 32.7 marked", cap="The WHO bands with two worked examples marked."),
+               fig_sens=dict(img="sens.{lang}.webp", alt="Two examples: one extra kilogram at 1.70 m raises BMI from 24.2 to 24.6, one extra centimetre at 70 kg lowers it from 24.2 to 23.9", cap="A kilogram and a centimetre each move BMI by a few tenths."),
+               faq=[["What weight is normal for someone 1.70 m tall?", "About 53.5 to 72.0 kg, the weights that give a BMI of 18.5 and 24.9."], ["How much does one kilogram change BMI?", "At 1.70 m about 0.35 points, at 1.75 m about 0.33 points."]]),
+    "tr": dict(tldr="BMI, kilogram cinsinden kilonun metre cinsinden boyun karesine bölünmesidir ve WHO yetişkinler için 18,5 ile 24,9 arasını normal bant sayar. Bir tarama sayısıdır, tanı değildir: yağı kastan ayıramaz, bir santimetre boy ya da birkaç kilo sayıyı onda birler kadar oynatabilir.",
+               head=["Boy", "En düşük normal kilo (BMI 18,5)", "En yüksek normal kilo (BMI 24,9)"], cap="Sık görülen boylar için normal bant kiloları; kilo = BMI x boy karesi formülüyle.", cm="cm", kg="kg", dec=",",
+               fig_scale=dict(img="scale.{lang}.webp", alt="WHO yetişkin BMI sınıflarını zayıflıktan normale, fazla kiloya ve üç obezite sınıfına kadar gösteren renkli ölçek; 22,9 ve 32,7 örnekleri işaretli", cap="WHO bantları ve işaretli iki çözülmüş örnek."),
+               fig_sens=dict(img="sens.{lang}.webp", alt="İki örnek: 1,70 m boyda 1 kg fazla BMI'yi 24,2'den 24,6'ya çıkarır; 70 kg iken 1 cm fazla boy 24,2'den 23,9'a düşürür", cap="Bir kilo ve bir santimetre BMI'yi onda birler kadar oynatır."),
+               faq=[["Boyu 1,70 m olan biri için normal kilo kaç?", "Yaklaşık 53,5 ile 72,0 kg; BMI'yi 18,5 ve 24,9 yapan kilolar."], ["Bir kilo BMI'yi ne kadar değiştirir?", "1,70 m boyda yaklaşık 0,35, 1,75 m boyda yaklaşık 0,33 puan."]]),
+    "es": dict(tldr="El IMC es el peso en kilogramos dividido por la altura en metros al cuadrado, y la OMS considera normal en adultos la banda de 18,5 a 24,9. Es un número de cribado, no un diagnóstico: no distingue grasa de músculo, y un centímetro de altura o un par de kilos pueden moverlo unas décimas.",
+               head=["Altura", "Peso normal más bajo (IMC 18,5)", "Peso normal más alto (IMC 24,9)"], cap="Pesos de la banda normal para alturas comunes, con peso = IMC x altura al cuadrado.", cm="cm", kg="kg", dec=",",
+               fig_scale=dict(img="scale.{lang}.webp", alt="Escala de colores de las categorías de IMC de la OMS para adultos, de delgadez a normal, sobrepeso y tres clases de obesidad, con los ejemplos 22,9 y 32,7 marcados", cap="Las bandas de la OMS con dos ejemplos resueltos marcados."),
+               fig_sens=dict(img="sens.{lang}.webp", alt="Dos ejemplos: un kilo más con 1,70 m sube el IMC de 24,2 a 24,6, un centímetro más con 70 kg lo baja de 24,2 a 23,9", cap="Un kilo y un centímetro mueven el IMC unas décimas."),
+               faq=[["¿Qué peso es normal para alguien de 1,70 m?", "Entre unos 53,5 y 72,0 kg, los pesos que dan un IMC de 18,5 y 24,9."], ["¿Cuánto cambia un kilo el IMC?", "Con 1,70 m unos 0,35 puntos, con 1,75 m unos 0,33 puntos."]]),
+    "pt": dict(tldr="O IMC é o peso em quilogramas dividido pela altura em metros ao quadrado, e a OMS considera normal em adultos a faixa de 18,5 a 24,9. É um número de triagem, não um diagnóstico: não separa gordura de músculo, e um centímetro de altura ou alguns quilos podem movê-lo algumas décimas.",
+               head=["Altura", "Menor peso normal (IMC 18,5)", "Maior peso normal (IMC 24,9)"], cap="Pesos da faixa normal para alturas comuns, com peso = IMC x altura ao quadrado.", cm="cm", kg="kg", dec=",",
+               fig_scale=dict(img="scale.{lang}.webp", alt="Escala de cores das categorias de IMC da OMS para adultos, de magreza a normal, sobrepeso e três classes de obesidade, com os exemplos 22,9 e 32,7 marcados", cap="As faixas da OMS com dois exemplos resolvidos marcados."),
+               fig_sens=dict(img="sens.{lang}.webp", alt="Dois exemplos: um quilo a mais com 1,70 m eleva o IMC de 24,2 para 24,6, um centímetro a mais com 70 kg o reduz de 24,2 para 23,9", cap="Um quilo e um centímetro mexem no IMC algumas décimas."),
+               faq=[["Qual peso é normal para quem tem 1,70 m?", "Entre cerca de 53,5 e 72,0 kg, os pesos que dão IMC de 18,5 e 24,9."], ["Quanto um quilo muda o IMC?", "Com 1,70 m cerca de 0,35 ponto, com 1,75 m cerca de 0,33 ponto."]]),
+}
+
+
+def _bmi_rows(d):
+    rows = []
+    for cm in (150, 160, 170, 180, 190):
+        h2 = (cm / 100) ** 2
+        f = lambda v: f"{v:.1f}".replace(".", d["dec"]) + " " + d["kg"]
+        rows.append([f"{cm} {d['cm']}", f(18.5 * h2), f(24.9 * h2)])
+    return rows
+
+
+for _l, _d in _B.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[3]["fig"] = _d["fig_scale"]
+    _s[4]["table"] = dict(head=_d["head"], rows=_bmi_rows(_d), cap=_d["cap"], rowhead=True)
+    _s[6]["fig"] = _d["fig_sens"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
