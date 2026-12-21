@@ -55,6 +55,7 @@ h2.h { font-size:13px; font-weight:800; letter-spacing:.09em; text-transform:upp
 .more { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
 .more a { display:flex; align-items:center; gap:12px; background:var(--card); color:var(--text); text-decoration:none; font-weight:750; padding:10px 14px 10px 10px; border-radius:16px; border:1px solid var(--line); box-shadow:var(--shadow); line-height:1.25; }
 .more a:hover { background:var(--chip); }
+.more-all { margin:14px 2px 0; font-weight:750; } .more-all a { color:var(--accent,inherit); }
 .more img { width:42px; height:42px; border-radius:11px; flex:none; }
 @media (max-width:640px) { .more { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .more a { padding:8px 10px 8px 8px; gap:8px; font-size:14px; } .more img { width:34px; height:34px; border-radius:9px; } }
 footer { color:var(--dim); font-size:14px; margin-top:44px; }

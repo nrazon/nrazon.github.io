@@ -130,6 +130,7 @@ h2.h { font-size:13px; font-weight:800; letter-spacing:.09em; text-transform:upp
 .more { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
 .more a { display:flex; align-items:center; gap:12px; background:var(--card); color:var(--text); text-decoration:none; font-weight:750; padding:10px 14px 10px 10px; border-radius:16px; border:1px solid var(--line); box-shadow:var(--shadow); line-height:1.25; }
 .more a:hover { background:var(--chip); }
+.more-all { margin:14px 2px 0; font-weight:750; } .more-all a { color:var(--accent,inherit); }
 .more img { width:42px; height:42px; border-radius:11px; flex:none; }
 @media (max-width:640px) { .more { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .more a { padding:8px 10px 8px 8px; gap:8px; font-size:14px; } .more img { width:34px; height:34px; border-radius:9px; } }
 footer { color:var(--dim); font-size:14px; margin-top:44px; }
@@ -452,10 +453,15 @@ def page(cfg):
     page_nav = (f'<a href="/#games">{multi(_nv[0], L)}</a><a href="/#apps">{multi(_nv[1], L)}</a>'
                 f'<a href="/guides/" data-guides-index>{multi(_nv[2], L)}</a><a href="/blog/" data-blog-index>{multi(_nv[3], L)}</a><a href="/devtools/" data-devtools-index>{multi(_nv[5], L)}</a><a href="/#about">{multi(_nv[4], L)}</a>')
     langbtn = "".join(f'<button type="button" data-lang="{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in L)
-    more = "".join(f'<a href="{href}"><img src="../{icon}" alt="{esc(name)} icon" width="40" height="40">{name}</a>' for href, name, icon in OTHERS if name != cfg["name"])
+    _grp = GROUP.get(cfg["slug"])
+    more = "".join(f'<a href="{href}"><img src="../{icon}" alt="{esc(name)} icon" width="40" height="40">{name}</a>' for href, name, icon in OTHERS
+                   if name != cfg["name"] and (_grp is None or GROUP.get(SLUG_OF.get(name)) == _grp))
+    _more_title = MORE_CAT[_grp] if _grp else SEC['more']
+    _all_href = "/#apps" if _grp == "apps" else "/#games"
     more_block = "" if cfg["slug"] in NO_PROMO else f'''  <section class="block" aria-labelledby="h-more">
-    <h2 class="h" id="h-more">{multi(SEC['more'], L)}</h2>
+    <h2 class="h" id="h-more">{multi(_more_title, L)}</h2>
     <div class="more">{more}</div>
+    <p class="more-all"><a href="{_all_href}">{multi(ALL_LINK, L)}</a></p>
   </section>'''
     faq_block = f'''  <section class="block faq" aria-labelledby="h-faq">
     <h2 class="h" id="h-faq">{multi(SEC['faq'], L)}</h2>
@@ -945,6 +951,19 @@ try:
 except OSError:
     pass
 OTHERS = [(f"../{sl}/", NAME_EN[sl], ICON[sl]) for sl in ORDER]
+# Sayfa altindaki liste yalniz kendi ana sayfa kategorisini gosterir (arcade/puzzle/cards/apps); kategorisi bilinmeyen sayfa hepsini gosterir
+try:
+    GROUP = {a["slug"]: (a["shelf"] if a.get("cat") == "games" and a.get("shelf") in _rk else "apps") for a in _hd}
+except NameError:
+    GROUP = {}
+SLUG_OF = {NAME_EN[sl]: sl for sl in ORDER}
+MORE_CAT = {
+    "arcade": {"tr": "Daha fazla Arcade ve Sevimli oyun", "en": "More Arcade & Cozy games", "es": "Más juegos arcade y acogedores", "pt": "Mais jogos arcade e aconchegantes", "fr": "Plus de jeux Arcade et cosy"},
+    "puzzle": {"tr": "Daha fazla Bulmaca ve Zeka oyunu", "en": "More Puzzle & Brain games", "es": "Más juegos de puzles y mente", "pt": "Mais jogos de quebra-cabeças e mente", "fr": "Plus de jeux de puzzle et de réflexion"},
+    "cards": {"tr": "Daha fazla Kart ve Şans oyunu", "en": "More Cards & Chance games", "es": "Más juegos de cartas y suerte", "pt": "Mais jogos de cartas e sorte", "fr": "Plus de jeux de cartes et de hasard"},
+    "apps": {"tr": "Diğer uygulamalarım", "en": "More apps", "es": "Más apps", "pt": "Mais apps", "fr": "Autres applis"},
+}
+ALL_LINK = {"tr": "Tüm oyun ve uygulamalarım", "en": "See all my games and apps", "es": "Ver todos mis juegos y apps", "pt": "Ver todos os meus jogos e apps", "fr": "Voir tous mes jeux et applis"}
 # i18n_split.py için sayfa verisi (dil başına başlık/slogan/giriş): anahtar kelimeli <title>/<meta description> buradan üretilir
 json.dump({c["slug"]: {"name": c["name"], "title": c.get("title", {}), "tagline": c.get("tagline", {}), "intro": c.get("intro", {})} for c in ALL},
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_pages.json"), "w", encoding="utf-8"), ensure_ascii=False)
