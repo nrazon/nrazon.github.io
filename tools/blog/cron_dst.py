@@ -105,3 +105,54 @@ POST["pt"]["sections"][-1:-1] = [
     {"h": "Por que uma frase não basta", "p": ["Muitos explicadores transformam a expressão em palavras e param ali. Palavras escondem os casos de borda: se os dois campos de dia se combinam com e ou com ou, o que acontece num mês curto e qual numeração de dias foi assumida.", "Uma lista de datas reais responde tudo de uma vez. Se você esperava a tarefa às segundas e a lista mostra terças, vê o erro de dialeto antes de chegar a um servidor."]},
     {"h": "O fuso faz parte do agendamento", "p": ["A expressão não tem fuso próprio. O mesmo 0 9 * * * é um instante diferente num servidor em UTC e num notebook em Istambul, com três horas de diferença. Por isso a ferramenta pede um fuso e calcula nele, e ao ler um agendamento num documento vale perguntar em qual se pensou.", "Alguns fusos, como Istambul hoje, não mudam com as estações. Um código que só rodou ali pode passar anos sem falhar e quebrar no primeiro servidor colocado em outro lugar."]},
 ]
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K105). Sekiller: tools/blog_figs/cron_dst.py
+POST["updated"] = "2026-12-22"
+_DAYS = {"en": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "tr": ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"],
+         "es": ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"], "pt": ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"]}
+
+
+def _wd_rows(lang):
+    return [[n, str(i) + (" (or 7)" if i == 0 and lang == "en" else " (" + {"tr": "ya da 7", "es": "o 7", "pt": "ou 7"}[lang] + ")" if i == 0 else ""), str(i + 1)] for i, n in enumerate(_DAYS[lang])]
+
+
+_CR = {
+    "en": dict(tldr="The same weekday number means different days in Unix cron (0 is Sunday) and Quartz (1 is Sunday), and a job set between 2:00 and 3:00 local time can be skipped or run twice when the clock changes. Write weekday names, schedule in UTC and look at the next real run dates before trusting an expression.",
+               wh=["Day", "Unix cron", "Quartz"], wcap="Weekday numbers in the two dialects: the same number is a different day.",
+               eh=["Expression", "Dialect", "Meaning"], ecap="The examples from this article, in words.",
+               er=[["*/15 * * * *", "Unix", "Every fifteen minutes"], ["0 9 * * 1-5", "Unix", "09:00, Monday to Friday"], ["0 0 29 2 *", "Unix", "Only on 29 February, years apart"], ["0 0 12 L * ?", "Quartz", "Noon on the last day of every month"], ["0 15 10 15W * ?", "Quartz", "10:15 on the weekday nearest the 15th"]],
+               fig_spring=dict(img="spring.{lang}.webp", alt="Timeline of New York on 14 March 2027: the hour from 2:00 to 3:00 does not exist; a job at 2:30 was wrongly shown at 1:30 and is now moved to 3:30", cap="The missing hour and the bug it exposed."),
+               fig_autumn=dict(img="autumn.{lang}.webp", alt="Wall clock and UTC rows for New York on 7 November 2027: 1:00 and 1:30 occur twice, one hour apart in UTC", cap="The repeated hour: two different instants share one wall-clock time."),
+               faq=[["Which weekday numbers does Quartz use?", "1 is Sunday, 2 is Monday and 7 is Saturday. Unix cron uses 0 or 7 for Sunday, so 1 is Monday."], ["Does 30 9 15 * 1 run on the 15th AND on Mondays?", "In Unix (Vixie) cron, yes: when both day fields are restricted, a day that matches either one runs."]]),
+    "tr": dict(tldr="Aynı hafta günü numarası Unix cron'da (0 Pazar) ve Quartz'ta (1 Pazar) farklı günleri anlatır; yerel saatle 2:00 ile 3:00 arasına kurulmuş bir iş, saat değişince atlanabilir ya da iki kez çalışabilir. Gün adlarını yaz, UTC'de zamanla ve bir ifadeye güvenmeden önce gerçek sonraki çalışma tarihlerine bak.",
+               wh=["Gün", "Unix cron", "Quartz"], wcap="İki lehçede hafta günü numaraları: aynı sayı başka bir gündür.",
+               eh=["İfade", "Lehçe", "Anlamı"], ecap="Bu yazıdaki örnekler, sözcüklerle.",
+               er=[["*/15 * * * *", "Unix", "Her on beş dakikada bir"], ["0 9 * * 1-5", "Unix", "Pazartesi–Cuma 09:00"], ["0 0 29 2 *", "Unix", "Yalnız 29 Şubat'ta, yıllar arayla"], ["0 0 12 L * ?", "Quartz", "Her ayın son günü öğlen"], ["0 15 10 15W * ?", "Quartz", "15'ine en yakın iş gününde 10:15"]],
+               fig_spring=dict(img="spring.{lang}.webp", alt="New York'ta 14 Mart 2027 zaman çizelgesi: 2:00 ile 3:00 arası yok; 2:30'daki iş yanlışlıkla 1:30 gösterilmişti, şimdi 3:30'a alınıyor", cap="Kaybolan saat ve ortaya çıkardığı hata."),
+               fig_autumn=dict(img="autumn.{lang}.webp", alt="New York'ta 7 Kasım 2027 için duvar saati ve UTC satırları: 1:00 ve 1:30 iki kez yaşanır, UTC'de bir saat arayla", cap="Tekrarlanan saat: iki farklı an aynı duvar saatini paylaşır."),
+               faq=[["Quartz hangi hafta günü numaralarını kullanır?", "1 Pazar, 2 Pazartesi, 7 Cumartesi. Unix cron Pazar için 0 ya da 7 kullanır, yani 1 Pazartesi'dir."], ["30 9 15 * 1 ayın 15'inde VE pazartesileri çalışır mı?", "Unix (Vixie) cron'da evet: iki gün alanı da kısıtlıysa, birine uyan her gün çalışır."]]),
+    "es": dict(tldr="El mismo número de día de la semana significa días distintos en Unix cron (0 es domingo) y en Quartz (1 es domingo), y una tarea puesta entre las 2:00 y las 3:00 locales puede omitirse o ejecutarse dos veces al cambiar la hora. Escribe nombres de día, programa en UTC y mira las próximas fechas reales antes de fiarte de una expresión.",
+               wh=["Día", "Unix cron", "Quartz"], wcap="Números de día de la semana en los dos dialectos: el mismo número es otro día.",
+               eh=["Expresión", "Dialecto", "Significado"], ecap="Los ejemplos de este artículo, en palabras.",
+               er=[["*/15 * * * *", "Unix", "Cada quince minutos"], ["0 9 * * 1-5", "Unix", "09:00, de lunes a viernes"], ["0 0 29 2 *", "Unix", "Solo el 29 de febrero, con años de por medio"], ["0 0 12 L * ?", "Quartz", "Mediodía del último día de cada mes"], ["0 15 10 15W * ?", "Quartz", "10:15 el día laborable más cercano al 15"]],
+               fig_spring=dict(img="spring.{lang}.webp", alt="Línea de tiempo de Nueva York el 14 de marzo de 2027: la hora de 2:00 a 3:00 no existe; una tarea a las 2:30 se mostraba mal a la 1:30 y ahora pasa a las 3:30", cap="La hora que falta y el error que dejó al descubierto."),
+               fig_autumn=dict(img="autumn.{lang}.webp", alt="Filas de reloj de pared y UTC en Nueva York el 7 de noviembre de 2027: la 1:00 y la 1:30 ocurren dos veces, con una hora de diferencia en UTC", cap="La hora repetida: dos instantes distintos comparten una misma hora de reloj."),
+               faq=[["¿Qué números de día usa Quartz?", "1 es domingo, 2 es lunes y 7 es sábado. Unix cron usa 0 o 7 para el domingo, así que 1 es lunes."], ["¿30 9 15 * 1 se ejecuta el 15 Y los lunes?", "En Unix (Vixie) cron sí: cuando los dos campos de día están restringidos, se ejecuta cualquier día que cumpla uno de ellos."]]),
+    "pt": dict(tldr="O mesmo número de dia da semana significa dias diferentes no Unix cron (0 é domingo) e no Quartz (1 é domingo), e uma tarefa marcada entre 2:00 e 3:00 locais pode ser pulada ou rodar duas vezes quando o relógio muda. Escreva nomes de dia, agende em UTC e veja as próximas datas reais antes de confiar numa expressão.",
+               wh=["Dia", "Unix cron", "Quartz"], wcap="Números de dia da semana nos dois dialetos: o mesmo número é outro dia.",
+               eh=["Expressão", "Dialeto", "Significado"], ecap="Os exemplos deste artigo, em palavras.",
+               er=[["*/15 * * * *", "Unix", "A cada quinze minutos"], ["0 9 * * 1-5", "Unix", "09:00, de segunda a sexta"], ["0 0 29 2 *", "Unix", "Só em 29 de fevereiro, com anos de intervalo"], ["0 0 12 L * ?", "Quartz", "Meio-dia do último dia de cada mês"], ["0 15 10 15W * ?", "Quartz", "10:15 no dia útil mais próximo do dia 15"]],
+               fig_spring=dict(img="spring.{lang}.webp", alt="Linha do tempo de Nova York em 14 de março de 2027: a hora de 2:00 a 3:00 não existe; uma tarefa às 2:30 aparecia errada como 1:30 e agora vai para 3:30", cap="A hora que falta e o erro que ela revelou."),
+               fig_autumn=dict(img="autumn.{lang}.webp", alt="Linhas de relógio de parede e UTC em Nova York em 7 de novembro de 2027: 1:00 e 1:30 acontecem duas vezes, com uma hora de diferença em UTC", cap="A hora repetida: dois instantes diferentes dividem a mesma hora de relógio."),
+               faq=[["Quais números de dia o Quartz usa?", "1 é domingo, 2 é segunda e 7 é sábado. O Unix cron usa 0 ou 7 para domingo, então 1 é segunda."], ["30 9 15 * 1 roda no dia 15 E nas segundas?", "No Unix (Vixie) cron sim: quando os dois campos de dia são restritos, roda qualquer dia que cumpra um deles."]]),
+}
+for _l, _d in _CR.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[0]["table"] = dict(head=_d["wh"], rows=_wd_rows(_l), cap=_d["wcap"], rowhead=True)
+    _s[3]["fig"] = _d["fig_spring"]
+    _s[4]["fig"] = _d["fig_autumn"]
+    _s[5]["table"] = dict(head=_d["eh"], rows=_d["er"], cap=_d["ecap"], rowhead=True)
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
