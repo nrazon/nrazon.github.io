@@ -111,3 +111,58 @@ POST = {"tags": ["game-design"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K69). Sekiller: tools/blog_figs/new_year_family_games.py
+POST["updated"] = "2026-12-22"
+_D3 = {
+    "en": dict(tldr="Pick games that need no more than paper, pencils and a few things from the kitchen, keep the rules to a minute of explanation, and move from lively games after dinner to a quiet corner late in the evening. Stop about ten minutes before midnight so everyone counts down together.",
+               head=["Game", "Energy", "You need", "Good moment"], cap="A quick picker for a mixed-age evening.",
+               rows=[["Tombala", "Calm", "Number cards, markers, one caller", "After dinner, with tea"], ["Word chain", "Calm", "Nothing", "While people arrive or wait"], ["Twenty questions", "Calm", "Nothing", "Any gap, any mix of ages"],
+                     ["The suitcase game", "Calm", "Nothing", "Around the table"], ["Acting without words", "Lively", "Slips in a bowl", "Right after dinner"], ["Drawing and guessing", "Lively", "A paper pad and pens", "Right after dinner"],
+                     ["Categories game", "Calm", "Paper and pencils", "For readers and writers"], ["Noughts and crosses tournament", "Calm", "Paper", "While dessert is served"], ["Wish jar", "Quiet", "Slips and a jar", "Late hours, near midnight"]],
+               fig_card=dict(img="card.{lang}.webp", alt="A tombala card with three rows and fifteen numbers; the five numbers of the first row are marked", cap="One completed row is the first prize, two rows the second, the full card is tombala."),
+               box="Free tools on this site: print tombala cards at https://nesimapps.com/tambola-ticket-generator/ and call the numbers on screen at https://nesimapps.com/tambola-number-caller/. No sign-up, and nothing leaves your browser.",
+               fig_plan=dict(img="plan.{lang}.webp", alt="Five steps from dinner to midnight: get people standing, tombala with tea, a quiet corner, stop the games ten minutes before, one last round after midnight", cap="The evening as an order of steps, not a timetable."),
+               faq=[["How do we keep the midnight countdown shared?", "Stop the games about ten minutes before midnight, call everyone in and check one clock together, so the whole room counts from the same time."],
+                    ["Can I print tombala cards for free?", "Yes. The tambola ticket generator on this site makes printable strips of six tickets, with no sign-up: https://nesimapps.com/tambola-ticket-generator/"]]),
+    "tr": dict(tldr="Kâğıt, kalem ve mutfaktan birkaç şeyden fazlasını istemeyen oyunlar seç, kuralları bir dakikada anlatılabilir tut ve yemekten sonraki hareketli oyunlardan akşam geç saatlerde sakin bir köşeye geç. Herkes birlikte saysın diye gece yarısından yaklaşık on dakika önce oyunları bırak.",
+               head=["Oyun", "Tempo", "Gerekenler", "Uygun an"], cap="Karışık yaşlı bir akşam için hızlı seçici.",
+               rows=[["Tombala", "Sakin", "Sayı kartları, işaretleyici, bir sayı okuyan", "Yemekten sonra, çay eşliğinde"], ["Kelime zinciri", "Sakin", "Hiçbir şey", "Misafirler gelirken ya da beklerken"], ["Yirmi soru", "Sakin", "Hiçbir şey", "Her boşlukta, her yaş karışımında"],
+                     ["Bavul oyunu", "Sakin", "Hiçbir şey", "Masa etrafında"], ["Sessiz sinema", "Hareketli", "Kâseye konmuş kâğıtlar", "Yemekten hemen sonra"], ["Çiz ve tahmin et", "Hareketli", "Kâğıt blok ve kalemler", "Yemekten hemen sonra"],
+                     ["İsim şehir hayvan", "Sakin", "Kâğıt ve kalem", "Okuyup yazabilenler için"], ["XOX turnuvası", "Sakin", "Kâğıt", "Tatlı servis edilirken"], ["Dilek kavanozu", "Çok sakin", "Kâğıt şeritler ve bir kavanoz", "Geç saatlerde, gece yarısına yakın"]],
+               fig_card=dict(img="card.{lang}.webp", alt="Üç satırlı, on beş sayılı bir tombala kartı; ilk satırın beş sayısı işaretli", cap="Bir satırı tamamlayan birinci çinko, iki satırı tamamlayan ikinci çinko yapar; kartın tamamı tombaladır."),
+               box="Sitedeki ücretsiz araçlar: tombala kartlarını https://nesimapps.com/tombala-karti/ adresinde yazdır, sayıları https://nesimapps.com/tombala-sayi-cekici/ adresinde ekrandan çek. Kayıt yok, veriler tarayıcıdan çıkmaz.",
+               fig_plan=dict(img="plan.{lang}.webp", alt="Yemekten gece yarısına beş adım: herkesi ayağa kaldır, çay eşliğinde tombala, sakin köşe, on dakika kala oyunları bırak, gece yarısından sonra son bir tur", cap="Akşam bir saat çizelgesi değil, bir adım sırası."),
+               faq=[["Gece yarısı geri sayımını herkes birlikte nasıl yapar?", "Gece yarısından yaklaşık on dakika önce oyunları bırak, herkesi çağır ve birlikte tek bir saate bak; böylece salondaki herkes aynı andan sayar."],
+                    ["Tombala kartlarını ücretsiz yazdırabilir miyim?", "Evet. Sitedeki tombala kartı oluşturucu, kayıt gerektirmeden yazdırılabilir 6'lı kart takımları üretir: https://nesimapps.com/tombala-karti/"]]),
+    "es": dict(tldr="Elige juegos que no pidan más que papel, lápices y algunas cosas de la cocina, mantén las reglas en un minuto de explicación y pasa de juegos animados después de cenar a un rincón tranquilo al final de la velada. Para todo unos diez minutos antes de medianoche para que todos cuenten juntos.",
+               head=["Juego", "Ritmo", "Qué necesitas", "Buen momento"], cap="Un selector rápido para una velada con todas las edades.",
+               rows=[["Tómbola", "Tranquilo", "Cartones, fichas y una persona que cante", "Después de cenar, con té"], ["Cadena de palabras", "Tranquilo", "Nada", "Mientras llega o espera la gente"], ["Veinte preguntas", "Tranquilo", "Nada", "Cualquier hueco, cualquier mezcla de edades"],
+                     ["La maleta", "Tranquilo", "Nada", "Alrededor de la mesa"], ["Mímica", "Animado", "Papeles en un cuenco", "Justo después de cenar"], ["Dibujar y adivinar", "Animado", "Un bloc y rotuladores", "Justo después de cenar"],
+                     ["Juego de categorías", "Tranquilo", "Papel y lápices", "Para quienes leen y escriben"], ["Torneo de tres en raya", "Tranquilo", "Papel", "Mientras se sirve el postre"], ["Tarro de deseos", "Muy tranquilo", "Papelitos y un tarro", "Últimas horas, cerca de medianoche"]],
+               fig_card=dict(img="card.{lang}.webp", alt="Un cartón de tómbola con tres filas y quince números; los cinco números de la primera fila están marcados", cap="Una fila completa es el primer premio, dos filas el segundo y el cartón entero es tómbola."),
+               box="Herramientas gratuitas de este sitio (en inglés): imprime cartones de tómbola en https://nesimapps.com/tambola-ticket-generator/ y canta los números en pantalla en https://nesimapps.com/tambola-number-caller/. Sin registro y sin que nada salga del navegador.",
+               fig_plan=dict(img="plan.{lang}.webp", alt="Cinco pasos de la cena a medianoche: poner a todos de pie, tómbola con té, rincón tranquilo, parar los juegos diez minutos antes, una última ronda después de las doce", cap="La velada como una secuencia de pasos, no como un horario."),
+               faq=[["¿Cómo hacemos la cuenta atrás de medianoche todos juntos?", "Para los juegos unos diez minutos antes, llama a todos y miren un mismo reloj, así toda la sala cuenta desde el mismo momento."],
+                    ["¿Puedo imprimir cartones de tómbola gratis?", "Sí. El generador de cartones de este sitio (en inglés) crea tiras imprimibles de seis cartones sin registro: https://nesimapps.com/tambola-ticket-generator/"]]),
+    "pt": dict(tldr="Escolha jogos que peçam só papel, lápis e algumas coisas da cozinha, mantenha as regras em um minuto de explicação e passe de jogos animados depois do jantar para um canto calmo no fim da noite. Pare uns dez minutos antes da meia-noite para que todos contem juntos.",
+               head=["Jogo", "Ritmo", "O que precisa", "Bom momento"], cap="Um seletor rápido para uma noite com todas as idades.",
+               rows=[["Tombala", "Calmo", "Cartelas, marcadores e quem cante os números", "Depois do jantar, com chá"], ["Corrente de palavras", "Calmo", "Nada", "Enquanto as pessoas chegam ou esperam"], ["Vinte perguntas", "Calmo", "Nada", "Qualquer intervalo, qualquer mistura de idades"],
+                     ["A mala", "Calmo", "Nada", "Em volta da mesa"], ["Mímica", "Animado", "Papéis numa tigela", "Logo depois do jantar"], ["Desenhar e adivinhar", "Animado", "Um bloco e canetas", "Logo depois do jantar"],
+                     ["Jogo de categorias", "Calmo", "Papel e lápis", "Para quem lê e escreve"], ["Torneio de jogo da velha", "Calmo", "Papel", "Enquanto a sobremesa é servida"], ["Pote de desejos", "Bem calmo", "Papeizinhos e um pote", "Últimas horas, perto da meia-noite"]],
+               fig_card=dict(img="card.{lang}.webp", alt="Uma cartela de tombala com três linhas e quinze números; os cinco números da primeira linha estão marcados", cap="Uma linha completa é o primeiro prêmio, duas linhas o segundo e a cartela cheia é tombala."),
+               box="Ferramentas gratuitas deste site (em inglês): imprima cartelas de tombala em https://nesimapps.com/tambola-ticket-generator/ e chame os números na tela em https://nesimapps.com/tambola-number-caller/. Sem cadastro e sem que nada saia do navegador.",
+               fig_plan=dict(img="plan.{lang}.webp", alt="Cinco passos do jantar à meia-noite: colocar todos de pé, tombala com chá, canto calmo, parar os jogos dez minutos antes, uma última rodada depois da meia-noite", cap="A noite como uma sequência de passos, não como um horário."),
+               faq=[["Como fazer a contagem regressiva da meia-noite todos juntos?", "Pare os jogos uns dez minutos antes, chame todos e olhem um mesmo relógio, assim a sala inteira conta a partir do mesmo momento."],
+                    ["Posso imprimir cartelas de tombala de graça?", "Sim. O gerador de cartelas deste site (em inglês) cria tiras imprimíveis de seis cartelas sem cadastro: https://nesimapps.com/tambola-ticket-generator/"]]),
+}
+for _l, _d in _D3.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[0]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[1]["fig"] = _d["fig_card"]
+    _s[1]["box"] = _d["box"]
+    _s[6]["fig"] = _d["fig_plan"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
