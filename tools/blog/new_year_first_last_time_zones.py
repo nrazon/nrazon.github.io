@@ -90,3 +90,64 @@ POST = {"tags": ["devlog", "algorithms"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K61). Sekiller: tools/blog_figs/new_year_first_last_time_zones.py
+# Saatler tz veritabani 2026f ile hesaplandi (zoneinfo): 1 Ocak 2027 00:00 yerel -> UTC ve Istanbul (UTC+3).
+POST["updated"] = "2026-12-22"
+_MON = {"en": ("Dec", "Jan"), "tr": ("Ara", "Oca"), "es": ("dic", "ene"), "pt": ("dez", "jan")}
+# (yer, sapma, UTC gece yarisi, gun, Istanbul saati, gun)   gun: 0 = 31 Aralik, 1 = 1 Ocak
+_ROWS = [("Kiritimati", "+14", "10:00", 0, "13:00", 0), ("Chatham", "+13:45", "10:15", 0, "13:15", 0), ("Auckland, Tonga, Apia", "+13", "11:00", 0, "14:00", 0),
+         ("Fiji", "+12", "12:00", 0, "15:00", 0), ("Sydney", "+11", "13:00", 0, "16:00", 0), ("Kathmandu", "+5:45", "18:15", 0, "21:15", 0), ("Kolkata", "+5:30", "18:30", 0, "21:30", 0),
+         ("Istanbul", "+3", "21:00", 0, "00:00", 1), ("New York", "-5", "05:00", 1, "08:00", 1), ("Honolulu", "-10", "10:00", 1, "13:00", 1), ("Pago Pago, Niue", "-11", "11:00", 1, "14:00", 1), ("Etc/GMT+12", "-12", "12:00", 1, "15:00", 1)]
+_NAMES = {"tr": {"Istanbul": "İstanbul"}, "es": {"Istanbul": "Estambul"}, "pt": {"Istanbul": "Istambul"}}
+
+
+def _rows(lang):
+    m = _MON[lang]
+    def dd(t, day):
+        mon, n = m[day], (1 if day else 31)
+        return f"{t} · {mon} {n}" if lang == "en" else f"{t} · {n} {mon}"
+    return [[_NAMES.get(lang, {}).get(p, p), "UTC" + o, dd(u, ud), dd(i, idy)] for p, o, u, ud, i, idy in _ROWS]
+
+
+_D2 = {
+    "en": dict(tldr="The new year arrives first at UTC+14 (Kiritimati, 10:00 UTC on December 31st, 2026) and last at UTC-12 (12:00 UTC on January 1st), 26 hours later. Every country counts down to its own local midnight, so a countdown must always know whose midnight it is.",
+               fig_days=dict(img="days.{lang}.webp", alt="Two clock cards showing 00:00: Kiritimati on January 1st, 2027 and Honolulu on December 31st, 2026, at the same instant", cap="At the instant Kiritimati rings in 2027, Honolulu is just starting December 31st."),
+               fig_line=dict(img="line.{lang}.webp", alt="Timeline of local midnights on the UTC clock, from Kiritimati at 10:00 UTC on December 31st to UTC-12 at 12:00 UTC on January 1st", cap="The 26 hours of midnights, from Kiritimati to UTC-12."),
+               head=["Place", "Offset", "Local midnight in UTC", "Same moment in Istanbul"], cap="Local midnight of January 1st, 2027, computed from the tz database (2026f). Istanbul is UTC+3 all year.",
+               box="Quick formula: local midnight in UTC is 00:00 minus the offset. For UTC+3 that is 21:00 UTC the evening before; for UTC-5 it is 05:00 UTC the same day.",
+               faq=[["What time is it in Turkey when Sydney and Auckland celebrate?", "On December 31st, Auckland's midnight is at 14:00 Turkish time and Sydney's at 16:00, because Turkey is at UTC+3 all year."],
+                    ["How long does January 1st last somewhere on Earth?", "About 50 hours: it begins at 10:00 UTC on December 31st in Kiritimati and ends at 12:00 UTC on January 2nd, when the last zone (UTC-12) reaches midnight of January 2nd."]]),
+    "tr": dict(tldr="Yeni yıl ilk olarak UTC+14'te (Kiritimati, 31 Aralık 2026 saat 10:00 UTC), en son UTC-12'de (1 Ocak saat 12:00 UTC), yani 26 saat sonra gelir. Her ülke kendi yerel gece yarısına sayar; bu yüzden geri sayım hep kimin gece yarısına sayıldığını bilmek zorundadır.",
+               fig_days=dict(img="days.{lang}.webp", alt="00:00 gösteren iki saat kartı: aynı anda Kiritimati'de 1 Ocak 2027, Honolulu'da 31 Aralık 2026", cap="Kiritimati 2027'yi karşıladığı anda Honolulu 31 Aralık'ı yeni başlıyor."),
+               fig_line=dict(img="line.{lang}.webp", alt="UTC saatinde yerel gece yarılarının zaman çizelgesi: 31 Aralık 10:00 UTC'de Kiritimati'den 1 Ocak 12:00 UTC'de UTC-12'ye", cap="Kiritimati'den UTC-12'ye uzanan 26 saatlik gece yarıları."),
+               head=["Yer", "Sapma", "UTC'ye göre yerel gece yarısı", "İstanbul'da aynı an"], cap="1 Ocak 2027 yerel gece yarısı, tz veritabanıyla (2026f) hesaplandı. İstanbul tüm yıl UTC+3'tür.",
+               box="Hızlı formül: UTC'ye göre yerel gece yarısı, 00:00 eksi sapmadır. UTC+3 için bu bir önceki akşam 21:00 UTC, UTC-5 için aynı gün 05:00 UTC eder.",
+               faq=[["Sydney ve Auckland yılbaşını kutlarken Türkiye'de saat kaç?", "31 Aralık'ta Auckland'ın gece yarısı Türkiye saatiyle 14:00, Sydney'in 16:00'dır; çünkü Türkiye tüm yıl UTC+3'tedir."],
+                    ["1 Ocak yeryüzünde bir yerde ne kadar sürer?", "Yaklaşık 50 saat: Kiritimati'de 31 Aralık 10:00 UTC'de başlar, son dilim (UTC-12) 2 Ocak gece yarısına ulaşınca, 2 Ocak 12:00 UTC'de biter."]]),
+    "es": dict(tldr="El año nuevo llega primero a UTC+14 (Kiritimati, 10:00 UTC del 31 de diciembre de 2026) y último a UTC-12 (12:00 UTC del 1 de enero), 26 horas después. Cada país cuenta hacia su propia medianoche local, así que una cuenta atrás siempre debe saber de qué medianoche se trata.",
+               fig_days=dict(img="days.{lang}.webp", alt="Dos tarjetas de reloj con 00:00: Kiritimati el 1 de enero de 2027 y Honolulu el 31 de diciembre de 2026, en el mismo instante", cap="En el instante en que Kiritimati recibe 2027, Honolulu acaba de empezar el 31 de diciembre."),
+               fig_line=dict(img="line.{lang}.webp", alt="Línea de tiempo de las medianoches locales en el reloj UTC, de Kiritimati a las 10:00 UTC del 31 de diciembre a UTC-12 a las 12:00 UTC del 1 de enero", cap="Las 26 horas de medianoches, de Kiritimati a UTC-12."),
+               head=["Lugar", "Desfase", "Medianoche local en UTC", "El mismo instante en Estambul"], cap="Medianoche local del 1 de enero de 2027, calculada con la base de datos tz (2026f). Estambul es UTC+3 todo el año.",
+               box="Fórmula rápida: la medianoche local en UTC es 00:00 menos el desfase. Para UTC+3 son las 21:00 UTC de la víspera; para UTC-5, las 05:00 UTC del mismo día.",
+               faq=[["¿Qué hora es en Turquía cuando Sídney y Auckland celebran?", "El 31 de diciembre, la medianoche de Auckland es a las 14:00 hora turca y la de Sídney a las 16:00, porque Turquía está en UTC+3 todo el año."],
+                    ["¿Cuánto dura el 1 de enero en algún lugar de la Tierra?", "Unas 50 horas: empieza a las 10:00 UTC del 31 de diciembre en Kiritimati y termina a las 12:00 UTC del 2 de enero, cuando la última zona (UTC-12) llega a la medianoche del 2 de enero."]]),
+    "pt": dict(tldr="O ano novo chega primeiro a UTC+14 (Kiritimati, 10:00 UTC de 31 de dezembro de 2026) e por último a UTC-12 (12:00 UTC de 1º de janeiro), 26 horas depois. Cada país conta para a sua própria meia-noite local, então uma contagem regressiva sempre precisa saber de qual meia-noite se trata.",
+               fig_days=dict(img="days.{lang}.webp", alt="Dois cartões de relógio com 00:00: Kiritimati em 1º de janeiro de 2027 e Honolulu em 31 de dezembro de 2026, no mesmo instante", cap="No instante em que Kiritimati recebe 2027, Honolulu está começando o dia 31 de dezembro."),
+               fig_line=dict(img="line.{lang}.webp", alt="Linha do tempo das meias-noites locais no relógio UTC, de Kiritimati às 10:00 UTC de 31 de dezembro a UTC-12 às 12:00 UTC de 1º de janeiro", cap="As 26 horas de meias-noites, de Kiritimati a UTC-12."),
+               head=["Lugar", "Diferença", "Meia-noite local em UTC", "O mesmo instante em Istambul"], cap="Meia-noite local de 1º de janeiro de 2027, calculada com o banco de dados tz (2026f). Istambul é UTC+3 o ano todo.",
+               box="Fórmula rápida: a meia-noite local em UTC é 00:00 menos a diferença. Para UTC+3 são 21:00 UTC da véspera; para UTC-5, 05:00 UTC do mesmo dia.",
+               faq=[["Que horas são na Turquia quando Sydney e Auckland comemoram?", "Em 31 de dezembro, a meia-noite de Auckland é às 14:00 no horário turco e a de Sydney às 16:00, porque a Turquia fica em UTC+3 o ano todo."],
+                    ["Quanto tempo dura o dia 1º de janeiro em algum lugar da Terra?", "Cerca de 50 horas: começa às 10:00 UTC de 31 de dezembro em Kiritimati e termina às 12:00 UTC de 2 de janeiro, quando a última zona (UTC-12) chega à meia-noite de 2 de janeiro."]]),
+}
+for _l, _d in _D2.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[1]["fig"] = _d["fig_days"]
+    _s[2]["fig"] = _d["fig_line"]
+    _s[2]["ul"] = []                                   # liste yerine tablo (ayni veri + Istanbul sutunu)
+    _s[2]["table"] = dict(head=_d["head"], rows=_rows(_l), cap=_d["cap"], rowhead=True)
+    _s[2]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
