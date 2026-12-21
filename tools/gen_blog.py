@@ -124,6 +124,37 @@ def load_posts():
     return out
 
 
+def related_posts(p, posts, lang, n=6):
+    """'More from the blog': ortak etiketlere (nadir etiket = daha yüksek ağırlık, IDF) ve aynı uygulamaya göre en ilgili n yazı.
+    Eşitlikte yenilik değil, sabit bir karma sırası kullanılır; böylece iç bağlantılar hep aynı yeni yazılara yığılmaz."""
+    import hashlib
+    import math
+    cnt = {}
+    for x in posts:
+        for t in x.get("tags", []):
+            cnt[t] = cnt.get(t, 0) + 1
+    total = len(posts)
+    stop = {"how", "what", "the", "and", "for", "with", "from", "game", "games", "your", "why", "app", "guide", "using", "build", "make"}
+
+    def words(x):
+        return {w.rstrip("s") for w in x["id"].lower().split("-") if len(w) > 3 and w not in stop}
+
+    def score(x):
+        sc = sum(math.log(total / cnt[t]) for t in set(x.get("tags", [])) & set(p.get("tags", [])))
+        if p.get("app") and x.get("app") == p.get("app"):
+            sc += 3.0
+        sc += 1.5 * len(words(p) & words(x))  # kimlikteki ortak anlamlı sözcük (ör. earthquake, pentomino)
+        return sc
+
+    def tie(x):
+        return hashlib.md5((p["id"] + "|" + x["id"]).encode()).hexdigest()
+
+    cand = [x for x in posts if x["id"] != p["id"] and lang in x]
+    ranked = sorted(cand, key=lambda x: (-round(score(x), 6), tie(x)))
+    strong = [x for x in ranked if score(x) >= 2.5]  # yalnız gerçekten ilgili olanlar; en az 3 yazı gösterilir
+    return (strong if len(strong) >= 3 else ranked[:3])[:n]
+
+
 def main():
     posts = load_posts()
     videos = BVE.refresh([p["_module"] for p in posts])
@@ -201,7 +232,7 @@ def main():
                        f'<a class="play" href="{esc(play)}"><img src="/badges/google-play-{badge}.svg" alt="Google Play" width="162" height="48"></a>'
                        f'<a class="small" href="{app_url(p["app"], lang)}">{esc(t["about"].format(name=name))}</a></aside>')
             faqh = ('<section class="faq"><h2 id="faq">' + esc(t["faq"]) + "</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faq) + "</section>") if faq else ""
-            others = sorted([x for x in posts if x["id"] != p["id"] and lang in x], key=lambda x: (x.get("app") != p.get("app"), -posts.index(x)))[:6]  # aynı uygulamanınkiler önde, en çok 6
+            others = related_posts(p, posts, lang)  # ortak etiket (nadir etiket daha değerli) + aynı uygulama; 22.12.2026
             more = ""
             if others:
                 more = ('<section><h2>' + esc(b["more"]) + '</h2><ul class="glist">' + "".join(
