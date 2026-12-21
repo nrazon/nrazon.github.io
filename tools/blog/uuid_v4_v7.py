@@ -96,3 +96,42 @@ POST = {"tags": ["tools", "algorithms"],
         ],
     },
 }
+
+
+# --- 22.12.2026 derinlestirme (plan: Fikirler/BLOG_DERINLESTIRME_PLANI.md, K100). Sekiller: tools/blog_figs/uuid_v4_v7.py
+POST["updated"] = "2026-12-22"
+_U = {
+    "en": dict(tldr="UUID v4 is almost entirely random and tells you nothing; UUID v7 starts with a 48-bit Unix time in milliseconds, so it sorts by creation time and leaks that time. In C# remember that ToByteArray() reverses the first three groups, and in SQL Server a v7 key does not keep an index in order by itself.",
+               head=["", "UUID v4", "UUID v7"], cap="The practical difference between the two versions.",
+               rows=[["What is inside", "122 random bits", "48-bit time, then random bits"], ["Sorts by creation time", "No", "Yes, as text or bytes"], ["Reveals when it was made", "No", "Yes, to the millisecond"], ["Database index", "New rows land in random places", "New rows land near the end (byte-ordered indexes)"], ["Good for", "Public ids, tokens that are only identifiers", "Growing database keys, time-ordered ids"]],
+               fig_layout=dict(img="layout.{lang}.webp", alt="Bar showing the UUID v7 layout: 48 bits Unix time in milliseconds, 4 bits version, 12 bits rand_a, 2 bits variant, 62 bits random, with the example decoded to 2026-12-13 09:30:00 UTC", cap="The 48 time bits sit at the very front."),
+               fig_order=dict(img="order.{lang}.webp", alt="The bytes of the example GUID in text order and in ToByteArray order, where the first three groups are reversed", cap="Why a timestamp read from ToByteArray() looks like noise."),
+               faq=[["Can I get the time out of a v7 UUID in one line?", "In JavaScript: new Date(parseInt(hex.slice(0, 12), 16)), after removing the dashes."], ["Is a v7 UUID safe as a public id?", "It works, but it shows its creation time to anyone who sees it. If that is private, use v4."]]),
+    "tr": dict(tldr="UUID v4 neredeyse tamamen rastgeledir ve hiçbir şey söylemez; UUID v7 ise milisaniye cinsinden 48 bitlik Unix zamanıyla başlar, bu yüzden oluşturulma zamanına göre sıralanır ve o zamanı ele verir. C#'ta ToByteArray()'in ilk üç grubu ters çevirdiğini, SQL Server'da ise v7 anahtarının tek başına indeksi sıralı tutmadığını unutma.",
+               head=["", "UUID v4", "UUID v7"], cap="İki sürüm arasındaki pratik fark.",
+               rows=[["İçinde ne var", "122 rastgele bit", "48 bit zaman, sonra rastgele bitler"], ["Oluşturulma zamanına göre sıralanır", "Hayır", "Evet, metin ya da bayt olarak"], ["Ne zaman üretildiğini ele verir", "Hayır", "Evet, milisaniyesine kadar"], ["Veritabanı indeksi", "Yeni satırlar rastgele yerlere düşer", "Yeni satırlar sona yakın düşer (bayt sıralı indekslerde)"], ["Uygun yer", "Herkese açık kimlikler, yalnız kimlik olan jetonlar", "Büyüyen veritabanı anahtarları, zamana göre sıralı kimlikler"]],
+               fig_layout=dict(img="layout.{lang}.webp", alt="UUID v7 dizilimini gösteren çubuk: 48 bit milisaniye cinsinden Unix zamanı, 4 bit sürüm, 12 bit rand_a, 2 bit varyant, 62 bit rastgele; örnek 2026-12-13 09:30:00 UTC olarak çözülmüş", cap="48 zaman biti en başta durur."),
+               fig_order=dict(img="order.{lang}.webp", alt="Örnek GUID'in baytları metin sırasında ve ToByteArray sırasında; ilk üç grup ters çevrilmiş", cap="ToByteArray()'den okunan zaman damgası neden gürültü gibi görünür."),
+               faq=[["v7 UUID'den zamanı tek satırda alabilir miyim?", "JavaScript'te, tireleri kaldırdıktan sonra: new Date(parseInt(hex.slice(0, 12), 16))."], ["v7 UUID herkese açık kimlik olarak güvenli mi?", "Çalışır ama onu gören herkese oluşturulma zamanını gösterir. Bu özelse v4 kullan."]]),
+    "es": dict(tldr="El UUID v4 es casi todo aleatorio y no dice nada; el UUID v7 empieza con un tiempo Unix de 48 bits en milisegundos, así que se ordena por creación y revela esa hora. En C# recuerda que ToByteArray() invierte los tres primeros grupos, y en SQL Server una clave v7 no mantiene un índice ordenado por sí sola.",
+               head=["", "UUID v4", "UUID v7"], cap="La diferencia práctica entre las dos versiones.",
+               rows=[["Qué contiene", "122 bits aleatorios", "Tiempo de 48 bits y luego bits aleatorios"], ["Se ordena por creación", "No", "Sí, como texto o como bytes"], ["Revela cuándo se creó", "No", "Sí, al milisegundo"], ["Índice de base de datos", "Las filas nuevas caen en lugares al azar", "Las filas nuevas caen cerca del final (índices ordenados por bytes)"], ["Sirve para", "Ids públicos, tokens que son solo identificadores", "Claves de base de datos que crecen, ids ordenados por tiempo"]],
+               fig_layout=dict(img="layout.{lang}.webp", alt="Barra con la estructura del UUID v7: 48 bits de tiempo Unix en milisegundos, 4 bits de versión, 12 de rand_a, 2 de variante y 62 aleatorios, con el ejemplo decodificado a 2026-12-13 09:30:00 UTC", cap="Los 48 bits de tiempo están al principio."),
+               fig_order=dict(img="order.{lang}.webp", alt="Los bytes del GUID de ejemplo en orden de texto y en orden de ToByteArray, con los tres primeros grupos invertidos", cap="Por qué una marca de tiempo leída de ToByteArray() parece ruido."),
+               faq=[["¿Puedo sacar la hora de un UUID v7 en una línea?", "En JavaScript: new Date(parseInt(hex.slice(0, 12), 16)), tras quitar los guiones."], ["¿Es seguro un UUID v7 como id público?", "Funciona, pero muestra su hora de creación a quien lo vea. Si eso es privado, usa v4."]]),
+    "pt": dict(tldr="O UUID v4 é quase todo aleatório e não diz nada; o UUID v7 começa com um tempo Unix de 48 bits em milissegundos, então ordena por criação e revela essa hora. Em C# lembre que ToByteArray() inverte os três primeiros grupos, e no SQL Server uma chave v7 não mantém um índice ordenado sozinha.",
+               head=["", "UUID v4", "UUID v7"], cap="A diferença prática entre as duas versões.",
+               rows=[["O que contém", "122 bits aleatórios", "Tempo de 48 bits e depois bits aleatórios"], ["Ordena por criação", "Não", "Sim, como texto ou bytes"], ["Revela quando foi criado", "Não", "Sim, ao milissegundo"], ["Índice de banco de dados", "Linhas novas caem em lugares aleatórios", "Linhas novas caem perto do fim (índices ordenados por bytes)"], ["Serve para", "IDs públicos, tokens que são só identificadores", "Chaves de banco que crescem, IDs ordenados por tempo"]],
+               fig_layout=dict(img="layout.{lang}.webp", alt="Barra com a estrutura do UUID v7: 48 bits de tempo Unix em milissegundos, 4 de versão, 12 de rand_a, 2 de variante e 62 aleatórios, com o exemplo decodificado para 2026-12-13 09:30:00 UTC", cap="Os 48 bits de tempo ficam bem no começo."),
+               fig_order=dict(img="order.{lang}.webp", alt="Os bytes do GUID de exemplo em ordem de texto e em ordem de ToByteArray, com os três primeiros grupos invertidos", cap="Por que um carimbo de tempo lido de ToByteArray() parece ruído."),
+               faq=[["Dá para tirar a hora de um UUID v7 em uma linha?", "Em JavaScript: new Date(parseInt(hex.slice(0, 12), 16)), depois de remover os hífens."], ["Um UUID v7 é seguro como ID público?", "Funciona, mas mostra a hora de criação a quem o vir. Se isso é privado, use v4."]]),
+}
+for _l, _d in _U.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[2]["fig"] = _d["fig_layout"]
+    _s[4]["fig"] = _d["fig_order"]
+    _w = 7 if _l == "tr" else 6
+    _s[_w]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
