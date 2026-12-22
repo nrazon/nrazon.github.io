@@ -177,3 +177,12 @@ POST = {"tags": ["android", "devlog", "tools"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': "A method newer than minSdk compiles and passes desktop unit tests, then crashes old phones (typically with NoSuchMethodError). Lint's NewApi check catches it; make it fatal so a release build cannot pass with it.", 'alt': 'A newer method passes the compiler and unit tests but lint NewApi stops it before release', 'cap': 'Where the mistake slips through and where it stops.'}, 'tr': {'tldr': "minSdk'dan yeni bir metot derlenir ve masaüstü birim testlerinden geçer, sonra eski telefonlarda çöker (genellikle NoSuchMethodError ile). Lint'in NewApi denetimi bunu yakalar; fatal yap ki sürüm derlemesi bununla geçemesin.", 'alt': 'Yeni bir metot derleyiciden ve birim testlerinden geçer, lint NewApi sürümden önce durdurur', 'cap': 'Hatanın sızdığı yer ve durduğu yer.'}, 'es': {'tldr': 'Un método más nuevo que minSdk compila y pasa las pruebas unitarias de escritorio y luego falla en móviles antiguos (normalmente con NoSuchMethodError). La comprobación NewApi de Lint lo detecta; hazla fatal para que una versión no pueda salir con él.', 'alt': 'Un método nuevo pasa el compilador y las pruebas, pero lint NewApi lo detiene antes de publicar', 'cap': 'Por dónde se cuela el error y dónde se detiene.'}, 'pt': {'tldr': 'Um método mais novo que o minSdk compila e passa nos testes unitários de desktop e depois falha em celulares antigos (normalmente com NoSuchMethodError). A verificação NewApi do Lint pega isso; torne-a fatal para que a versão não saia com ele.', 'alt': 'Um método novo passa no compilador e nos testes, mas o lint NewApi o barra antes da publicação', 'cap': 'Por onde o erro escapa e onde ele para.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 9, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[3].get('code'); _s[3]['code'] = 'android {\n    lint {\n        lintConfig = file("lint.xml")\n        fatal += "NewApi"\n    }\n}\n\n// gradlew :app:lintRelease'
+POST['updated'] = '2026-12-22'

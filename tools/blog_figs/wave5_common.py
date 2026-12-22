@@ -58,7 +58,7 @@ def run(data):
         g = {"__file__": path}
         exec(open(path, encoding="utf-8").read(), g)
         counts = {l: len(g["POST"][l]["sections"]) for l in LANGS}
-        assert MARK in open(path, encoding="utf-8").read() or set(counts.values()) == {x["n"]}, (x["module"], counts)
+        assert MARK in open(path, encoding="utf-8").read() or counts == (x["n"] if isinstance(x["n"], dict) else dict.fromkeys(LANGS, x["n"])), (x["module"], counts)
         src = open(path, "rb").read().decode("utf-8")
         if MARK in src:
             continue
@@ -67,7 +67,7 @@ def run(data):
         lines = [MARK + " (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu",
                  "_W5 = " + repr(blk),
                  "for _l, _d in _W5.items():",
-                 "    _c = POST[_l]; _s = _c['sections']; assert len(_s) == %d, len(_s)" % x["n"],
+                 ("    _c = POST[_l]; _s = _c['sections']; assert len(_s) == %r[_l], len(_s)" % x["n"]) if isinstance(x["n"], dict) else "    _c = POST[_l]; _s = _c['sections']; assert len(_s) == %d, len(_s)" % x["n"],
                  "    _c['tldr'] = _d['tldr']",
                  "    _s[%d]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}" % x["at"]]
         if x.get("error"):

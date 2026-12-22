@@ -2277,7 +2277,7 @@
     "pt": "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/"
    },
    "default": "en",
-   "hash": "b3abcb45a1c2bd5c086b6a70398ebd01"
+   "hash": "d6436a6bc98902e9d405391708411448"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/",
@@ -2288,7 +2288,7 @@
     "pt": "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/"
    },
    "default": "en",
-   "hash": "d11f5ff5336f44cb43d0ffc8ffe6f426"
+   "hash": "02ad4568d3f9c0e50b8cb6c40025c69e"
   },
   {
    "url": "https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/",
@@ -2299,7 +2299,7 @@
     "pt": "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/"
    },
    "default": "en",
-   "hash": "e64a7f956af4ae481f55c0a8d425f8f5"
+   "hash": "ba19989ae862daaff36bd7a4b0141af6"
   },
   {
    "url": "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/",
@@ -2310,7 +2310,7 @@
     "pt": "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/"
    },
    "default": "en",
-   "hash": "9e97073c6a994bb081cb0fecb87baaec"
+   "hash": "749521699c417fd2c7ee2af307663dd0"
   },
   {
    "url": "https://nesimapps.com/blog/secret-santa-algorithm-nobody-draws-themselves-one-big-cycle/",
@@ -3157,7 +3157,7 @@
     "pt": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"
    },
    "default": "en",
-   "hash": "b601f13fb5fd595aaac4730cdac0878c"
+   "hash": "495aee40093a74f15b27d3c650470dea"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/",
@@ -3168,7 +3168,7 @@
     "pt": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"
    },
    "default": "en",
-   "hash": "0c05ca023ee687808f4c8d1192b4a161"
+   "hash": "851b25dc4887156aa36e1e8e7e43e475"
   },
   {
    "url": "https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/",
@@ -3179,7 +3179,7 @@
     "pt": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"
    },
    "default": "en",
-   "hash": "ec26aea93f52f512f819faa5acc23f8a"
+   "hash": "047491f848faee4768841faf314a3235"
   },
   {
    "url": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/",
@@ -3190,7 +3190,7 @@
     "pt": "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/"
    },
    "default": "en",
-   "hash": "a8f80032f308a581f2c204a5cbc28c98"
+   "hash": "ada2f2cb598fde01a39dfd0e46a25f77"
   },
   {
    "url": "https://nesimapps.com/blog/four-language-static-site-with-python-hreflang-and-sitemap/",
@@ -3597,7 +3597,7 @@
     "pt": "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"
    },
    "default": "en",
-   "hash": "8a416ca2ccb8855cd15e0a3606424647"
+   "hash": "31ca4ecc64f25b1f286313bb4c360e4d"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/",
@@ -3608,7 +3608,7 @@
     "pt": "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"
    },
    "default": "en",
-   "hash": "0a7fd68286f3e9d0d0ab3f31e6a31b1b"
+   "hash": "2680f8319374b9e6eada5afc1b8ea5b7"
   },
   {
    "url": "https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/",
@@ -3619,7 +3619,7 @@
     "pt": "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"
    },
    "default": "en",
-   "hash": "a2e74bb9bd8a0af66306df37aa34c1a9"
+   "hash": "df44274645f0909bba7a34556f347148"
   },
   {
    "url": "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/",
@@ -3630,7 +3630,7 @@
     "pt": "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/"
    },
    "default": "en",
-   "hash": "fcc1f2f3b182ce35e60f5344c6540092"
+   "hash": "0129aa09707c5378c4ae17902ecdc419"
   },
   {
    "url": "https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/",
@@ -3641,7 +3641,7 @@
     "pt": "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"
    },
    "default": "en",
-   "hash": "b9f5926e56d52026d0da918eb3150563"
+   "hash": "1427841f4cd0cd6cbd3fee181b32d1d4"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/",
@@ -3652,7 +3652,7 @@
     "pt": "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"
    },
    "default": "en",
-   "hash": "fa40d2c6e33cd68f1cd09aa4366d97b4"
+   "hash": "e1245fd900eedf6fdf27013dd4707542"
   },
   {
    "url": "https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/",
@@ -3663,7 +3663,7 @@
     "pt": "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"
    },
    "default": "en",
-   "hash": "a3ce2bbd3172b9f1bf38edf47e7e9ef1"
+   "hash": "44b3f40f2d7971350388a6cda215612c"
   },
   {
    "url": "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/",
@@ -3674,7 +3674,7 @@
     "pt": "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/"
    },
    "default": "en",
-   "hash": "2d7af4e598c80d68cee601188a512ea5"
+   "hash": "044f9fcd5750eeb0b28ecb2519129481"
   },
   {
    "url": "https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/",
@@ -4389,7 +4389,7 @@
     "pt": "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"
    },
    "default": "en",
-   "hash": "719ad79ac686204af6561af811068bf5"
+   "hash": "c2e8560ab5b98f0f828d8b249c856f81"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/",
@@ -4400,7 +4400,7 @@
     "pt": "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"
    },
    "default": "en",
-   "hash": "34e571bb55f5d425ec23fdf7f24b4512"
+   "hash": "6fabb2ab5239d5a7777222234cc2ecf8"
   },
   {
    "url": "https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/",
@@ -4411,7 +4411,7 @@
     "pt": "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"
    },
    "default": "en",
-   "hash": "2d6d4b8b44eb20695ffb22b405a98932"
+   "hash": "051757fdfd9f55ace36d3b3d0da3f0b1"
   },
   {
    "url": "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/",
@@ -4422,7 +4422,7 @@
     "pt": "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/"
    },
    "default": "en",
-   "hash": "eb32c30f07f0a19a1a7798d8aa66757f"
+   "hash": "33d905feceadbea679164528b9d23592"
   },
   {
    "url": "https://nesimapps.com/blog/why-my-merge-puzzle-felt-boring-and-how-i-redesigned-it/",

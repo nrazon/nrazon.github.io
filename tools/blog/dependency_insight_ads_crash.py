@@ -100,3 +100,19 @@ POST = {"tags": ["android", "ads", "tools"],
         ],
     },
 }
+_U = {'en': 'Update, 22 December 2026: Google has released play-services-ads 25.6.0, and the POM of play-services-ads-api 25.6.0 still lists hsdp, now at version 2.2.0. So the statement above that there was nothing newer is true for early December only. I have not yet tested whether 25.6.0 changes this crash.',
+      'tr': 'Güncelleme, 22 Aralık 2026: Google play-services-ads 25.6.0\'ı yayınladı ve play-services-ads-api 25.6.0 POM dosyası hâlâ hsdp\'yi listeliyor (artık 2.2.0). Yani yukarıdaki "daha yeni sürüm yok" ifadesi yalnız Aralık başı için geçerli. 25.6.0\'ın bu çökmeyi değiştirip değiştirmediğini henüz denemedim.',
+      'es': 'Actualización, 22 de diciembre de 2026: Google ha publicado play-services-ads 25.6.0 y el POM de play-services-ads-api 25.6.0 sigue incluyendo hsdp, ahora en la versión 2.2.0. Así que lo dicho arriba de que no había nada más nuevo solo vale para principios de diciembre. Todavía no he probado si 25.6.0 cambia este fallo.',
+      'pt': 'Atualização, 22 de dezembro de 2026: o Google lançou o play-services-ads 25.6.0, e o POM do play-services-ads-api 25.6.0 continua listando o hsdp, agora na versão 2.2.0. Então a afirmação acima de que não havia nada mais novo vale só para o começo de dezembro. Ainda não testei se a 25.6.0 muda essa falha.'}
+for _l, _t in _U.items():
+    _s = POST[_l]['sections'][4]; _s['p'] = _s['p'] + [_t]
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'The HsdpShimActivity crash is not in your code: hsdp arrives through play-services-ads. dependencyInsight shows the chain. Update of 22 December 2026: play-services-ads 25.6.0 is out and still pulls hsdp (now 2.2.0); I have not checked whether it changes this crash.', 'alt': 'Chain from the declared ads dependency to the hsdp module that holds the crashing class', 'cap': 'The chain dependencyInsight printed for my release build.'}, 'tr': {'tldr': 'HsdpShimActivity çökmesi senin kodunda değil: hsdp, play-services-ads üzerinden geliyor. dependencyInsight zinciri gösterir. 22 Aralık 2026 güncellemesi: play-services-ads 25.6.0 çıktı ve hâlâ hsdp çekiyor (artık 2.2.0); bu çökmeyi değiştirip değiştirmediğini denemedim.', 'alt': 'Bildirilen reklam bağımlılığından çöken sınıfı taşıyan hsdp modülüne uzanan zincir', 'cap': "dependencyInsight'ın sürüm derlemem için yazdırdığı zincir."}, 'es': {'tldr': 'El fallo de HsdpShimActivity no está en tu código: hsdp llega a través de play-services-ads. dependencyInsight muestra la cadena. Actualización del 22 de diciembre de 2026: ya salió play-services-ads 25.6.0 y sigue trayendo hsdp (ahora 2.2.0); no he comprobado si cambia este fallo.', 'alt': 'Cadena desde la dependencia de anuncios declarada hasta el módulo hsdp que contiene la clase que falla', 'cap': 'La cadena que imprimió dependencyInsight para mi versión de lanzamiento.'}, 'pt': {'tldr': 'A falha do HsdpShimActivity não está no seu código: o hsdp vem pelo play-services-ads. O dependencyInsight mostra a cadeia. Atualização de 22 de dezembro de 2026: o play-services-ads 25.6.0 saiu e continua trazendo o hsdp (agora 2.2.0); não verifiquei se isso muda a falha.', 'alt': 'Cadeia da dependência de anúncios declarada até o módulo hsdp que tem a classe que falha', 'cap': 'A cadeia que o dependencyInsight mostrou na minha versão de release.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == {'en': 10, 'tr': 12, 'es': 10, 'pt': 10}[_l], len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = 'targetPackageName is null\n... com.google.android.play ... HsdpShimActivity'
+    assert not _s[2].get('code'); _s[2]['code'] = 'gradlew :app:dependencyInsight --dependency hsdp --configuration releaseRuntimeClasspath'
+POST['updated'] = '2026-12-22'

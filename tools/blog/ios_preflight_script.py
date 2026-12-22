@@ -8,7 +8,7 @@ POST = {"tags": ["ios", "devlog"],
         "intro": "I develop on Windows and build my iPhone apps on a rented cloud Mac with a limited monthly allowance. Every failed build that fails for a known reason is a waste. So I wrote a small Python script that reads the project files and refuses the mistakes I have already made once.",
         "sections": [
             {"h": "Why check before building", "p": [
-                "My free plan on the cloud build service gives 500 macOS minutes a month, and one build takes roughly eight to ten minutes. A single missing line in a settings file can therefore cost a noticeable share of the month, especially when the error only appears at upload time, after the whole build has finished.",
+                "My free plan on the cloud build service gives 250 macOS minutes a month, and one build takes roughly eight to ten minutes. A single missing line in a settings file can therefore cost a noticeable share of the month, especially when the error only appears at upload time, after the whole build has finished.",
                 "The script does not try to replace the build. It cannot link a framework or compile Swift on Windows. It only reads text files and answers one question: is there anything here that I already know will fail or will be rejected?"]},
             {"h": "Check one: the wrapper must be executable", "p": [
                 "A Gradle wrapper added on Windows is stored in git without the executable bit. The Mac then stops with a permission denied message before doing anything useful. The script asks git for the file mode and expects the executable one. If it is wrong, the message includes the exact git command that fixes it, because I do not want to search for it again."]},
@@ -55,7 +55,7 @@ POST = {"tags": ["ios", "devlog"],
         "intro": "Windows'ta geliştiriyorum ve iPhone uygulamalarımı aylık kotası sınırlı, kiralık bir bulut Mac'te derliyorum. Bilinen bir nedenden başarısız olan her derleme boşa gidiyor. Bu yüzden proje dosyalarını okuyup daha önce bir kez yaptığım hataları geri çeviren küçük bir Python betiği yazdım.",
         "sections": [
             {"h": "Derlemeden önce neden denetlemeli", "p": [
-                "Bulut derleme hizmetindeki ücretsiz planım ayda 500 macOS dakikası veriyor ve bir derleme kabaca sekiz on dakika sürüyor. Ayar dosyasında eksik tek bir satır bu yüzden ayın kayda değer bir bölümüne mal olabiliyor; özellikle hata ancak yükleme aşamasında, bütün derleme bittikten sonra ortaya çıkıyorsa.",
+                "Bulut derleme hizmetindeki ücretsiz planım ayda 250 macOS dakikası veriyor ve bir derleme kabaca sekiz on dakika sürüyor. Ayar dosyasında eksik tek bir satır bu yüzden ayın kayda değer bir bölümüne mal olabiliyor; özellikle hata ancak yükleme aşamasında, bütün derleme bittikten sonra ortaya çıkıyorsa.",
                 "Betik derlemenin yerini almaya çalışmıyor. Windows'ta bir framework bağlayamaz, Swift derleyemez. Yalnızca metin dosyalarını okuyup tek bir soruyu yanıtlıyor: burada başarısız olacağını ya da reddedileceğini zaten bildiğim bir şey var mı?"]},
             {"h": "Birinci denetim: sarmalayıcı çalıştırılabilir olmalı", "p": [
                 "Windows'ta eklenen Gradle sarmalayıcısı git'e çalıştırılabilir izni olmadan kaydedilir. Mac de işe yarar hiçbir şey yapmadan izin reddedildi diyerek durur. Betik git'e dosya kipini soruyor ve çalıştırılabilir olanı bekliyor. Yanlışsa mesajın içinde onu düzelten git komutu da yazıyor, çünkü onu bir daha aramak istemiyorum."]},
@@ -102,7 +102,7 @@ POST = {"tags": ["ios", "devlog"],
         "intro": "Desarrollo en Windows y compilo mis aplicaciones de iPhone en un Mac alquilado en la nube con un cupo mensual limitado. Cada compilación que falla por un motivo conocido es un desperdicio. Por eso escribí un pequeño script en Python que lee los archivos del proyecto y rechaza los errores que ya cometí una vez.",
         "sections": [
             {"h": "Por qué revisar antes de compilar", "p": [
-                "Mi plan gratuito del servicio de compilación ofrece 500 minutos de macOS al mes y una compilación tarda entre ocho y diez minutos. Una sola línea que falte en un archivo de ajustes puede costar una parte apreciable del mes, sobre todo si el error solo aparece al subir, cuando toda la compilación ya ha terminado.",
+                "Mi plan gratuito del servicio de compilación ofrece 250 minutos de macOS al mes y una compilación tarda entre ocho y diez minutos. Una sola línea que falte en un archivo de ajustes puede costar una parte apreciable del mes, sobre todo si el error solo aparece al subir, cuando toda la compilación ya ha terminado.",
                 "El script no intenta sustituir la compilación. En Windows no puede enlazar un framework ni compilar Swift. Solo lee archivos de texto y responde a una pregunta: ¿hay aquí algo que ya sé que fallará o que será rechazado?"]},
             {"h": "Primera comprobación: el wrapper debe ser ejecutable", "p": [
                 "Un wrapper de Gradle añadido desde Windows queda guardado en git sin el permiso de ejecución. El Mac se detiene entonces con un mensaje de permiso denegado antes de hacer nada útil. El script pregunta a git por el modo del archivo y espera el ejecutable. Si está mal, el mensaje incluye la orden de git que lo arregla, porque no quiero volver a buscarla."]},
@@ -149,7 +149,7 @@ POST = {"tags": ["ios", "devlog"],
         "intro": "Desenvolvo no Windows e compilo meus aplicativos de iPhone num Mac alugado na nuvem, com uma cota mensal limitada. Cada build que falha por um motivo conhecido é desperdício. Por isso escrevi um pequeno script em Python que lê os arquivos do projeto e barra os erros que já cometi uma vez.",
         "sections": [
             {"h": "Por que verificar antes de compilar", "p": [
-                "Meu plano gratuito no serviço de build oferece 500 minutos de macOS por mês, e um build leva de oito a dez minutos. Uma única linha faltando num arquivo de configuração pode custar uma parte considerável do mês, principalmente quando o erro só aparece no envio, depois que o build inteiro terminou.",
+                "Meu plano gratuito no serviço de build oferece 250 minutos de macOS por mês, e um build leva de oito a dez minutos. Uma única linha faltando num arquivo de configuração pode custar uma parte considerável do mês, principalmente quando o erro só aparece no envio, depois que o build inteiro terminou.",
                 "O script não tenta substituir o build. No Windows ele não consegue ligar um framework nem compilar Swift. Ele só lê arquivos de texto e responde a uma pergunta: há aqui algo que eu já sei que vai falhar ou ser recusado?"]},
             {"h": "Primeira verificação: o wrapper precisa ser executável", "p": [
                 "Um wrapper do Gradle adicionado pelo Windows fica no git sem a permissão de execução. O Mac então para com uma mensagem de permissão negada antes de fazer qualquer coisa útil. O script pergunta ao git o modo do arquivo e espera o executável. Se estiver errado, a mensagem inclui o comando do git que corrige, porque não quero procurá-lo de novo."]},
@@ -190,3 +190,5 @@ POST = {"tags": ["ios", "devlog"],
         ],
     },
 }
+
+POST["updated"] = "2026-12-22"

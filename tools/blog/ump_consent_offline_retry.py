@@ -96,3 +96,12 @@ POST = {"tags": ["ads", "android", "devlog"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'If the first launch is offline, requestConsentInfoUpdate fails, canRequestAds() stays false and the ad SDK never starts in that session. Store a retry in the failure callback and run it the next time an ad is wanted.', 'alt': 'Offline first launch fails the consent request; a stored retry runs at the next ad moment and starts the ads', 'cap': 'The retry that reopens the closed door.'}, 'tr': {'tldr': "İlk açılış internetsizse requestConsentInfoUpdate başarısız olur, canRequestAds() false kalır ve reklam SDK'si o oturumda hiç başlamaz. Hata geri çağrısında bir yeniden deneme sakla ve bir sonraki reklam anında çalıştır.", 'alt': 'İnternetsiz ilk açılışta onay isteği başarısız olur; saklanan deneme sonraki reklam anında çalışıp reklamları başlatır', 'cap': 'Kapanan kapıyı açan yeniden deneme.'}, 'es': {'tldr': 'Si el primer arranque es sin conexión, requestConsentInfoUpdate falla, canRequestAds() sigue en false y el SDK de anuncios no arranca en esa sesión. Guarda un reintento en el callback de error y ejecútalo la próxima vez que haga falta un anuncio.', 'alt': 'El primer arranque sin conexión falla la consulta de consentimiento; un reintento guardado se ejecuta en el siguiente anuncio', 'cap': 'El reintento que vuelve a abrir la puerta.'}, 'pt': {'tldr': 'Se a primeira abertura for offline, requestConsentInfoUpdate falha, canRequestAds() fica false e o SDK de anúncios não inicia nessa sessão. Guarde uma nova tentativa no callback de erro e execute na próxima vez que um anúncio for necessário.', 'alt': 'A primeira abertura offline falha no consentimento; uma tentativa guardada roda no próximo anúncio e inicia os anúncios', 'cap': 'A nova tentativa que reabre a porta.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == {'en': 8, 'tr': 10, 'es': 8, 'pt': 8}[_l], len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[3].get('code'); _s[3]['code'] = 'private var consentRetry: (() -> Unit)? = null\n\nprivate fun retryConsent() {\n    val retry = consentRetry ?: return\n    consentRetry = null\n    if (!started.get()) retry()\n}\n\n// in the failure callback of requestConsentInfoUpdate:\nconsentRetry = { gatherConsent(activity) }'
+POST['updated'] = '2026-12-22'

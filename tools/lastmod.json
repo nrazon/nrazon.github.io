@@ -3514,8 +3514,8 @@
   "v": 2
  },
  "https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/": {
-  "hash": "b3abcb45a1c2bd5c086b6a70398ebd01",
-  "date": "2026-11-23",
+  "hash": "d6436a6bc98902e9d405391708411448",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/algoritmo-amigo-invisible-nadie-se-saca-a-si-mismo-un-solo-ciclo/": {
@@ -3534,8 +3534,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/": {
-  "hash": "e64a7f956af4ae481f55c0a8d425f8f5",
-  "date": "2026-11-23",
+  "hash": "ba19989ae862daaff36bd7a4b0141af6",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/edge-to-edge-y-navegacion-de-3-botones-arreglar-la-interfaz-recortada/": {
@@ -3604,8 +3604,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/": {
-  "hash": "9e97073c6a994bb081cb0fecb87baaec",
-  "date": "2026-11-23",
+  "hash": "749521699c417fd2c7ee2af307663dd0",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/quebra-cabecas-de-gelo-resolver-com-bfs-e-gerar-fases/": {
@@ -3629,8 +3629,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/github-actions-macos-dakikalari-bitince-ios-derlemelerini-codemagic-e-tasimak/": {
-  "hash": "d11f5ff5336f44cb43d0ffc8ffe6f426",
-  "date": "2026-11-23",
+  "hash": "02ad4568d3f9c0e50b8cb6c40025c69e",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/gizli-hediye-cekilisi-algoritmasi-kimse-kendini-cekmesin-tek-buyuk-dongu/": {
@@ -4179,8 +4179,8 @@
   "v": 2
  },
  "https://nesimapps.com/blog/preflight-script-for-ios-builds-save-cloud-mac-minutes/": {
-  "hash": "b601f13fb5fd595aaac4730cdac0878c",
-  "date": "2026-11-30",
+  "hash": "495aee40093a74f15b27d3c650470dea",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/show-local-html-with-images-on-android-and-ios-data-uris/": {
@@ -4204,8 +4204,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/script-previo-para-compilaciones-ios-ahorrar-minutos-de-mac/": {
-  "hash": "ec26aea93f52f512f819faa5acc23f8a",
-  "date": "2026-11-30",
+  "hash": "047491f848faee4768841faf314a3235",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/sitio-estatico-en-cuatro-idiomas-con-python-y-hreflang/": {
@@ -4229,8 +4229,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/script-de-pre-verificacao-para-builds-ios-poupar-minutos-de-mac/": {
-  "hash": "a8f80032f308a581f2c204a5cbc28c98",
-  "date": "2026-11-30",
+  "hash": "ada2f2cb598fde01a39dfd0e46a25f77",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/site-estatico-em-quatro-idiomas-com-python-e-hreflang/": {
@@ -4244,8 +4244,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/ios-derlemesi-oncesi-on-kontrol-betigi-bulut-mac-dakikasi/": {
-  "hash": "0c05ca023ee687808f4c8d1192b4a161",
-  "date": "2026-11-30",
+  "hash": "851b25dc4887156aa36e1e8e7e43e475",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/java-time-dan-kotlin-multiplatform-a-elle-yazdiklarim/": {
@@ -4532,8 +4532,8 @@
   "date": "2026-12-07"
  },
  "https://nesimapps.com/blog/crash-only-on-old-android-make-lint-newapi-stop-the-release/": {
-  "hash": "8a416ca2ccb8855cd15e0a3606424647",
-  "date": "2026-12-08",
+  "hash": "31ca4ecc64f25b1f286313bb4c360e4d",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/health-connect-steps-by-source-instead-of-the-daily-aggregate/": {
@@ -4552,13 +4552,13 @@
   "v": 2
  },
  "https://nesimapps.com/blog/tracing-a-crash-to-an-ad-sdk-with-gradle-dependencyinsight/": {
-  "hash": "b9f5926e56d52026d0da918eb3150563",
-  "date": "2026-12-08",
+  "hash": "1427841f4cd0cd6cbd3fee181b32d1d4",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/falla-solo-en-android-antiguo-haz-que-lint-newapi-detenga-la-version/": {
-  "hash": "a2e74bb9bd8a0af66306df37aa34c1a9",
-  "date": "2026-12-08",
+  "hash": "df44274645f0909bba7a34556f347148",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/mi-prueba-de-pistas-pasaba-pero-la-pantalla-mostraba-una-pista-erronea/": {
@@ -4577,8 +4577,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/rastrear-un-fallo-hasta-el-sdk-de-anuncios-con-dependencyinsight/": {
-  "hash": "a3ce2bbd3172b9f1bf38edf47e7e9ef1",
-  "date": "2026-12-08",
+  "hash": "44b3f40f2d7971350388a6cda215612c",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/meu-teste-de-dicas-passava-mas-a-tela-mostrava-uma-dica-errada/": {
@@ -4597,18 +4597,18 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/rastrear-uma-falha-ate-o-sdk-de-anuncios-com-dependencyinsight/": {
-  "hash": "2d7af4e598c80d68cee601188a512ea5",
-  "date": "2026-12-08",
+  "hash": "044f9fcd5750eeb0b28ecb2519129481",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/trava-so-no-android-antigo-faca-o-lint-newapi-parar-a-versao/": {
-  "hash": "fcc1f2f3b182ce35e60f5344c6540092",
-  "date": "2026-12-08",
+  "hash": "0129aa09707c5378c4ae17902ecdc419",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/gradle-dependencyinsight-ile-cokmeyi-reklam-sdksine-kadar-izlemek/": {
-  "hash": "fa40d2c6e33cd68f1cd09aa4366d97b4",
-  "date": "2026-12-08",
+  "hash": "e1245fd900eedf6fdf27013dd4707542",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/health-connect-adimlari-gunluk-toplam-yerine-kaynak-bazli-okuma/": {
@@ -4627,8 +4627,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/yalnizca-eski-android-de-cokuyor-lint-newapi-surumu-durdursun/": {
-  "hash": "0a7fd68286f3e9d0d0ab3f31e6a31b1b",
-  "date": "2026-12-08",
+  "hash": "2680f8319374b9e6eada5afc1b8ea5b7",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/bellvault/": {
@@ -4752,8 +4752,8 @@
   "v": 2
  },
  "https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/": {
-  "hash": "719ad79ac686204af6561af811068bf5",
-  "date": "2026-12-09",
+  "hash": "c2e8560ab5b98f0f828d8b249c856f81",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/how-a-bot-proves-the-par-of-126-mini-golf-holes/": {
@@ -4792,8 +4792,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/la-app-android-se-abre-sin-internet-y-el-consentimiento-de-anuncios-nunca-aparece/": {
-  "hash": "2d6d4b8b44eb20695ffb22b405a98932",
-  "date": "2026-12-09",
+  "hash": "051757fdfd9f55ace36d3b3d0da3f0b1",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/por-que-mi-puzle-de-fusion-resultaba-aburrido-y-como-lo-redisene/": {
@@ -4802,8 +4802,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/app-android-aberto-sem-internet-nunca-mostra-o-consentimento-de-anuncios/": {
-  "hash": "eb32c30f07f0a19a1a7798d8aa66757f",
-  "date": "2026-12-09",
+  "hash": "33d905feceadbea679164528b9d23592",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/como-um-bot-prova-o-par-de-126-buracos-de-minigolfe/": {
@@ -4832,8 +4832,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/android-uygulama-internetsiz-acilinca-reklam-onayi-hic-sorulmuyor-cozum/": {
-  "hash": "34e571bb55f5d425ec23fdf7f24b4512",
-  "date": "2026-12-09",
+  "hash": "6fabb2ab5239d5a7777222234cc2ecf8",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/birlestirme-bulmacam-neden-sikici-geldi-ve-nasil-yeniden-tasarladim/": {

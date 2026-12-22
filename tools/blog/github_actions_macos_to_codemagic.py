@@ -25,17 +25,17 @@ POST = {'tags': ['ios', 'devlog'],
                      {'h': 'What a build costs on each side',
                       'p': ['A TestFlight run on GitHub took about six minutes in my setup, so roughly 0.37 USD. From 12 USD that is about 32 runs a month, if I did nothing else. On Codemagic my '
                             'notes record builds of about 8 to 10 minutes.',
-                            "Codemagic's pricing page says individuals get 500 free minutes per month on macOS M2 machines on a personal account, reset on the first of each month. Beyond that the "
-                            'page lists 0.095 USD per minute for the macOS M2 VM. At 8 to 10 minutes a build, 500 minutes is 50 to 60 builds. Slower per build, but a much bigger bucket for this '
+                            "Codemagic's pricing page says individuals get 250 free minutes per month on macOS M2 machines on a personal account, reset on the first of each month (checked on 22 December 2026; it listed 500 when I first wrote this in November). Beyond that the "
+                            'page lists 0.095 USD per minute for the macOS M2 VM. At 8 to 10 minutes a build, 250 minutes is 25 to 31 builds. Slower per build, but still a somewhat bigger bucket for this '
                             'workload.',
                             'Prices change. Check the current GitHub and Codemagic pricing pages before you plan around these numbers.',
                             'A worked example helps. Say a new app needs five failed runs before its first good TestFlight build, at about ten minutes each. This is an example, not a record of '
                             'mine.'],
                       'ul': ['Credit on GitHub: 12 USD, about 193 macOS minutes.',
                              'One TestFlight run on GitHub: about 6 minutes, 0.37 USD.',
-                             'Five failed runs plus one good run at 10 minutes: 60 minutes. On Codemagic that is 12 percent of the free 500.',
+                             'Five failed runs plus one good run at 10 minutes: 60 minutes. On Codemagic that is 24 percent of the free 250.',
                              'On GitHub the same 60 minutes at 0.062 USD would be 3.72 USD, almost a third of the monthly credit.',
-                             'The same 500 free Codemagic minutes at the pay-as-you-go rate of 0.095 USD would be 47.50 USD, so the free bucket is worth real money.'],
+                             'The same 250 free Codemagic minutes at the pay-as-you-go rate of 0.095 USD would be 23.75 USD, so the free bucket is worth real money.'],
                       'p2': ['The point is that failures, not successes, decide how fast the bucket empties.']},
                      {'h': 'Moving a repo over: what changes',
                       'p': ['The simulator job moved almost unchanged: XcodeGen, then xcodebuild with CODE_SIGNING_ALLOWED=NO. The TestFlight job needed real changes, because Codemagic has its own '
@@ -66,19 +66,19 @@ POST = {'tags': ['ios', 'devlog'],
                              'On Codemagic, start builds by hand only. A push never spends minutes by accident.',
                              'Always run the simulator workflow first and the TestFlight one only when it passes.']},
                      {'h': 'Planning the month',
-                      'p': ["My plan is simple. GitHub's credit renews at the start of the month, and so do Codemagic's 500 minutes. New apps and long port sessions go to Codemagic. GitHub keeps the "
+                      'p': ["My plan is simple. GitHub's credit renews at the start of the month, and so do Codemagic's 250 minutes. New apps and long port sessions go to Codemagic. GitHub keeps the "
                             'older repos that already have a working workflow.',
                             'I count in builds, not minutes: about 8 to 10 minutes each, plus a spare allowance for the first run of a new app, when failures are most likely. If a month looks tight, '
                             'I do more work on Windows and send fewer, better prepared builds.',
                             'There is no single winner. GitHub Actions is convenient when the code is already there: the workflow sits in the repo, secrets are in the repo settings and the build can '
                             'start on every push. Its weak point for me is the dollar-based credit, because a macOS minute eats it ten times faster than a Linux one.',
-                            'Codemagic suits a repo that builds iOS rarely and by hand. The minutes are a separate bucket of 500, and the signing tools are built for the TestFlight path. Its weak '
+                            'Codemagic suits a repo that builds iOS rarely and by hand. The minutes are a separate bucket of 250, and the signing tools are built for the TestFlight path. Its weak '
                             'point is that you set up one more account, one more variable group and one more place for secrets.',
                             'If you build iOS a few times a week, either works. If you are porting several apps in the same month, count the builds first and choose the cheaper bucket.']}],
         'faq': [['How much does a macOS minute cost on GitHub Actions?',
                  "GitHub's billing page lists 0.062 USD per minute for the macOS runner, against 0.006 USD for a Linux 2-core runner. Check the page for current prices."],
                 ['How many free minutes does Codemagic give?',
-                 'Its pricing page says individuals receive 500 free minutes per month on macOS M2 machines on a personal account, reset on the first of the month.'],
+                 'Its pricing page says individuals receive 250 free minutes per month on macOS M2 machines on a personal account, reset on the first of the month.'],
                 ['Are GitHub Actions minutes free for public repositories?',
                  "GitHub's docs say standard GitHub-hosted runners are free in public repositories. The credit I describe applies to private ones."],
                 ['Can I keep both services?', 'Yes. I kept GitHub workflows in older repos and used Codemagic for new apps. Each repo uses one of them.']]},
@@ -109,17 +109,17 @@ POST = {'tags': ['ios', 'devlog'],
                      {'h': 'Bir derleme iki tarafta ne tutuyor',
                       'p': ["Benim düzenimde GitHub'da bir TestFlight turu yaklaşık altı dakika sürdü, yani kabaca 0,37 dolar. 12 dolardan başka hiçbir şey yapmasam ayda yaklaşık 32 tur eder. "
                             "Codemagic'te notlarım yaklaşık 8-10 dakikalık derlemeler kaydediyor.",
-                            "Codemagic'in fiyat sayfası, bireylerin kişisel hesapta macOS M2 makinelerinde ayda 500 ücretsiz dakika aldığını ve bunun her ayın birinde sıfırlandığını söylüyor. Ötesi "
-                            'için sayfa macOS M2 sanal makinesine dakikada 0,095 dolar yazıyor. Derleme başına 8-10 dakikayla 500 dakika, 50-60 derleme demek. Derleme başına daha yavaş ama bu iş '
-                            'yükü için çok daha büyük bir kova.',
+                            "Codemagic'in fiyat sayfası, bireylerin kişisel hesapta macOS M2 makinelerinde ayda 250 ücretsiz dakika aldığını ve bunun her ayın birinde sıfırlandığını söylüyor. Ötesi "
+                            'için sayfa macOS M2 sanal makinesine dakikada 0,095 dolar yazıyor. Derleme başına 8-10 dakikayla 250 dakika, 25-31 derleme demek. Derleme başına daha yavaş ama bu iş '
+                            'yükü için yine de biraz daha büyük bir kova.',
                             "Fiyatlar değişir. Bu rakamlara göre plan yapmadan önce GitHub ve Codemagic'in güncel fiyat sayfalarına bak.",
                             'Çalışılmış bir örnek yardımcı olur. Diyelim ki yeni bir uygulamanın ilk iyi TestFlight derlemesinden önce her biri yaklaşık on dakikalık beş başarısız çalıştırması var. '
                             'Bu bir örnek, benim kaydım değil.'],
                       'ul': ["GitHub'daki kredi: 12 dolar, yaklaşık 193 macOS dakikası.",
                              "GitHub'da bir TestFlight turu: yaklaşık 6 dakika, 0,37 dolar.",
-                             "Beş başarısız artı 10 dakikalık bir iyi çalıştırma: 60 dakika. Codemagic'te bu, ücretsiz 500'ün yüzde 12'si.",
+                             "Beş başarısız artı 10 dakikalık bir iyi çalıştırma: 60 dakika. Codemagic'te bu, ücretsiz 500'ün yüzde 24'si.",
                              "GitHub'da aynı 60 dakika 0,062 dolardan 3,72 dolar eder; aylık kredinin neredeyse üçte biri.",
-                             'Aynı 500 ücretsiz Codemagic dakikası, kullandıkça öde fiyatı olan 0,095 dolardan 47,50 dolar eder; yani ücretsiz kova gerçek para değerinde.'],
+                             'Aynı 250 ücretsiz Codemagic dakikası, kullandıkça öde fiyatı olan 0,095 dolardan 23,75 dolar eder; yani ücretsiz kova gerçek para değerinde.'],
                       'p2': ['Önemli olan, kovanın ne kadar hızlı boşaldığını başarıların değil başarısızlıkların belirlemesi.']},
                      {'h': 'Bir depoyu taşımak: ne değişiyor',
                       'p': ["Simülatör işi neredeyse aynen taşındı: XcodeGen, ardından CODE_SIGNING_ALLOWED=NO ile xcodebuild. TestFlight işinde gerçek değişiklik gerekti, çünkü Codemagic'in kendi "
@@ -153,13 +153,13 @@ POST = {'tags': ['ios', 'devlog'],
                              "Codemagic'te derlemeleri yalnız elle başlat. Bir gönderim yanlışlıkla dakika harcamaz.",
                              'Önce simülatör iş akışını, geçince TestFlight olanı çalıştır.']},
                      {'h': 'Ayı planlamak',
-                      'p': ["Planım basit. GitHub'ın kredisi ay başında yenileniyor, Codemagic'in 500 dakikası da. Yeni uygulamalar ve uzun taşıma oturumları Codemagic'e gidiyor. GitHub, zaten "
+                      'p': ["Planım basit. GitHub'ın kredisi ay başında yenileniyor, Codemagic'in 250 dakikası da. Yeni uygulamalar ve uzun taşıma oturumları Codemagic'e gidiyor. GitHub, zaten "
                             'çalışan iş akışı olan eski depolarda kalıyor.',
                             'Dakikayı değil derlemeyi sayıyorum: her biri yaklaşık 8-10 dakika, artı yeni bir uygulamanın başarısızlığın en olası olduğu ilk çalıştırması için yedek pay. Ay sıkışık '
                             "görünürse Windows'ta daha çok iş yapıp daha az ama daha iyi hazırlanmış derleme gönderiyorum.",
                             'Tek bir kazanan yok. Kod zaten oradaysa GitHub Actions rahat: iş akışı depoda durur, sırlar depo ayarlarındadır ve derleme her gönderimde başlayabilir. Benim için zayıf '
                             'yanı dolar bazlı kredi; çünkü bir macOS dakikası onu Linux dakikasından on kat hızlı yiyor.',
-                            "Codemagic, iOS'u seyrek ve elle derleyen bir depoya uyuyor. Dakikalar 500'lük ayrı bir kova ve imzalama araçları TestFlight yoluna göre yapılmış. Zayıf yanı bir hesap, "
+                            "Codemagic, iOS'u seyrek ve elle derleyen bir depoya uyuyor. Dakikalar 250'lik ayrı bir kova ve imzalama araçları TestFlight yoluna göre yapılmış. Zayıf yanı bir hesap, "
                             'bir değişken grubu ve sırlar için bir yer daha kurman.',
                             "iOS'u haftada birkaç kez derliyorsan ikisi de olur. Aynı ay birkaç uygulama taşıyorsan önce derlemeleri say ve daha ucuz kovayı seç.",
                             'Son bir not: kotayı bir ay içinde bitirmek felaket değil. Kredi ay başında yenileniyor, yeni derlemeyi bekleyebilirim. Asıl risk, bir App Store gönderimi sıkışmışken '
@@ -167,7 +167,7 @@ POST = {'tags': ['ios', 'devlog'],
         'faq': [["GitHub Actions'ta bir macOS dakikası ne kadar?",
                  "GitHub'ın faturalandırma sayfası macOS makinesi için dakikada 0,062 dolar, Linux 2 çekirdekli makine için 0,006 dolar yazıyor. Güncel fiyat için sayfaya bak."],
                 ['Codemagic kaç ücretsiz dakika veriyor?',
-                 'Fiyat sayfası, bireylerin kişisel hesapta macOS M2 makinelerinde ayda 500 ücretsiz dakika aldığını ve ayın birinde sıfırlandığını söylüyor.'],
+                 'Fiyat sayfası, bireylerin kişisel hesapta macOS M2 makinelerinde ayda 250 ücretsiz dakika aldığını ve ayın birinde sıfırlandığını söylüyor.'],
                 ['Herkese açık depolarda GitHub Actions dakikaları ücretsiz mi?',
                  'GitHub belgeleri, standart GitHub barındırmalı makinelerin herkese açık depolarda ücretsiz olduğunu söylüyor. Anlattığım kredi özel depolar için.'],
                 ['İki servisi birlikte kullanabilir miyim?', 'Evet. Eski depolarda GitHub iş akışlarını tuttum, yeni uygulamalarda Codemagic kullandım. Her depo ikisinden birini kullanıyor.']]},
@@ -194,17 +194,17 @@ POST = {'tags': ['ios', 'devlog'],
                      {'h': 'Lo que cuesta una compilación en cada lado',
                       'p': ['En mi configuración una ejecución de TestFlight en GitHub duró unos seis minutos, o sea unos 0,37 USD. Con 12 USD son unas 32 ejecuciones al mes, si no hiciera nada más. '
                             'En Codemagic mis notas registran compilaciones de unos 8 a 10 minutos.',
-                            'La página de precios de Codemagic dice que las personas reciben 500 minutos gratis al mes en máquinas macOS M2 con una cuenta personal, y que se reinician el día uno de '
-                            'cada mes. Más allá de eso, la página indica 0,095 USD por minuto para la VM macOS M2. Con 8 a 10 minutos por compilación, 500 minutos son de 50 a 60 compilaciones. Cada '
-                            'una es más lenta, pero la bolsa es mucho mayor para esta carga de trabajo.',
+                            'La página de precios de Codemagic dice que las personas reciben 250 minutos gratis al mes en máquinas macOS M2 con una cuenta personal, y que se reinician el día uno de '
+                            'cada mes. Más allá de eso, la página indica 0,095 USD por minuto para la VM macOS M2. Con 8 a 10 minutos por compilación, 250 minutos son de 25 a 31 compilaciones. Cada '
+                            'una es más lenta, pero la bolsa sigue siendo algo mayor para esta carga de trabajo.',
                             'Los precios cambian. Revisa las páginas de precios actuales de GitHub y de Codemagic antes de planificar con estas cifras.',
                             'Un ejemplo trabajado ayuda. Supongamos que una app nueva necesita cinco ejecuciones fallidas antes de su primera buena compilación de TestFlight, de unos diez minutos '
                             'cada una. Es un ejemplo, no un registro mío.'],
                       'ul': ['Crédito en GitHub: 12 USD, unos 193 minutos de macOS.',
                              'Una ejecución de TestFlight en GitHub: unos 6 minutos, 0,37 USD.',
-                             'Cinco ejecuciones fallidas más una buena de 10 minutos: 60 minutos. En Codemagic es el 12 por ciento de los 500 gratis.',
+                             'Cinco ejecuciones fallidas más una buena de 10 minutos: 60 minutos. En Codemagic es el 24 por ciento de los 250 gratis.',
                              'En GitHub esos mismos 60 minutos a 0,062 USD serían 3,72 USD, casi un tercio del crédito mensual.',
-                             'Esos 500 minutos gratis de Codemagic a la tarifa de pago por uso de 0,095 USD serían 47,50 USD, así que la bolsa gratuita vale dinero de verdad.'],
+                             'Esos 250 minutos gratis de Codemagic a la tarifa de pago por uso de 0,095 USD serían 23,75 USD, así que la bolsa gratuita vale dinero de verdad.'],
                       'p2': ['Lo importante es que los fallos, no los aciertos, deciden con qué rapidez se vacía la bolsa.']},
                      {'h': 'Pasar un repositorio: qué cambia',
                       'p': ['El trabajo del simulador pasó casi sin cambios: XcodeGen y luego xcodebuild con CODE_SIGNING_ALLOWED=NO. El trabajo de TestFlight sí necesitó cambios reales, porque '
@@ -236,20 +236,20 @@ POST = {'tags': ['ios', 'devlog'],
                              'En Codemagic, inicia las compilaciones solo a mano. Un push nunca gasta minutos por accidente.',
                              'Ejecuta siempre primero el flujo del simulador y el de TestFlight solo cuando pasa.']},
                      {'h': 'Planificar el mes',
-                      'p': ['Mi plan es sencillo. El crédito de GitHub se renueva al empezar el mes, y los 500 minutos de Codemagic también. Las apps nuevas y las sesiones largas de portado van a '
+                      'p': ['Mi plan es sencillo. El crédito de GitHub se renueva al empezar el mes, y los 250 minutos de Codemagic también. Las apps nuevas y las sesiones largas de portado van a '
                             'Codemagic. GitHub conserva los repositorios antiguos que ya tienen un flujo que funciona.',
                             'Cuento en compilaciones, no en minutos: unos 8 a 10 minutos cada una, más un margen para la primera ejecución de una app nueva, cuando los fallos son más probables. Si '
                             'el mes se ve justo, trabajo más en Windows y envío menos compilaciones, pero mejor preparadas.',
                             'No hay un ganador único. GitHub Actions es cómodo cuando el código ya está ahí: el flujo vive en el repositorio, los secretos están en sus ajustes y la compilación puede '
                             'empezar con cada push. Su punto débil para mí es el crédito en dólares, porque un minuto de macOS lo gasta diez veces más rápido que uno de Linux.',
-                            'Codemagic encaja con un repositorio que compila iOS pocas veces y a mano. Los minutos son una bolsa aparte de 500 y las herramientas de firma están pensadas para el '
+                            'Codemagic encaja con un repositorio que compila iOS pocas veces y a mano. Los minutos son una bolsa aparte de 250 y las herramientas de firma están pensadas para el '
                             'camino a TestFlight. Su punto débil es que hay que montar una cuenta más, un grupo de variables más y otro sitio para los secretos.',
                             'Si compilas iOS varias veces por semana, sirven los dos. Si portas varias apps en el mismo mes, cuenta primero las compilaciones y elige la bolsa más barata.']}],
         'faq': [['¿Cuánto cuesta un minuto de macOS en GitHub Actions?',
                  'La página de facturación de GitHub indica 0,062 USD por minuto para el runner de macOS, frente a 0,006 USD para un runner de Linux de 2 núcleos. Consulta la página para ver precios '
                  'actuales.'],
                 ['¿Cuántos minutos gratis da Codemagic?',
-                 'Su página de precios dice que las personas reciben 500 minutos gratis al mes en máquinas macOS M2 con una cuenta personal, y se reinician el día uno del mes.'],
+                 'Su página de precios dice que las personas reciben 250 minutos gratis al mes en máquinas macOS M2 con una cuenta personal, y se reinician el día uno del mes.'],
                 ['¿Los minutos de GitHub Actions son gratis en repositorios públicos?',
                  'La documentación de GitHub dice que los runners estándar alojados por GitHub son gratuitos en repositorios públicos. El crédito que describo se aplica a los privados.'],
                 ['¿Puedo usar los dos servicios a la vez?', 'Sí. Dejé los flujos de GitHub en los repositorios antiguos y usé Codemagic para las apps nuevas. Cada repositorio usa uno de los dos.']]},
@@ -276,17 +276,17 @@ POST = {'tags': ['ios', 'devlog'],
                      {'h': 'Quanto custa um build em cada lado',
                       'p': ['Na minha configuração, uma execução de TestFlight no GitHub levou cerca de seis minutos, ou seja, uns 0,37 USD. Com 12 USD são cerca de 32 execuções por mês, se eu não '
                             'fizesse mais nada. No Codemagic minhas notas registram builds de uns 8 a 10 minutos.',
-                            'A página de preços do Codemagic diz que pessoas físicas recebem 500 minutos grátis por mês em máquinas macOS M2 com uma conta pessoal, zerados no dia um de cada mês. '
-                            'Além disso, a página lista 0,095 USD por minuto para a VM macOS M2. Com 8 a 10 minutos por build, 500 minutos são de 50 a 60 builds. Cada um é mais lento, mas o balde é '
-                            'bem maior para essa carga de trabalho.',
+                            'A página de preços do Codemagic diz que pessoas físicas recebem 250 minutos grátis por mês em máquinas macOS M2 com uma conta pessoal, zerados no dia um de cada mês. '
+                            'Além disso, a página lista 0,095 USD por minuto para a VM macOS M2. Com 8 a 10 minutos por build, 250 minutos são de 25 a 31 builds. Cada um é mais lento, mas o balde é '
+                            'ainda um pouco maior para essa carga de trabalho.',
                             'Os preços mudam. Confira as páginas de preços atuais do GitHub e do Codemagic antes de planejar com esses números.',
                             'Um exemplo ajuda. Suponha que um app novo precise de cinco execuções com falha antes do primeiro bom build de TestFlight, de uns dez minutos cada. É um exemplo, não um '
                             'registro meu.'],
                       'ul': ['Crédito no GitHub: 12 USD, cerca de 193 minutos de macOS.',
                              'Uma execução de TestFlight no GitHub: uns 6 minutos, 0,37 USD.',
-                             'Cinco execuções com falha mais uma boa de 10 minutos: 60 minutos. No Codemagic isso é 12 por cento dos 500 grátis.',
+                             'Cinco execuções com falha mais uma boa de 10 minutos: 60 minutos. No Codemagic isso é 24 por cento dos 250 grátis.',
                              'No GitHub esses mesmos 60 minutos a 0,062 USD seriam 3,72 USD, quase um terço do crédito mensal.',
-                             'Os 500 minutos grátis do Codemagic na tarifa de pagamento por uso de 0,095 USD seriam 47,50 USD, então o balde gratuito vale dinheiro de verdade.'],
+                             'Os 250 minutos grátis do Codemagic na tarifa de pagamento por uso de 0,095 USD seriam 23,75 USD, então o balde gratuito vale dinheiro de verdade.'],
                       'p2': ['O ponto é que as falhas, não os acertos, decidem a rapidez com que o balde esvazia.']},
                      {'h': 'Migrando um repositório: o que muda',
                       'p': ['O job do simulador migrou quase sem mudanças: XcodeGen e depois xcodebuild com CODE_SIGNING_ALLOWED=NO. O job de TestFlight precisou de mudanças reais, porque o '
@@ -317,19 +317,27 @@ POST = {'tags': ['ios', 'devlog'],
                              'No Codemagic, inicie os builds só à mão. Um push nunca gasta minutos por acidente.',
                              'Rode sempre primeiro o fluxo do simulador e o de TestFlight só quando ele passar.']},
                      {'h': 'Planejando o mês',
-                      'p': ['Meu plano é simples. O crédito do GitHub renova no começo do mês, e os 500 minutos do Codemagic também. Apps novos e sessões longas de portagem vão para o Codemagic. O '
+                      'p': ['Meu plano é simples. O crédito do GitHub renova no começo do mês, e os 250 minutos do Codemagic também. Apps novos e sessões longas de portagem vão para o Codemagic. O '
                             'GitHub fica com os repositórios antigos que já têm um fluxo funcionando.',
                             'Conto em builds, não em minutos: uns 8 a 10 minutos cada, mais uma folga para a primeira execução de um app novo, quando as falhas são mais prováveis. Se o mês parece '
                             'apertado, trabalho mais no Windows e envio menos builds, mas mais bem preparados.',
                             'Não há um vencedor único. O GitHub Actions é cômodo quando o código já está lá: o fluxo fica no repositório, os segredos estão nas configurações dele e o build pode '
                             'começar a cada push. Seu ponto fraco para mim é o crédito em dólares, porque um minuto de macOS o consome dez vezes mais rápido que um de Linux.',
-                            'O Codemagic combina com um repositório que compila iOS raramente e à mão. Os minutos são um balde à parte de 500 e as ferramentas de assinatura foram feitas para o '
+                            'O Codemagic combina com um repositório que compila iOS raramente e à mão. Os minutos são um balde à parte de 250 e as ferramentas de assinatura foram feitas para o '
                             'caminho até o TestFlight. Seu ponto fraco é montar mais uma conta, mais um grupo de variáveis e mais um lugar para os segredos.',
                             'Se você compila iOS algumas vezes por semana, os dois servem. Se está portando vários apps no mesmo mês, conte primeiro os builds e escolha o balde mais barato.']}],
         'faq': [['Quanto custa um minuto de macOS no GitHub Actions?',
                  'A página de cobrança do GitHub lista 0,062 USD por minuto para o runner de macOS, contra 0,006 USD para um runner Linux de 2 núcleos. Consulte a página para ver os preços atuais.'],
                 ['Quantos minutos grátis o Codemagic dá?',
-                 'A página de preços diz que pessoas físicas recebem 500 minutos grátis por mês em máquinas macOS M2 com uma conta pessoal, zerados no dia um do mês.'],
+                 'A página de preços diz que pessoas físicas recebem 250 minutos grátis por mês em máquinas macOS M2 com uma conta pessoal, zerados no dia um do mês.'],
                 ['Os minutos do GitHub Actions são grátis em repositórios públicos?',
                  'A documentação do GitHub diz que os runners padrão hospedados pelo GitHub são gratuitos em repositórios públicos. O crédito que descrevo vale para os privados.'],
                 ['Posso usar os dois serviços ao mesmo tempo?', 'Sim. Mantive os fluxos do GitHub nos repositórios antigos e usei o Codemagic nos apps novos. Cada repositório usa um dos dois.']]}}
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': "GitHub's free credit for private repositories is money (12 USD), and a macOS minute costs 0.062 USD, so about 193 minutes. Codemagic gives personal accounts 250 free macOS M2 minutes a month (checked 22 December 2026). Move rarely built iOS apps there and start builds by hand.", 'alt': 'Comparison of free macOS build time on GitHub Actions and Codemagic', 'cap': 'Free macOS time per month as of 22 December 2026.'}, 'tr': {'tldr': "GitHub'ın özel depolar için ücretsiz hakkı paradır (12 dolar) ve macOS dakikası 0,062 dolar, yani yaklaşık 193 dakika. Codemagic kişisel hesaplara ayda 250 ücretsiz macOS M2 dakikası veriyor (22 Aralık 2026'da kontrol edildi). Seyrek derlenen iOS uygulamalarını oraya taşı ve derlemeyi elle başlat.", 'alt': "GitHub Actions ve Codemagic'te ücretsiz macOS derleme süresi karşılaştırması", 'cap': '22 Aralık 2026 itibarıyla aylık ücretsiz macOS süresi.'}, 'es': {'tldr': 'El crédito gratuito de GitHub para repositorios privados es dinero (12 USD) y el minuto de macOS cuesta 0,062 USD, unos 193 minutos. Codemagic da a las cuentas personales 250 minutos gratis de macOS M2 al mes (comprobado el 22 de diciembre de 2026). Lleva allí las apps iOS que compilas poco y lanza las compilaciones a mano.', 'alt': 'Comparación del tiempo gratuito de compilación en macOS en GitHub Actions y Codemagic', 'cap': 'Tiempo gratuito de macOS al mes a 22 de diciembre de 2026.'}, 'pt': {'tldr': 'O crédito grátis do GitHub para repositórios privados é dinheiro (12 USD) e o minuto de macOS custa 0,062 USD, cerca de 193 minutos. O Codemagic dá a contas pessoais 250 minutos grátis de macOS M2 por mês (conferido em 22 de dezembro de 2026). Leve para lá os apps iOS que compila pouco e inicie os builds à mão.', 'alt': 'Comparação do tempo grátis de build em macOS no GitHub Actions e no Codemagic', 'cap': 'Tempo grátis de macOS por mês em 22 de dezembro de 2026.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+POST['updated'] = '2026-12-22'
