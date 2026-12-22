@@ -167,3 +167,26 @@ POST = {"tags": ["android", "ios"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K80): ozet, katman semasi, "nerede duruyor" tablosu. Yalniz yazidaki bilgi.
+_D = {
+    "en": dict(tldr="Logic, content and screens go to the shared module; widgets, updates, billing, ads and store details stay in the platform shells, behind a small set of interfaces.",
+        fig=("Three boxes: Android shell, shared module and iOS shell with what each holds", "Where each part lives."),
+        head=["Feature", "Android", "iOS in the first release"], rows=[["Home screen widgets", "Native widget classes", "Left out"], ["Remove ads purchase", "Google Play billing", "Left out"], ["Share as a picture", "Android share sheet", "Plain text only"], ["In-app update prompt", "Google Play", "No counterpart"], ["Banner ads and consent", "Android shell", "Wired up in Swift"]], cap="What differed between the two platforms."),
+    "tr": dict(tldr="Mantık, içerik ve ekranlar ortak modüle gider; widget, güncelleme, satın alma, reklam ve mağaza ayrıntıları az sayıda arayüzün arkasında platform kabuklarında kalır.",
+        fig=("Üç kutu: Android kabuğu, ortak modül ve iOS kabuğu; her birinde ne olduğu", "Her parçanın yeri."),
+        head=["Özellik", "Android", "İlk sürümde iOS"], rows=[["Ana ekran widget'ları", "Yerel widget sınıfları", "Yok"], ["Reklamları kaldırma satın alımı", "Google Play faturalama", "Yok"], ["Görsel olarak paylaşma", "Android paylaşım ekranı", "Yalnız düz metin"], ["Uygulama içi güncelleme istemi", "Google Play", "Karşılığı yok"], ["Banner reklam ve onay", "Android kabuğu", "Swift'te bağlandı"]], cap="İki platform arasında farklı olanlar."),
+    "es": dict(tldr="La lógica, el contenido y las pantallas van al módulo compartido; widgets, actualizaciones, compras, anuncios y detalles de la tienda se quedan en las capas de cada plataforma, detrás de unas pocas interfaces.",
+        fig=("Tres cajas: capa Android, módulo compartido y capa iOS con lo que contiene cada una", "Dónde vive cada parte."),
+        head=["Función", "Android", "iOS en la primera versión"], rows=[["Widgets de pantalla de inicio", "Clases nativas de widgets", "No incluida"], ["Compra para quitar anuncios", "Facturación de Google Play", "No incluida"], ["Compartir como imagen", "Menú de compartir de Android", "Solo texto"], ["Aviso de actualización", "Google Play", "Sin equivalente"], ["Banner y consentimiento", "Capa Android", "Conectado en Swift"]], cap="Lo que cambió entre las dos plataformas."),
+    "pt": dict(tldr="Lógica, conteúdo e telas vão para o módulo compartilhado; widgets, atualizações, compras, anúncios e detalhes da loja ficam nas cascas de cada plataforma, atrás de poucas interfaces.",
+        fig=("Três caixas: casca Android, módulo compartilhado e casca iOS com o que cada uma guarda", "Onde fica cada parte."),
+        head=["Recurso", "Android", "iOS na primeira versão"], rows=[["Widgets da tela inicial", "Classes nativas de widget", "Ficou de fora"], ["Compra para remover anúncios", "Faturamento do Google Play", "Ficou de fora"], ["Compartilhar como imagem", "Menu de compartilhar do Android", "Só texto"], ["Aviso de atualização", "Google Play", "Sem equivalente"], ["Banner e consentimento", "Casca Android", "Ligado em Swift"]], cap="O que mudou entre as duas plataformas."),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 7, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "layers.{lang}.webp", "alt": _d["fig"][0], "cap": _d["fig"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"

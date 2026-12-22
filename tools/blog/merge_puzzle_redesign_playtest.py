@@ -94,3 +94,31 @@ POST = {"tags": ["game-design", "devlog"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K91): ozet, tasarim sirasi semasi, oyun ekrani, karsilastirma tablosu. Yalniz yazidaki bilgi.
+_D = {
+    "en": dict(tldr="The first build failed because the player could not see their own progress. The fix was a new loop: levels with one goal, characters that react, a reward after every level and no rule that does not read on screen.",
+        path=("Five steps of the redesign: open board, level-based puzzle, failed second world, three new looks, wind rule replaced by a rainbow piece", "How the design changed."),
+        shot=("Lumisprigs level screen on a beach: a character asks for a goal in a speech bubble above a small board with faced pieces, rocks and ice", "A level in the current game: one goal, a speech bubble and faces on the pieces."),
+        head=["", "Established merge games", "My first build"], rows=[["Item families at once", "15 to 25", "2"], ["Board", "Almost full", "15 to 30 percent full"], ["Orders", "A face and one to three items as big icons", "No mark on the wanted piece"], ["After a delivery", "A building visibly moves forward", "A faded area slowly loses its fade"]], cap="What I saw side by side."),
+    "tr": dict(tldr="İlk yapı, oyuncu kendi ilerlemesini göremediği için kaldı. Çözüm yeni bir döngü oldu: tek hedefli bölümler, tepki veren karakterler, her bölümden sonra ödül ve ekranda anlaşılmayan hiçbir kural yok.",
+        path=("Yeniden tasarımın beş adımı: açık tahta, bölümlü bulmaca, kalan ikinci dünya, üç yeni görünüm, rüzgâr kuralının yerine gökkuşağı parçası", "Tasarım nasıl değişti."),
+        shot=("Sahilde bir Lumisprigs bölüm ekranı: bir karakter konuşma balonunda hedefi istiyor; altında yüzlü parçalar, kayalar ve buz olan küçük bir tahta", "Güncel oyundan bir bölüm: tek hedef, konuşma balonu ve yüzlü parçalar."),
+        head=["", "Oturmuş merge oyunları", "İlk yapım"], rows=[["Aynı anda eşya ailesi", "15 ile 25", "2"], ["Tahta", "Neredeyse dolu", "Yüzde 15 ile 30 dolu"], ["Siparişler", "Bir yüz ve büyük simgelerle bir ile üç eşya", "İstenen parça işaretlenmiyor"], ["Teslimden sonra", "Bir yapı gözle görülür ilerliyor", "Soluk bir alanın solukluğu yavaşça gidiyor"]], cap="Yan yana gördüklerim."),
+    "es": dict(tldr="La primera versión falló porque el jugador no veía su propio avance. La solución fue un bucle nuevo: niveles con un objetivo, personajes que reaccionan, un premio tras cada nivel y ninguna regla que no se entienda en pantalla.",
+        path=("Cinco pasos del rediseño: tablero abierto, puzle por niveles, segundo mundo fallido, tres estilos nuevos y la regla del viento sustituida por una pieza arcoíris", "Cómo cambió el diseño."),
+        shot=("Pantalla de un nivel de Lumisprigs en la playa: un personaje pide un objetivo en un bocadillo sobre un tablero pequeño con piezas con cara, rocas y hielo", "Un nivel del juego actual: un objetivo, un bocadillo y caras en las piezas."),
+        head=["", "Juegos merge consolidados", "Mi primera versión"], rows=[["Familias de objetos a la vez", "De 15 a 25", "2"], ["Tablero", "Casi lleno", "Entre el 15 y el 30 por ciento"], ["Pedidos", "Una cara y de uno a tres objetos como iconos grandes", "La pieza pedida no se marca"], ["Tras una entrega", "Un edificio avanza a la vista", "Una zona apagada pierde poco a poco el velo"]], cap="Lo que vi al ponerlos lado a lado."),
+    "pt": dict(tldr="A primeira versão falhou porque o jogador não via o próprio progresso. A solução foi um novo ciclo: fases com um objetivo, personagens que reagem, um prêmio depois de cada fase e nenhuma regra que não se entenda na tela.",
+        path=("Cinco passos do redesenho: tabuleiro aberto, quebra-cabeça por fases, segundo mundo reprovado, três visuais novos e a regra do vento trocada por uma peça arco-íris", "Como o design mudou."),
+        shot=("Tela de uma fase de Lumisprigs na praia: um personagem pede o objetivo num balão sobre um tabuleiro pequeno com peças com rosto, pedras e gelo", "Uma fase do jogo atual: um objetivo, um balão e rostos nas peças."),
+        head=["", "Jogos de merge consolidados", "Minha primeira versão"], rows=[["Famílias de itens ao mesmo tempo", "De 15 a 25", "2"], ["Tabuleiro", "Quase cheio", "De 15 a 30 por cento"], ["Pedidos", "Um rosto e de um a três itens como ícones grandes", "A peça pedida não é marcada"], ["Depois de uma entrega", "Um prédio avança à vista", "Uma área apagada vai perdendo o véu"]], cap="O que vi lado a lado."),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 8, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[2]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[3]["fig"] = {"img": "path.{lang}.webp", "alt": _d["path"][0], "cap": _d["path"][1]}
+    _s[5]["fig"] = {"img": "beach.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+POST["updated"] = "2026-12-22"

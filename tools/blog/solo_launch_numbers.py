@@ -95,3 +95,26 @@ POST = {"tags": ["devlog", "android"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K86): ozet, gunluk sutun grafigi, kaynak tablosu. Yalniz yazidaki rakamlar.
+_D = {
+    "en": dict(tldr="94 device acquisitions in the first week: 85 from Google Play explore, 1 paid or direct, 8 not attributed. My own site sent only four people to the Play button in 1 to 3 December, so the store listing did most of the work.",
+        fig=("Bar chart of Play explore acquisitions from 1 to 7 December: 15, 10, 11, 8, 12, 17 and 12", "Play explore acquisitions per day."),
+        head=["Source in Play Console", "Acquisitions, 1 to 7 December"], rows=[["Google Play explore", "85"], ["Paid and direct", "1"], ["Not attributed", "8"], ["Total", "94"]], cap="The launch week by traffic source."),
+    "tr": dict(tldr="İlk haftada 94 cihaz edinimi: 85'i Google Play keşfinden, 1'i ücretli ya da doğrudan, 8'i ilişkilendirilmemiş. Kendi sitemden 1-3 Aralık'ta Play düğmesine yalnız dört kişi tıkladı; işin çoğunu mağaza girişi yaptı.",
+        fig=("1-7 Aralık Play keşfi edinimlerinin sütun grafiği: 15, 10, 11, 8, 12, 17 ve 12", "Günlük Play keşfi edinimleri."),
+        head=["Play Console'daki kaynak", "Edinim, 1-7 Aralık"], rows=[["Google Play keşfi", "85"], ["Ücretli ve doğrudan", "1"], ["İlişkilendirilmemiş", "8"], ["Toplam", "94"]], cap="Lansman haftası, trafik kaynağına göre."),
+    "es": dict(tldr="94 adquisiciones de dispositivos la primera semana: 85 desde Explorar de Google Play, 1 de pago o directa y 8 sin atribuir. Del 1 al 3 de diciembre solo cuatro personas pulsaron el botón de Play desde mi sitio, así que la ficha de la tienda hizo casi todo el trabajo.",
+        fig=("Gráfico de barras de las adquisiciones de Explorar del 1 al 7 de diciembre: 15, 10, 11, 8, 12, 17 y 12", "Adquisiciones diarias desde Explorar de Play."),
+        head=["Fuente en Play Console", "Adquisiciones, 1 a 7 de diciembre"], rows=[["Explorar de Google Play", "85"], ["De pago y directa", "1"], ["Sin atribuir", "8"], ["Total", "94"]], cap="La semana de lanzamiento por fuente de tráfico."),
+    "pt": dict(tldr="94 aquisições de dispositivos na primeira semana: 85 pela descoberta do Google Play, 1 paga ou direta e 8 não atribuídas. De 1 a 3 de dezembro, só quatro pessoas clicaram no botão do Play no meu site, então a página da loja fez quase todo o trabalho.",
+        fig=("Gráfico de barras das aquisições pela descoberta de 1 a 7 de dezembro: 15, 10, 11, 8, 12, 17 e 12", "Aquisições diárias pela descoberta do Play."),
+        head=["Fonte no Play Console", "Aquisições, 1 a 7 de dezembro"], rows=[["Descoberta do Google Play", "85"], ["Paga e direta", "1"], ["Não atribuída", "8"], ["Total", "94"]], cap="A semana de lançamento por fonte de tráfego."),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 9, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "daily.{lang}.webp", "alt": _d["fig"][0], "cap": _d["fig"][1]}
+    _s[1]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"

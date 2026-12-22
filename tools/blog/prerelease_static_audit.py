@@ -170,3 +170,27 @@ POST = {"tags": ["devlog", "android"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K90): ozet, dort durum semasi, denetim tablosu; "bugun" basligi tarihsiz ifadeye cevrildi.
+_D = {
+    "en": dict(tldr="When the same bug can hit several apps, I turn it into a read-only check: GECTI, KALDI, BAK or a dash. Only KALDI blocks the release. The script proves a pattern exists, not that it works.", h="What it showed when I wrote this",
+        fig=("Four boxes with the statuses GECTI, KALDI, BAK and dash and what each means", "The four statuses. The names are Turkish for passed, failed and look."),
+        head=["Check", "The problem it prevents"], rows=[["NewApi lint rule", "A crash on Android 11 and older"], ["Billing 8.3.0 or higher", "The stopwatch crash"], ["Consent crash guard call", "A crash in the consent library's worker"], ["Consent retry", "No ads for a session after an offline first launch"], ["Stored daily ad cap", "A limit that resets on every restart"]], cap="Some of the checks and why each exists."),
+    "tr": dict(tldr="Aynı hata birkaç uygulamayı vurabiliyorsa onu salt okunur bir denetime çeviriyorum: GECTI, KALDI, BAK ya da tire. Yalnız KALDI sürümü engeller. Betik kalıbın var olduğunu gösterir, çalıştığını değil.", h="Bu yazıyı yazarken ne gösterdi",
+        fig=("GECTI, KALDI, BAK ve tire durumlarını ve anlamlarını gösteren dört kutu", "Dört durum."),
+        head=["Denetim", "Önlediği sorun"], rows=[["NewApi lint kuralı", "Android 11 ve öncesinde çökme"], ["Billing 8.3.0 ve üstü", "Stopwatch adlı çökme"], ["Onay kütüphanesi çökme korumasının çağrılması", "Onay kütüphanesinin iş parçacığında çökme"], ["Onay yeniden denemesi", "Çevrimdışı ilk açılıştan sonra o oturumda reklam çıkmaması"], ["Kalıcı günlük reklam sınırı", "Her yeniden başlatmada sıfırlanan sınır"]], cap="Denetimlerden bazıları ve neden var oldukları."),
+    "es": dict(tldr="Cuando el mismo fallo puede afectar a varias apps, lo convierto en un control de solo lectura: GECTI, KALDI, BAK o un guion. Solo KALDI bloquea la versión. El script demuestra que el patrón existe, no que funcione.", h="Qué mostró cuando escribí esto",
+        fig=("Cuatro cajas con los estados GECTI, KALDI, BAK y guion y lo que significa cada uno", "Los cuatro estados. Los nombres son turcos: pasó, falló y mirar."),
+        head=["Control", "Problema que evita"], rows=[["Regla lint NewApi", "Un cierre en Android 11 y anteriores"], ["Billing 8.3.0 o superior", "El fallo del cronómetro (stopwatch)"], ["Llamada a la protección del consentimiento", "Un cierre en el hilo de la biblioteca de consentimiento"], ["Reintento del consentimiento", "Sesión sin anuncios tras un primer arranque sin conexión"], ["Límite diario de anuncios guardado", "Un límite que se reinicia al reabrir"]], cap="Algunos controles y por qué existe cada uno."),
+    "pt": dict(tldr="Quando o mesmo erro pode atingir vários apps, eu o transformo numa verificação somente leitura: GECTI, KALDI, BAK ou um traço. Só KALDI barra o lançamento. O script prova que o padrão existe, não que funciona.", h="O que ele mostrou quando escrevi isto",
+        fig=("Quatro caixas com os estados GECTI, KALDI, BAK e traço e o significado de cada um", "Os quatro estados. Os nomes são em turco: passou, falhou e olhar."),
+        head=["Verificação", "Problema que evita"], rows=[["Regra de lint NewApi", "Uma queda no Android 11 e anteriores"], ["Billing 8.3.0 ou superior", "A falha do cronômetro (stopwatch)"], ["Chamada da proteção do consentimento", "Uma queda na thread da biblioteca de consentimento"], ["Nova tentativa do consentimento", "Sessão sem anúncios depois de abrir offline pela primeira vez"], ["Limite diário de anúncios salvo", "Um limite que zera a cada reinício"]], cap="Algumas verificações e por que cada uma existe."),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 7, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[1]["fig"] = {"img": "states.{lang}.webp", "alt": _d["fig"][0], "cap": _d["fig"][1]}
+    _s[3]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[6]["h"] = _d["h"]
+POST["updated"] = "2026-12-22"

@@ -28,7 +28,7 @@ def timeline(pid, name, lang, title, sub, items, legend=None):
     save(im, pid, name, lang)
 
 
-def steps(pid, name, lang, title, sub, items, note=None):
+def steps(pid, name, lang, title, sub, items, note=None, arrows=True):
     """items: (baslik, alt_metin, renk); soldan saga oklu kartlar"""
     im, d = canvas()
     text(d, (60, 36), title, font(36, "bold")); text(d, (60, 90), sub, font(21), DIM)
@@ -42,7 +42,7 @@ def steps(pid, name, lang, title, sub, items, note=None):
         y += 24
         for ln in wrap(d, body, font(21), w - 28):
             text(d, (x + w / 2, y), ln, font(21), TEXT, "mm"); y += 30
-        if i < n - 1:
+        if arrows and i < n - 1:
             ax = x + w + 6
             d.line([(ax * S, 340 * S), ((ax + gap - 14) * S, 340 * S)], fill=DIM, width=4 * S)
             d.polygon([((ax + gap - 22) * S, 328 * S), ((ax + gap - 8) * S, 340 * S), ((ax + gap - 22) * S, 352 * S)], fill=DIM)
