@@ -207,7 +207,7 @@ def shot(lang):
     im = Image.open(os.path.join(APP, "market_assets", "screenshots", lang, "04_two_monsters.png")).convert("RGB")
     assert im.size == (1080, 1920)
     out = os.path.join(G, "blog", "img", PID)
-    im.crop((0, 150, 1080, 1510)).resize((600, 756), Image.LANCZOS).save(os.path.join(out, f"level95.{lang}.webp"), "WEBP", quality=88, method=6)
+    im.crop((0, 150, 1080, 1510)).resize((440, 554), Image.LANCZOS).save(os.path.join(out, f"level95.{lang}.webp"), "WEBP", quality=88, method=6)
 
 
 if __name__ == "__main__":

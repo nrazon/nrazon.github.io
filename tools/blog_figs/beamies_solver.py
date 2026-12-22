@@ -108,7 +108,7 @@ def fig_curve(lang):
 def shot(lang):
     im = Image.open(os.path.join(APP, "market_assets", "screenshots", lang, "03-devriye.png")).convert("RGB")
     assert im.size == (1080, 2340)
-    im.crop((0, 110, 1080, 1630)).resize((600, 844), Image.LANCZOS).save(os.path.join(G, "blog", "img", PID, f"level33.{lang}.webp"), "WEBP", quality=88, method=6)
+    im.crop((0, 110, 1080, 1630)).resize((420, 591), Image.LANCZOS).save(os.path.join(G, "blog", "img", PID, f"level33.{lang}.webp"), "WEBP", quality=88, method=6)
 
 
 if __name__ == "__main__":

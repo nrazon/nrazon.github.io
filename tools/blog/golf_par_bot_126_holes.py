@@ -90,3 +90,51 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K88): ozet, oyun ekrani, atis yelpazesi, parkur ortalama par grafigi, kademe tablosu, +2 SSS.
+# Sayilar tools/blog_figs/golf_par_bot.py ile HoleData.kt uzerinde dogrulandi.
+_ROWS = [("1-5", "45", "2.16", "2", "35", "7", "1"), ("6-10", "45", "2.64", "0", "24", "14", "7"), ("11-14", "36", "2.86", "0", "17", "11", "8")]
+_D = {
+    "en": dict(
+        tldr="Par is the fewest shots a bot needs in the game's own physics: a breadth-first search over 187 directions and 7 power levels. 126 holes were picked from filtered candidates. 76 of them are par 2, and the average rises only gently, from 2.16 to 2.86.",
+        shot=("A Holelings hole on a phone with a long wall, a sand patch, a pool, a spinning bar and the cup; the header shows Par 2", "A hole in the game. The par in the header is the number the bot found."),
+        fan=("A real hole layout with a fan of shot directions around the tee, next to the numbers 187 directions, 7 power levels, 1,309 shots and 4 start times", "What the bot tries from a single resting position."),
+        chart=("Bar chart of the average par of each of the 14 courses, between 1.78 and 3.22", "Average par per course. The test compares the three tiers, not single courses."),
+        head=["Courses", "Holes", "Average par", "Par 1", "Par 2", "Par 3", "Par 4 or 5"], cap="The three tiers, computed from the shipped hole data.",
+        faq=[["How many holes are par 2?", "76 of the 126. There are 2 holes of par 1, 32 of par 3, 11 of par 4 and 5 of par 5."],
+             ["Does every course average higher than the one before?", "No. Single courses go up and down, from 1.78 to 3.22. Only the averages of the three tiers rise."]]),
+    "tr": dict(
+        tldr="Par, bir botun oyunun kendi fiziğinde ihtiyaç duyduğu en az atış sayısıdır: 187 yön ve 7 güç kademesi üzerinde genişlik öncelikli arama. 126 delik, elenmiş adaylar arasından seçildi. 76'sı par 2 ve ortalama yalnız yavaşça yükseliyor: 2,16'dan 2,86'ya.",
+        shot=("Telefonda bir Holelings deliği: uzun bir duvar, kum, havuz, dönen çubuk ve delik; üstte Par 2 yazıyor", "Oyundan bir delik. Üstteki par, botun bulduğu sayıdır."),
+        fan=("Başlangıç noktası çevresinde atış yönlerinin yelpazesiyle gerçek bir delik düzeni; yanında 187 yön, 7 güç kademesi, 1.309 atış ve 4 başlangıç anı", "Botun tek bir durma noktasından denedikleri."),
+        chart=("14 parkurun her birinin ortalama par'ını gösteren sütun grafiği, 1,78 ile 3,22 arasında", "Parkur başına ortalama par. Test tek tek parkurları değil üç kademeyi karşılaştırıyor."),
+        head=["Parkurlar", "Delik", "Ortalama par", "Par 1", "Par 2", "Par 3", "Par 4 ya da 5"], cap="Üç kademe, yayınlanan delik verisinden hesaplandı.",
+        faq=[["Kaç delik par 2?", "126 deliğin 76'sı. Par 1 olan 2, par 3 olan 32, par 4 olan 11 ve par 5 olan 5 delik var."],
+             ["Her parkurun ortalaması bir öncekinden yüksek mi?", "Hayır. Tek tek parkurlar 1,78 ile 3,22 arasında inip çıkıyor. Yalnız üç kademenin ortalaması yükseliyor."]]),
+    "es": dict(
+        tldr="El par es el menor número de golpes que un bot necesita en la física del propio juego: una búsqueda en anchura sobre 187 direcciones y 7 niveles de fuerza. Los 126 hoyos se eligieron entre candidatos filtrados. 76 son par 2 y la media sube solo suavemente, de 2,16 a 2,86.",
+        shot=("Un hoyo de Holelings en un teléfono con un muro largo, arena, un estanque, una barra giratoria y el hoyo; arriba pone Par 2", "Un hoyo del juego. El par de la cabecera es el número que encontró el bot."),
+        fan=("Un trazado real con un abanico de direcciones de tiro alrededor de la salida, junto a 187 direcciones, 7 niveles de fuerza, 1.309 tiros y 4 momentos de salida", "Lo que prueba el bot desde una sola posición de reposo."),
+        chart=("Gráfico de barras del par medio de cada uno de los 14 recorridos, entre 1,78 y 3,22", "Par medio por recorrido. La prueba compara los tres grupos, no recorridos sueltos."),
+        head=["Recorridos", "Hoyos", "Par medio", "Par 1", "Par 2", "Par 3", "Par 4 o 5"], cap="Los tres grupos, calculados con los datos de hoyos publicados.",
+        faq=[["¿Cuántos hoyos son par 2?", "76 de los 126. Hay 2 hoyos de par 1, 32 de par 3, 11 de par 4 y 5 de par 5."],
+             ["¿Cada recorrido tiene una media mayor que el anterior?", "No. Los recorridos sueltos suben y bajan, de 1,78 a 3,22. Solo suben las medias de los tres grupos."]]),
+    "pt": dict(
+        tldr="O par é o menor número de tacadas que um bot precisa na física do próprio jogo: uma busca em largura sobre 187 direções e 7 níveis de força. Os 126 buracos foram escolhidos entre candidatos filtrados. 76 são par 2 e a média sobe só de leve, de 2,16 para 2,86.",
+        shot=("Um buraco de Holelings em um celular com uma parede longa, areia, uma piscina, uma barra giratória e o buraco; no topo aparece Par 2", "Um buraco do jogo. O par no topo é o número que o bot encontrou."),
+        fan=("Um traçado real com um leque de direções de tacada em volta da saída, ao lado de 187 direções, 7 níveis de força, 1.309 tacadas e 4 momentos de saída", "O que o bot testa a partir de uma única posição de parada."),
+        chart=("Gráfico de barras do par médio de cada um dos 14 percursos, entre 1,78 e 3,22", "Par médio por percurso. O teste compara os três grupos, não percursos isolados."),
+        head=["Percursos", "Buracos", "Par médio", "Par 1", "Par 2", "Par 3", "Par 4 ou 5"], cap="Os três grupos, calculados a partir dos dados de buracos publicados.",
+        faq=[["Quantos buracos são par 2?", "76 dos 126. Há 2 buracos de par 1, 32 de par 3, 11 de par 4 e 5 de par 5."],
+             ["Cada percurso tem média maior que o anterior?", "Não. Os percursos isolados sobem e descem, de 1,78 a 3,22. Só as médias dos três grupos sobem."]]),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 8
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "aim.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[1]["fig"] = {"img": "fan.{lang}.webp", "alt": _d["fan"][0], "cap": _d["fan"][1]}
+    _s[5]["fig"] = {"img": "par.{lang}.webp", "alt": _d["chart"][0], "cap": _d["chart"][1]}
+    _s[5]["table"] = dict(head=_d["head"], rows=[[x if _l == "en" else x.replace(".", ",") for x in r] for r in _ROWS], cap=_d["cap"], rowhead=True)
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"
