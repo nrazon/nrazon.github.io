@@ -97,3 +97,52 @@ POST = {
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): gonderilen tahta semasi, 3x3/Ultimate tablosu, ekran.
+_D = {'en': {'tldr': 'The cell you pick decides which small board your opponent must play next, so the nine boards cannot be solved one by one. A random game lasts about 59 moves, against 9 at most on a '
+                'single board.',
+        'sent': ('Nine small boards: X takes the top-right cell of the centre board, which sends O to the top-right board', 'The sent-board rule.'),
+        'shot': ('Ultimate Tic-Tac-Toe in the app with one highlighted small board and two boards already won', 'Ultimate mode: the highlighted board is where you must play.'),
+        'head': ['Measure', 'One 3×3 board', 'Ultimate'],
+        'rows': [['Cells', '9', '81'],
+                 ['Complete games', '255,168', 'about 10^49 move sequences (sampled estimate)'],
+                 ['Moves per random game', 'at most 9', 'about 59'],
+                 ['Result with perfect play', 'draw', 'not claimed here']],
+        'cap': 'The two games side by side.'},
+ 'tr': {'tldr': 'Seçtiğin hücre rakibinin hangi küçük tahtada oynayacağını belirler; bu yüzden dokuz tahta tek tek çözülemez. Rastgele bir oyun ortalama 59 hamle sürer, tek tahtada ise en çok 9.',
+        'sent': ('Dokuz küçük tahta: X orta tahtanın sağ üst hücresini alır, O sağ üst tahtaya gönderilir', 'Gönderilen tahta kuralı.'),
+        'shot': ('Uygulamada Ultimate XOX; vurgulu bir küçük tahta ve kazanılmış iki tahta', 'Ultimate modu: vurgulu tahtada oynamalısın.'),
+        'head': ['Ölçü', 'Tek 3×3 tahta', 'Ultimate'],
+        'rows': [['Hücre', '9', '81'],
+                 ['Tam oyun', '255.168', 'yaklaşık 10^49 hamle dizisi (örneklemden tahmin)'],
+                 ['Rastgele oyunda hamle', 'en çok 9', 'yaklaşık 59'],
+                 ['Kusursuz oyunda sonuç', 'beraberlik', 'burada iddia yok']],
+        'cap': 'İki oyun yan yana.'},
+ 'es': {'tldr': 'La casilla que eliges decide en qué tablero pequeño juega tu rival, así que los nueve no se pueden resolver uno a uno. Una partida al azar dura unas 59 jugadas; en un solo tablero, '
+                '9 como mucho.',
+        'sent': ('Nueve tableros pequeños: X toma la esquina superior derecha del central y envía a O al tablero superior derecho', 'La regla del tablero enviado.'),
+        'shot': ('Ultimate Tic-Tac-Toe en la aplicación con un tablero resaltado y dos ya ganados', 'Modo Ultimate: debes jugar en el tablero resaltado.'),
+        'head': ['Medida', 'Un tablero 3×3', 'Ultimate'],
+        'rows': [['Casillas', '9', '81'],
+                 ['Partidas completas', '255.168', 'unas 10^49 secuencias (estimación por muestreo)'],
+                 ['Jugadas por partida al azar', '9 como mucho', 'unas 59'],
+                 ['Resultado con juego perfecto', 'tablas', 'no se afirma aquí']],
+        'cap': 'Los dos juegos lado a lado.'},
+ 'pt': {'tldr': 'A casa que você escolhe decide em qual tabuleiro pequeno o adversário joga, então os nove não podem ser resolvidos um a um. Uma partida aleatória dura cerca de 59 jogadas; num '
+                'tabuleiro só, no máximo 9.',
+        'sent': ('Nove tabuleiros pequenos: X ocupa o canto superior direito do central e manda O para o tabuleiro superior direito', 'A regra do tabuleiro enviado.'),
+        'shot': ('Ultimate Tic-Tac-Toe no aplicativo com um tabuleiro destacado e dois já ganhos', 'Modo Ultimate: você deve jogar no tabuleiro destacado.'),
+        'head': ['Medida', 'Um tabuleiro 3×3', 'Ultimate'],
+        'rows': [['Casas', '9', '81'],
+                 ['Partidas completas', '255.168', 'cerca de 10^49 sequências (estimativa por amostragem)'],
+                 ['Jogadas por partida aleatória', 'no máximo 9', 'cerca de 59'],
+                 ['Resultado com jogo perfeito', 'empate', 'não afirmado aqui']],
+        'cap': 'Os dois jogos lado a lado.'}}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 8, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[1]["fig"] = {"img": "sent.{lang}.webp", "alt": _d["sent"][0], "cap": _d["sent"][1]}
+    _s[6]["fig"] = {"img": "ultimate.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[3]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"

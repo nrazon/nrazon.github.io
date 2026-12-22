@@ -158,3 +158,74 @@ POST = {
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): tohum akis semasi, oyun tablosu, ekran; Logiclings tur sayisi guncellendi (5 -> 7).
+_D = {'en': {'tldr': "Every phone turns today's date into a number and uses it to seed the same generator, so the same code builds the same puzzle without any server. Since 7 December 2026 Logiclings "
+                'rotates through seven puzzle types.',
+        'seed': ('Four steps: the date becomes a number, the number seeds a generator, the generator builds the puzzle', 'A daily puzzle with no server.'),
+        'shot': ('Cardles home screen with the daily challenge card showing TriPeaks and a 4-day streak', 'The daily challenge in Cardles.'),
+        'head': ['Game', 'What the seed is made from'],
+        'rows': [['Cubbles', 'date (year, month, day), set number, attempt'],
+                 ['Cardles', 'date as a day number'],
+                 ['Logiclings', 'day count, puzzle type, size'],
+                 ['Pentolings', 'day count (level pool) and a day-derived seed']],
+        'cap': 'How four of our games build their daily puzzle.',
+        'f': ('the type rotates through the five kinds of puzzle so each one comes around regularly.',
+              'the type rotates through the kinds of puzzle (five at first, seven since 7 December 2026) so each one comes around regularly.')},
+ 'tr': {'tldr': "Her telefon bugünün tarihini bir sayıya çevirip aynı üretecin tohumu yapar; böylece aynı kod sunucusuz aynı bulmacayı kurar. 7 Aralık 2026'dan beri Logiclings yedi bulmaca türü "
+                'arasında dönüyor.',
+        'seed': ('Dört adım: tarih sayıya döner, sayı üreteci başlatır, üreteç bulmacayı kurar', 'Sunucusuz günlük bulmaca.'),
+        'shot': ("Cardles ana ekranı; TriPeaks'i ve 4 günlük seriyi gösteren günlük meydan okuma kartı", "Cardles'ta günlük meydan okuma."),
+        'head': ['Oyun', 'Tohum neden oluşuyor'],
+        'rows': [['Cubbles', 'tarih (yıl, ay, gün), tepsi numarası, deneme'],
+                 ['Cardles', 'gün numarası olarak tarih'],
+                 ['Logiclings', 'gün sayısı, bulmaca türü, boyut'],
+                 ['Pentolings', 'gün sayısı (bölüm havuzu) ve günden türeyen tohum']],
+        'cap': 'Dört oyunumuzun günlük bulmacayı kuruş biçimi.',
+        'f': ('Tohumu gün sayısını, bulmaca türünü ve boyutunu birleştirir; tür beş bulmaca çeşidi arasında döner, her çeşit düzenli aralıkla sıra gelir.',
+              "Tohumu gün sayısını, bulmaca türünü ve boyutunu birleştirir; tür, bulmaca çeşitleri arasında döner (başta beş, 7 Aralık 2026'dan beri yedi) ve her çeşide düzenli aralıkla sıra "
+              'gelir.')},
+ 'es': {'tldr': 'Cada teléfono convierte la fecha de hoy en un número y lo usa como semilla del mismo generador, así el mismo código crea el mismo puzle sin servidor. Desde el 7 de diciembre de 2026 '
+                'Logiclings rota entre siete tipos de puzle.',
+        'seed': ('Cuatro pasos: la fecha se vuelve número, el número inicia un generador y este crea el puzle', 'Un puzle diario sin servidor.'),
+        'shot': ('Pantalla principal de Cardles con la tarjeta del reto diario, TriPeaks y racha de 4 días', 'El reto diario en Cardles.'),
+        'head': ['Juego', 'De qué se hace la semilla'],
+        'rows': [['Cubbles', 'fecha (año, mes, día), número de tanda, intento'],
+                 ['Cardles', 'la fecha como número de día'],
+                 ['Logiclings', 'cuenta de días, tipo de puzle, tamaño'],
+                 ['Pentolings', 'cuenta de días (grupo de niveles) y semilla derivada del día']],
+        'cap': 'Cómo crean el puzle diario cuatro de nuestros juegos.',
+        'f': ('Su semilla combina el número del día con el tipo y el tamaño del puzle, y el tipo rota entre las cinco clases de puzle para que cada una vuelva con regularidad.',
+              'Su semilla combina el número del día con el tipo y el tamaño del puzle, y el tipo rota entre las clases de puzle (cinco al principio, siete desde el 7 de diciembre de 2026) para que '
+              'cada una vuelva con regularidad.')},
+ 'pt': {'tldr': 'Cada celular transforma a data de hoje num número e o usa como semente do mesmo gerador, então o mesmo código monta o mesmo quebra-cabeça sem servidor. Desde 7 de dezembro de 2026 o '
+                'Logiclings alterna entre sete tipos.',
+        'seed': ('Quatro passos: a data vira número, o número inicia um gerador e ele monta o quebra-cabeça', 'Um desafio diário sem servidor.'),
+        'shot': ('Tela inicial do Cardles com o cartão do desafio diário, TriPeaks e sequência de 4 dias', 'O desafio diário no Cardles.'),
+        'head': ['Jogo', 'Do que a semente é feita'],
+        'rows': [['Cubbles', 'data (ano, mês, dia), número da leva, tentativa'],
+                 ['Cardles', 'a data como número do dia'],
+                 ['Logiclings', 'contagem de dias, tipo, tamanho'],
+                 ['Pentolings', 'contagem de dias (grupo de fases) e semente derivada do dia']],
+        'cap': 'Como quatro dos nossos jogos montam o desafio diário.',
+        'f': ('A semente combina o número do dia com o tipo e o tamanho do quebra-cabeça, e o tipo gira entre as cinco variedades para que cada uma volte com regularidade.',
+              'A semente combina o número do dia com o tipo e o tamanho do quebra-cabeça, e o tipo gira entre as variedades (cinco no começo, sete desde 7 de dezembro de 2026) para que cada uma '
+              'volte com regularidade.')}}
+
+def _swap(c, i, old, new):
+    s = c["sections"][i]
+    for k in ("p", "p2", "ul"):
+        for n, t in enumerate(s.get(k, [])):
+            if old in t:
+                s[k][n] = t.replace(old, new); return
+    raise AssertionError(old)
+
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 6, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "seed.{lang}.webp", "alt": _d["seed"][0], "cap": _d["seed"][1]}
+    _s[2]["fig"] = {"img": "home.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[1]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _swap(_c, 1, *_d["f"])
+POST["updated"] = "2026-12-22"

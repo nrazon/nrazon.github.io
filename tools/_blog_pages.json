@@ -97,7 +97,7 @@
     "pt": "https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/"
    },
    "default": "en",
-   "hash": "2ef19a9b5a0ed317a3f1b8d56f3c98cf"
+   "hash": "325e877bd3fdb9e381db0577fae90233"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/sunucusuz-gunluk-bulmaca-nasil-yapilir/",
@@ -108,7 +108,7 @@
     "pt": "https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/"
    },
    "default": "en",
-   "hash": "603306bb327376fbe2be30d78716c1d9"
+   "hash": "385a80709e6e01d2d49aabb12723a579"
   },
   {
    "url": "https://nesimapps.com/es/blog/puzle-diario-igual-para-todos-sin-servidor/",
@@ -119,7 +119,7 @@
     "pt": "https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/"
    },
    "default": "en",
-   "hash": "18312df3600c7310ad0486cc14371be0"
+   "hash": "ba5fef6a1516378253f80b26da729f30"
   },
   {
    "url": "https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/",
@@ -130,7 +130,7 @@
     "pt": "https://nesimapps.com/pt/blog/quebra-cabeca-diario-igual-para-todos-sem-servidor/"
    },
    "default": "en",
-   "hash": "a2100ca9ce61b8f69842ae3bfe02a03c"
+   "hash": "471cd71dd54fd7e46d98ccd2548a9d14"
   },
   {
    "url": "https://nesimapps.com/blog/how-puzzle-levels-are-generated-and-checked/",
@@ -825,7 +825,7 @@
     "pt": "https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/"
    },
    "default": "en",
-   "hash": "454796f909cd6a998b6b4350d3d28f4b"
+   "hash": "71fb0b86bba9deec16f174aec7892a57"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/oyun-motoru-olmadan-jetpack-compose-oyun-hissi/",
@@ -836,7 +836,7 @@
     "pt": "https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/"
    },
    "default": "en",
-   "hash": "d7606a534ab8963094d50757b0362e5b"
+   "hash": "1768e915ea4f054d8296114a760e8029"
   },
   {
    "url": "https://nesimapps.com/es/blog/sensacion-de-juego-jetpack-compose-sin-motor/",
@@ -847,7 +847,7 @@
     "pt": "https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/"
    },
    "default": "en",
-   "hash": "5ecb9cf01fa9b137d5a91c7778328e1f"
+   "hash": "58cf3c7ac56bf460718ef4c2eef1f2b5"
   },
   {
    "url": "https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/",
@@ -858,7 +858,7 @@
     "pt": "https://nesimapps.com/pt/blog/game-feel-jetpack-compose-sem-motor-de-jogo/"
    },
    "default": "en",
-   "hash": "9ec013f8373ede64e5d5f37370c4fe58"
+   "hash": "9394a512d30e963a361ff8b27e12e69f"
   },
   {
    "url": "https://nesimapps.com/blog/shipping-an-iphone-app-without-a-mac-kotlin-multiplatform-cloud-mac-testflight/",
@@ -2453,7 +2453,7 @@
     "pt": "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/"
    },
    "default": "en",
-   "hash": "043ad4d45c6725eea11536228e8b397a"
+   "hash": "13ed62e5fa0a39ff105e7a4f721fd252"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/yercekimi-sapan-bulmacasi-cozucu-ve-guvenilir-ipucu/",
@@ -2464,7 +2464,7 @@
     "pt": "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/"
    },
    "default": "en",
-   "hash": "d9eff0fdd76ba6763a3f8789b78626fb"
+   "hash": "cd85f357efcd1b2ccd09c60bc924e6ce"
   },
   {
    "url": "https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/",
@@ -2475,7 +2475,7 @@
     "pt": "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/"
    },
    "default": "en",
-   "hash": "cc9cea69317e0bcf1a4b0a7e1416f3b4"
+   "hash": "92eb8daecbeb79989c6116da149a7680"
   },
   {
    "url": "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/",
@@ -2486,7 +2486,7 @@
     "pt": "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/"
    },
    "default": "en",
-   "hash": "82d19e296b71da61866c8e56da418108"
+   "hash": "78aa37dae9057d5447355ca29122ce4f"
   },
   {
    "url": "https://nesimapps.com/blog/ultimate-tic-tac-toe-why-a-solved-3x3-does-not-solve-it/",
@@ -2497,7 +2497,7 @@
     "pt": "https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/"
    },
    "default": "en",
-   "hash": "3c233aaf084b1886952fc177ba124a0c"
+   "hash": "526c41a633fd6747202b1b05fa413f11"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/ultimate-xox-cozulmus-3x3-neden-yetmez/",
@@ -2508,7 +2508,7 @@
     "pt": "https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/"
    },
    "default": "en",
-   "hash": "c92c868128a6a468c4bbd0a2b4b9b29d"
+   "hash": "20ad7dcc36adba43c53f4396ed7a25d4"
   },
   {
    "url": "https://nesimapps.com/es/blog/ultimate-tres-en-raya-por-que-el-3x3-resuelto-no-basta/",
@@ -2519,7 +2519,7 @@
     "pt": "https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/"
    },
    "default": "en",
-   "hash": "7c7429bc4fe739d27f776d39f753aefb"
+   "hash": "64dd73550d9a0928fa353723e079ce73"
   },
   {
    "url": "https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/",
@@ -2530,7 +2530,7 @@
     "pt": "https://nesimapps.com/pt/blog/ultimate-jogo-da-velha-por-que-o-3x3-resolvido-nao-basta/"
    },
    "default": "en",
-   "hash": "d7511b9d5bc9112b585437885784fe9a"
+   "hash": "da2562e842970c971ce7020d77ea3816"
   },
   {
    "url": "https://nesimapps.com/blog/who-sees-the-new-year-first-and-last-time-zones-from-utc-plus-14-to-utc-minus-12/",

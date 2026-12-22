@@ -146,3 +146,73 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): ipucu ortalama semasi, denetim grafigi, pencere tablosu, ekran; bolum sayisi tarihlendi (paket 1109 bolume buyumus).
+_D = {'en': {'tldr': 'The game, the aim preview and the solver run the same fixed-step physics, so a shot the solver calls winning really wins. Centring each stored hint in its winning window raised the '
+                'share that survives a 1.6° error from 59% to 88% of levels.',
+        'shot': ('Slinglings level with the gold hint beam showing which way the shot will fly', 'The free angle hint in the game.'),
+        'win': ('Two fans showing the winning angle range, with the hint near the edge and then in the middle', 'Why the hint is centred.'),
+        'bar': ('Bar chart: hint still winning within 0.75 degrees rose from 78 to 100 percent, within 1.6 degrees from 59 to 88 percent', 'The audit before and after centring.'),
+        'head': ['Levels in a world', 'Minimum window'],
+        'cap': 'The minimum winning window shrinks from the first worlds to the later ones.',
+        'f1': ('The pack has 617 levels: 12 worlds', 'At the time of this audit (23 November 2026) the pack had 617 levels: 12 worlds'),
+        'f2': ('every level in it passed the checks above.', 'the levels of the audited pack passed the checks above; the pack has grown to 1,109 levels since then.'),
+        'rows': [['1-3', '7.0° → 4.5°'], ['4-7', '5.0° → 3.0°'], ['9-12', '3.5° → 2.5°'], ['14-17', '2.6° → 1.8°'], ['18-19', '2.3° → 1.7°'], ['20 (boss)', '3.0°']]},
+ 'tr': {'tldr': 'Oyun, nişan önizlemesi ve çözücü aynı sabit adımlı fiziği çalıştırır; çözücünün kazanır dediği atış gerçekten kazanır. Saklı ipucunu kazanma penceresinin ortasına almak, 1,6° hataya '
+                "dayanan bölümlerin oranını %59'dan %88'e çıkardı.",
+        'shot': ('Slinglings bölümü; atışın hangi yöne uçacağını gösteren altın ipucu ışını', 'Oyundaki ücretsiz açı ipucu.'),
+        'win': ('Kazanan açı aralığını gösteren iki yelpaze; ipucu önce kenarda, sonra ortada', 'İpucu neden ortalanır.'),
+        'bar': ("Sütun grafiği: ipucu 0,75 derece içinde %78'den %100'e, 1,6 derece içinde %59'dan %88'e", 'Ortalamadan önce ve sonra denetim.'),
+        'head': ['Dünyadaki bölümler', 'En küçük pencere'],
+        'cap': 'En küçük kazanma penceresi ilk dünyalardan sonrakilere doğru daralır.',
+        'f1': ('Pakette 617 bölüm var: her biri 21 bölümlü 12 dünya (20 artı bir bonus) 252 eder, 365 günlük bölüm de gerisini.',
+               'Bu denetim sırasında (23 Kasım 2026) pakette 617 bölüm vardı: her biri 21 bölümlü 12 dünya (20 artı bir bonus) 252 eder, 365 günlük bölüm de gerisini.'),
+        'f2': ("Sonucu hissetmek istersen Slinglings: Cosmic Mail Google Play'de; içindeki her bölüm yukarıdaki denetimlerden geçti.",
+               "Sonucu hissetmek istersen Slinglings: Cosmic Mail Google Play'de; denetlenen paketteki bölümler yukarıdaki kontrollerden geçti, paket o günden beri 1.109 bölüme büyüdü."),
+        'rows': [['1-3', '7,0° → 4,5°'], ['4-7', '5,0° → 3,0°'], ['9-12', '3,5° → 2,5°'], ['14-17', '2,6° → 1,8°'], ['18-19', '2,3° → 1,7°'], ['20 (patron)', '3,0°']]},
+ 'es': {'tldr': 'El juego, la vista previa y el solucionador usan la misma física de paso fijo, así que un tiro que el solucionador da por ganador gana de verdad. Centrar cada pista en su ventana '
+                'subió de 59% a 88% los niveles que aguantan un error de 1,6°.',
+        'shot': ('Nivel de Slinglings con el rayo dorado de pista que muestra hacia dónde volará el tiro', 'La pista de ángulo gratuita del juego.'),
+        'win': ('Dos abanicos con el rango de ángulos ganadores, con la pista junto al borde y luego en el medio', 'Por qué se centra la pista.'),
+        'bar': ('Barras: la pista sigue ganando dentro de 0,75 grados pasa de 78 a 100 por ciento, dentro de 1,6 grados de 59 a 88 por ciento', 'La auditoría antes y después de centrar.'),
+        'head': ['Niveles de un mundo', 'Ventana mínima'],
+        'cap': 'La ventana mínima se estrecha de los primeros mundos a los últimos.',
+        'f1': ('El paquete tiene 617 niveles: 12 mundos de 21 niveles (20 más un extra) suman 252, y 365 niveles diarios completan el resto.',
+               'En el momento de esta auditoría (23 de noviembre de 2026) el paquete tenía 617 niveles: 12 mundos de 21 niveles (20 más un extra) sumaban 252, y 365 niveles diarios completaban el '
+               'resto.'),
+        'f2': ('Si quieres sentir el resultado, Slinglings: Cosmic Mail está en Google Play, y todos sus niveles pasaron las comprobaciones de arriba.',
+               'Si quieres sentir el resultado, Slinglings: Cosmic Mail está en Google Play; los niveles del paquete auditado pasaron las comprobaciones de arriba, y desde entonces el paquete ha '
+               'crecido a 1.109 niveles.'),
+        'rows': [['1-3', '7,0° → 4,5°'], ['4-7', '5,0° → 3,0°'], ['9-12', '3,5° → 2,5°'], ['14-17', '2,6° → 1,8°'], ['18-19', '2,3° → 1,7°'], ['20 (jefe)', '3,0°']]},
+ 'pt': {'tldr': 'O jogo, a prévia da mira e o solucionador usam a mesma física de passo fixo, então um tiro que o solucionador diz vencer vence de verdade. Centralizar cada dica na janela elevou de '
+                '59% para 88% as fases que suportam um erro de 1,6°.',
+        'shot': ('Fase do Slinglings com o feixe dourado de dica mostrando para onde o tiro vai', 'A dica de ângulo grátis no jogo.'),
+        'win': ('Dois leques com a faixa de ângulos vencedores, com a dica perto da borda e depois no meio', 'Por que a dica é centralizada.'),
+        'bar': ('Barras: a dica ainda vence dentro de 0,75 grau vai de 78 a 100 por cento, dentro de 1,6 grau de 59 a 88 por cento', 'A auditoria antes e depois de centralizar.'),
+        'head': ['Fases de um mundo', 'Janela mínima'],
+        'cap': 'A janela mínima diminui dos primeiros mundos para os últimos.',
+        'f1': ('O pacote tem 617 fases: 12 mundos de 21 fases (20 mais uma bônus) somam 252, e 365 fases diárias completam o resto.',
+               'Na época desta auditoria (23 de novembro de 2026) o pacote tinha 617 fases: 12 mundos de 21 fases (20 mais uma bônus) somavam 252, e 365 fases diárias completavam o resto.'),
+        'f2': ('Se quiser sentir o resultado, Slinglings: Cosmic Mail está no Google Play, e todas as fases dele passaram pelas verificações acima.',
+               'Se quiser sentir o resultado, Slinglings: Cosmic Mail está no Google Play; as fases do pacote auditado passaram pelas verificações acima, e desde então o pacote cresceu para 1.109 '
+               'fases.'),
+        'rows': [['1-3', '7,0° → 4,5°'], ['4-7', '5,0° → 3,0°'], ['9-12', '3,5° → 2,5°'], ['14-17', '2,6° → 1,8°'], ['18-19', '2,3° → 1,7°'], ['20 (chefe)', '3,0°']]}}
+
+def _swap(c, i, old, new):
+    s = c["sections"][i]
+    for k in ("p", "p2", "ul"):
+        for n, t in enumerate(s.get(k, [])):
+            if old in t:
+                s[k][n] = t.replace(old, new); return
+    raise AssertionError(old)
+
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 7, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[1]["fig"] = {"img": "hint.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[4]["fig"] = {"img": "window.{lang}.webp", "alt": _d["win"][0], "cap": _d["win"][1]}
+    _s[5]["fig"] = {"img": "audit.{lang}.webp", "alt": _d["bar"][0], "cap": _d["bar"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _swap(_c, 6, *_d["f1"]); _swap(_c, 6, *_d["f2"])
+POST["updated"] = "2026-12-22"

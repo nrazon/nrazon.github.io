@@ -441,3 +441,57 @@ POST = {
         ]
     }
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): zipla/dalga grafigi (koddaki formulden), efekt tablosu, kombo ekrani.
+_D = {'en': {'tldr': 'Cubbles gets its game feel from one Canvas and one clock: effects are small data objects, and everything is derived from their progress. A placed piece pops for 480 ms and a cleared '
+                'line ripples out 28 ms per cell.',
+        'shot': ('Cubbles during a combo: praise text, confetti and smiling blocks on the board', 'A combo with text, particles and faces at once.'),
+        'cur': ("Curve of a placed piece's scale over 480 ms and a grid of clear delays from 0 to 168 ms", 'The pop and the wave, computed from the code.'),
+        'head': ['Effect', 'Duration or number'],
+        'rows': [['Placement pop', '480 ms, scale up to about 1.2'],
+                 ['Line clear', '380 ms per cell, 28 ms delay per step'],
+                 ['Particle burst', '1.1 s, at most 6 per cleared cell'],
+                 ['Floating text', '1.9 s'],
+                 ['Confetti', '90 on a perfect clear, 70 on a new record']],
+        'cap': 'The numbers in one place.'},
+ 'tr': {'tldr': 'Cubbles oyun hissini tek bir Canvas ve tek bir saatten alır: efektler küçük veri nesneleridir, her şey ilerlemelerinden türetilir. Konan parça 480 ms zıplar, silinen satır hücre '
+                'başına 28 ms gecikmeyle dalgalanır.',
+        'shot': ("Cubbles'ta kombo anı: övgü yazısı, konfeti ve tahtada gülen bloklar", 'Yazı, parçacık ve yüzler bir arada bir kombo.'),
+        'cur': ("Konan parçanın 480 ms boyunca ölçek eğrisi ve 0'dan 168 ms'ye silinme gecikmeleri ızgarası", 'Zıplama ve dalga, koddan hesaplandı.'),
+        'head': ['Efekt', 'Süre ya da sayı'],
+        'rows': [['Yerleştirme zıplaması', "480 ms, ölçek yaklaşık 1,2'ye kadar"],
+                 ['Satır silme', 'hücre başına 380 ms, adım başına 28 ms gecikme'],
+                 ['Parçacık patlaması', '1,1 sn, silinen hücre başına en çok 6'],
+                 ['Uçan yazı', '1,9 sn'],
+                 ['Konfeti', 'kusursuz temizlikte 90, yeni rekorda 70']],
+        'cap': 'Sayılar bir arada.'},
+ 'es': {'tldr': 'Cubbles consigue su sensación de juego con un Canvas y un reloj: los efectos son pequeños objetos de datos y todo se deriva de su progreso. La pieza colocada salta durante 480 ms y '
+                'la línea borrada se propaga a 28 ms por casilla.',
+        'shot': ('Cubbles en un combo: texto de elogio, confeti y bloques sonrientes en el tablero', 'Un combo con texto, partículas y caras a la vez.'),
+        'cur': ('Curva de escala de la pieza colocada en 480 ms y cuadrícula de retrasos de 0 a 168 ms', 'El salto y la ola, calculados del código.'),
+        'head': ['Efecto', 'Duración o cantidad'],
+        'rows': [['Salto al colocar', '480 ms, escala hasta 1,2 aprox.'],
+                 ['Borrado de línea', '380 ms por casilla, 28 ms de retraso por paso'],
+                 ['Ráfaga de partículas', '1,1 s, máximo 6 por casilla borrada'],
+                 ['Texto flotante', '1,9 s'],
+                 ['Confeti', '90 al limpiar todo, 70 con nuevo récord']],
+        'cap': 'Las cifras en un solo lugar.'},
+ 'pt': {'tldr': 'O Cubbles tira a sensação de jogo de um Canvas e um relógio: os efeitos são pequenos objetos de dados e tudo deriva do progresso deles. A peça colocada salta por 480 ms e a linha '
+                'apagada se espalha a 28 ms por casa.',
+        'shot': ('Cubbles num combo: texto de elogio, confete e blocos sorridentes no tabuleiro', 'Um combo com texto, partículas e rostos ao mesmo tempo.'),
+        'cur': ('Curva de escala da peça colocada em 480 ms e grade de atrasos de 0 a 168 ms', 'O salto e a onda, calculados do código.'),
+        'head': ['Efeito', 'Duração ou quantidade'],
+        'rows': [['Salto ao colocar', '480 ms, escala até cerca de 1,2'],
+                 ['Limpeza de linha', '380 ms por casa, 28 ms de atraso por passo'],
+                 ['Explosão de partículas', '1,1 s, no máximo 6 por casa apagada'],
+                 ['Texto flutuante', '1,9 s'],
+                 ['Confete', '90 ao limpar tudo, 70 no novo recorde']],
+        'cap': 'Os números num só lugar.'}}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 12, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "combo.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[3]["fig"] = {"img": "curve.{lang}.webp", "alt": _d["cur"][0], "cap": _d["cur"][1]}
+    _s[2]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"
