@@ -120,3 +120,58 @@ POST["pt"]["sections"][-1:-1] = [
     {"h": "Escrevendo motores pequenos", "p": ["Onde a função pronta não bastava, escrevi uma pequena. A ferramenta de JSON tem um analisador estrito próprio, porque o padrão arredonda números grandes em silêncio. O Base64 trata bem UTF-8 e indica onde começa uma entrada inválida. O diff é a minha implementação de Myers.", "Cada motor é um script sem código de página, então dá para testar pela linha de comando com o Node. O script da página só lê entradas e desenha resultados."]},
     {"h": "O que o visitante recebe", "p": ["Sem cadastro, sem barra de envio e sem limites que dependam da conta de um servidor. Ajustes como o layout podem ficar no navegador. As páginas estão em quatro idiomas e cada ferramenta tem uma explicação curta abaixo.", "O preço é que tudo roda no seu aparelho. Um celular muito antigo fica mais lento e não há para onde mandar um trabalho grande demais para ele."]},
 ]
+
+# 22.12.2026: Markdown araci eklendi (11 arac) ve dis gorsel istisnasi yazildi (devtools/assets/markdown-page.js, search.js).
+_FIX = {
+    "en": dict(count=("There are ten tools:", "There are eleven tools:"), add=(" and a text diff.", ", a text diff and a Markdown viewer and editor."), desc=("Ten small", "Eleven small")),
+    "tr": dict(count=("On araç var:", "On bir araç var:"), add=(" ve metin karşılaştırma.", ", metin karşılaştırma ve Markdown görüntüleyici ve editör."), desc=("on küçük", "on bir küçük")),
+    "es": dict(count=("Son diez herramientas:", "Son once herramientas:"), add=(" y comparador de textos.", ", comparador de textos y un visor y editor de Markdown."), desc=("Diez peque", "Once peque")),
+    "pt": dict(count=("São dez ferramentas:", "São onze ferramentas:"), add=(" e comparador de textos.", ", comparador de textos e um visualizador e editor de Markdown."), desc=("Dez pequenas", "Onze pequenas")),
+}
+_D2 = {
+    "en": dict(tldr="The tools are plain files on static hosting and all processing happens in your tab: no backend receives your text and the tool pages carry no analytics. The one opt-in exception is loading a remote image in the Markdown viewer.",
+               fig=dict(img="data-flow.{lang}.webp", alt="Your text goes to JavaScript in the browser tab and comes out as a result; the web host only sends the page files and receives no text", cap="The text stays in the tab."),
+               fig2=dict(img="images.{lang}.webp", alt="A remote image in Markdown is shown as a placeholder with the server name; only if you press Load image does the image server see your IP and the URL", cap="Images are off until you ask."),
+               head=["Situation", "What leaves the browser", "Your choice"], cap="What can produce a network request while you use the tools.",
+               rows=[["Opening a tool page", "An ordinary request for the page files", "None"], ["Using the site search box", "A download of a search index from the same site; the matching happens locally", "Do not use it"], ["Loading a remote image in Markdown", "Your IP and the image address, to that server", "Off by default"], ["Clicking a link in a Markdown preview", "A normal visit to that site", "Only if you click"]],
+               box="Test it yourself: open the network tab, clear it, paste something recognisable such as a made up token, run the tool and search the requests for that text.",
+               faq=[["Can the Markdown viewer contact other servers?", "Only if you load a remote image or follow a link. External images are off by default and show the server name first."]]),
+    "tr": dict(tldr="Araçlar statik barındırmadaki düz dosyalardır ve bütün işlem sekmenizde olur: metninizi alan bir arka uç yok, araç sayfalarında ölçüm kodu yok. İsteğe bağlı tek istisna, Markdown görüntüleyicide uzak bir görseli yüklemektir.",
+               fig=dict(img="data-flow.{lang}.webp", alt="Metniniz tarayıcı sekmesindeki JavaScript'e gider ve sonuç olarak çıkar; web sunucusu yalnız sayfa dosyalarını yollar, metin almaz", cap="Metin sekmede kalır."),
+               fig2=dict(img="images.{lang}.webp", alt="Markdown'daki uzak görsel sunucu adlı yer tutucu olarak görünür; yalnız Görseli yükle'ye basarsanız görsel sunucusu IP'nizi ve adresi görür", cap="Görseller siz istemeden kapalıdır."),
+               head=["Durum", "Tarayıcıdan ne çıkar", "Seçiminiz"], cap="Araçları kullanırken ağ isteği üretebilecek durumlar.",
+               rows=[["Araç sayfasını açmak", "Sayfa dosyaları için sıradan bir istek", "Yok"], ["Site arama kutusunu kullanmak", "Aynı siteden bir arama dizini indirilir; eşleştirme cihazda olur", "Kullanmayın"], ["Markdown'da uzak görsel yüklemek", "IP'niz ve görsel adresi o sunucuya gider", "Varsayılan kapalı"], ["Markdown önizlemesinde bağlantıya tıklamak", "O siteye normal bir ziyaret", "Yalnız tıklarsanız"]],
+               box="Kendiniz deneyin: ağ sekmesini açıp temizleyin, uydurma bir anahtar gibi tanınır bir şey yapıştırın, aracı çalıştırın ve isteklerde o metni arayın.",
+               faq=[["Markdown görüntüleyici başka sunuculara bağlanır mı?", "Yalnız uzak bir görsel yüklerseniz ya da bir bağlantıyı açarsanız. Dış görseller varsayılan olarak kapalıdır ve önce sunucu adını gösterir."]]),
+    "es": dict(tldr="Las herramientas son archivos en un alojamiento estático y todo se procesa en tu pestaña: ningún servidor recibe tu texto y las páginas de herramientas no llevan analítica. La única excepción voluntaria es cargar una imagen remota en el visor de Markdown.",
+               fig=dict(img="data-flow.{lang}.webp", alt="Tu texto va al JavaScript de la pestaña y sale como resultado; el alojamiento web solo envía los archivos de la página y no recibe texto", cap="El texto se queda en la pestaña."),
+               fig2=dict(img="images.{lang}.webp", alt="Una imagen remota en Markdown aparece como marcador con el nombre del servidor; solo si pulsas Cargar imagen ese servidor ve tu IP y la URL", cap="Las imágenes están apagadas hasta que las pides."),
+               head=["Situación", "Qué sale del navegador", "Tu decisión"], cap="Qué puede generar una petición de red mientras usas las herramientas.",
+               rows=[["Abrir la página de una herramienta", "Una petición normal de los archivos de la página", "Ninguna"], ["Usar el buscador del sitio", "Se descarga un índice del mismo sitio; la búsqueda ocurre en tu equipo", "No usarlo"], ["Cargar una imagen remota en Markdown", "Tu IP y la dirección de la imagen, a ese servidor", "Apagado por defecto"], ["Pulsar un enlace en la vista previa", "Una visita normal a ese sitio", "Solo si pulsas"]],
+               box="Compruébalo: abre la pestaña de red, vacíala, pega algo reconocible como un token inventado, usa la herramienta y busca ese texto en las peticiones.",
+               faq=[["¿El visor de Markdown puede contactar con otros servidores?", "Solo si cargas una imagen remota o sigues un enlace. Las imágenes externas están apagadas por defecto y antes muestran el nombre del servidor."]]),
+    "pt": dict(tldr="As ferramentas são arquivos em hospedagem estática e todo o processamento acontece na sua aba: nenhum servidor recebe o seu texto e as páginas das ferramentas não têm analytics. A única exceção opcional é carregar uma imagem remota no visualizador de Markdown.",
+               fig=dict(img="data-flow.{lang}.webp", alt="Seu texto vai para o JavaScript na aba e sai como resultado; a hospedagem só envia os arquivos da página e não recebe texto", cap="O texto fica na aba."),
+               fig2=dict(img="images.{lang}.webp", alt="Uma imagem remota no Markdown aparece como marcador com o nome do servidor; só se você tocar em Carregar imagem o servidor vê seu IP e a URL", cap="As imagens ficam desligadas até você pedir."),
+               head=["Situação", "O que sai do navegador", "Sua escolha"], cap="O que pode gerar uma requisição de rede enquanto você usa as ferramentas.",
+               rows=[["Abrir a página de uma ferramenta", "Um pedido comum dos arquivos da página", "Nenhuma"], ["Usar a busca do site", "Um índice é baixado do mesmo site; a busca acontece no seu aparelho", "Não usar"], ["Carregar uma imagem remota no Markdown", "Seu IP e o endereço da imagem, para esse servidor", "Desligado por padrão"], ["Clicar em um link na pré-visualização", "Uma visita normal a esse site", "Só se você clicar"]],
+               box="Teste você mesmo: abra a aba de rede, limpe, cole algo reconhecível como um token inventado, use a ferramenta e procure esse texto nas requisições.",
+               faq=[["O visualizador de Markdown pode contatar outros servidores?", "Só se você carregar uma imagem remota ou seguir um link. As imagens externas ficam desligadas por padrão e mostram antes o nome do servidor."]]),
+}
+for _l, _d in _D2.items():
+    _c = POST[_l]
+    _s = _c["sections"]
+    _fx = _FIX[_l]
+    if True:
+        for _old, _new in (_fx["count"], _fx["add"]):
+            assert _old in _s[0]["p"][0], (_l, _old)
+            _s[0]["p"][0] = _s[0]["p"][0].replace(_old, _new)
+        assert _fx["desc"][0] in _c["desc"], _l
+        _c["desc"] = _c["desc"].replace(*_fx["desc"])
+    _c["tldr"] = _d["tldr"]
+    _s[1]["fig"] = _d["fig"]
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[4]["fig2"] = _d["fig2"]
+    _s[3]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
+POST["updated"] = "2026-12-22"
