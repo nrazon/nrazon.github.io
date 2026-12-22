@@ -38,10 +38,10 @@ P = {
 }
 
 
-PATH = {"en": ("Settings → Privacy options", "Settings → Privacy → Privacy options"),
-        "tr": ("Ayarlar → Gizlilik seçenekleri", "Ayarlar → Gizlilik → Gizlilik seçenekleri"),
-        "es": ("Ajustes → Opciones de privacidad", "Ajustes → Privacidad → Opciones de privacidad"),
-        "pt": ("Ajustes → Opções de privacidade", "Ajustes → Privacidade → Opções de privacidade")}
+PATH = {"en": ("Settings → Privacy options", "Settings → About → Privacy options"),
+        "tr": ("Ayarlar → Gizlilik seçenekleri", "Ayarlar → Hakkında → Gizlilik seçenekleri"),
+        "es": ("Ajustes → Opciones de privacidad", "Ajustes → Acerca de → Opciones de privacidad"),
+        "pt": ("Ajustes → Opções de privacidade", "Ajustes → Sobre → Opções de privacidade")}
 
 
 def section(lang, body):
@@ -60,7 +60,7 @@ def section(lang, body):
     # Gloplings'in "oyun arasi + odullu" cumlesi yerine yalniz maclar arasi
     ads, n = re.subn(r"(AdMob[.:]? ?[^<]*?</h3>\s*<p>[^.]*?AdMob[^:]*: )[^.]*(\.)", lambda m: m.group(1) + t["ads_b"] + m.group(2), ads, count=1, flags=re.S)
     assert n == 1, (lang, "reklam cumlesi")
-    # oyundaki yol: Ayarlar > Gizlilik > Gizlilik secenekleri
+    # oyundaki yol: Ayarlar > Hakkinda > Gizlilik secenekleri
     a, b = PATH[lang]
     assert a in ads, (lang, "ayar yolu")
     ads = ads.replace(a, b)
