@@ -95,3 +95,11 @@ POST = {
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'A stuck full-screen ad throws no exception, so crash tools see nothing. Log every ad callback as an event and, if your activity resumes while an ad still counts as open, record that as stuck.', 'alt': 'Ad callbacks plus an activity resume check reveal an ad that never reported dismissed', 'cap': 'Finding a callback that never arrives.'}, 'tr': {'tldr': "Takılan tam ekran reklam istisna atmaz; çökme araçları bir şey görmez. Her reklam geri çağrısını olay olarak kaydet ve reklam hâlâ açık sayılırken kendi activity'n öne gelirse bunu takılma olarak yaz.", 'alt': 'Reklam geri çağrıları ve activity öne gelme denetimi, kapandı bildirmeyen reklamı ortaya çıkarır', 'cap': 'Hiç gelmeyen geri çağrıyı bulmak.'}, 'es': {'tldr': 'Un anuncio a pantalla completa atascado no lanza excepción, así que las herramientas de fallos no ven nada. Registra cada callback del anuncio como evento y, si tu actividad se reanuda mientras el anuncio sigue contando como abierto, anótalo como atascado.', 'alt': 'Los callbacks del anuncio y una comprobación al reanudar la actividad revelan un anuncio que nunca avisó del cierre', 'cap': 'Encontrar un callback que nunca llega.'}, 'pt': {'tldr': 'Um anúncio em tela cheia travado não lança exceção, então as ferramentas de falha não veem nada. Registre cada callback do anúncio como evento e, se a sua atividade voltar enquanto o anúncio ainda conta como aberto, registre como travado.', 'alt': 'Os callbacks do anúncio e uma verificação ao retomar a atividade revelam um anúncio que nunca avisou o fechamento', 'cap': 'Achar um callback que nunca chega.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 8, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[3]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+POST['updated'] = '2026-12-22'

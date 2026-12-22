@@ -174,3 +174,12 @@ POST = {"tags": ["android", "ios", "compose"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'Bundled HTML with relative image names shows broken pictures in a shared resources setup. Replace each relative src with a base64 data URI before loading the string into WebView or WKWebView; fine for small images, heavy for large photos.', 'alt': 'The HTML fragment has its relative image names replaced by data URIs, then the same string goes to both web views', 'cap': 'One string for both platforms.'}, 'tr': {'tldr': "Göreli resim adlı gömülü HTML, ortak kaynak düzeninde kırık resim gösterir. Dizeyi WebView ya da WKWebView'a yüklemeden önce her göreli src'yi base64 data URI ile değiştir; küçük resimlerde iyi, büyük fotoğraflarda ağır.", 'alt': 'HTML parçasındaki göreli resim adları data URI ile değiştirilir, aynı dize iki web görünümüne gider', 'cap': 'İki platform için tek dize.'}, 'es': {'tldr': 'El HTML incluido en la app con nombres de imagen relativos muestra imágenes rotas si los recursos son compartidos. Sustituye cada src relativo por un data URI en base64 antes de cargar la cadena en WebView o WKWebView; va bien con imágenes pequeñas y pesa con fotos grandes.', 'alt': 'Los nombres relativos de imagen se sustituyen por data URI y la misma cadena va a las dos vistas web', 'cap': 'Una cadena para las dos plataformas.'}, 'pt': {'tldr': 'HTML embutido com nomes de imagem relativos mostra imagens quebradas quando os recursos são compartilhados. Troque cada src relativo por um data URI em base64 antes de carregar a string no WebView ou no WKWebView; bom para imagens pequenas, pesado para fotos grandes.', 'alt': 'Os nomes relativos de imagem viram data URI e a mesma string vai para as duas visualizações web', 'cap': 'Uma string para as duas plataformas.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 9, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[1].get('code'); _s[1]['code'] = '<!-- before -->\n<img src="logo.png">\n<!-- after -->\n<img src="data:image/png;base64,iVBORw0KGgo...">'
+POST['updated'] = '2026-12-22'
