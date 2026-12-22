@@ -1,5 +1,27 @@
 [
  {
+  "slug": "sudslings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "sudslings/icon.png",
+  "names": {
+   "tr": "Sudslings",
+   "en": "Sudslings",
+   "es": "Sudslings",
+   "pt": "Sudslings"
+  },
+  "tint": "#2FA9D8",
+  "pkg": "com.sudslings.nesimapps",
+  "desc": {
+   "tr": "Güneşli bir avluda sabun balonlarına nişan al: balon patlatma, günlük bulmaca ve sonsuz mod.",
+   "en": "Aim soap bubbles in a sunny courtyard: a bubble shooter with daily puzzles and an endless mode.",
+   "es": "Apunta pompas de jabón en un patio soleado: dispara burbujas, reto diario y modo sin fin.",
+   "pt": "Mire bolhas de sabão num pátio ensolarado: atire bolhas, desafio diário e modo sem fim."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "gloplings",
   "cat": "games",
   "shelf": "arcade",
