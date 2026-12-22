@@ -86,3 +86,71 @@ POST = {"tags": ["algorithms", "game-design"],
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): yol sekilleri semasi, 150 bolum olcum tablosu, ekran; 'tahmin' cumlesi olcumle degisti.
+_D = {'en': {'tldr': 'Test a straight line, then the two L corners, then every middle column and row, including a one-cell frame outside the board. Measured on the 150 levels, grouping by picture cuts '
+                'the pairs to check on the biggest boards from 10,296 to about 305.',
+        'shapes': ('Four small boards showing a straight path, an L path, a Z path and a U path through the empty frame', "The four shapes, drawn from the path finder's own output."),
+        'shot': ('Tilelings Connect level 32 with cute character tiles, undo, hint and shuffle buttons', 'Connect mode in Tilelings.'),
+        'head': ['Levels', 'Board', 'All tile pairs', 'Same-picture pairs', 'Connectable at start'],
+        'cap': 'Averages over the generated starting boards of all 150 levels, computed with a Python port of the generator and path finder.',
+        'fix': ('That is an estimate, not a measurement.', 'Measured on the last twenty levels, the starting boards have 305 same-picture pairs on average, against 10,296 pairs of any kind.'),
+        'rows': [['1-20', '6×8', '1,128', '69', '16'],
+                 ['21-50', '7×10', '2,415', '101', '21'],
+                 ['51-90', '8×12', '4,560', '186', '29'],
+                 ['91-130', '8×14', '6,216', '210', '32'],
+                 ['131-150', '9×16', '10,296', '305', '40']]},
+ 'tr': {'tldr': 'Önce düz çizgi, sonra iki L köşesi, sonra tahta dışındaki bir hücrelik çerçeve dahil her ara sütun ve satır denenir. 150 bölümde ölçtüğümüzde resme göre gruplamak, en büyük '
+                "tahtalarda bakılacak çift sayısını 10.296'dan yaklaşık 305'e indiriyor.",
+        'shapes': ('Düz, L, Z ve boş çerçeveden geçen U yolunu gösteren dört küçük tahta', 'Dört şekil, yol bulucunun kendi çıktısından çizildi.'),
+        'shot': ('Sevimli karakter taşlı Tilelings Connect 32. bölüm; geri al, ipucu ve karıştır düğmeleri', "Tilelings'te Connect modu."),
+        'head': ['Bölümler', 'Tahta', 'Tüm taş çiftleri', 'Aynı resimli çiftler', 'Başta bağlanabilen'],
+        'cap': '150 bölümün üretilen başlangıç tahtalarının ortalaması; üretici ve yol bulucunun Python taşımasıyla hesaplandı.',
+        'fix': ('Bu bir ölçüm değil, tahmindir.', 'Son yirmi bölümde ölçüldü: başlangıç tahtalarında ortalama 305 aynı resimli çift var; herhangi iki taşın oluşturduğu çift sayısı ise 10.296.'),
+        'rows': [['1-20', '6×8', '1.128', '69', '16'],
+                 ['21-50', '7×10', '2.415', '101', '21'],
+                 ['51-90', '8×12', '4.560', '186', '29'],
+                 ['91-130', '8×14', '6.216', '210', '32'],
+                 ['131-150', '9×16', '10.296', '305', '40']]},
+ 'es': {'tldr': 'Se prueba la línea recta, luego las dos esquinas en L y después cada columna y fila intermedia, incluido un marco de una celda fuera del tablero. En los 150 niveles, agrupar por '
+                'dibujo reduce las parejas a revisar en los tableros más grandes de 10.296 a unas 305.',
+        'shapes': ('Cuatro tableros pequeños con un camino recto, en L, en Z y en U por el marco vacío', 'Las cuatro formas, dibujadas con la salida del propio buscador.'),
+        'shot': ('Nivel 32 de Connect en Tilelings con fichas de personajes y botones de deshacer, pista y mezclar', 'El modo Connect en Tilelings.'),
+        'head': ['Niveles', 'Tablero', 'Todas las parejas', 'Parejas con mismo dibujo', 'Unibles al empezar'],
+        'cap': 'Medias de los tableros iniciales de los 150 niveles, calculadas con una versión en Python del generador y del buscador.',
+        'fix': ('Es una estimación, no una medición.',
+                'Medido en los últimos veinte niveles: los tableros iniciales tienen de media 305 parejas del mismo dibujo, frente a 10.296 parejas cualesquiera.'),
+        'rows': [['1-20', '6×8', '1.128', '69', '16'],
+                 ['21-50', '7×10', '2.415', '101', '21'],
+                 ['51-90', '8×12', '4.560', '186', '29'],
+                 ['91-130', '8×14', '6.216', '210', '32'],
+                 ['131-150', '9×16', '10.296', '305', '40']]},
+ 'pt': {'tldr': 'Testa-se a linha reta, depois os dois cantos em L e então cada coluna e linha intermediária, incluindo uma moldura de uma célula fora do tabuleiro. Nos 150 níveis, agrupar por '
+                'figura reduz os pares a testar nos maiores tabuleiros de 10.296 para cerca de 305.',
+        'shapes': ('Quatro tabuleiros pequenos com caminho reto, em L, em Z e em U pela moldura vazia', 'As quatro formas, desenhadas com a saída do próprio buscador.'),
+        'shot': ('Nível 32 do Connect no Tilelings com peças de personagens e botões de desfazer, dica e embaralhar', 'O modo Connect no Tilelings.'),
+        'head': ['Níveis', 'Tabuleiro', 'Todos os pares', 'Pares de mesma figura', 'Conectáveis no início'],
+        'cap': 'Médias dos tabuleiros iniciais dos 150 níveis, calculadas com uma versão em Python do gerador e do buscador.',
+        'fix': ('É uma estimativa, não uma medição.', 'Medido nos últimos vinte níveis: os tabuleiros iniciais têm em média 305 pares de mesma figura, contra 10.296 pares quaisquer.'),
+        'rows': [['1-20', '6×8', '1.128', '69', '16'],
+                 ['21-50', '7×10', '2.415', '101', '21'],
+                 ['51-90', '8×12', '4.560', '186', '29'],
+                 ['91-130', '8×14', '6.216', '210', '32'],
+                 ['131-150', '9×16', '10.296', '305', '40']]}}
+
+def _swap(c, i, old, new):
+    s = c["sections"][i]
+    for k in ("p", "p2"):
+        for n, t in enumerate(s.get(k, [])):
+            if old in t:
+                s[k][n] = t.replace(old, new); return
+    raise AssertionError(old)
+
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 7
+    _c["tldr"] = _d["tldr"]; _swap(_c, 5, *_d["fix"])
+    _s[0]["fig"] = {"img": "shapes.{lang}.webp", "alt": _d["shapes"][0], "cap": _d["shapes"][1]}
+    _s[5]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[6]["fig"] = {"img": "connect.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+POST["updated"] = "2026-12-22"

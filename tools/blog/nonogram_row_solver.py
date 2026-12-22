@@ -91,3 +91,64 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): ortusme semasi, uretilmis bolum cizimi, resim kumesi tablosu; 'olcmedim' cumlesi olcumle degisti.
+_D = {'en': {'tldr': 'A picture becomes a level only if repeated row-and-column logic fills every square, which also guarantees a single answer. The 30 generated pictures in free play each passed within '
+                '3 attempts.',
+        'ov': ('A line of 10 with clue 7 drawn in the leftmost and rightmost positions; squares 4 to 7 are filled in both', 'The overlap method.'),
+        'pic': ('A generated 10 by 10 snowflake-like nonogram with its row and column clues, shown solved', 'A real generated level.'),
+        'rows': [['5×5 teaching pictures', '6 of 6', '3'], ['Hand-drawn 10×10', '7 of 10', '7'], ['Generated 10×10', '1-2 attempts each', '10'], ['Generated 12×12', '1-3 attempts each', '20']],
+        'head': ['Picture set', 'Passing the line solver', 'Used in free play'],
+        'cap': 'Run with a Python port of the solver and generator. No generated picture needed the left-right-only fallback.',
+        'fix': ('In practice the symmetric version is expected to succeed first; I have not measured how many attempts it usually needs, so I will not quote a number.',
+                'In practice the symmetric version succeeds quickly: the 30 generated pictures in free play needed at most 3 attempts and never reached the fallback.')},
+ 'tr': {'tldr': 'Bir resim, ancak tekrarlanan satır-sütun mantığı her kareyi doldurursa bölüm olur; bu aynı zamanda tek cevabı garantiler. Serbest oyundaki 30 üretilmiş resmin her biri en çok 3 '
+                'denemede geçti.',
+        'ov': ("7 ipuçlu 10'luk satır, en sol ve en sağ konumlarda; 4-7 numaralı kareler ikisinde de dolu", 'Örtüşme yöntemi.'),
+        'pic': ("Satır ve sütun ipuçlarıyla, çözülmüş halde üretilmiş 10'a 10 kar tanesi benzeri nonogram", 'Gerçekten üretilen bir bölüm.'),
+        'rows': [['5×5 öğretici resimler', '6 / 6', '3'], ['Elle çizilen 10×10', '7 / 10', '7'], ['Üretilen 10×10', 'her biri 1-2 deneme', '10'], ['Üretilen 12×12', 'her biri 1-3 deneme', '20']],
+        'head': ['Resim kümesi', 'Satır çözücüden geçen', 'Serbest oyunda kullanılan'],
+        'cap': 'Çözücü ve üreticinin Python taşımasıyla çalıştırıldı. Hiçbir üretilmiş resim yalnız sol-sağ aynalı yedek yola düşmedi.',
+        'fix': ('Pratikte simetrik sürümün önce başarılı olması beklenir; genelde kaç deneme gerektiğini ölçmedim, o yüzden sayı vermiyorum.',
+                'Pratikte simetrik sürüm hızla başarılı oluyor: serbest oyundaki 30 üretilmiş resim en çok 3 deneme istedi ve hiçbiri yedek yola düşmedi.')},
+ 'es': {'tldr': 'Un dibujo solo se convierte en nivel si la lógica repetida por filas y columnas rellena todas las casillas, lo que además garantiza una única respuesta. Los 30 dibujos generados del '
+                'juego libre pasaron en 3 intentos como máximo.',
+        'ov': ('Línea de 10 con pista 7 en las posiciones extremas; las casillas 4 a 7 están llenas en ambas', 'El método del solapamiento.'),
+        'pic': ('Nonograma generado de 10 por 10 con forma de copo, con sus pistas de filas y columnas, resuelto', 'Un nivel generado real.'),
+        'rows': [['Dibujos de aprendizaje 5×5', '6 de 6', '3'],
+                 ['Dibujados a mano 10×10', '7 de 10', '7'],
+                 ['Generados 10×10', '1-2 intentos cada uno', '10'],
+                 ['Generados 12×12', '1-3 intentos cada uno', '20']],
+        'head': ['Conjunto', 'Pasan el solucionador de líneas', 'Usados en juego libre'],
+        'cap': 'Ejecutado con una versión en Python del solucionador y el generador. Ningún dibujo generado necesitó la alternativa de simetría solo izquierda-derecha.',
+        'fix': ('En la práctica se espera que la versión simétrica tenga éxito antes; no he medido cuántos intentos suele necesitar, así que no cito una cifra.',
+                'En la práctica la versión simétrica acierta pronto: los 30 dibujos generados del juego libre necesitaron 3 intentos como máximo y nunca llegaron a la alternativa.')},
+ 'pt': {'tldr': 'Uma figura só vira nível se a lógica repetida de linhas e colunas preencher todas as casas, o que também garante uma única resposta. As 30 figuras geradas do jogo livre passaram em '
+                'no máximo 3 tentativas.',
+        'ov': ('Linha de 10 com pista 7 nas posições extremas; as casas 4 a 7 ficam cheias nas duas', 'O método da sobreposição.'),
+        'pic': ('Nonograma gerado de 10 por 10 em forma de floco, com as pistas de linhas e colunas, resolvido', 'Uma fase gerada de verdade.'),
+        'rows': [['Figuras de aprendizado 5×5', '6 de 6', '3'],
+                 ['Desenhadas à mão 10×10', '7 de 10', '7'],
+                 ['Geradas 10×10', '1-2 tentativas cada', '10'],
+                 ['Geradas 12×12', '1-3 tentativas cada', '20']],
+        'head': ['Conjunto', 'Passam pelo solucionador de linhas', 'Usadas no jogo livre'],
+        'cap': 'Executado com uma versão em Python do solucionador e do gerador. Nenhuma figura gerada precisou da alternativa só com simetria esquerda-direita.',
+        'fix': ('Na prática espera-se que a versão simétrica acerte primeiro; não medi quantas tentativas costuma precisar, então não cito um número.',
+                'Na prática a versão simétrica acerta rápido: as 30 figuras geradas do jogo livre precisaram de no máximo 3 tentativas e nunca chegaram à alternativa.')}}
+
+def _swap(c, i, old, new):
+    s = c["sections"][i]
+    for k in ("p", "p2"):
+        for n, t in enumerate(s.get(k, [])):
+            if old in t:
+                s[k][n] = t.replace(old, new); return
+    raise AssertionError(old)
+
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 7
+    _c["tldr"] = _d["tldr"]; _swap(_c, 5, *_d["fix"])
+    _s[2]["fig"] = {"img": "overlap.{lang}.webp", "alt": _d["ov"][0], "cap": _d["ov"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[5]["fig"] = {"img": "picture.{lang}.webp", "alt": _d["pic"][0], "cap": _d["pic"][1]}
+POST["updated"] = "2026-12-22"

@@ -119,3 +119,44 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): BFS katman semasi, 60 bolum olcum tablosu, ekran.
+_D = {'en': {'tldr': "The state is the penguin's position plus the broken cracks, and breadth-first search returns the shortest solution. Across the 60 free-play levels the search visits at most 68 "
+                'states and every level lands inside its target range.',
+        'shot': ('Ice sliding level in Snowlings: a penguin, a gift, snowmen and snow mounds on a 7 by 7 grid', 'Free-play level 9 in Snowlings.'),
+        'bfs': ('The 4 by 3 example board after 0, 1, 2 and 3 moves, showing the new positions found in each layer', 'Breadth-first search on the example board.'),
+        'head': ['Levels', 'Board side', 'Median shortest solution', 'Median boards tried'],
+        'cap': 'The 60 free-play levels, regenerated with a Python port of the generator (checked against the level in the screenshot). The hardest one needed 240 tries; solutions run from 3 to 14 '
+               'moves.',
+        'rows': [['1-10', '6-7', '4', '1.5'], ['11-20', '7', '5', '5'], ['21-30', '7-8', '7', '12'], ['31-40', '8', '8', '6'], ['41-50', '8-9', '10', '27'], ['51-60', '9', '11', '83']]},
+ 'tr': {'tldr': 'Durum, penguenin konumu artı kırılmış çatlaklardır; genişlik öncelikli arama en kısa çözümü verir. 60 serbest oyun bölümünde arama en çok 68 durum geziyor ve her bölüm hedef '
+                'aralığına oturuyor.',
+        'shot': ("Snowlings'te buz kaydırma bölümü: 7'ye 7 tahtada penguen, hediye, kardan adamlar ve kar yığınları", 'Snowlings serbest oyun 9. bölüm.'),
+        'bfs': ("4'e 3 örnek tahtada 0, 1, 2 ve 3 hamle sonrası; her katmanda bulunan yeni konumlar", 'Örnek tahtada genişlik öncelikli arama.'),
+        'head': ['Bölümler', 'Tahta kenarı', 'Ortanca en kısa çözüm', 'Ortanca denenen tahta'],
+        'cap': '60 serbest oyun bölümü, üreticinin Python taşımasıyla yeniden üretildi (ekran görüntüsündeki bölümle doğrulandı). En zoru 240 deneme istedi; çözümler 3 ile 14 hamle arasında.',
+        'rows': [['1-10', '6-7', '4', '1,5'], ['11-20', '7', '5', '5'], ['21-30', '7-8', '7', '12'], ['31-40', '8', '8', '6'], ['41-50', '8-9', '10', '27'], ['51-60', '9', '11', '83']]},
+ 'es': {'tldr': 'El estado es la posición del pingüino más las grietas rotas, y la búsqueda en anchura da la solución más corta. En los 60 niveles de juego libre la búsqueda visita como mucho 68 '
+                'estados y todos los niveles caen en su rango objetivo.',
+        'shot': ('Nivel de hielo en Snowlings: un pingüino, un regalo, muñecos de nieve y montones de nieve en un tablero 7 por 7', 'Nivel 9 del juego libre en Snowlings.'),
+        'bfs': ('El tablero de ejemplo 4 por 3 tras 0, 1, 2 y 3 jugadas, con las posiciones nuevas de cada capa', 'Búsqueda en anchura en el tablero de ejemplo.'),
+        'head': ['Niveles', 'Lado del tablero', 'Mediana de la solución más corta', 'Mediana de tableros probados'],
+        'cap': 'Los 60 niveles de juego libre, regenerados con una versión en Python del generador (comprobada con el nivel de la captura). El más difícil necesitó 240 intentos; las soluciones van '
+               'de 3 a 14 jugadas.',
+        'rows': [['1-10', '6-7', '4', '1,5'], ['11-20', '7', '5', '5'], ['21-30', '7-8', '7', '12'], ['31-40', '8', '8', '6'], ['41-50', '8-9', '10', '27'], ['51-60', '9', '11', '83']]},
+ 'pt': {'tldr': 'O estado é a posição do pinguim mais as rachaduras quebradas, e a busca em largura dá a solução mais curta. Nos 60 níveis de jogo livre a busca visita no máximo 68 estados e todos '
+                'os níveis caem na faixa pretendida.',
+        'shot': ('Nível de gelo no Snowlings: um pinguim, um presente, bonecos de neve e montes de neve num tabuleiro 7 por 7', 'Nível 9 do jogo livre no Snowlings.'),
+        'bfs': ('O tabuleiro de exemplo 4 por 3 após 0, 1, 2 e 3 jogadas, com as novas posições de cada camada', 'Busca em largura no tabuleiro de exemplo.'),
+        'head': ['Níveis', 'Lado do tabuleiro', 'Mediana da solução mais curta', 'Mediana de tabuleiros testados'],
+        'cap': 'Os 60 níveis de jogo livre, gerados de novo com uma versão em Python do gerador (conferida com o nível da captura). O mais difícil precisou de 240 tentativas; as soluções vão de 3 a '
+               '14 jogadas.',
+        'rows': [['1-10', '6-7', '4', '1,5'], ['11-20', '7', '5', '5'], ['21-30', '7-8', '7', '12'], ['31-40', '8', '8', '6'], ['41-50', '8-9', '10', '27'], ['51-60', '9', '11', '83']]}}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 6
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "slide.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[2]["fig"] = {"img": "bfs.{lang}.webp", "alt": _d["bfs"][0], "cap": _d["bfs"][1]}
+    _s[3]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"

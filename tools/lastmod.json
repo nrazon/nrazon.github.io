@@ -1469,8 +1469,8 @@
   "v": 2
  },
  "https://nesimapps.com/blog/pentomino-puzzles-dancing-links-exact-cover/": {
-  "hash": "a52c3bd5f901d074a2d19fcfdae1d05c",
-  "date": "2026-12-04",
+  "hash": "58bc457334e56222718e8e005d4e1e37",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/pentominoes-history-golomb-twelve-pieces/": {
@@ -1664,8 +1664,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/puzles-de-pentominos-dancing-links-cobertura-exacta/": {
-  "hash": "b5816f2fbdbc17842598a9ed5edd31c7",
-  "date": "2026-12-04",
+  "hash": "4aa8136ece6849b3b4873d1869400975",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/que-es-el-imc-como-se-calcula-y-se-interpreta/": {
@@ -2269,8 +2269,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/quebra-cabecas-de-pentominos-dancing-links-cobertura-exata/": {
-  "hash": "60805fdb865fd19199ee35dd035b47ad",
-  "date": "2026-12-04",
+  "hash": "4c50c050cbf88bbfcaf21d03407e5be7",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/reescrever-para-kotlin-multiplatform-sem-mudar-o-comportamento-o-codigo-antigo-como-oraculo-de-testes/": {
@@ -2924,8 +2924,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/pentomino-bulmacalari-dancing-links-tam-kapsama/": {
-  "hash": "353a1cf7a06480fd9a64e70006d77bda",
-  "date": "2026-12-04",
+  "hash": "f677cde5f026b7cc5563523076708e1c",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/pentomino-tarihi-golomb-12-parca/": {
@@ -3489,8 +3489,8 @@
   "v": 2
  },
  "https://nesimapps.com/blog/nonogram-unique-solution-line-solver-no-guess-puzzles/": {
-  "hash": "70d86aacd8e18ae19281da5e34eec3f2",
-  "date": "2026-11-23",
+  "hash": "d368f849245228f8801ffa303853dfa6",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/same-seed-same-level-on-android-and-ios-with-kotlin-multiplatform/": {
@@ -3504,13 +3504,13 @@
   "v": 2
  },
  "https://nesimapps.com/blog/solving-ice-sliding-puzzles-with-bfs-and-generating-levels/": {
-  "hash": "da09ad82dbc026817c28eca490f82ed6",
-  "date": "2026-11-23",
+  "hash": "34de6d0e6f69cf21f7981854463b075f",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/two-turn-path-finding-for-mahjong-connect-puzzles/": {
-  "hash": "d351ff3639a553e7ed989430688fd4b6",
-  "date": "2026-11-23",
+  "hash": "14d8005dbc6ff3829b95b5ee18a4160d",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/blog/when-github-actions-macos-minutes-run-out-moving-ios-builds-to-codemagic/": {
@@ -3529,8 +3529,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/busqueda-de-caminos-con-dos-giros-en-puzles-connect-de-mahjong/": {
-  "hash": "1006bf67d606719ea93f4629066be91b",
-  "date": "2026-11-23",
+  "hash": "3a15c017ad6352ee1db5d02baaa1272c",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/cuando-se-acaban-los-minutos-de-macos-en-github-actions-pasar-las-compilaciones-ios-a-codemagic/": {
@@ -3554,13 +3554,13 @@
   "v": 2
  },
  "https://nesimapps.com/es/blog/nonograma-solucion-unica-resolutor-de-lineas-sin-adivinar/": {
-  "hash": "4df9cbf90bfeb9bfeafeb301078badc5",
-  "date": "2026-11-23",
+  "hash": "300d67fe5af060f74cdae590947538d4",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/puzles-de-hielo-resolver-con-bfs-y-generar-niveles/": {
-  "hash": "7f15aed503a0abad028788c906fc0a5b",
-  "date": "2026-11-23",
+  "hash": "f56142bbd3614e2cf1e0090c83885d53",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/es/blog/resolvedor-de-puzles-de-gravedad-y-pistas-confiables/": {
@@ -3579,8 +3579,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/busca-de-caminhos-com-duas-curvas-em-puzzles-connect-de-mahjong/": {
-  "hash": "75053bba6db497005be2d4c7fb0be32f",
-  "date": "2026-11-23",
+  "hash": "9545aa5baafa4bd3b919b00d41c077f9",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/edge-to-edge-e-navegacao-de-3-botoes-corrigindo-a-interface-cortada/": {
@@ -3599,8 +3599,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/nonograma-solucao-unica-resolvedor-de-linhas-sem-chute/": {
-  "hash": "515e114f942c0d3e1b03e6ce9b4328b1",
-  "date": "2026-11-23",
+  "hash": "da99877a5f6e788c932d9d9ccce193e9",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/quando-os-minutos-de-macos-do-github-actions-acabam-levando-os-builds-ios-para-o-codemagic/": {
@@ -3609,8 +3609,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/blog/quebra-cabecas-de-gelo-resolver-com-bfs-e-gerar-fases/": {
-  "hash": "13c280def943715f5f418a3a7a802800",
-  "date": "2026-11-23",
+  "hash": "bf392d52de4c2114ef7399f9d0c21345",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/pt/blog/resolvedor-de-quebra-cabecas-de-gravidade-e-dicas-confiaveis/": {
@@ -3619,8 +3619,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/buz-kayma-bulmacasi-bfs-ile-cozum-ve-bolum-uretimi/": {
-  "hash": "0fd80e745ae8a67a6b040a43b4a2d8e8",
-  "date": "2026-11-23",
+  "hash": "943dafac2e237e305b09798b918386ed",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/edge-to-edge-ve-3-tuslu-gezinmede-kesilen-arayuz-nasil-duzelir/": {
@@ -3649,13 +3649,13 @@
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/mahjong-connect-bulmacalarinda-iki-donuslu-yol-bulma/": {
-  "hash": "26e035260c3561d0f90dda4a1ad80111",
-  "date": "2026-11-23",
+  "hash": "0cd7cb1dff2ce09be306d691f9ef4b52",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/nonogram-tek-cozumlu-mu-satir-cozucu-tahmin-gerektirmeyen-bulmacalar/": {
-  "hash": "5ed5bae71764de759c98fd1f98f15131",
-  "date": "2026-11-23",
+  "hash": "493eaa096bdf0184a132b7e5ef339bb8",
+  "date": "2026-12-22",
   "v": 2
  },
  "https://nesimapps.com/tr/yazilar/utm-baglantilari-ve-magaza-girisi-deneyleriyle-play-kurulumlarini-olcmek/": {

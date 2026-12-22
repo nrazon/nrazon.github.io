@@ -332,3 +332,58 @@ POST = {"tags": ["algorithms", "generation"],
         ]
     }
 }
+
+
+# --- Derinlestirme (22.12.2026, Dalga 4): kapak semasi, cozum sayisi tablosu (yayindaki 150 bolum), ekran; 'yalniz son bolum cok cevapli' cumlesi duzeltildi.
+_D = {'en': {'tldr': 'Each pentomino level is a table: one column per piece and per square, one row per possible placement. Dancing Links searches it. Counted over the shipped pack, 83 of the 150 levels '
+                'have exactly one solution.',
+        'cover': ('A 3 by 5 rectangle filled with P, U and V next to the three table rows that cover all 18 columns once', 'The tiny example as rows of the table.'),
+        'shot': ('Pentolings level 62 with a locked green piece and the Hint button', 'A level with one locked piece and the hint button.'),
+        'head': ['Levels', 'Pieces', 'Exactly one solution', 'Median solutions'],
+        'cap': 'Solutions counted for every shipped level with the same Dancing Links search, locked pieces fixed, up to 3,000 per level.',
+        'fix': ('and the final level, a 6x10 rectangle, is the one place with a huge number of answers.',
+                'and answers only pile up in some later levels, mostly rectangles: the final 6x10 has more than 3,000.'),
+        'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
+ 'tr': {'tldr': 'Her pentomino bölümü bir tablodur: her parça ve her kare için bir sütun, her olası yerleşim için bir satır. Tabloyu Dancing Links tarar. Yayındaki pakette saydığımızda 150 bölümün '
+                "83'ünün tek çözümü var.",
+        'cover': ("P, U ve V ile doldurulmuş 3'e 5 dikdörtgen ve 18 sütunun hepsini bir kez kaplayan üç tablo satırı", 'Küçük örnek, tablo satırları olarak.'),
+        'shot': ('Pentolings 62. bölüm: kilitli yeşil parça ve ipucu düğmesi', 'Bir kilitli parçalı bölüm ve ipucu düğmesi.'),
+        'head': ['Bölümler', 'Parça', 'Tek çözümlü', 'Ortanca çözüm sayısı'],
+        'cap': "Yayındaki her bölümün çözümleri aynı Dancing Links aramasıyla, kilitli parçalar sabit, bölüm başına en çok 3.000'e kadar sayıldı.",
+        'fix': ('ve son bölüm olan 6x10 dikdörtgen, çok büyük sayıda cevabı olan tek yerdir.',
+                "ve cevaplar yalnız bazı ileri bölümlerde, çoğunlukla dikdörtgenlerde birikir: son 6x10'un 3.000'den fazla cevabı var."),
+        'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
+ 'es': {'tldr': 'Cada nivel de pentominó es una tabla: una columna por pieza y por casilla, una fila por colocación posible. Dancing Links la recorre. Contando en el paquete publicado, 83 de los 150 '
+                'niveles tienen exactamente una solución.',
+        'cover': ('Rectángulo de 3 por 5 lleno con P, U y V junto a las tres filas de la tabla que cubren las 18 columnas una vez', 'El ejemplo pequeño como filas de la tabla.'),
+        'shot': ('Nivel 62 de Pentolings con una pieza verde fija y el botón de pista', 'Un nivel con una pieza fija y el botón de pista.'),
+        'head': ['Niveles', 'Piezas', 'Una sola solución', 'Mediana de soluciones'],
+        'cap': 'Soluciones contadas en cada nivel publicado con la misma búsqueda Dancing Links, con las piezas fijas, hasta 3.000 por nivel.',
+        'fix': ('y el último nivel, un rectángulo de 6x10, es el único lugar con una cantidad enorme de respuestas.',
+                'y las respuestas solo se acumulan en algunos niveles avanzados, sobre todo rectángulos: el último, de 6x10, tiene más de 3.000.'),
+        'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
+ 'pt': {'tldr': 'Cada nível de pentominó é uma tabela: uma coluna por peça e por casa, uma linha por posição possível. O Dancing Links a percorre. Contando no pacote publicado, 83 dos 150 níveis têm '
+                'exatamente uma solução.',
+        'cover': ('Retângulo 3 por 5 preenchido com P, U e V ao lado das três linhas da tabela que cobrem as 18 colunas uma vez', 'O exemplo pequeno como linhas da tabela.'),
+        'shot': ('Nível 62 do Pentolings com uma peça verde travada e o botão de dica', 'Um nível com uma peça travada e o botão de dica.'),
+        'head': ['Níveis', 'Peças', 'Uma só solução', 'Mediana de soluções'],
+        'cap': 'Soluções contadas em cada nível publicado com a mesma busca Dancing Links, peças travadas fixas, até 3.000 por nível.',
+        'fix': ('e o último nível, um retângulo 6x10, é o único lugar com uma quantidade enorme de respostas.',
+                'e as respostas só se acumulam em alguns níveis avançados, quase sempre retângulos: o último, 6x10, tem mais de 3.000.'),
+        'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]}}
+
+def _swap(c, i, old, new):
+    s = c["sections"][i]
+    for k in ("p", "p2"):
+        for n, t in enumerate(s.get(k, [])):
+            if old in t:
+                s[k][n] = t.replace(old, new); return
+    raise AssertionError(old)
+
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]; assert len(_s) == 8
+    _c["tldr"] = _d["tldr"]; _swap(_c, 4, *_d["fix"])
+    _s[2]["fig"] = {"img": "cover.{lang}.webp", "alt": _d["cover"][0], "cap": _d["cover"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[7]["fig"] = {"img": "fit.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+POST["updated"] = "2026-12-22"
