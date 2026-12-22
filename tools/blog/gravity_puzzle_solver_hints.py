@@ -215,4 +215,6 @@ for _l, _d in _D.items():
     _s[5]["fig"] = {"img": "audit.{lang}.webp", "alt": _d["bar"][0], "cap": _d["bar"][1]}
     _s[4]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
     _swap(_c, 6, *_d["f1"]); _swap(_c, 6, *_d["f2"])
+    _s[4].pop("ul", None)  # pencere tablosu listeyle ayni degerleri veriyor
+    _s[4]["table"]["cap"] += {"en": " Values for worlds 1 to 12, levels 1 to 20, checked against the game code.", "tr": " Değerler 1-12. dünyaların 1-20. bölümleri içindir, oyun koduyla doğrulandı.", "es": " Valores de los mundos 1 a 12, niveles 1 a 20, comprobados en el código.", "pt": " Valores dos mundos 1 a 12, fases 1 a 20, conferidos no código."}[_l]
 POST["updated"] = "2026-12-22"

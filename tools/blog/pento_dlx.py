@@ -41,7 +41,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Locked pieces and levels that are fair",
                 "p": [
                     "Some Pentolings levels begin with a locked piece. Those pieces come from a real solution: the generator finds one answer, then freezes one or two of its pieces. The solver treats them as already chosen, removes their squares and columns from the table, and counts what is left.",
-                    "Making a level involves more than solving. A generator builds an outline by dropping the pieces next to each other at random, so a solution exists by construction. It then scores many outlines, rewarding solid shapes, penalizing holes and rewarding symmetry, and prefers shapes with more answers in early levels. Because outlines made this way usually have exactly one solution, the difficulty mostly comes from the number of pieces and the odd shape of the outline. Each of the 150 levels is solved again by the tests, checked for duplicates (a rotated or mirrored copy counts as the same), and the final level, a 6x10 rectangle, is the one place with a huge number of answers. A test also confirms the classic count for 3x20: eight, which is the two true answers times four ways to turn or mirror the rectangle."
+                    "Making a level involves more than solving. A generator builds an outline by dropping the pieces next to each other at random, so a solution exists by construction. It then scores many outlines, rewarding solid shapes, penalizing holes and rewarding symmetry, and prefers shapes with more answers in early levels. Because small outlines made this way usually have exactly one solution, the difficulty mostly comes from the number of pieces and the odd shape of the outline. Each of the 150 levels is solved again by the tests, checked for duplicates (a rotated or mirrored copy counts as the same), and the final level, a 6x10 rectangle, is the one place with a huge number of answers. A test also confirms the classic count for 3x20: eight, which is the two true answers times four ways to turn or mirror the rectangle."
                 ]
             },
             {
@@ -55,7 +55,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "What we learned",
                 "p": [
                     "The same solver logic exists twice: in Python, where the generator builds and checks the 150-level pack, and in Kotlin, which ships in the app. The Kotlin tests then solve every level of the pack again from scratch. Having two independent implementations means a mistake in one is unlikely to hide from the other.",
-                    "The biggest surprise was how rarely a random outline has more than one answer. We expected many puzzles to have several solutions and found the opposite. It turns out that this is fine: players care that a level is solvable and fair, not how many solutions exist, so the game accepts any valid fill. What the solver gives us is the promise that every level, and every hint, can be trusted."
+                    "The biggest surprise was how often a small outline has only one answer. We expected many puzzles to have several solutions, yet up to level 120 most have just one; only in the last thirty levels, with 9 to 12 pieces, do most have several. It turns out that this is fine: players care that a level is solvable and fair, not how many solutions exist, so the game accepts any valid fill. What the solver gives us is the promise that every level, and every hint, can be trusted."
                 ]
             },
             {
@@ -123,7 +123,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Kilitli parçalar ve adil bölümler",
                 "p": [
                     "Bazı Pentolings bölümleri kilitli bir parçayla başlar. Bu parçalar gerçek bir çözümden gelir: üretici bir cevap bulur, sonra onun bir ya da iki parçasını dondurur. Çözücü onları zaten seçilmiş sayar, karelerini ve sütunlarını tablodan çıkarır ve geriye kalanı sayar.",
-                    "Bölüm yapmak çözmekten fazlasıdır. Üretici, parçaları rastgele yan yana koyarak bir silüet oluşturur; böylece yapısı gereği bir çözüm vardır. Sonra çok sayıda silüeti puanlar: dolgun şekilleri ödüllendirir, delikleri cezalandırır, simetriyi ödüllendirir ve ilk bölümlerde daha çok cevabı olan şekilleri tercih eder. Bu yolla yapılan silüetlerin çoğunun tam bir çözümü olduğundan, zorluk esas olarak parça sayısı ve silüetin tuhaf biçiminden gelir. 150 bölümün her biri testlerde yeniden çözülür, tekrar var mı diye bakılır (döndürülmüş ya da aynalanmış kopya aynı sayılır) ve son bölüm olan 6x10 dikdörtgen, çok büyük sayıda cevabı olan tek yerdir. Bir test ayrıca 3x20 için klasik sayıyı doğrular: sekiz; bu, iki gerçek cevabın dikdörtgeni döndürme ya da aynalamanın dört yolu ile çarpımıdır."
+                    "Bölüm yapmak çözmekten fazlasıdır. Üretici, parçaları rastgele yan yana koyarak bir silüet oluşturur; böylece yapısı gereği bir çözüm vardır. Sonra çok sayıda silüeti puanlar: dolgun şekilleri ödüllendirir, delikleri cezalandırır, simetriyi ödüllendirir ve ilk bölümlerde daha çok cevabı olan şekilleri tercih eder. Bu yolla yapılan küçük silüetlerin çoğunun tek bir çözümü olduğundan, zorluk esas olarak parça sayısı ve silüetin tuhaf biçiminden gelir. 150 bölümün her biri testlerde yeniden çözülür, tekrar var mı diye bakılır (döndürülmüş ya da aynalanmış kopya aynı sayılır) ve son bölüm olan 6x10 dikdörtgen, çok büyük sayıda cevabı olan tek yerdir. Bir test ayrıca 3x20 için klasik sayıyı doğrular: sekiz; bu, iki gerçek cevabın dikdörtgeni döndürme ya da aynalamanın dört yolu ile çarpımıdır."
                 ]
             },
             {
@@ -137,7 +137,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Ne öğrendik",
                 "p": [
                     "Aynı çözücü mantığı iki yerde var: 150 bölümlük paketi üreten ve denetleyen Python'da ve uygulamada yayına giden Kotlin'de. Kotlin testleri paketin her bölümünü sıfırdan yeniden çözer. İki bağımsız uygulama olması, birindeki hatanın ötekinden saklanmasını zorlaştırır.",
-                    "En büyük sürpriz, rastgele bir silüetin birden fazla cevabının ne kadar nadir olduğuydu. Birçok bulmacanın birkaç çözümü olmasını bekliyorduk ve tersini bulduk. Bunun sorun olmadığı ortaya çıktı: oyuncular bir bölümün çözülebilir ve adil olmasını önemser, kaç çözümü olduğunu değil; bu yüzden oyun geçerli her doldurmayı kabul eder. Çözücünün bize verdiği, her bölümün ve her ipucunun güvenilebileceği sözüdür."
+                    "En büyük sürpriz, küçük bir silüetin ne kadar sık tek cevaplı çıktığıydı. Birçok bulmacanın birkaç çözümü olmasını bekliyorduk; oysa 120. bölüme kadar çoğunun tek çözümü var, yalnız 9-12 parçalı son otuz bölümde çoğunluk birkaç çözümlü. Bunun sorun olmadığı ortaya çıktı: oyuncular bir bölümün çözülebilir ve adil olmasını önemser, kaç çözümü olduğunu değil; bu yüzden oyun geçerli her doldurmayı kabul eder. Çözücünün bize verdiği, her bölümün ve her ipucunun güvenilebileceği sözüdür."
                 ]
             },
             {
@@ -205,7 +205,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Piezas con candado y niveles justos",
                 "p": [
                     "Algunos niveles de Pentolings empiezan con una pieza con candado. Esas piezas salen de una solución real: el generador encuentra una respuesta y después congela una o dos de sus piezas. El resolutor las trata como ya elegidas, retira sus cuadros y columnas de la tabla y cuenta lo que queda.",
-                    "Hacer un nivel es más que resolver. Un generador construye un contorno colocando las piezas junto a otras al azar, así que por construcción existe una solución. Después puntúa muchos contornos: premia las formas compactas, penaliza los agujeros, premia la simetría y prefiere formas con más respuestas en los primeros niveles. Como los contornos hechos así suelen tener exactamente una solución, la dificultad viene sobre todo del número de piezas y de lo extraño del contorno. Cada uno de los 150 niveles se vuelve a resolver en las pruebas, se comprueba que no haya duplicados (una copia girada o reflejada cuenta como la misma) y el último nivel, un rectángulo de 6x10, es el único lugar con una cantidad enorme de respuestas. Una prueba también confirma la cifra clásica para 3x20: ocho, que son las dos respuestas verdaderas por las cuatro maneras de girar o reflejar el rectángulo."
+                    "Hacer un nivel es más que resolver. Un generador construye un contorno colocando las piezas junto a otras al azar, así que por construcción existe una solución. Después puntúa muchos contornos: premia las formas compactas, penaliza los agujeros, premia la simetría y prefiere formas con más respuestas en los primeros niveles. Como los contornos pequeños hechos así suelen tener exactamente una solución, la dificultad viene sobre todo del número de piezas y de lo extraño del contorno. Cada uno de los 150 niveles se vuelve a resolver en las pruebas, se comprueba que no haya duplicados (una copia girada o reflejada cuenta como la misma) y el último nivel, un rectángulo de 6x10, es el único lugar con una cantidad enorme de respuestas. Una prueba también confirma la cifra clásica para 3x20: ocho, que son las dos respuestas verdaderas por las cuatro maneras de girar o reflejar el rectángulo."
                 ]
             },
             {
@@ -219,7 +219,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Lo que aprendimos",
                 "p": [
                     "La misma lógica del resolutor existe dos veces: en Python, donde el generador construye y comprueba el paquete de 150 niveles, y en Kotlin, que va en la aplicación. Las pruebas de Kotlin vuelven a resolver desde cero cada nivel del paquete. Con dos implementaciones independientes, es poco probable que un error en una se esconda de la otra.",
-                    "La mayor sorpresa fue lo raro que es que un contorno aleatorio tenga más de una respuesta. Esperábamos que muchos puzles tuvieran varias soluciones y encontramos lo contrario. Resulta que no pasa nada: a los jugadores les importa que un nivel sea resoluble y justo, no cuántas soluciones tiene, así que el juego acepta cualquier relleno válido. Lo que nos da el resolutor es la promesa de que se puede confiar en cada nivel y en cada pista."
+                    "La mayor sorpresa fue cuántas veces un contorno pequeño tiene una sola respuesta. Esperábamos que muchos puzles tuvieran varias soluciones, pero hasta el nivel 120 la mayoría tiene solo una; únicamente en los últimos treinta niveles, con 9 a 12 piezas, la mayoría tiene varias. Resulta que no pasa nada: a los jugadores les importa que un nivel sea resoluble y justo, no cuántas soluciones tiene, así que el juego acepta cualquier relleno válido. Lo que nos da el resolutor es la promesa de que se puede confiar en cada nivel y en cada pista."
                 ]
             },
             {
@@ -287,7 +287,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "Peças com cadeado e níveis justos",
                 "p": [
                     "Alguns níveis do Pentolings começam com uma peça com cadeado. Essas peças vêm de uma solução real: o gerador encontra uma resposta e depois congela uma ou duas de suas peças. O resolvedor as trata como já escolhidas, retira seus quadrados e colunas da tabela e conta o que sobra.",
-                    "Fazer um nível é mais do que resolver. Um gerador monta um contorno colocando as peças lado a lado ao acaso, então por construção existe uma solução. Depois ele pontua muitos contornos: premia formas compactas, penaliza buracos, premia simetria e prefere formas com mais respostas nos primeiros níveis. Como contornos feitos assim costumam ter exatamente uma solução, a dificuldade vem principalmente do número de peças e do formato estranho do contorno. Cada um dos 150 níveis é resolvido de novo nos testes, verifica-se que não há duplicados (uma cópia girada ou espelhada conta como a mesma) e o último nível, um retângulo 6x10, é o único lugar com uma quantidade enorme de respostas. Um teste também confirma o número clássico para 3x20: oito, que são as duas respostas verdadeiras vezes as quatro maneiras de girar ou espelhar o retângulo."
+                    "Fazer um nível é mais do que resolver. Um gerador monta um contorno colocando as peças lado a lado ao acaso, então por construção existe uma solução. Depois ele pontua muitos contornos: premia formas compactas, penaliza buracos, premia simetria e prefere formas com mais respostas nos primeiros níveis. Como contornos pequenos feitos assim costumam ter exatamente uma solução, a dificuldade vem principalmente do número de peças e do formato estranho do contorno. Cada um dos 150 níveis é resolvido de novo nos testes, verifica-se que não há duplicados (uma cópia girada ou espelhada conta como a mesma) e o último nível, um retângulo 6x10, é o único lugar com uma quantidade enorme de respostas. Um teste também confirma o número clássico para 3x20: oito, que são as duas respostas verdadeiras vezes as quatro maneiras de girar ou espelhar o retângulo."
                 ]
             },
             {
@@ -301,7 +301,7 @@ POST = {"tags": ["algorithms", "generation"],
                 "h": "O que aprendemos",
                 "p": [
                     "A mesma lógica do resolvedor existe duas vezes: em Python, onde o gerador monta e confere o pacote de 150 níveis, e em Kotlin, que vai no aplicativo. Os testes em Kotlin resolvem de novo, do zero, cada nível do pacote. Com duas implementações independentes, é pouco provável que um erro em uma se esconda da outra.",
-                    "A maior surpresa foi como é raro um contorno aleatório ter mais de uma resposta. Esperávamos que muitos desafios tivessem várias soluções e encontramos o contrário. Acontece que isso não é problema: os jogadores se importam que um nível seja resolvível e justo, não quantas soluções ele tem, então o jogo aceita qualquer preenchimento válido. O que o resolvedor nos dá é a promessa de que cada nível e cada dica merecem confiança."
+                    "A maior surpresa foi como é comum um contorno pequeno ter só uma resposta. Esperávamos que muitos desafios tivessem várias soluções, mas até o nível 120 a maioria tem apenas uma; só nos últimos trinta níveis, com 9 a 12 peças, a maioria tem várias. Acontece que isso não é problema: os jogadores se importam que um nível seja resolvível e justo, não quantas soluções ele tem, então o jogo aceita qualquer preenchimento válido. O que o resolvedor nos dá é a promessa de que cada nível e cada dica merecem confiança."
                 ]
             },
             {
@@ -342,7 +342,7 @@ _D = {'en': {'tldr': 'Each pentomino level is a table: one column per piece and 
         'head': ['Levels', 'Pieces', 'Exactly one solution', 'Median solutions'],
         'cap': 'Solutions counted for every shipped level with the same Dancing Links search, locked pieces fixed, up to 3,000 per level.',
         'fix': ('and the final level, a 6x10 rectangle, is the one place with a huge number of answers.',
-                'and answers only pile up in some later levels, mostly rectangles: the final 6x10 has more than 3,000.'),
+                'and answers only pile up in the later levels: the final 6x10 has more than 3,000.'),
         'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
  'tr': {'tldr': 'Her pentomino bölümü bir tablodur: her parça ve her kare için bir sütun, her olası yerleşim için bir satır. Tabloyu Dancing Links tarar. Yayındaki pakette saydığımızda 150 bölümün '
                 "83'ünün tek çözümü var.",
@@ -351,7 +351,7 @@ _D = {'en': {'tldr': 'Each pentomino level is a table: one column per piece and 
         'head': ['Bölümler', 'Parça', 'Tek çözümlü', 'Ortanca çözüm sayısı'],
         'cap': "Yayındaki her bölümün çözümleri aynı Dancing Links aramasıyla, kilitli parçalar sabit, bölüm başına en çok 3.000'e kadar sayıldı.",
         'fix': ('ve son bölüm olan 6x10 dikdörtgen, çok büyük sayıda cevabı olan tek yerdir.',
-                "ve cevaplar yalnız bazı ileri bölümlerde, çoğunlukla dikdörtgenlerde birikir: son 6x10'un 3.000'den fazla cevabı var."),
+                "ve cevaplar ancak ileri bölümlerde birikir: son 6x10'un 3.000'den fazla cevabı var."),
         'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
  'es': {'tldr': 'Cada nivel de pentominó es una tabla: una columna por pieza y por casilla, una fila por colocación posible. Dancing Links la recorre. Contando en el paquete publicado, 83 de los 150 '
                 'niveles tienen exactamente una solución.',
@@ -360,7 +360,7 @@ _D = {'en': {'tldr': 'Each pentomino level is a table: one column per piece and 
         'head': ['Niveles', 'Piezas', 'Una sola solución', 'Mediana de soluciones'],
         'cap': 'Soluciones contadas en cada nivel publicado con la misma búsqueda Dancing Links, con las piezas fijas, hasta 3.000 por nivel.',
         'fix': ('y el último nivel, un rectángulo de 6x10, es el único lugar con una cantidad enorme de respuestas.',
-                'y las respuestas solo se acumulan en algunos niveles avanzados, sobre todo rectángulos: el último, de 6x10, tiene más de 3.000.'),
+                'y las respuestas solo se acumulan en los niveles avanzados: el último, de 6x10, tiene más de 3.000.'),
         'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]},
  'pt': {'tldr': 'Cada nível de pentominó é uma tabela: uma coluna por peça e por casa, uma linha por posição possível. O Dancing Links a percorre. Contando no pacote publicado, 83 dos 150 níveis têm '
                 'exatamente uma solução.',
@@ -369,7 +369,7 @@ _D = {'en': {'tldr': 'Each pentomino level is a table: one column per piece and 
         'head': ['Níveis', 'Peças', 'Uma só solução', 'Mediana de soluções'],
         'cap': 'Soluções contadas em cada nível publicado com a mesma busca Dancing Links, peças travadas fixas, até 3.000 por nível.',
         'fix': ('e o último nível, um retângulo 6x10, é o único lugar com uma quantidade enorme de respostas.',
-                'e as respostas só se acumulam em alguns níveis avançados, quase sempre retângulos: o último, 6x10, tem mais de 3.000.'),
+                'e as respostas só se acumulam nos níveis avançados: o último, 6x10, tem mais de 3.000.'),
         'rows': [['1-30', '3-4', '23 / 30', '1'], ['31-60', '3-6', '21 / 30', '1'], ['61-90', '5-8', '17 / 30', '1'], ['91-120', '7-10', '17 / 30', '1'], ['121-150', '9-12', '5 / 30', '5']]}}
 
 def _swap(c, i, old, new):
