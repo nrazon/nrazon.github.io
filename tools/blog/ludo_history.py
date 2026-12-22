@@ -98,3 +98,30 @@ POST = {
         ],
     },
 }
+
+_LU = {
+    "en": dict(tldr="Ludo descends from Pachisi, an old race game of India played with cowrie shells. It was simplified in Britain and patented in England in 1896. The stories about Akbar's giant board are tradition, not proof.",
+               fig=dict(img="timeline.{lang}.webp", alt="Timeline: Pachisi played in India with no firm date, 19th century arrival in Britain, 1896 English patent under the name Ludo, today on boards and phones", cap="Solid points on the way to Ludo."),
+               fig2=dict(img="turn.{lang}.webp", alt="A Ludo turn: roll a six to leave the yard, choose a piece, move or capture, and reach home with all four pieces", cap="The turn most families play."),
+               head=["Game", "Board", "What decides the move"], rows=[["Pachisi", "Cross with four arms", "Cowrie shells"], ["Chaupar", "Similar cross layout", "Oblong dice"], ["Ludo", "Simplified cross board", "One six-sided die"]], cap="Three related games, as described in this article."),
+    "tr": dict(tldr="Ludo, Hindistan'da deniz kabuklarıyla oynanan eski yarış oyunu Pachisi'den gelir. Britanya'da sadeleştirildi ve 1896'da İngiltere'de patentlendi. Ekber Şah'ın dev tahtasıyla ilgili anlatılar kanıt değil gelenektir.",
+               fig=dict(img="timeline.{lang}.webp", alt="Zaman çizelgesi: Pachisi Hindistan'da kesin tarihi olmadan oynanır, 19. yüzyılda Britanya'ya gelir, 1896'da Ludo adıyla patentlenir, bugün tahtada ve telefonda", cap="Ludo'ya giden yolda sağlam noktalar."),
+               fig2=dict(img="turn.{lang}.webp", alt="Bir Ludo turu: evden çıkmak için altı atılır, piyon seçilir, gidilir ya da rakip kırılır, dört piyon da eve ulaştırılır", cap="Çoğu ailenin oynadığı tur."),
+               head=["Oyun", "Tahta", "Hamleyi ne belirler"], rows=[["Pachisi", "Dört kollu haç", "Deniz kabukları"], ["Chaupar", "Benzer haç düzeni", "Uzunca zarlar"], ["Ludo", "Sadeleştirilmiş haç tahta", "Altı yüzlü tek zar"]], cap="Bu yazıda anlatılan üç akraba oyun."),
+    "es": dict(tldr="El ludo desciende del pachisi, un antiguo juego de carreras de la India que se jugaba con conchas de cauri. Se simplificó en Gran Bretaña y se patentó en Inglaterra en 1896. Las historias del tablero gigante de Akbar son tradición, no prueba.",
+               fig=dict(img="timeline.{lang}.webp", alt="Línea de tiempo: el pachisi en la India sin fecha firme, llegada a Gran Bretaña en el siglo XIX, patente inglesa de 1896 como Ludo, hoy en tableros y móviles", cap="Puntos firmes en el camino al ludo."),
+               fig2=dict(img="turn.{lang}.webp", alt="Un turno de ludo: sacar un seis para salir, elegir ficha, mover o capturar y llevar las cuatro fichas a la meta", cap="El turno que juega la mayoría."),
+               head=["Juego", "Tablero", "Qué decide el movimiento"], rows=[["Pachisi", "Cruz de cuatro brazos", "Conchas de cauri"], ["Chaupar", "Disposición en cruz similar", "Dados alargados"], ["Ludo", "Tablero en cruz simplificado", "Un dado de seis caras"]], cap="Tres juegos emparentados, tal como se describen aquí."),
+    "pt": dict(tldr="O ludo descende do pachisi, um antigo jogo de corrida da Índia jogado com búzios. Foi simplificado na Grã-Bretanha e patenteado na Inglaterra em 1896. As histórias do tabuleiro gigante de Akbar são tradição, não prova.",
+               fig=dict(img="timeline.{lang}.webp", alt="Linha do tempo: o pachisi na Índia sem data firme, chegada à Grã-Bretanha no século XIX, patente inglesa de 1896 como Ludo, hoje em tabuleiros e celulares", cap="Pontos firmes no caminho até o ludo."),
+               fig2=dict(img="turn.{lang}.webp", alt="Uma jogada no ludo: tirar um seis para sair, escolher a peça, mover ou capturar e levar as quatro peças à chegada", cap="A jogada mais comum."),
+               head=["Jogo", "Tabuleiro", "O que decide a jogada"], rows=[["Pachisi", "Cruz de quatro braços", "Búzios"], ["Chaupar", "Disposição em cruz parecida", "Dados alongados"], ["Ludo", "Tabuleiro em cruz simplificado", "Um dado de seis faces"]], cap="Três jogos aparentados, como descritos aqui."),
+}
+for _l, _d in _LU.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[1]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[3]["fig"] = _d["fig"]
+    _s[4]["fig2"] = _d["fig2"]
+POST["updated"] = "2026-12-22"
