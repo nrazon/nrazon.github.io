@@ -3509,7 +3509,7 @@
     "pt": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"
    },
    "default": "en",
-   "hash": "2552a27e8b813b320dfc41ca73e54f8c"
+   "hash": "7641218b3312466c118817b5ce59887f"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/kotlin-multiplatform-uygulamada-neler-platforma-ozel-kalir/",
@@ -3520,7 +3520,7 @@
     "pt": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"
    },
    "default": "en",
-   "hash": "492057681ea2457a88b5b3d0c4718e09"
+   "hash": "7293870fd0454000adc0978d44c294c2"
   },
   {
    "url": "https://nesimapps.com/es/blog/que-queda-especifico-de-cada-plataforma-en-una-app-de-kotlin-multiplatform/",
@@ -3531,7 +3531,7 @@
     "pt": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"
    },
    "default": "en",
-   "hash": "f44efcb9655eef0e4ddfad7ec4e36e58"
+   "hash": "abd866e1c63e77a737d5b6440c835b91"
   },
   {
    "url": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/",
@@ -3542,7 +3542,7 @@
     "pt": "https://nesimapps.com/pt/blog/o-que-fica-especifico-de-cada-plataforma-em-um-app-kotlin-multiplatform/"
    },
    "default": "en",
-   "hash": "b59b18c892895885e79c02c403c2c493"
+   "hash": "cfc865a433f50c0decd6af5910f16bda"
   },
   {
    "url": "https://nesimapps.com/blog/play-games-developer-error-package-name-and-certificate-fingerprint-do-not-match/",
@@ -4345,7 +4345,7 @@
     "pt": "https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"
    },
    "default": "en",
-   "hash": "2b794d60a6f117f544208fd604988d71"
+   "hash": "9f822ceb846e1ce3dd44ee5983cf14c6"
   },
   {
    "url": "https://nesimapps.com/tr/yazilar/tekrarlayan-android-hatasini-yayin-oncesi-denetim-kuralina-cevirmek/",
@@ -4356,7 +4356,7 @@
     "pt": "https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"
    },
    "default": "en",
-   "hash": "b25c02ee4966f99f2d4692a75b4b0013"
+   "hash": "cb562644b351ce62be06b96ace8526ab"
   },
   {
    "url": "https://nesimapps.com/es/blog/convertir-un-fallo-repetido-de-android-en-una-regla-previa-a-la-publicacion/",
@@ -4367,7 +4367,7 @@
     "pt": "https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"
    },
    "default": "en",
-   "hash": "287e3d08d176f1ae4c825e272fee7a73"
+   "hash": "ecd691e98265e44bc4e7f8fe6fa24069"
   },
   {
    "url": "https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/",
@@ -4378,7 +4378,7 @@
     "pt": "https://nesimapps.com/pt/blog/transforme-uma-falha-repetida-no-android-em-regra-de-auditoria-antes-do-lancamento/"
    },
    "default": "en",
-   "hash": "b8ea9729a2f38d7dec6424597aac0307"
+   "hash": "ca7d5ba0bcb98065bfe6fc67e667345b"
   },
   {
    "url": "https://nesimapps.com/blog/ad-consent-never-shows-when-an-android-app-opens-offline-retry-fix/",

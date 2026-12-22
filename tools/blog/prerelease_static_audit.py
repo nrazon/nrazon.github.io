@@ -194,3 +194,12 @@ for _l, _d in _D.items():
     _s[3]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
     _s[6]["h"] = _d["h"]
 POST["updated"] = "2026-12-22"
+
+# 22.12.2026: yazidan sonra betige eklenen iki denetim (Araclar/yayin_oncesi_kontrol.py: games_entry, store_video).
+for _l, _t in {
+    "en": "Update, 22 December 2026: the script has gained two checks since I wrote this. It fails when the leaderboard or achievement entry sits on a settings screen instead of the home screen, and when an app that needs a store video has none recorded.",
+    "tr": "Güncelleme, 22 Aralık 2026: bu yazıdan sonra betiğe iki denetim eklendi. Liderlik tablosu ya da başarım girişi ana ekran yerine ayarlar ekranındaysa ve mağaza videosu gereken bir uygulamanın kayıtlı videosu yoksa KALDI veriyor.",
+    "es": "Actualización del 22 de diciembre de 2026: desde que escribí esto, el script ha ganado dos controles. Falla si el acceso a clasificaciones o logros está en la pantalla de ajustes y no en la de inicio, y si una aplicación que necesita vídeo de tienda no tiene ninguno registrado.",
+    "pt": "Atualização de 22 de dezembro de 2026: desde que escrevi isto, o script ganhou duas verificações. Ele falha quando o acesso ao ranking ou às conquistas fica na tela de ajustes em vez da tela inicial, e quando um app que precisa de vídeo na loja não tem nenhum registrado.",
+}.items():
+    POST[_l]["sections"][3]["p"].append(_t)

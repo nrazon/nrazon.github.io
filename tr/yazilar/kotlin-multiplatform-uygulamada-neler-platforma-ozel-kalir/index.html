@@ -47,7 +47,7 @@
     <p class="tags"><a href="/tr/yazilar/#android">#Android</a><a href="/tr/yazilar/#ios">#iOS</a></p>
     <img class="cover" src="/blog/covers/kmp-what-stays-platform-specific.webp" width="1200" height="630" alt="">
     <p class="lead">İki küçük uygulamayı Kotlin Multiplatform&#x27;a taşıdığımda kodun çoğu ortak modüle gitti, kısa bir liste gitmedi. Bu liste yararlı: platformların gerçekten nerede ayrıldığını gösteriyor ve ilk iOS sürümüne ne gireceğine karar verdi. Bu yazı yapıyı, yerli kalan parçaları ve üç özelliği önce iOS&#x27;tan çıkarma nedenlerimi anlatıyor.</p>
-    <aside class="tldr"><b>Kısaca</b> Mantık, içerik ve ekranlar ortak modüle gider; widget, güncelleme, satın alma, reklam ve mağaza ayrıntıları az sayıda arayüzün arkasında platform kabuklarında kalır.</aside>
+    <aside class="tldr"><b>Kısaca</b> Mantık, içerik ve ekranlar ortak modüle gider; widget, güncelleme, satın alma, reklam ve mağaza ayrıntıları platform kabuklarında kalır; ortak ekranların ihtiyaç duyduğu yerde az sayıda arayüz üzerinden erişilir.</aside>
     <h2 id="s1">Yapı: bir ortak modül ve iki ince kabuk</h2>
     <p>Her uygulama üç parçaya ayrıldı. Ortak modül iki platform için Kotlin kodunu tutar. Android kabuğu yalnızca Android&#x27;in yapabildiklerini tutar. iOS kabuğu, bir proje dosyasından üretilen küçük bir Swift projesidir; yalnızca iOS&#x27;un yapabildiklerini tutar ve ortak ekranları barındırır.</p>
     <p>Ortak modüle alan mantığını, içeriği ve bütün ekranları koydum. Bir uygulamada bu, gökbilimi ve tarih hesaplarını, birleştiricisiyle birlikte metin bankasını, küçük bir saf Kotlin özet işlevini ve her ekranı demek. Metin dosyaları ortak kaynaklara taşındı; böylece iki platform aynı veriyi okuyor.</p>
