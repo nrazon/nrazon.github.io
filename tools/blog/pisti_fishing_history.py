@@ -101,3 +101,30 @@ POST = {
         ],
     },
 }
+
+_PI = {
+    "en": dict(tldr="Fishing games all share one idea: play a card and capture from the table. Scopa, Casino and Basra take groups that add up; Pishti uses a single pile and takes it by matching the top card or with a jack.",
+               fig=dict(img="one-pile.{lang}.webp", alt="Three outcomes in Pishti: the same rank takes the pile, a jack takes the pile, any other card joins it", cap="The only decision rule in Pishti."),
+               fig2=dict(img="points.{lang}.webp", alt="The 16 card points: ten of diamonds 3, most cards 3, two of clubs 2, four aces 4 and four jacks 4", cap="Where the points are."),
+               head=["Game", "Deck", "Capture by adding up", "What a jack does"], rows=[["Scopa", "40 cards", "Yes", "Worth 8"], ["Casino", "52 cards", "Yes", "Only takes another picture card of its kind"], ["Basra", "52 cards", "Yes", "Takes everything"], ["Pishti", "52 cards", "No", "Takes the whole pile"]], cap="Four cousins side by side."),
+    "tr": dict(tldr="Avlama oyunlarında fikir aynıdır: kart at ve masadan topla. Scopa, Casino ve Basra toplamı tutan grupları alır; Pişti tek yığın kullanır ve onu üstteki kartı eşleyerek ya da valeyle alır.",
+               fig=dict(img="one-pile.{lang}.webp", alt="Pişti'de üç sonuç: aynı sayı yığını alır, vale yığını alır, başka kart yığına eklenir", cap="Pişti'nin tek karar kuralı."),
+               fig2=dict(img="points.{lang}.webp", alt="16 kart puanı: karo onlusu 3, en çok kart 3, sinek ikilisi 2, dört as 4 ve dört vale 4", cap="Puanlar nerede."),
+               head=["Oyun", "Deste", "Toplayarak alma", "Vale ne yapar"], rows=[["Scopa", "40 kart", "Var", "8 değerinde"], ["Casino", "52 kart", "Var", "Yalnız aynı resimli kartı alır"], ["Basra", "52 kart", "Var", "Her şeyi alır"], ["Pişti", "52 kart", "Yok", "Bütün yığını alır"]], cap="Dört kuzen yan yana."),
+    "es": dict(tldr="Los juegos de pesca comparten una idea: juegas una carta y capturas de la mesa. Scopa, Casino y Basra toman grupos que suman; Pishti usa un solo montón y lo toma igualando la carta de arriba o con una J.",
+               fig=dict(img="one-pile.{lang}.webp", alt="Tres resultados en Pishti: el mismo valor toma el montón, una J toma el montón, cualquier otra carta se suma", cap="La única regla de decisión de Pishti."),
+               fig2=dict(img="points.{lang}.webp", alt="Los 16 puntos de cartas: diez de diamantes 3, más cartas 3, dos de tréboles 2, cuatro ases 4 y cuatro jotas 4", cap="Dónde están los puntos."),
+               head=["Juego", "Baraja", "Captura sumando", "Qué hace la J"], rows=[["Scopa", "40 cartas", "Sí", "Vale 8"], ["Casino", "52 cartas", "Sí", "Solo toma otra figura de su clase"], ["Basra", "52 cartas", "Sí", "Se lleva todo"], ["Pishti", "52 cartas", "No", "Se lleva todo el montón"]], cap="Cuatro primos lado a lado."),
+    "pt": dict(tldr="Os jogos de pesca têm a mesma ideia: jogue uma carta e capture da mesa. Scopa, Casino e Basra levam grupos que somam; o Pishti usa um único monte e o leva igualando a carta de cima ou com um valete.",
+               fig=dict(img="one-pile.{lang}.webp", alt="Três resultados no Pishti: o mesmo valor leva o monte, um valete leva o monte, qualquer outra carta entra nele", cap="A única regra de decisão do Pishti."),
+               fig2=dict(img="points.{lang}.webp", alt="Os 16 pontos de cartas: dez de ouros 3, mais cartas 3, dois de paus 2, quatro ases 4 e quatro valetes 4", cap="Onde estão os pontos."),
+               head=["Jogo", "Baralho", "Captura por soma", "O que o valete faz"], rows=[["Scopa", "40 cartas", "Sim", "Vale 8"], ["Casino", "52 cartas", "Sim", "Só leva outra figura igual"], ["Basra", "52 cartas", "Sim", "Leva tudo"], ["Pishti", "52 cartas", "Não", "Leva o monte todo"]], cap="Quatro primos lado a lado."),
+}
+for _l, _d in _PI.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[4]["fig"] = _d["fig"]
+    _s[5]["fig2"] = _d["fig2"]
+    _s[6]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"
