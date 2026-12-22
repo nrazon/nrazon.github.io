@@ -207,3 +207,44 @@ POST = {"tags": ["android", "health", "devlog"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K82): ozet, tek kaynak semasi (uydurma ornek), yeniden deneme cizelgesi, izin tablosu, +1 SSS. Degerler koddan.
+_D = {
+    "en": dict(
+        tldr="The aggregate step total in Health Connect came out lower than the watch's own records on some days in my tests. So the game reads raw StepsRecord entries, builds one total per source, uses one source per day, re-reads 14 days for late syncs and retries a locked database.",
+        src=("Bars for an invented day: watch app 8,400 steps, phone counter 6,100, health app 5,400; the day uses 8,400 instead of adding them", "Why sources are never added: the numbers are an invented example."),
+        retry=("Timeline of five read attempts with waits of 1.5, 3, 4.5 and 6 seconds, then failing as a whole", "The retry ladder for a locked database."),
+        head=["Permission", "Used for", "If the player says no"], rows=[["READ_STEPS", "The daily total, the core of the game", "No steps to count"], ["READ_EXERCISE", "Finding walking sessions for a bonus badge", "Walk badges stay out of reach"], ["READ_DISTANCE", "Matching a distance to a walk from the same source", "Walk badges stay out of reach"]],
+        cap="The three Health Connect read permissions in the manifest.",
+        faq=[["How long can one read wait on a locked database?", "Up to four waits of 1.5, 3, 4.5 and 6 seconds, 15 seconds in total, before the fifth and last attempt."]]),
+    "tr": dict(
+        tldr="Ölçümlerimde Health Connect'in toplu adım sayısı bazı günler saatin kendi kayıtlarından düşük çıktı. Bu yüzden oyun ham StepsRecord kayıtlarını okur, kaynak başına bir toplam kurar, gün için tek kaynak kullanır, geç eşitleme için 14 günü yeniden okur ve kilitli veritabanında yeniden dener.",
+        src=("Uydurma bir günün sütunları: saat uygulaması 8.400 adım, telefon sayacı 6.100, sağlık uygulaması 5.400; gün toplanmadan 8.400 sayılır", "Kaynaklar neden toplanmaz: sayılar uydurma bir örnektir."),
+        retry=("1,5, 3, 4,5 ve 6 saniyelik beklemelerle beş okuma denemesinin çizelgesi, sonra tümden başarısızlık", "Kilitli veritabanı için yeniden deneme basamakları."),
+        head=["İzin", "Ne için", "Oyuncu reddederse"], rows=[["READ_STEPS", "Günlük toplam, oyunun çekirdeği", "Sayılacak adım olmaz"], ["READ_EXERCISE", "Bonus rozet için yürüyüş oturumlarını bulmak", "Yürüyüş rozetleri açılmaz"], ["READ_DISTANCE", "Aynı kaynaktan gelen yürüyüşe mesafe eşlemek", "Yürüyüş rozetleri açılmaz"]],
+        cap="Manifestteki üç Health Connect okuma izni.",
+        faq=[["Kilitli veritabanında bir okuma ne kadar bekleyebilir?", "Beşinci ve son denemeden önce 1,5, 3, 4,5 ve 6 saniyelik dört bekleme, toplam 15 saniye."]]),
+    "es": dict(
+        tldr="En mis pruebas, el total agregado de pasos de Health Connect salió algunos días más bajo que los registros del reloj. Por eso el juego lee los StepsRecord en bruto, calcula un total por fuente, usa una sola fuente por día, relee 14 días por las sincronizaciones tardías y reintenta si la base está bloqueada.",
+        src=("Barras de un día inventado: app del reloj 8.400 pasos, contador del móvil 6.100, app de salud 5.400; el día usa 8.400 en vez de sumarlos", "Por qué no se suman las fuentes: las cifras son un ejemplo inventado."),
+        retry=("Cronograma de cinco intentos de lectura con esperas de 1,5, 3, 4,5 y 6 segundos y luego fallo completo", "La escalera de reintentos con la base bloqueada."),
+        head=["Permiso", "Para qué", "Si el jugador dice que no"], rows=[["READ_STEPS", "El total diario, el centro del juego", "No hay pasos que contar"], ["READ_EXERCISE", "Encontrar sesiones de caminata para una insignia extra", "Las insignias de caminata no se consiguen"], ["READ_DISTANCE", "Asignar distancia a una caminata de la misma fuente", "Las insignias de caminata no se consiguen"]],
+        cap="Los tres permisos de lectura de Health Connect del manifiesto.",
+        faq=[["¿Cuánto puede esperar una lectura con la base bloqueada?", "Hasta cuatro esperas de 1,5, 3, 4,5 y 6 segundos, 15 en total, antes del quinto y último intento."]]),
+    "pt": dict(
+        tldr="Nos meus testes, o total agregado de passos do Health Connect ficou em alguns dias abaixo dos registros do próprio relógio. Por isso o jogo lê os StepsRecord brutos, monta um total por fonte, usa uma fonte por dia, relê 14 dias por causa das sincronizações atrasadas e tenta de novo se o banco estiver bloqueado.",
+        src=("Barras de um dia inventado: app do relógio 8.400 passos, contador do celular 6.100, app de saúde 5.400; o dia usa 8.400 em vez de somar", "Por que as fontes não são somadas: os números são um exemplo inventado."),
+        retry=("Linha do tempo de cinco tentativas de leitura com esperas de 1,5, 3, 4,5 e 6 segundos e depois falha completa", "A escada de novas tentativas com o banco bloqueado."),
+        head=["Permissão", "Para quê", "Se o jogador recusar"], rows=[["READ_STEPS", "O total diário, o centro do jogo", "Não há passos para contar"], ["READ_EXERCISE", "Achar sessões de caminhada para um distintivo extra", "Os distintivos de caminhada ficam fora de alcance"], ["READ_DISTANCE", "Ligar uma distância a uma caminhada da mesma fonte", "Os distintivos de caminhada ficam fora de alcance"]],
+        cap="As três permissões de leitura do Health Connect no manifesto.",
+        faq=[["Quanto tempo uma leitura pode esperar com o banco bloqueado?", "Até quatro esperas de 1,5, 3, 4,5 e 6 segundos, 15 no total, antes da quinta e última tentativa."]]),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 8, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[2]["fig"] = {"img": "sources.{lang}.webp", "alt": _d["src"][0], "cap": _d["src"][1]}
+    _s[5]["fig"] = {"img": "retry.{lang}.webp", "alt": _d["retry"][0], "cap": _d["retry"][1]}
+    _s[6]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"

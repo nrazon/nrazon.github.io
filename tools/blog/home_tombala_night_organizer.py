@@ -102,3 +102,47 @@ POST = {"tags": ["game-design"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K57): ozet, iddia kontrol semasi, aksam cizelgesi, benzetim tablosu, arac baglantilari, +1 SSS.
+# Tablo sayilari tools/blog_figs/home_tombala_night.py benzetiminden (20.000 tur, sabit tohum).
+_ROWS = [("4", "51", "69", "80"), ("6", "47", "66", "79"), ("10", "43", "64", "77")]
+_D = {
+    "en": dict(
+        tldr="Give everyone one or two cards, draw 1-90 without putting numbers back, check every claim against a master sheet and agree the tie rule before you start. In a simulation with 6 players, the first line came at about the 47th number and Tombala at about the 79th.",
+        claim=("Four steps for checking a claim: stop the draw, read the numbers, tick them on the master sheet, decide", "The claim check, the same every time."),
+        evening=("Timeline of a 60 to 90 minute tombala evening: welcome, three or four rounds, a final round, breaks", "One evening at a glance."),
+        head=["Players (1 card each)", "1st line", "2nd line", "Tombala"], cap="After how many drawn numbers each stage is usually won (median of 20,000 simulated rounds; 10 players use two six-card sets).",
+        box="Free tools on our site, in Turkish: print a six-card set at https://nesimapps.com/tombala-karti/ and draw the numbers at https://nesimapps.com/tombala-sayi-cekici/",
+        faq=[["How many numbers are usually drawn before someone wins?", "With 4 to 10 players holding one card each, the first line usually comes between the 43rd and 51st number and Tombala between the 77th and 80th."]]),
+    "tr": dict(
+        tldr="Herkese bir ya da iki kart verin, 1-90'ı geri koymadan çekin, her iddiayı ana listeden kontrol edin ve eşitlik kuralını baştan konuşun. 6 oyunculu benzetimde 1. çinko yaklaşık 47. sayıda, tombala yaklaşık 79. sayıda geldi.",
+        claim=("Bir iddiayı kontrol etmenin dört adımı: çekilişi durdur, sayıları oku, ana listeden işaretle, karar ver", "İddia kontrolü, her seferinde aynı."),
+        evening=("60-90 dakikalık tombala akşamının çizelgesi: karşılama, üç ya da dört tur, final turu, molalar", "Bir akşam tek bakışta."),
+        head=["Oyuncu (birer kart)", "1. çinko", "2. çinko", "Tombala"], cap="Her aşamanın genellikle kaçıncı sayıda kazanıldığı (20.000 benzetim turunun ortancası; 10 oyuncu iki ayrı 6'lı set kullanır).",
+        box="Sitemizdeki ücretsiz araçlar: 6'lı kart setini https://nesimapps.com/tombala-karti/ adresinde yazdırın, sayıları https://nesimapps.com/tombala-sayi-cekici/ adresinde çekin.",
+        faq=[["Biri kazanana kadar genellikle kaç sayı çekilir?", "Birer kartlı 4-10 oyuncuda 1. çinko genellikle 43. ile 51. sayı arasında, tombala 77. ile 80. sayı arasında gelir."]]),
+    "es": dict(
+        tldr="Da uno o dos cartones a cada persona, saca del 1 al 90 sin devolver los números, comprueba cada aviso en una hoja maestra y acuerda la regla del empate antes de empezar. En una simulación con 6 jugadores, la primera línea llegó hacia el número 47 y la tómbala hacia el 79.",
+        claim=("Cuatro pasos para comprobar un aviso: parar el sorteo, leer los números, marcarlos en la hoja maestra y decidir", "La comprobación, siempre igual."),
+        evening=("Cronograma de una velada de tómbola de 60 a 90 minutos: bienvenida, tres o cuatro rondas, ronda final y pausas", "La velada de un vistazo."),
+        head=["Jugadores (1 cartón)", "1.ª línea", "2.ª línea", "Cartón completo"], cap="Tras cuántos números sacados se suele ganar cada fase (mediana de 20.000 rondas simuladas; con 10 jugadores se usan dos series de seis cartones).",
+        box="Herramientas gratis de nuestra web, en turco: imprime una serie de seis cartones en https://nesimapps.com/tombala-karti/ y saca los números en https://nesimapps.com/tombala-sayi-cekici/",
+        faq=[["¿Cuántos números se suelen sacar antes de que alguien gane?", "Con 4 a 10 jugadores de un cartón cada uno, la primera línea suele llegar entre el número 43 y el 51, y el cartón completo entre el 77 y el 80."]]),
+    "pt": dict(
+        tldr="Dê uma ou duas cartelas a cada pessoa, sorteie de 1 a 90 sem devolver os números, confira cada grito numa folha mestra e combine a regra de empate antes de começar. Numa simulação com 6 jogadores, a primeira linha saiu por volta do 47º número e a cartela cheia por volta do 79º.",
+        claim=("Quatro passos para conferir um grito: parar o sorteio, ler os números, marcar na folha mestra e decidir", "A conferência, sempre igual."),
+        evening=("Linha do tempo de uma noite de tombala de 60 a 90 minutos: boas-vindas, três ou quatro rodadas, rodada final e pausas", "A noite de relance."),
+        head=["Jogadores (1 cartela)", "1ª linha", "2ª linha", "Cartela cheia"], cap="Depois de quantos números sorteados cada fase costuma ser vencida (mediana de 20.000 rodadas simuladas; 10 jogadores usam dois conjuntos de seis cartelas).",
+        box="Ferramentas grátis do nosso site, em turco: imprima um conjunto de seis cartelas em https://nesimapps.com/tombala-karti/ e sorteie os números em https://nesimapps.com/tombala-sayi-cekici/",
+        faq=[["Quantos números costumam sair antes de alguém ganhar?", "Com 4 a 10 jogadores de uma cartela cada, a primeira linha costuma sair entre o 43º e o 51º número, e a cartela cheia entre o 77º e o 80º."]]),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 10, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[1]["box"] = _d["box"]
+    _s[3]["fig"] = {"img": "claim.{lang}.webp", "alt": _d["claim"][0], "cap": _d["claim"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=[list(r) for r in _ROWS], cap=_d["cap"], rowhead=True)
+    _s[7]["fig"] = {"img": "evening.{lang}.webp", "alt": _d["evening"][0], "cap": _d["evening"][1]}
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"
