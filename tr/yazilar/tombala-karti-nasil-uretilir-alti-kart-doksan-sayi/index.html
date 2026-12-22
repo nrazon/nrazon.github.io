@@ -51,7 +51,7 @@
     <h2 id="s1">Bir kartın uyması gereken kurallar</h2>
     <p>Tombala kartı 3 satır ve 9 sütundan oluşur, 15 sayı taşır. Her satırda tam 5 sayı vardır. Her sütun yalnızca kendi aralığındaki sayıları alır: ilk sütun 1-9, ikinci sütun 10-19 gibi gider, son sütun 80-90. Ve her sütunda bir ile üç arasında sayı bulunur.</p>
     <p>Bu kurallar tek başına kolaydır. Zor olan altı kartlık takımdır: birlikte 1&#x27;den 90&#x27;a her sayıyı bir kez içermeleri gerekir; tekrar da boşluk da olmaz.</p>
-    <figure class="pic"><img src="/blog/img/tombala_cards/card.tr.webp" width="1200" height="675" alt="Örnek tombala kartı: her satırda beş sayı, sütunlar 1-9&#x27;dan 80-90&#x27;a aralıklarıyla sınırlı" loading="lazy"><figcaption>Üreteçten bir kart.</figcaption></figure>
+    <figure class="pic"><img src="/blog/img/tombala_cards/card.tr.webp" width="1200" height="675" alt="Örnek tombala kartı: her satırda beş sayı, sütunlar 1-9&#x27;dan 80-90&#x27;a aralıklarıyla sınırlı" loading="lazy"><figcaption>Aynı kurallarla çalışan web aracından bir kart.</figcaption></figure>
     <h2 id="s2">Sayılar neden tutuyor</h2>
     <p>Sütunlara bak. İlk sütunda 9 olası sayı, ortadaki sütunların her birinde 10, sonuncuda 11 sayı var. Altı kartta her kart her sütunu en az bir kez kullanır, yani her kart sütun başına bir sayıyla başlar. Bu, 15 sayısının 9&#x27;unu zaten harcar.</p>
     <p>Geriye ekstra sayılar kalır: ilk sütunda 3, ortadaki yedi sütunun her birinde 4, sonuncuda 5. Her kartın 15&#x27;e ulaşması için tam 6 ekstraya ihtiyacı var. Toplamlar tutuyor, yani çözüm var; ama ekstraların, hiçbir karta bir sütunda üçten fazla sayı düşmeyecek biçimde paylaştırılması gerekir.</p>

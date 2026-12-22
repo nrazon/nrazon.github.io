@@ -53,7 +53,7 @@
     <h2 id="s1">The rules a card must follow</h2>
     <p>A Tombala card has 3 rows and 9 columns with 15 numbers. Each row holds exactly 5 numbers. Each column holds only numbers from its own range: 1 to 9 in the first column, 10 to 19 in the second, and so on, with 80 to 90 in the last. And every column holds between one and three numbers.</p>
     <p>Those rules alone are easy. The hard part is a set of six cards: together they must contain every number from 1 to 90 once, no repeats and no gaps.</p>
-    <figure class="pic"><img src="/blog/img/tombala_cards/card.en.webp" width="1200" height="675" alt="A sample tombala card: three rows of five numbers each, columns limited to their ranges from 1-9 to 80-90" loading="lazy"><figcaption>One card from the generator.</figcaption></figure>
+    <figure class="pic"><img src="/blog/img/tombala_cards/card.en.webp" width="1200" height="675" alt="A sample tombala card: three rows of five numbers each, columns limited to their ranges from 1-9 to 80-90" loading="lazy"><figcaption>One card from the web tool, which follows the same rules.</figcaption></figure>
     <h2 id="s2">Why the numbers add up</h2>
     <p>Look at the columns. The first column has 9 possible numbers, the middle columns have 10 each and the last has 11. Across six cards, every column must be used by every card at least once, so each card starts with one number per column. That already uses 9 numbers of its 15.</p>
     <p>What is left over are the extra numbers: 3 in the first column, 4 in each of the seven middle columns and 5 in the last. Each card needs exactly 6 extras to reach its 15. The totals match, so a solution exists, but the extras still have to be shared out so that no card gets more than three numbers in one column.</p>

@@ -51,7 +51,7 @@
     <h2 id="s1">Las reglas que debe cumplir un cartón</h2>
     <p>Un cartón de Tómbola tiene 3 filas y 9 columnas con 15 números. Cada fila tiene exactamente 5 números. Cada columna solo admite números de su propio rango: del 1 al 9 en la primera, del 10 al 19 en la segunda, y así hasta el 80 al 90 en la última. Y cada columna tiene entre uno y tres números.</p>
     <p>Esas reglas solas son fáciles. Lo difícil es una serie de seis cartones: juntos deben contener cada número del 1 al 90 una vez, sin repeticiones y sin huecos.</p>
-    <figure class="pic"><img src="/blog/img/tombala_cards/card.es.webp" width="1200" height="675" alt="Cartón de ejemplo: tres filas de cinco números, columnas limitadas a sus rangos de 1-9 a 80-90" loading="lazy"><figcaption>Un cartón del generador.</figcaption></figure>
+    <figure class="pic"><img src="/blog/img/tombala_cards/card.es.webp" width="1200" height="675" alt="Cartón de ejemplo: tres filas de cinco números, columnas limitadas a sus rangos de 1-9 a 80-90" loading="lazy"><figcaption>Un cartón de la herramienta web, que sigue las mismas reglas.</figcaption></figure>
     <h2 id="s2">Por qué las cuentas salen</h2>
     <p>Mira las columnas. La primera tiene 9 números posibles, las centrales 10 cada una y la última 11. En seis cartones, cada cartón usa cada columna al menos una vez, así que cada cartón empieza con un número por columna. Eso ya gasta 9 de sus 15 números.</p>
     <p>Lo que queda son números extra: 3 en la primera columna, 4 en cada una de las siete centrales y 5 en la última. Cada cartón necesita exactamente 6 extras para llegar a 15. Los totales cuadran, así que existe solución, pero hay que repartir los extras de modo que ningún cartón tenga más de tres números en una columna.</p>

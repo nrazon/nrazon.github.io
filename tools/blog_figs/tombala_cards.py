@@ -15,10 +15,10 @@ for c in range(9):
     assert 1 <= len(vals) <= 3 and all(lo <= v <= hi for v in vals) and vals == sorted(vals)
 assert sum(s - 6 for s in SIZE) == 36
 TX = {
- "en": dict(t="One card from the generator", s="3 rows, 9 columns, 5 numbers in every row, 1 to 3 per column", rng="range", t2="Where the 36 extra numbers come from", s2="Each card takes 1 number per column (9), then needs 6 extras: 6 cards × 6 = 36", e="extras"),
- "tr": dict(t="Üretecin verdiği bir kart", s="3 satır, 9 sütun, her satırda 5 sayı, sütun başına 1 ile 3", rng="aralık", t2="36 fazla sayı nereden geliyor", s2="Her kart her sütundan 1 sayı alır (9), sonra 6 fazla gerekir: 6 kart × 6 = 36", e="fazla"),
- "es": dict(t="Un cartón del generador", s="3 filas, 9 columnas, 5 números por fila, de 1 a 3 por columna", rng="rango", t2="De dónde salen los 36 números extra", s2="Cada cartón toma 1 número por columna (9) y necesita 6 más: 6 cartones × 6 = 36", e="extra"),
- "pt": dict(t="Uma cartela do gerador", s="3 linhas, 9 colunas, 5 números por linha, de 1 a 3 por coluna", rng="faixa", t2="De onde vêm os 36 números extras", s2="Cada cartela pega 1 número por coluna (9) e precisa de mais 6: 6 cartelas × 6 = 36", e="extras"),
+ "en": dict(t="One valid card", s="3 rows, 9 columns, 5 numbers in every row, 1 to 3 per column", rng="range", t2="Where the 36 extra numbers come from", s2="Each card takes 1 number per column (9), then needs 6 extras: 6 cards × 6 = 36", e="extras"),
+ "tr": dict(t="Geçerli bir kart", s="3 satır, 9 sütun, her satırda 5 sayı, sütun başına 1 ile 3", rng="aralık", t2="36 fazla sayı nereden geliyor", s2="Her kart her sütundan 1 sayı alır (9), sonra 6 fazla gerekir: 6 kart × 6 = 36", e="fazla"),
+ "es": dict(t="Un cartón válido", s="3 filas, 9 columnas, 5 números por fila, de 1 a 3 por columna", rng="rango", t2="De dónde salen los 36 números extra", s2="Cada cartón toma 1 número por columna (9) y necesita 6 más: 6 cartones × 6 = 36", e="extra"),
+ "pt": dict(t="Uma cartela válida", s="3 linhas, 9 colunas, 5 números por linha, de 1 a 3 por coluna", rng="faixa", t2="De onde vêm os 36 números extras", s2="Cada cartela pega 1 número por coluna (9) e precisa de mais 6: 6 cartelas × 6 = 36", e="extras"),
 }
 RNG = ["1-9"] + [f"{c}0-{c}9" for c in range(1, 8)] + ["80-90"]
 

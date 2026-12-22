@@ -174,4 +174,21 @@ for _l, _d in _D2.items():
     _s[4]["fig2"] = _d["fig2"]
     _s[3]["box"] = _d["box"]
     _c["faq"] = list(_c["faq"]) + _d["faq"]
+# Markdown araci (21.12) sonradan eklendi: Mermaid betigi yalniz diyagram gorununce ayni siteden iner; 88 gezinti olcumu ondan once.
+_MD = {
+    "en": dict(libs=("the cron sentence writer and the QR matrix generator,", "the cron sentence writer, the QR matrix generator, the Markdown renderer and the diagram library,"), check=("Before publishing I ran", "Before publishing the first ten tools I ran"), offx=" (a first Markdown diagram needs its script from the same site)", faqx=" The one exception is the Markdown diagram library, downloaded from the same site the first time a diagram appears.", row=["Showing the first diagram in Markdown", "A download of the diagram script from the same site; your text is not sent", "None"]),
+    "tr": dict(libs=("cron cümlesi yazıcısı ve QR matris üreticisi,", "cron cümlesi yazıcısı, QR matris üreticisi, Markdown dönüştürücü ve diyagram kütüphanesi,"), check=("Yayınlamadan önce", "İlk on aracı yayınlamadan önce"), offx=" (ilk Markdown diyagramı betiğini aynı siteden indirir)", faqx=" Tek istisna Markdown diyagram kütüphanesidir: ilk diyagram görününce aynı siteden indirilir.", row=["Markdown'da ilk diyagramın görünmesi", "Aynı siteden diyagram betiği indirilir; metniniz gönderilmez", "Yok"]),
+    "es": dict(libs=("el redactor de frases de cron y el generador de matrices QR,", "el redactor de frases de cron, el generador de matrices QR, el conversor de Markdown y la biblioteca de diagramas,"), check=("Antes de publicar", "Antes de publicar las diez primeras herramientas"), offx=" (el primer diagrama de Markdown necesita su script del mismo sitio)", faqx=" La única excepción es la biblioteca de diagramas de Markdown, que se descarga del mismo sitio cuando aparece el primer diagrama.", row=["Mostrar el primer diagrama en Markdown", "Se descarga del mismo sitio el script de diagramas; tu texto no se envía", "Ninguna"]),
+    "pt": dict(libs=("o escritor de frases do cron e o gerador de matriz QR,", "o escritor de frases do cron, o gerador de matriz QR, o conversor de Markdown e a biblioteca de diagramas,"), check=("Antes de publicar", "Antes de publicar as dez primeiras ferramentas"), offx=" (o primeiro diagrama do Markdown precisa do script do mesmo site)", faqx=" A única exceção é a biblioteca de diagramas do Markdown, baixada do mesmo site quando surge o primeiro diagrama.", row=["Mostrar o primeiro diagrama no Markdown", "O script de diagramas é baixado do mesmo site; seu texto não é enviado", "Nenhuma"]),
+}
+for _l, _m in _MD.items():
+    _s = POST[_l]["sections"]
+    for _sec, _key in ((1, "libs"), (3, "check")):
+        _old, _new = _m[_key]
+        assert any(_old in _p for _p in _s[_sec]["p"]), (_l, _key)
+        _s[_sec]["p"] = [_p.replace(_old, _new) for _p in _s[_sec]["p"]]
+    _s[4]["table"]["rows"].insert(3, _m["row"])
+    _ul = _s[3]["ul"]
+    _ul[-1] = _ul[-1].rstrip(".") + _m["offx"] + "."
+    POST[_l]["faq"][2] = [POST[_l]["faq"][2][0], POST[_l]["faq"][2][1] + _m["faqx"]]
 POST["updated"] = "2026-12-22"

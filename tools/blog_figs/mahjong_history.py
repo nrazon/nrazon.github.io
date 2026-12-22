@@ -13,7 +13,7 @@ TX = {
             t="Bir taş ne zaman serbesttir?", s="Üstünde taş yok ve sol ya da sağ yanı açık", free="serbest", blocked="kilitli", top="üstü kapalı"),
  "es": dict(tl=("Del juego de mesa al solitario", "Fechas que cita el artículo", [("Siglo XIX", "El mahjong, para cuatro jugadores, se suele fechar en China", BLU), ("1981", "Brodie Lockard crea Mah-Jongg en el sistema PLATO", GRN), ("1986", "Shanghai, de Activision, lo lleva a los ordenadores domésticos", GRN), ("Después", "Windows Vista trae Mahjong Titans; los móviles añaden toque, pistas y retos diarios", YEL)]),
             t="¿Cuándo está libre una ficha?", s="Nada encima y el lado izquierdo o derecho libre", free="libre", blocked="bloqueada", top="cubierta"),
- "pt": dict(tl=("Do jogo de mesa ao paciência", "Datas citadas no artigo", [("Século XIX", "O mahjong, para quatro jogadores, costuma ser datado na China", BLU), ("1981", "Brodie Lockard cria Mah-Jongg no sistema PLATO", GRN), ("1986", "Shanghai, da Activision, leva-o aos computadores domésticos", GRN), ("Depois", "O Windows Vista traz o Mahjong Titans; celulares somam toque, dicas e desafios diários", YEL)]),
+ "pt": dict(tl=("Do jogo de mesa à paciência", "Datas citadas no artigo", [("Século XIX", "O mahjong, para quatro jogadores, costuma ser datado na China", BLU), ("1981", "Brodie Lockard cria Mah-Jongg no sistema PLATO", GRN), ("1986", "Shanghai, da Activision, leva-o aos computadores domésticos", GRN), ("Depois", "O Windows Vista traz o Mahjong Titans; celulares somam toque, dicas e desafios diários", YEL)]),
             t="Quando uma peça está livre?", s="Nada em cima e o lado esquerdo ou direito livre", free="livre", blocked="presa", top="coberta"),
 }
 
