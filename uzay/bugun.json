@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-21T12:58:48Z",
+ "uretim": "2026-12-22T12:42:13Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-22",
+   "baslik": "Stars Dance and Sing with Gaia",
+   "tur": "video",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "ozet_en": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020.",
+   "kredi": "ESA/Gaia/DPAC; Animation and sonification by Valentin Reichel, background visual created by A. Moitinho.",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-21",
    "baslik": "NGC 1365: The Great Barred Spiral Galaxy",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
    "ozet_en": "Explanation: What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year's remarkably active Geminid meteor shower.",
    "kredi": "Marcin Rosadziński",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-12",
-   "baslik": "Phaethon's Brood",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "ozet_en": "Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower.",
-   "kredi": "Mikiya Sato ( Nippon Meteor Society )",
    "nasa_kaynakli": false
   }
  ],
@@ -178,24 +178,10 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-21",
-   "2027-01-04"
+   "2026-12-22",
+   "2027-01-05"
   ],
   "liste": [
-   {
-    "ad": "(2026 YF)",
-    "tarih": "2026-Dec-21 09:21",
-    "mesafe_ay": 8.3,
-    "hiz_kms": 9.4,
-    "cap_m": 11
-   },
-   {
-    "ad": "(2026 YV)",
-    "tarih": "2026-Dec-21 10:02",
-    "mesafe_ay": 2.7,
-    "hiz_kms": 8.8,
-    "cap_m": 59
-   },
    {
     "ad": "(2026 XB3)",
     "tarih": "2026-Dec-22 14:56",
@@ -208,7 +194,7 @@
     "tarih": "2026-Dec-23 00:43",
     "mesafe_ay": 16.6,
     "hiz_kms": 9.9,
-    "cap_m": 27
+    "cap_m": 28
    },
    {
     "ad": "(2026 XT6)",
@@ -219,10 +205,10 @@
    },
    {
     "ad": "(2026 YO1)",
-    "tarih": "2026-Dec-23 18:43",
+    "tarih": "2026-Dec-23 18:44",
     "mesafe_ay": 2.5,
     "hiz_kms": 6.0,
-    "cap_m": 9
+    "cap_m": 8
    },
    {
     "ad": "(2026 YG)",
@@ -250,7 +236,7 @@
     "tarih": "2026-Dec-25 19:07",
     "mesafe_ay": 13.6,
     "hiz_kms": 6.2,
-    "cap_m": 22
+    "cap_m": 21
    },
    {
     "ad": "(2026 YE1)",
@@ -265,12 +251,33 @@
     "mesafe_ay": 15.5,
     "hiz_kms": 7.7,
     "cap_m": 10
+   },
+   {
+    "ad": "(2026 YP)",
+    "tarih": "2026-Dec-27 10:05",
+    "mesafe_ay": 1.4,
+    "hiz_kms": 2.3,
+    "cap_m": 5
+   },
+   {
+    "ad": "(2026 YD)",
+    "tarih": "2026-Dec-27 13:57",
+    "mesafe_ay": 13.6,
+    "hiz_kms": 8.2,
+    "cap_m": 26
    }
   ],
   "kredi": "NASA/JPL CNEOS"
  },
  "eonet": {
   "liste": [
+   {
+    "baslik": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+    "tur": "Wildfires",
+    "tarih": "2026-12-19",
+    "boylam": -93.79166667,
+    "enlem": 31.12416667
+   },
    {
     "baslik": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
     "tur": "Wildfires",
@@ -298,13 +305,6 @@
     "tarih": "2026-12-15",
     "boylam": -95.271117,
     "enlem": 29.098483
-   },
-   {
-    "baslik": "Tropical Cyclone Yani",
-    "tur": "Severe Storms",
-    "tarih": "2026-12-16",
-    "boylam": -165.7,
-    "enlem": -10.5
    },
    {
     "baslik": "Wildfire Marsh 2, Yuma, Arizona",
@@ -363,18 +363,18 @@
     "enlem": 48.44989
    },
    {
-    "baslik": "Tropical Cyclone Bertrand",
-    "tur": "Severe Storms",
-    "tarih": "2026-12-16",
-    "boylam": 68,
-    "enlem": -21.4
-   },
-   {
     "baslik": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
     "tur": "Wildfires",
     "tarih": "2026-12-02",
     "boylam": -83.505467,
     "enlem": 37.0913
+   },
+   {
+    "baslik": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+    "tur": "Wildfires",
+    "tarih": "2026-12-02",
+    "boylam": -86.753737,
+    "enlem": 31.0263
    }
   ],
   "kredi": "NASA EONET"
@@ -382,25 +382,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-20T19:15:34.786944",
-  "MEAN_MOTION": 15.49933219,
-  "ECCENTRICITY": 0.0006895,
-  "INCLINATION": 51.6321,
-  "RA_OF_ASC_NODE": 96.4588,
-  "ARG_OF_PERICENTER": 150.0174,
-  "MEAN_ANOMALY": 210.1211,
+  "EPOCH": "2026-12-22T05:18:10.569024",
+  "MEAN_MOTION": 15.49947863,
+  "ECCENTRICITY": 0.00068285,
+  "INCLINATION": 51.6325,
+  "RA_OF_ASC_NODE": 89.4313,
+  "ARG_OF_PERICENTER": 155.0755,
+  "MEAN_ANOMALY": 205.0565,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60068,
-  "BSTAR": 6.1201e-05,
-  "MEAN_MOTION_DOT": 3.03e-05,
+  "REV_AT_EPOCH": 60090,
+  "BSTAR": 8.1654979e-05,
+  "MEAN_MOTION_DOT": 4.199e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-20",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-20&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-21",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-21&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
