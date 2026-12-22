@@ -94,3 +94,56 @@ POST = {"tags": ["tools", "algorithms"],
         ],
     },
 }
+
+# Duzeltme: guvenli sinir 256 degil ASCII (128): u/o/c 255'in altinda ama UTF-8 okuyucuda bozulur.
+_FIX = {
+    "en": [(1, 0, "below 256", "below 128 (plain ASCII)"), (1, 0, "For anything above that, the top part of the number is simply thrown away.", "From 256 up, the top part of the number is simply thrown away, and from 128 to 255 the single byte that remains is not valid UTF-8."), (7, None, "characters above 255", "characters outside plain ASCII")],
+    "tr": [(1, 0, "256'nın altındadır. Bunun üstündeki her şeyde sayının üst kısmı sessizce atılır.", "128'in altındadır (düz ASCII). 256 ve üstünde sayının üst kısmı sessizce atılır; 128 ile 255 arasında ise kalan tek bayt geçerli bir UTF-8 değildir."), (7, None, "255'in üstündeki karakterleri içeren metinle", "Düz ASCII dışındaki karakterleri içeren metinle")],
+    "es": [(1, 0, "menor que 256. Con todo lo que pasa de ahí, la parte alta del número se tira sin avisar.", "menor que 128 (ASCII simple). De 256 en adelante, la parte alta del número se tira sin avisar, y de 128 a 255 el único byte que queda no es UTF-8 válido."), (7, None, "caracteres por encima de 255", "caracteres fuera del ASCII simple")],
+    "pt": [(1, 0, "menor que 256. Com tudo que passa disso, a parte alta do número é simplesmente jogada fora.", "menor que 128 (ASCII simples). De 256 em diante, a parte alta do número é simplesmente jogada fora, e de 128 a 255 o único byte que sobra não é UTF-8 válido."), (7, None, "caracteres acima de 255", "caracteres fora do ASCII simples")],
+}
+for _l, _fx in _FIX.items():
+    for _i, _p, _old, _new in _fx:
+        _s = POST[_l]["sections"][_i]
+        _key, _idx = ("ul", 0) if _p is None else ("p", _p)
+        assert _old in _s[_key][_idx], (_l, _old)
+        _s[_key][_idx] = _s[_key][_idx].replace(_old, _new)
+
+POST["updated"] = "2026-12-22"
+_QR = {
+    "en": dict(tldr="A QR code stores bytes. A default encoder that keeps only the lowest 8 bits of each character turns ğ, ı, ş and İ into other symbols. Feed the library real UTF-8 bytes (TextEncoder) and test by decoding the result with an independent reader.",
+               fig=dict(img="two-paths.{lang}.webp", alt="Five letters encoded two ways: the low byte of ğ is a control character, ı becomes 1, ş becomes an underscore, İ becomes 0 and ü is not valid UTF-8, while UTF-8 writes each as two bytes", cap="The same letter, cut to one byte or written as UTF-8."),
+               fig2=dict(img="levels.{lang}.webp", alt="Four QR codes of the same Turkish sentence with an emoji at levels L, M, Q and H: versions 3, 3, 4 and 5", cap="Higher correction levels need a bigger grid for the same text."),
+               head=["Level", "Survives about", "Most bytes (version 40)", "Test sentence: version and grid"], cap="Measured with the tool's engine; the sentence is 25 characters and 36 UTF-8 bytes.", pct="%",
+               box="Quick check for any QR generator: encode a text with ğ, ş, İ and an emoji, scan it, and compare character by character. A code that scans without error can still say the wrong thing.",
+               faq=[["Why does ğ become an invisible character?", "Its code number is 011F in hex. Keeping only the low byte leaves 1F, which is a control character that is not shown."]]),
+    "tr": dict(tldr="QR kod bayt saklar. Her karakterin yalnız en düşük 8 bitini tutan varsayılan kodlayıcı ğ, ı, ş ve İ'yi başka işaretlere çevirir. Kütüphaneye gerçek UTF-8 baytları ver (TextEncoder) ve sonucu bağımsız bir okuyucuyla çözerek sına.",
+               fig=dict(img="two-paths.{lang}.webp", alt="Beş harfin iki kodlanışı: ğ'nin alt baytı denetim karakteri, ı 1 olur, ş alt çizgi, İ 0 olur, ü geçerli UTF-8 değildir; UTF-8 ise her birini iki bayt yazar", cap="Aynı harf, tek bayta kesilmiş ya da UTF-8 yazılmış."),
+               fig2=dict(img="levels.{lang}.webp", alt="Aynı Türkçe ve emojili cümlenin L, M, Q, H seviyelerinde dört QR kodu: sürüm 3, 3, 4 ve 5", cap="Yüksek düzeltme seviyesi aynı metin için daha büyük ızgara ister."),
+               head=["Seviye", "Dayandığı hasar", "En çok bayt (sürüm 40)", "Deneme cümlesi: sürüm ve ızgara"], cap="Aracın motoruyla ölçüldü; cümle 25 karakter ve 36 UTF-8 bayttır.", pct="%",
+               box="Her QR üretici için hızlı sınama: ğ, ş, İ ve emoji içeren bir metin kodla, okut ve karakter karakter karşılaştır. Hatasız okunan bir kod yine de yanlış şey söyleyebilir.",
+               faq=[["ğ neden görünmeyen bir karaktere dönüşür?", "Kod numarası onaltılık 011F'dir. Yalnız alt bayt tutulunca 1F kalır; bu gösterilmeyen bir denetim karakteridir."]]),
+    "es": dict(tldr="Un código QR guarda bytes. Un codificador por defecto que solo conserva los 8 bits bajos convierte ğ, ı, ş e İ en otros signos. Dale a la biblioteca bytes UTF-8 reales (TextEncoder) y comprueba leyendo el resultado con un decodificador independiente.",
+               fig=dict(img="two-paths.{lang}.webp", alt="Cinco letras codificadas de dos formas: el byte bajo de ğ es un carácter de control, ı pasa a 1, ş a guion bajo, İ a 0 y ü no es UTF-8 válido, mientras UTF-8 escribe cada una con dos bytes", cap="La misma letra, recortada a un byte o escrita en UTF-8."),
+               fig2=dict(img="levels.{lang}.webp", alt="Cuatro códigos QR de la misma frase turca con emoji en los niveles L, M, Q y H: versiones 3, 3, 4 y 5", cap="Los niveles más altos necesitan una cuadrícula mayor para el mismo texto."),
+               head=["Nivel", "Soporta cerca de", "Máximo de bytes (versión 40)", "Frase de prueba: versión y cuadrícula"], cap="Medido con el motor de la herramienta; la frase tiene 25 caracteres y 36 bytes UTF-8.", pct=" %",
+               box="Prueba rápida para cualquier generador: codifica un texto con ğ, ş, İ y un emoji, escanéalo y compara carácter por carácter. Un código que se lee sin errores puede decir algo distinto.",
+               faq=[["¿Por qué ğ se vuelve un carácter invisible?", "Su código es 011F en hexadecimal. Al quedarse solo con el byte bajo queda 1F, un carácter de control que no se muestra."]]),
+    "pt": dict(tldr="Um código QR guarda bytes. Um codificador padrão que só mantém os 8 bits baixos transforma ğ, ı, ş e İ em outros símbolos. Dê à biblioteca bytes UTF-8 de verdade (TextEncoder) e teste lendo o resultado com um decodificador independente.",
+               fig=dict(img="two-paths.{lang}.webp", alt="Cinco letras codificadas de dois modos: o byte baixo de ğ é um caractere de controle, ı vira 1, ş vira sublinhado, İ vira 0 e ü não é UTF-8 válido, enquanto o UTF-8 escreve cada uma com dois bytes", cap="A mesma letra, cortada em um byte ou escrita em UTF-8."),
+               fig2=dict(img="levels.{lang}.webp", alt="Quatro códigos QR da mesma frase turca com emoji nos níveis L, M, Q e H: versões 3, 3, 4 e 5", cap="Níveis mais altos pedem uma grade maior para o mesmo texto."),
+               head=["Nível", "Aguenta cerca de", "Máximo de bytes (versão 40)", "Frase de teste: versão e grade"], cap="Medido com o motor da ferramenta; a frase tem 25 caracteres e 36 bytes UTF-8.", pct="%",
+               box="Teste rápido para qualquer gerador: codifique um texto com ğ, ş, İ e um emoji, escaneie e compare caractere por caractere. Um código que lê sem erro ainda pode dizer outra coisa.",
+               faq=[["Por que ğ vira um caractere invisível?", "Seu código é 011F em hexadecimal. Ficando só com o byte baixo sobra 1F, um caractere de controle que não aparece."]]),
+}
+for _l, _d in _QR.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[1]["fig2"] = _d["fig"]
+    _v = "version" if _l == "en" else {"tr": "sürüm", "es": "versión", "pt": "versão"}[_l]
+    _s[4]["table"] = dict(head=_d["head"], rows=[[lv, (str(p) + _d["pct"]) if _l != "tr" else ("%" + str(p)), mx, f"{_v} {ver}, {n}×{n}"] for lv, p, mx, ver, n in
+                                                [("L", 7, "2953", 3, 29), ("M", 15, "2331", 3, 29), ("Q", 25, "1663", 4, 33), ("H", 30, "1273", 5, 37)]], cap=_d["cap"], rowhead=True)
+    _s[4]["fig2"] = _d["fig2"]
+    _s[3]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
