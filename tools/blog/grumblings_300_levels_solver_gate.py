@@ -180,3 +180,58 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K59): ozet, tur semasi, gercek ekran, cozum uzunlugu grafigi, tablo, kutu, +2 SSS.
+# Sayilar tools/blog_figs/grumblings_maze.py ile levels.txt uzerinde dogrulandi (300 cozum oynatildi + BFS).
+_ROWS = [("5×5", "1", "20", "9", "11", "3"), ("6×6", "1", "40", "10", "17", "1"), ("6×6", "2", "10", "14", "17", "2"),
+         ("7×7", "1", "56", "14.5", "23", "5"), ("7×7", "2", "110", "18", "37", "31"), ("8×8", "1", "64", "19", "33", "15")]
+_D = {
+    "en": dict(
+        tldr="Every one of the 300 levels passed a solver before it shipped. The rules have no memory and no randomness, so a plain breadth-first search over hero and monster positions finds the shortest escape, sets the star limits and checks the browser demo.",
+        turn=("Six boards showing one turn of level 95: the hero steps right, then monsters A and B each take two steps in the order A, B, A, B", "One real turn: a wall forces monster B to use its second axis."),
+        shot=("Grumblings level 95 on a phone: a 6 by 6 maze with two monsters, the hero and the exit door", "The same level 95 in the game, before the first move."),
+        chart=("Bar chart of the shortest solution length of all 300 levels, from 4 to 37 moves with a median of 16", "Shortest solution of every level, split by the number of monsters."),
+        head=["Board", "Monsters", "Levels", "Median moves", "Longest", "Levels with a wait"], cap="The 300 levels by board size and monster count, computed from the shipped file.",
+        box="State count: at most cells to the power of (1 + monsters). A 7 by 7 board with two monsters gives 49³ = 117,649 states, each with five possible actions.",
+        faq=[["How long are the solutions?", "From 4 to 37 moves, with a median of 16. A wait counts as a move."],
+             ["Does a second monster make levels longer?", "In this pack, yes at the same board size: the median is 14 against 10 on 6 by 6 and 18 against 14.5 on 7 by 7."]]),
+    "tr": dict(
+        tldr="300 bölümün her biri yayınlanmadan önce bir çözücüden geçti. Kurallarda hafıza ve rastgelelik olmadığı için, kahraman ve canavar konumları üzerinde düz bir genişlik öncelikli arama en kısa kaçışı bulur, yıldız sınırlarını belirler ve tarayıcıdaki demoyu denetler.",
+        turn=("95. bölümün bir turunu gösteren altı tahta: kahraman sağa adım atar, sonra A ve B canavarları A, B, A, B sırasıyla ikişer adım atar", "Gerçek bir tur: duvar, B canavarını ikinci eksenine zorluyor."),
+        shot=("Telefonda Grumblings 95. bölüm: iki canavarlı 6'ya 6 labirent, kahraman ve çıkış kapısı", "Oyundaki aynı 95. bölüm, ilk hamleden önce."),
+        chart=("300 bölümün en kısa çözüm uzunluğunu gösteren sütun grafiği: 4 ile 37 hamle arası, ortanca 16", "Her bölümün en kısa çözümü, canavar sayısına göre ayrılmış."),
+        head=["Tahta", "Canavar", "Bölüm", "Ortanca hamle", "En uzun", "Bekleme içeren"], cap="Tahta boyutu ve canavar sayısına göre 300 bölüm, yayınlanan dosyadan hesaplandı.",
+        box="Durum sayısı en fazla hücre sayısı üzeri (1 + canavar sayısı) kadardır. İki canavarlı 7'ye 7 tahtada 49³ = 117.649 durum vardır ve her birinde beş olası eylem bulunur.",
+        faq=[["Çözümler ne kadar uzun?", "4 ile 37 hamle arasında, ortanca 16. Beklemek de hamle sayılır."],
+             ["İkinci canavar bölümleri uzatıyor mu?", "Bu pakette aynı tahta boyutunda evet: ortanca 6'ya 6'da 10 yerine 14, 7'ye 7'de 14,5 yerine 18."]]),
+    "es": dict(
+        tldr="Cada uno de los 300 niveles pasó por un solucionador antes de publicarse. Las reglas no tienen memoria ni azar, así que una búsqueda en anchura sobre las posiciones del héroe y los monstruos encuentra la huida más corta, fija los límites de estrellas y comprueba la demo del navegador.",
+        turn=("Seis tableros con un turno del nivel 95: el héroe da un paso a la derecha y luego los monstruos A y B dan dos pasos cada uno en el orden A, B, A, B", "Un turno real: un muro obliga al monstruo B a usar su segundo eje."),
+        shot=("Nivel 95 de Grumblings en un teléfono: laberinto de 6 por 6 con dos monstruos, el héroe y la puerta de salida", "El mismo nivel 95 en el juego, antes de la primera jugada."),
+        chart=("Gráfico de barras con la longitud de la solución más corta de los 300 niveles, de 4 a 37 jugadas con mediana 16", "La solución más corta de cada nivel, separada por número de monstruos."),
+        head=["Tablero", "Monstruos", "Niveles", "Mediana de jugadas", "Más larga", "Con alguna espera"], cap="Los 300 niveles por tamaño de tablero y número de monstruos, calculados sobre el archivo publicado.",
+        box="Número de estados: como máximo, casillas elevado a (1 + monstruos). Un tablero de 7 por 7 con dos monstruos da 49³ = 117.649 estados, cada uno con cinco acciones posibles.",
+        faq=[["¿Cuánto miden las soluciones?", "De 4 a 37 jugadas, con una mediana de 16. Esperar cuenta como jugada."],
+             ["¿Un segundo monstruo alarga los niveles?", "En este paquete sí, con el mismo tamaño de tablero: la mediana es 14 frente a 10 en 6 por 6 y 18 frente a 14,5 en 7 por 7."]]),
+    "pt": dict(
+        tldr="Cada um dos 300 níveis passou por um resolvedor antes de ser publicado. As regras não têm memória nem sorteio, então uma busca em largura sobre as posições do herói e dos monstros encontra a fuga mais curta, define os limites de estrelas e confere a demo no navegador.",
+        turn=("Seis tabuleiros com um turno do nível 95: o herói dá um passo à direita e depois os monstros A e B dão dois passos cada na ordem A, B, A, B", "Um turno real: uma parede obriga o monstro B a usar o segundo eixo."),
+        shot=("Nível 95 de Grumblings em um celular: labirinto 6 por 6 com dois monstros, o herói e a porta de saída", "O mesmo nível 95 no jogo, antes da primeira jogada."),
+        chart=("Gráfico de barras com o tamanho da solução mais curta dos 300 níveis, de 4 a 37 jogadas com mediana 16", "A solução mais curta de cada nível, separada pelo número de monstros."),
+        head=["Tabuleiro", "Monstros", "Níveis", "Mediana de jogadas", "Mais longa", "Com alguma espera"], cap="Os 300 níveis por tamanho de tabuleiro e número de monstros, calculados a partir do arquivo publicado.",
+        box="Número de estados: no máximo, casas elevado a (1 + monstros). Um tabuleiro 7 por 7 com dois monstros dá 49³ = 117.649 estados, cada um com cinco ações possíveis.",
+        faq=[["Qual o tamanho das soluções?", "De 4 a 37 jogadas, com mediana 16. Esperar conta como jogada."],
+             ["Um segundo monstro deixa os níveis mais longos?", "Neste pacote sim, no mesmo tamanho de tabuleiro: a mediana é 14 contra 10 no 6 por 6 e 18 contra 14,5 no 7 por 7."]]),
+}
+_DEC = {"tr": ("14.5", "14,5"), "es": ("14.5", "14,5"), "pt": ("14.5", "14,5")}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 9
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "turn.{lang}.webp", "alt": _d["turn"][0], "cap": _d["turn"][1]}
+    _s[0]["fig2"] = {"img": "level95.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[1]["box"] = _d["box"]
+    _s[7]["fig"] = {"img": "lengths.{lang}.webp", "alt": _d["chart"][0], "cap": _d["chart"][1]}
+    _s[7]["table"] = dict(head=_d["head"], rows=[[x.replace(*_DEC.get(_l, ("", ""))) if _l in _DEC else x for x in r] for r in _ROWS], cap=_d["cap"], rowhead=True)
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"
