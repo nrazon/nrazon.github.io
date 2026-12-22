@@ -78,3 +78,12 @@ POST = {"tags": ["devlog", "ios"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'App Store Connect refuses the upload because the bundle version is not higher, and the package keeps build number 1. In an XcodeGen project, write CFBundleVersion straight into Info.plist after generating, then print the value from the finished package.', 'alt': 'Archive flags and project settings do not reach the packaged Info.plist; writing into the file does', 'cap': 'Where the number has to go.'}, 'tr': {'tldr': "App Store Connect, paket sürümü daha büyük olmadığı için yüklemeyi reddediyor ve paketin build numarası 1 kalıyor. XcodeGen projesinde üretimden sonra CFBundleVersion'ı doğrudan Info.plist'e yaz, sonra bitmiş paketten değeri yazdır.", 'alt': "Arşiv bayrakları ve proje ayarı paketlenen Info.plist'e ulaşmaz; dosyaya yazmak ulaşır", 'cap': 'Numaranın yazılması gereken yer.'}, 'es': {'tldr': 'App Store Connect rechaza la subida porque la versión del paquete no es mayor y el número de compilación se queda en 1. En un proyecto XcodeGen, escribe CFBundleVersion directamente en Info.plist tras generar y luego imprime el valor del paquete final.', 'alt': 'Las opciones de archivo y el ajuste del proyecto no llegan al Info.plist empaquetado; escribir en el archivo sí', 'cap': 'Dónde hay que poner el número.'}, 'pt': {'tldr': 'O App Store Connect recusa o envio porque a versão do pacote não é maior, e o número de build fica em 1. Num projeto XcodeGen, grave CFBundleVersion direto no Info.plist depois de gerar e imprima o valor do pacote final.', 'alt': 'Opções de arquivo e ajuste do projeto não chegam ao Info.plist empacotado; gravar no arquivo chega', 'cap': 'Onde o número precisa estar.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 6, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[0]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[3].get('code'); _s[3]['code'] = '/usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NO}" iosApp/Info.plist\n/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" iosApp/Info.plist'
+POST['updated'] = '2026-12-22'

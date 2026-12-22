@@ -114,3 +114,12 @@ POST = {"tags": ["devlog", "ios"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'Install the Apple Devices app, open it once with the iPhone unlocked and trusted, then use pymobiledevice3 through the py launcher. If it cannot connect to usbmux, the Apple USB driver is not running yet. Tested on an iPhone 7 with iOS 15.8; newer iOS versions may need extra steps.', 'alt': 'Four steps from installing the Apple driver to taking a screenshot and reading the log', 'cap': 'The order that worked on Windows.'}, 'tr': {'tldr': "Apple Devices uygulamasını kur, iPhone kilidi açık ve güvenilirken bir kez aç, sonra pymobiledevice3'ü py başlatıcısıyla çalıştır. usbmux'a bağlanamıyorsa Apple USB sürücüsü henüz çalışmıyordur. iOS 15.8'li bir iPhone 7'de denendi; yeni iOS sürümlerinde ek adım gerekebilir.", 'alt': 'Apple sürücüsünü kurmaktan ekran görüntüsü ve günlük okumaya dört adım', 'cap': "Windows'ta işe yarayan sıra."}, 'es': {'tldr': 'Instala la app Apple Devices, ábrela una vez con el iPhone desbloqueado y de confianza y usa pymobiledevice3 con el lanzador py. Si no puede conectar con usbmux, el controlador USB de Apple aún no está activo. Probado en un iPhone 7 con iOS 15.8; versiones más nuevas pueden pedir más pasos.', 'alt': 'Cuatro pasos desde instalar el controlador de Apple hasta capturar pantalla y leer el registro', 'cap': 'El orden que funcionó en Windows.'}, 'pt': {'tldr': 'Instale o app Apple Devices, abra uma vez com o iPhone desbloqueado e confiável e use o pymobiledevice3 pelo lançador py. Se não conectar ao usbmux, o driver USB da Apple ainda não está ativo. Testado num iPhone 7 com iOS 15.8; versões mais novas podem exigir passos extras.', 'alt': 'Quatro passos da instalação do driver da Apple à captura de tela e leitura do log', 'cap': 'A ordem que funcionou no Windows.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[3].get('code'); _s[3]['code'] = 'py -3 -m pip install pymobiledevice3\npy -3 -m pymobiledevice3 usbmux list\npy -3 -m pymobiledevice3 mounter auto-mount\npy -3 -m pymobiledevice3 developer dvt launch <bundle-id>\npy -3 -m pymobiledevice3 developer screenshot shot.png\npy -3 -m pymobiledevice3 syslog live'
+POST['updated'] = '2026-12-22'

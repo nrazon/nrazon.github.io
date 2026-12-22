@@ -130,3 +130,12 @@ POST = {"tags": ["devlog", "ios"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'A generic apps.apple.com/app/id<ID> link sends visitors to their own storefront, so an app sold in one country shows 404 elsewhere. Use the country form (apps.apple.com/tr/app/id<ID>) and check availability with the lookup endpoint. Old screenshot sets under other device sizes can also stay on the page.', 'alt': 'A generic store link reaches a storefront without the app and returns 404, while a country link works', 'cap': 'Why the same link worked for me and failed for others.'}, 'tr': {'tldr': 'Genel apps.apple.com/app/id<ID> bağlantısı ziyaretçiyi kendi mağaza bölgesine yollar; tek ülkede satılan uygulama başka yerde 404 verir. Ülkeli biçimi kullan (apps.apple.com/tr/app/id<ID>) ve erişimi lookup adresiyle denetle. Diğer cihaz boyutlarındaki eski ekran görüntüsü setleri de sayfada kalabilir.', 'alt': 'Genel mağaza bağlantısı uygulamanın olmadığı bölgeye gidip 404 verirken ülkeli bağlantı çalışır', 'cap': 'Aynı bağlantı bende çalışıp başkalarında neden çalışmadı.'}, 'es': {'tldr': 'El enlace genérico apps.apple.com/app/id<ID> lleva a cada visitante a la tienda de su región, así que una app de un solo país da 404 en otros. Usa la forma con país (apps.apple.com/tr/app/id<ID>) y comprueba la disponibilidad con la API lookup. Las capturas antiguas de otros tamaños también pueden seguir en la página.', 'alt': 'Un enlace genérico llega a una tienda sin la app y da 404, mientras el enlace con país funciona', 'cap': 'Por qué el mismo enlace funcionaba para mí y fallaba a otros.'}, 'pt': {'tldr': 'O link genérico apps.apple.com/app/id<ID> leva cada visitante à loja da própria região, então um app de um só país dá 404 nos outros. Use a forma com país (apps.apple.com/tr/app/id<ID>) e confira a disponibilidade pela API lookup. Capturas antigas de outros tamanhos também podem continuar na página.', 'alt': 'Um link genérico chega a uma loja sem o app e dá 404, enquanto o link com país funciona', 'cap': 'Por que o mesmo link funcionava para mim e falhava para outros.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[2].get('code'); _s[2]['code'] = 'https://itunes.apple.com/lookup?id=<ID>&country=tr\n# resultCount 1: listed   0: not listed'
+POST['updated'] = '2026-12-22'

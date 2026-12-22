@@ -102,3 +102,12 @@ POST = {"tags": ["devlog", "android", "compose"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'With AGP 9 the Kotlin Multiplatform plugin and com.android.application cannot share a module. Move shared code to a library module that uses the Android library plugin for multiplatform, then switch on the host test and Android resources, or tests and strings quietly go missing.', 'alt': 'Before and after module layout for Kotlin Multiplatform with AGP 9', 'cap': 'The module split that AGP 9 asks for.'}, 'tr': {'tldr': "AGP 9'da Kotlin Multiplatform eklentisi ile com.android.application aynı modülde kullanılamıyor. Ortak kodu çok platformlu Android kitaplık eklentisini kullanan ayrı bir modüle taşı, sonra host testini ve Android kaynaklarını aç; yoksa testler ve metinler sessizce kaybolur.", 'alt': 'AGP 9 ile Kotlin Multiplatform için önceki ve sonraki modül düzeni', 'cap': "AGP 9'un istediği modül ayrımı."}, 'es': {'tldr': 'Con AGP 9, el plugin de Kotlin Multiplatform y com.android.application no pueden compartir módulo. Mueve el código compartido a un módulo de biblioteca con el plugin de biblioteca Android para multiplataforma y activa la prueba en host y los recursos de Android; si no, faltan pruebas y textos sin avisar.', 'alt': 'Estructura de módulos antes y después para Kotlin Multiplatform con AGP 9', 'cap': 'La separación de módulos que pide AGP 9.'}, 'pt': {'tldr': 'No AGP 9, o plugin do Kotlin Multiplatform e o com.android.application não podem dividir o mesmo módulo. Leve o código compartilhado para um módulo de biblioteca com o plugin de biblioteca Android para multiplataforma e ative o teste no host e os recursos Android; senão testes e textos somem sem aviso.', 'alt': 'Estrutura de módulos antes e depois para Kotlin Multiplatform com AGP 9', 'cap': 'A separação de módulos que o AGP 9 pede.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 8, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[0]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    assert not _s[0].get('code'); _s[0]['code'] = '# libs.versions.toml\nandroid-kmp-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }\n\n// shared/build.gradle.kts\nkotlin {\n    androidLibrary {\n        androidResources { enable = true }\n        withHostTest { isIncludeAndroidResources = true }\n    }\n}'
+POST['updated'] = '2026-12-22'

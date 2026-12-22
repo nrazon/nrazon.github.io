@@ -122,3 +122,12 @@ POST = {"tags": ["devlog", "ios"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'In my case this was not a bug report. Apple asked for information: put the requested answers in App Review Information > Notes, attach a screen recording from a real device that starts with launching the app, reply if the message asks for it, and resubmit.', 'alt': 'Steps from the rejection message to resubmission', 'cap': 'What I did for each of the three apps.'}, 'tr': {'tldr': 'Benim durumumda bu bir hata bildirimi değildi. Apple bilgi istedi: istenen yanıtları App Review Information > Notes alanına yaz, uygulamayı açarak başlayan gerçek cihaz ekran kaydını ekle, mesaj istiyorsa yanıt ver ve yeniden gönder.', 'alt': 'Reddetme mesajından yeniden göndermeye adımlar', 'cap': 'Üç uygulamanın her biri için yaptığım.'}, 'es': {'tldr': 'En mi caso no fue un informe de errores. Apple pidió información: escribe las respuestas en App Review Information > Notes, adjunta una grabación de pantalla de un dispositivo real que empiece abriendo la app, responde si el mensaje lo pide y vuelve a enviar.', 'alt': 'Pasos desde el mensaje de rechazo hasta el reenvío', 'cap': 'Lo que hice con cada una de las tres apps.'}, 'pt': {'tldr': 'No meu caso não era um relatório de erro. A Apple pediu informações: escreva as respostas em App Review Information > Notes, anexe uma gravação de tela de um aparelho real que comece abrindo o app, responda se a mensagem pedir e reenvie.', 'alt': 'Passos da mensagem de rejeição ao reenvio', 'cap': 'O que fiz em cada um dos três apps.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = 'Guideline 2.1 - Information Needed - New App Submission'
+POST['updated'] = '2026-12-22'

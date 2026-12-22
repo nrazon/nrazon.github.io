@@ -82,3 +82,13 @@ POST = {"tags": ["devlog", "ios"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'Automatic cloud signing creates a new certificate on every build until you hit the limit and get a missing private key error; signing only at export ends in 90035 Invalid Signature. Keep one distribution private key as a CI secret and fetch the matching certificate and profile each time.', 'alt': 'Two failing signing approaches and the working one with a stored distribution key', 'cap': 'Two dead ends and the setup that stayed.'}, 'tr': {'tldr': 'Otomatik bulut imzalama her derlemede yeni sertifika üretir; sınıra gelince özel anahtar eksik hatası alırsın. Yalnız dışa aktarırken imzalamak ise 90035 Invalid Signature ile biter. Tek dağıtım özel anahtarını CI gizli değişkeni olarak sakla ve her seferinde eşleşen sertifika ile profili çek.', 'alt': 'Başarısız iki imzalama yolu ve saklanan dağıtım anahtarıyla çalışan yol', 'cap': 'İki çıkmaz ve kalıcı kurulum.'}, 'es': {'tldr': 'La firma automática en la nube crea un certificado nuevo en cada compilación hasta agotar el límite y aparecer el error de clave privada ausente; firmar solo al exportar acaba en 90035 Invalid Signature. Guarda una clave privada de distribución como secreto de CI y descarga cada vez el certificado y el perfil que le corresponden.', 'alt': 'Dos formas de firmar que fallan y la que funciona con una clave guardada', 'cap': 'Dos callejones sin salida y la solución que quedó.'}, 'pt': {'tldr': 'A assinatura automática na nuvem cria um certificado novo a cada build até estourar o limite e surgir o erro de chave privada ausente; assinar só na exportação termina em 90035 Invalid Signature. Guarde uma chave privada de distribuição como segredo do CI e baixe toda vez o certificado e o perfil correspondentes.', 'alt': 'Duas formas de assinar que falham e a que funciona com uma chave guardada', 'cap': 'Dois becos sem saída e o que ficou.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 6, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[0]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = '90035 Invalid Signature'
+    assert not _s[2].get('code'); _s[2]['code'] = 'app-store-connect fetch-signing-files "<bundle-id>" --type IOS_APP_STORE --create\nkeychain add-certificates\nxcode-project use-profiles'
+POST['updated'] = '2026-12-22'
