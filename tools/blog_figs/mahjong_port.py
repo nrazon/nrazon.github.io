@@ -158,7 +158,7 @@ def solve(geo, faces, limit):
         if mask in dead: return False
         by = {}
         for i in occ.freelist(): by.setdefault(cls(faces[i]), []).append(i)
-        moves = [(a, b) for v in by.values() for x, a in enumerate(v) for b in v[x + 1:]]
+        moves = sorted((a, b) for v in by.values() for x, a in enumerate(v) for b in v[x + 1:])  # Kotlin: serbest liste sirasi
         sc = []
         for a, b in moves:
             occ.flip(a, -1); occ.flip(b, -1); sc.append((len(occ.freelist()), a, b)); occ.flip(b, 1); occ.flip(a, 1)
