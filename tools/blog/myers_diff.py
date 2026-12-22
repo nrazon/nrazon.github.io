@@ -104,3 +104,42 @@ POST["pt"]["sections"][-1:-1] = [
     {"h": "Por que inteiros e cortes ajudam", "p": ["Comparar duas strings custa proporcionalmente ao tamanho, e o algoritmo compara as mesmas linhas muitas vezes enquanto explora caminhos. Dar um número a cada linha distinta reduz cada comparação a um único teste entre inteiros.", "Cortar as partes comuns conta no caso usual. A maioria das edições mexe numa parte pequena, então depois de tirar começo e fim o algoritmo só vê a região que difere. Um arquivo grande com duas mudanças distantes é o caso mais difícil, e ainda assim é rápido porque há poucas edições."]},
     {"h": "Entre o mais curto e o mais legível", "p": ["A menor lista de edições não é única. Quando uma linha se repete, como uma chave de fechamento, há várias listas do mesmo tamanho e algumas parecem estranhas. Meu motor não tenta escolher a mais bonita. Ele garante o tamanho e mantém o comportamento previsível.", "A legibilidade vem por cima: emparelhar em linhas alteradas, destacar as palavras diferentes e recolher o que não mudou. Manter isso em passos separados também simplifica os testes, porque o núcleo é julgado por um único número."]},
 ]
+
+_M = {
+    "en": dict(tldr="A line diff finds the fewest deletions and insertions between two texts. Myers walks a grid to find them; cutting the shared start and end, mapping lines to numbers and testing against a slow exact method keep my version short and trustworthy.",
+               fig=dict(img="grid.{lang}.webp", alt="Edit grid for four lines against four lines: the path goes diagonally for equal lines, right to delete banana and down to insert fig, two edits in total", cap="The engine's path for two short texts."),
+               fig2=dict(img="blank-line.{lang}.webp", alt="An empty line added at the top is the only line marked; alpha, beta and gamma stay unchanged", cap="The promise that started the project."),
+               head=["Option", "Left", "Right", "Result"], cap="Behaviour checked by the engine's tests. Spaces are shown as ␣.", same="Same", diff="Different",
+               box="Judge a fast algorithm with a slow, obviously correct one: my random test compares the unchanged line count with a plain longest common subsequence table.",
+               faq=[["What happens with two texts that are completely different?", "Above 3,000 edits the engine stops searching, reports the middle part as removed and added, and the page says the result is approximate."]]),
+    "tr": dict(tldr="Satır diff'i iki metin arasındaki en az silme ve eklemeyi bulur. Myers bunları bir ızgarada yürüyerek bulur; ortak baş ve sonu kırpmak, satırları sayıya çevirmek ve yavaş ama kesin bir yöntemle sınamak sürümümü kısa ve güvenilir tutar.",
+               fig=dict(img="grid.{lang}.webp", alt="Dört satıra karşı dört satırlık düzenleme ızgarası: yol eşit satırlarda çapraz gider, banana'yı silmek için sağa, fig'i eklemek için aşağı iner; toplam iki düzenleme", cap="İki kısa metin için motorun izlediği yol."),
+               fig2=dict(img="blank-line.{lang}.webp", alt="En başa eklenen boş satır tek işaretli satırdır; alpha, beta ve gamma değişmez", cap="Projeyi başlatan söz."),
+               head=["Seçenek", "Sol", "Sağ", "Sonuç"], cap="Davranış motorun testleriyle denetlenmiştir. Boşluklar ␣ ile gösterilir.", same="Aynı", diff="Farklı",
+               box="Hızlı bir algoritmayı yavaş ama apaçık doğru olanla yargıla: rastgele testim değişmeyen satır sayısını düz bir en uzun ortak alt dizi tablosuyla karşılaştırıyor.",
+               faq=[["İki metin tamamen farklıysa ne olur?", "3.000 düzenlemenin üstünde motor aramayı bırakır, orta bölümü silinmiş ve eklenmiş diye bildirir; sayfa sonucun yaklaşık olduğunu yazar."]]),
+    "es": dict(tldr="Un diff de líneas busca el menor número de borrados e inserciones entre dos textos. Myers los encuentra recorriendo una cuadrícula; recortar el principio y el final comunes, convertir líneas en números y probar contra un método lento pero exacto mantienen mi versión corta y fiable.",
+               fig=dict(img="grid.{lang}.webp", alt="Cuadrícula de edición de cuatro líneas contra cuatro: el camino va en diagonal en las líneas iguales, a la derecha para borrar banana y hacia abajo para insertar fig, dos cambios en total", cap="El camino del motor para dos textos cortos."),
+               fig2=dict(img="blank-line.{lang}.webp", alt="La línea vacía añadida arriba es la única marcada; alpha, beta y gamma no cambian", cap="La promesa que inició el proyecto."),
+               head=["Opción", "Izquierda", "Derecha", "Resultado"], cap="Comportamiento comprobado por las pruebas del motor. Los espacios se muestran como ␣.", same="Igual", diff="Distinto",
+               box="Juzga un algoritmo rápido con uno lento y evidentemente correcto: mi prueba aleatoria compara las líneas sin cambios con una tabla de la subsecuencia común más larga.",
+               faq=[["¿Qué pasa si dos textos son completamente distintos?", "Por encima de 3.000 cambios el motor deja de buscar, informa la parte central como borrada y añadida y la página avisa de que el resultado es aproximado."]]),
+    "pt": dict(tldr="Um diff de linhas encontra o menor número de remoções e inserções entre dois textos. Myers os acha percorrendo uma grade; cortar o começo e o fim comuns, transformar linhas em números e testar contra um método lento mas exato mantêm minha versão curta e confiável.",
+               fig=dict(img="grid.{lang}.webp", alt="Grade de edição de quatro linhas contra quatro: o caminho segue na diagonal nas linhas iguais, vai à direita para apagar banana e para baixo para inserir fig, duas edições no total", cap="O caminho do motor para dois textos curtos."),
+               fig2=dict(img="blank-line.{lang}.webp", alt="A linha vazia adicionada no topo é a única marcada; alpha, beta e gamma não mudam", cap="A promessa que começou o projeto."),
+               head=["Opção", "Esquerda", "Direita", "Resultado"], cap="Comportamento verificado pelos testes do motor. Espaços aparecem como ␣.", same="Igual", diff="Diferente",
+               box="Julgue um algoritmo rápido com um lento e obviamente correto: meu teste aleatório compara as linhas sem mudança com uma tabela simples de maior subsequência comum.",
+               faq=[["O que acontece com dois textos completamente diferentes?", "Acima de 3.000 edições o motor para de procurar, informa a parte do meio como apagada e adicionada, e a página avisa que o resultado é aproximado."]]),
+}
+for _l, _d in _M.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[0]["fig"] = _d["fig"]
+    _n = {"en": "None", "tr": "Yok", "es": "Ninguna", "pt": "Nenhuma"}[_l]
+    _o = {"en": ("Trim", "Collapse whitespace", "Ignore case"), "tr": ("Kırpma", "Boşlukları sadeleştirme", "Büyük küçük harfi yoksayma"), "es": ("Recortar", "Juntar espacios", "Ignorar mayúsculas"), "pt": ("Aparar", "Juntar espaços", "Ignorar maiúsculas")}[_l]
+    _s[1]["table"] = dict(head=_d["head"], rows=[[_o[0], "␣␣a␣␣b␣", "a␣␣b", _d["same"]], [_o[0], "a␣␣b", "a␣b", _d["diff"]], [_o[1], "a␣␣b", "a␣b", _d["same"]], [_n, "Hello", "hello", _d["diff"]], [_o[2], "Hello", "hello", _d["same"]]], cap=_d["cap"], rowhead=True)
+    _s[2]["fig2"] = _d["fig2"]
+    _s[4]["box"] = _d["box"]
+    _c["faq"] = list(_c["faq"]) + _d["faq"]
+POST["updated"] = "2026-12-22"
