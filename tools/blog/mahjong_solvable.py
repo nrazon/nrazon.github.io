@@ -99,3 +99,46 @@ POST = {
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K7): ozet, geriye kurma semasi, zorluk olcumu, rastgele dagitim tablosu, oyun ekrani, +1 SSS.
+# Sayilar tools/blog_figs/mahjong_port.py ile (Dealer/Solver'in Python tasimasi) olculdu.
+_D = {
+    "en": dict(tldr="Tilelings plays the game on empty positions first and hands out the pictures along that move list, so every deal starts with a known solution. Measured over 265 deals per level, Easy offers 14.6 matching pairs per move on average and Hard 9.9.",
+        build=("A row of six positions: pairs are taken from the ends in three steps, then each step gets one picture; a random deal of the same pictures has no move", "Building backward on six positions."),
+        lv=("Bar chart of matching pairs per move: Easy 14.6, Normal 13.2, Hard 9.9", "What the difficulty setting changes."),
+        shot=("Mahjong Solitaire board in Tilelings with 52 pairs, hint, shuffle and undo buttons", "A classic-style board in the game."),
+        head=["Layout (tiles)", "Solved", "Proven dead", "No answer"], rows=[["Köprü (60)", "78", "12", "10"], ["Merdiven (66)", "73", "0", "27"], ["Kelebek (88)", "55", "0", "45"], ["Kabuk (124)", "20", "0", "80"]],
+        cap="100 purely random deals on each layout, checked with a Python port of the game's solver, limited to 20,000 positions. \"No answer\" means the limit was reached: testing a random deal afterwards gets expensive quickly.",
+        faq=[["How many layouts are there?", "The current layout file holds 53 layouts, from 60 to 140 tiles."]]),
+    "tr": dict(tldr="Tilelings önce boş konumlarda oyunu oynar, resimleri o hamle listesine göre dağıtır; böylece her dağıtım bilinen bir çözümle başlar. Düzey başına 265 dağıtımda ölçülen ortalama: Kolay'da hamle başına 14,6, Zor'da 9,9 eşleşebilen çift.",
+        build=("Altı konumluk bir sıra: çiftler üç adımda uçlardan alınır, sonra her adıma bir resim verilir; aynı resimlerle rastgele dağıtımda hamle yoktur", "Altı konumda geriye kurma."),
+        lv=("Hamle başına eşleşebilen çift sütunları: Kolay 14,6, Normal 13,2, Zor 9,9", "Zorluk ayarının değiştirdiği şey."),
+        shot=("Tilelings'te 52 çiftlik Mahjong Solitaire tahtası; ipucu, karıştır ve geri al düğmeleri", "Oyundan klasik görünümlü bir tahta."),
+        head=["Yerleşim (taş)", "Çözüldü", "Çıkmaz kanıtlandı", "Cevap yok"], rows=[["Köprü (60)", "78", "12", "10"], ["Merdiven (66)", "73", "0", "27"], ["Kelebek (88)", "55", "0", "45"], ["Kabuk (124)", "20", "0", "80"]],
+        cap="Her yerleşimde 100 tamamen rastgele dağıtım, oyunun çözücüsünün Python taşımasıyla, 20.000 konum sınırıyla sınandı. \"Cevap yok\" sınıra takıldı demek: rastgele dağıtımı sonradan sınamak hızla pahalılaşıyor.",
+        faq=[["Kaç yerleşim var?", "Güncel yerleşim dosyasında 60 ile 140 taş arasında 53 yerleşim bulunuyor."]]),
+    "es": dict(tldr="Tilelings juega primero sobre posiciones vacías y reparte los dibujos siguiendo esa lista de jugadas, así cada reparto empieza con una solución conocida. En 265 repartos por nivel, la media es de 14,6 parejas disponibles por jugada en Fácil y 9,9 en Difícil.",
+        build=("Fila de seis posiciones: las parejas salen de los extremos en tres pasos y cada paso recibe un dibujo; un reparto al azar de los mismos dibujos no tiene jugadas", "Construir hacia atrás con seis posiciones."),
+        lv=("Barras de parejas disponibles por jugada: Fácil 14,6, Normal 13,2, Difícil 9,9", "Lo que cambia el nivel de dificultad."),
+        shot=("Tablero de Mahjong Solitaire en Tilelings con 52 parejas y botones de pista, mezclar y deshacer", "Un tablero de estilo clásico en el juego."),
+        head=["Diseño (fichas)", "Resueltos", "Sin salida probada", "Sin respuesta"], rows=[["Köprü (60)", "78", "12", "10"], ["Merdiven (66)", "73", "0", "27"], ["Kelebek (88)", "55", "0", "45"], ["Kabuk (124)", "20", "0", "80"]],
+        cap="100 repartos totalmente al azar por diseño, comprobados con una versión en Python del solucionador del juego, limitado a 20.000 posiciones. \"Sin respuesta\" significa que se alcanzó el límite: comprobar después un reparto al azar se encarece pronto.",
+        faq=[["¿Cuántos diseños hay?", "El archivo actual contiene 53 diseños, de 60 a 140 fichas."]]),
+    "pt": dict(tldr="O Tilelings joga primeiro sobre posições vazias e distribui as figuras seguindo essa lista de jogadas, então toda distribuição começa com uma solução conhecida. Em 265 distribuições por nível, a média é de 14,6 pares disponíveis por jogada no Fácil e 9,9 no Difícil.",
+        build=("Uma fila de seis posições: os pares saem das pontas em três passos e cada passo recebe uma figura; uma distribuição aleatória das mesmas figuras não tem jogada", "Construindo de trás para a frente com seis posições."),
+        lv=("Barras de pares disponíveis por jogada: Fácil 14,6, Normal 13,2, Difícil 9,9", "O que o nível de dificuldade muda."),
+        shot=("Tabuleiro de Mahjong Solitaire no Tilelings com 52 pares e botões de dica, embaralhar e desfazer", "Um tabuleiro de estilo clássico no jogo."),
+        head=["Layout (peças)", "Resolvidas", "Sem saída comprovada", "Sem resposta"], rows=[["Köprü (60)", "78", "12", "10"], ["Merdiven (66)", "73", "0", "27"], ["Kelebek (88)", "55", "0", "45"], ["Kabuk (124)", "20", "0", "80"]],
+        cap="100 distribuições totalmente aleatórias por layout, testadas com uma versão em Python do solucionador do jogo, limitado a 20.000 posições. \"Sem resposta\" quer dizer que o limite foi atingido: testar depois uma distribuição aleatória fica caro rapidamente.",
+        faq=[["Quantos layouts existem?", "O arquivo atual tem 53 layouts, de 60 a 140 peças."]]),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 10, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+    _s[3]["fig"] = {"img": "build.{lang}.webp", "alt": _d["build"][0], "cap": _d["build"][1]}
+    _s[5]["fig"] = {"img": "levels.{lang}.webp", "alt": _d["lv"][0], "cap": _d["lv"][1]}
+    _s[7]["fig"] = {"img": "classic.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"

@@ -176,3 +176,37 @@ POST = {
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K5): ozet, dongu semasi, Nudgelings egri grafigi, oyun tablosu, oyun ekrani.
+# Grafik ve sayilar tools/blog_figs/generated_levels.py (yayindaki paketlerden).
+_D = {
+    "en": dict(tldr="Generate a candidate, let a solver play it, measure it, change one small thing and keep the change only if it got harder. In Nudgelings the shortest sliding solution grows from 3 moves at level 1 to 43 at level 200.",
+        loop=("Four steps of the generator loop: generate, solve, measure, climb", "The loop behind a level pack."),
+        curve=("Line chart of shortest solution length over levels 1 to 200 for the sliding and push packs; both rise with a sawtooth shape", "The sawtooth is on purpose: an easier level follows a harder one."),
+        shot=("Nudgelings push level 12: a character, two gems to push onto two star targets on a small walled board", "A level from the push pack."),
+        head=["Game", "Levels", "How they are made and checked"], rows=[["Beamies", "400", "Built backwards, then hill climbing; a solver measures the drags"], ["Grumblings", "300", "Picked from candidates by score; a test replays every stored solution"], ["Nudgelings", "200 + 200", "Exact search for sliding, reverse play for push; a test checks both packs"], ["Logiclings", "daily puzzles", "Solvers count solutions and rate the technique needed"]], cap="Four of our games and how their levels are checked."),
+    "tr": dict(tldr="Aday üret, çözücüye oynat, ölç, küçük bir şeyi değiştir ve yalnız zorlaştıysa tut. Nudgelings'te sürgülü modun en kısa çözümü 1. bölümde 3 hamleyken 200. bölümde 43 hamle.",
+        loop=("Üretim döngüsünün dört adımı: üret, çöz, ölç, tırman", "Bölüm paketinin arkasındaki döngü."),
+        curve=("Sürgülü ve itme paketlerinde 1-200 bölümlerin en kısa çözüm uzunluğu çizgi grafiği; ikisi de testere dişi biçiminde yükseliyor", "Testere dişi bilerek: zor bir bölümden sonra daha kolayı gelir."),
+        shot=("Nudgelings itme modu 12. bölüm: küçük duvarlı bir tahtada iki yıldız hedefe itilecek iki taş ve bir karakter", "İtme paketinden bir bölüm."),
+        head=["Oyun", "Bölüm", "Nasıl üretilip denetleniyor"], rows=[["Beamies", "400", "Geriye kurulur, sonra tepe tırmanışı; çözücü sürükleme sayısını ölçer"], ["Grumblings", "300", "Adaylar arasından puanla seçilir; bir test her saklı çözümü yeniden oynatır"], ["Nudgelings", "200 + 200", "Sürgülüde tam arama, itmede tersine oynama; bir test iki paketi de denetler"], ["Logiclings", "günlük bulmacalar", "Çözücüler çözümleri sayar ve gereken tekniği derecelendirir"]], cap="Dört oyunumuz ve bölümlerinin nasıl denetlendiği."),
+    "es": dict(tldr="Genera un candidato, deja que un solucionador lo juegue, mídelo, cambia algo pequeño y conserva el cambio solo si es más difícil. En Nudgelings la solución más corta del modo deslizante pasa de 3 jugadas en el nivel 1 a 43 en el nivel 200.",
+        loop=("Cuatro pasos del ciclo generador: generar, resolver, medir, escalar", "El ciclo detrás de un paquete de niveles."),
+        curve=("Gráfico de líneas de la solución más corta en los niveles 1 a 200 de los paquetes de deslizar y empujar; ambos suben en diente de sierra", "El diente de sierra es intencionado: tras un nivel difícil llega uno más fácil."),
+        shot=("Nivel 12 de empujar en Nudgelings: un personaje y dos gemas que llevar a dos estrellas en un tablero pequeño con muros", "Un nivel del paquete de empujar."),
+        head=["Juego", "Niveles", "Cómo se crean y comprueban"], rows=[["Beamies", "400", "Construidos hacia atrás y luego escalada; un solucionador mide los arrastres"], ["Grumblings", "300", "Elegidos entre candidatos por puntuación; una prueba reproduce cada solución guardada"], ["Nudgelings", "200 + 200", "Búsqueda exacta al deslizar, juego inverso al empujar; una prueba revisa ambos"], ["Logiclings", "rompecabezas diarios", "Los solucionadores cuentan soluciones y puntúan la técnica necesaria"]], cap="Cuatro de nuestros juegos y cómo se comprueban sus niveles."),
+    "pt": dict(tldr="Gere um candidato, deixe um solucionador jogá-lo, meça, mude uma coisa pequena e mantenha só se ficou mais difícil. Em Nudgelings a solução mais curta do modo de deslizar vai de 3 jogadas na fase 1 a 43 na fase 200.",
+        loop=("Quatro passos do ciclo gerador: gerar, resolver, medir, subir", "O ciclo por trás de um pacote de fases."),
+        curve=("Gráfico de linhas da solução mais curta nas fases 1 a 200 dos pacotes de deslizar e empurrar; os dois sobem em formato de dente de serra", "O dente de serra é proposital: depois de uma fase difícil vem uma mais fácil."),
+        shot=("Fase 12 do modo de empurrar em Nudgelings: um personagem e duas gemas para levar a duas estrelas num tabuleiro pequeno com muros", "Uma fase do pacote de empurrar."),
+        head=["Jogo", "Fases", "Como são feitas e conferidas"], rows=[["Beamies", "400", "Construídas de trás para a frente e depois subida de encosta; um solucionador mede os arrastes"], ["Grumblings", "300", "Escolhidas entre candidatas por pontuação; um teste repete cada solução guardada"], ["Nudgelings", "200 + 200", "Busca exata no deslizar, jogo ao contrário no empurrar; um teste confere os dois"], ["Logiclings", "quebra-cabeças diários", "Os solucionadores contam soluções e avaliam a técnica necessária"]], cap="Quatro dos nossos jogos e como as fases são conferidas."),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 7, len(_s)
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "loop.{lang}.webp", "alt": _d["loop"][0], "cap": _d["loop"][1]}
+    _s[1]["fig"] = {"img": "push.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[2]["fig"] = {"img": "curve.{lang}.webp", "alt": _d["curve"][0], "cap": _d["curve"][1]}
+    _s[5]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"
