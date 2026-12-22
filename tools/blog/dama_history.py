@@ -103,3 +103,31 @@ POST = {
         ],
     },
 }
+
+_DA = {
+    "en": dict(tldr="Draughts belongs to a family of jumping games. Alquerque is its best documented older relative (1283), while Turkish dama moves in straight lines and Brazilian draughts moves on diagonals.",
+               fig=dict(img="timeline.{lang}.webp", alt="Timeline: alquerque in Libro de los juegos 1283, a traditional 12th century French origin, a 1490s printed book, the 18th century 10x10 version and English draughts solved in 2007", cap="What is documented and what is tradition."),
+               fig2=dict(img="boards.{lang}.webp", alt="Starting positions: Turkish dama with 16 pieces each on the second and third rows using all squares, Brazilian draughts with 12 pieces each on dark squares", cap="The first difference you see."),
+               head=["", "Turkish dama", "Brazilian draughts"], rows=[["Pieces each", "16", "12"], ["Ordinary move", "Forward or sideways", "Diagonal"], ["Crowned piece", "Like a rook", "Flies on diagonals"], ["Captured pieces", "Removed at once", "Stay until the chain ends"]], cap="The rules side by side.",
+               ),
+    "tr": dict(tldr="Dama, taş atlayarak yenen bir oyun ailesidir. En iyi belgelenmiş eski akrabası alquerque'dir (1283); Türk daması düz çizgide, Brezilya daması çaprazda oynanır.",
+               fig=dict(img="timeline.{lang}.webp", alt="Zaman çizelgesi: 1283'te Libro de los juegos'ta alquerque, geleneksel 12. yüzyıl Fransız kökeni, 1490'ların basılı kitabı, 18. yüzyıl 10x10 sürümü ve 2007'de çözülen İngiliz daması", cap="Belgeli olan ve gelenek olan."),
+               fig2=dict(img="boards.{lang}.webp", alt="Başlangıç dizilişleri: Türk damasında her oyuncuda 16 taş ikinci ve üçüncü sırada ve tüm kareler kullanılır; Brezilya damasında koyu karelerde 12'şer taş", cap="İlk bakışta görülen fark."),
+               head=["", "Türk daması", "Brezilya daması"], rows=[["Oyuncu başına taş", "16", "12"], ["Sıradan hamle", "İleri ya da yana", "Çapraz"], ["Dama olan taş", "Kale gibi", "Çaprazda uçar"], ["Yenen taşlar", "Hemen kaldırılır", "Zincir bitene dek kalır"]], cap="Kurallar yan yana."),
+    "es": dict(tldr="Las damas son una familia de juegos en los que se captura saltando. El pariente antiguo mejor documentado es el alquerque (1283); la dama turca se mueve en línea recta y las damas brasileñas en diagonal.",
+               fig=dict(img="timeline.{lang}.webp", alt="Línea de tiempo: el alquerque en el Libro de los juegos de 1283, el origen francés tradicional del siglo XII, un libro impreso de la década de 1490, la versión 10x10 del siglo XVIII y las damas inglesas resueltas en 2007", cap="Lo documentado y lo que es tradición."),
+               fig2=dict(img="boards.{lang}.webp", alt="Posiciones iniciales: dama turca con 16 fichas por lado en las filas 2 y 3 usando todas las casillas, damas brasileñas con 12 fichas por lado en casillas oscuras", cap="La primera diferencia a la vista."),
+               head=["", "Dama turca", "Damas brasileñas"], rows=[["Fichas por lado", "16", "12"], ["Movimiento normal", "Adelante o lateral", "Diagonal"], ["Ficha coronada", "Como una torre", "Vuela en diagonal"], ["Fichas capturadas", "Se retiran al instante", "Quedan hasta acabar la cadena"]], cap="Las reglas lado a lado."),
+    "pt": dict(tldr="As damas são uma família de jogos em que se captura pulando. O parente antigo mais bem documentado é o alquerque (1283); a dama turca anda em linha reta e as damas brasileiras na diagonal.",
+               fig=dict(img="timeline.{lang}.webp", alt="Linha do tempo: o alquerque no Libro de los juegos de 1283, a origem francesa tradicional do século XII, um livro impresso dos anos 1490, a versão 10x10 do século XVIII e as damas inglesas resolvidas em 2007", cap="O documentado e o que é tradição."),
+               fig2=dict(img="boards.{lang}.webp", alt="Posições iniciais: dama turca com 16 peças cada nas fileiras 2 e 3 usando todas as casas, damas brasileiras com 12 peças cada em casas escuras", cap="A primeira diferença que se vê."),
+               head=["", "Dama turca", "Damas brasileiras"], rows=[["Peças por lado", "16", "12"], ["Movimento comum", "Frente ou lado", "Diagonal"], ["Peça coroada", "Como uma torre", "Voa na diagonal"], ["Peças capturadas", "Saem na hora", "Ficam até o fim da cadeia"]], cap="As regras lado a lado."),
+}
+for _l, _d in _DA.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[2]["fig"] = _d["fig"]
+    _s[4]["fig2"] = _d["fig2"]
+    _s[6]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"
