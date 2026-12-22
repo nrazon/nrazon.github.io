@@ -71,7 +71,8 @@ private fun retryConsent() {
 }
 
 // in the failure callback of requestConsentInfoUpdate:
-consentRetry = { gatherConsent(activity) }</code></pre>
+consentRetry = { gatherConsent(activity) }
+onConsentResolved()   // returns early: ads cannot be requested yet</code></pre>
     <h2 id="s5">Dónde se dispara el reintento</h2>
     <p>Llamo a retryConsent desde los puntos que ya se ejecutan cuando se quiere un anuncio: la función de precarga que invocan las pantallas, la que muestra un intersticial y la que muestra un anuncio con recompensa. Cada una empieza con una sola línea retryConsent, antes de buscar un anuncio cargado.</p>
     <p>Es más ligero que un oyente de conectividad. Un oyente añade otro ciclo de vida que gestionar, y la capa de anuncios ya recibe estímulos en los momentos adecuados. Si el usuario nunca llega a un momento de anuncio, no hay motivo para pedir el consentimiento antes. Cuando llega ese momento y existe un reintento guardado, se ejecuta una vez, y la app sigue adelante tenga éxito o no.</p>

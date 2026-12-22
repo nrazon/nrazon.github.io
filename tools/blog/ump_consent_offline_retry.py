@@ -103,5 +103,5 @@ for _l, _d in _W5.items():
     _c = POST[_l]; _s = _c['sections']; assert len(_s) == {'en': 8, 'tr': 10, 'es': 8, 'pt': 8}[_l], len(_s)
     _c['tldr'] = _d['tldr']
     _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
-    assert not _s[3].get('code'); _s[3]['code'] = 'private var consentRetry: (() -> Unit)? = null\n\nprivate fun retryConsent() {\n    val retry = consentRetry ?: return\n    consentRetry = null\n    if (!started.get()) retry()\n}\n\n// in the failure callback of requestConsentInfoUpdate:\nconsentRetry = { gatherConsent(activity) }'
+    assert not _s[3].get('code'); _s[3]['code'] = 'private var consentRetry: (() -> Unit)? = null\n\nprivate fun retryConsent() {\n    val retry = consentRetry ?: return\n    consentRetry = null\n    if (!started.get()) retry()\n}\n\n// in the failure callback of requestConsentInfoUpdate:\nconsentRetry = { gatherConsent(activity) }\nonConsentResolved()   // returns early: ads cannot be requested yet'
 POST['updated'] = '2026-12-22'

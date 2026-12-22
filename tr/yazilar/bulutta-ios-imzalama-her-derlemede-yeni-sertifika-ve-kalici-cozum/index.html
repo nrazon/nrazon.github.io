@@ -59,7 +59,13 @@
     <h2 id="s3">Kalıcı düzen: sakladığın tek dağıtım anahtarı</h2>
     <p>Çözüm, her derlemenin kendi kimliğini üretmesine izin vermemektir. Tek bir dağıtım sertifikası oluşturur, özel anahtarını bulut hizmetinin dışında güvenle saklar ve derlemeye her seferinde aynı anahtarı verirsin. Derleme API&#x27;den sertifikayı ve provizyon profilini ister; API de yeni bir tane üretmek yerine o anahtara ait mevcut sertifikayı döndürür.</p>
     <p>Bizim hattımızda özel anahtar, App Store Connect API anahtarı ve iki tanımlayıcısıyla birlikte, gizli bir değişken grubunda base64 olarak durur. Derleme sırasında dosyaya çözülür ve openssl ile denetlenir; böylece bozuk bir gizli değer uzun bir derlemenin sonunda değil, ilk dakikada anlaşılır.</p>
-    <pre class="code"><code>app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
+    <pre class="code"><code>echo &quot;$CERTIFICATE_KEY_B64&quot; | base64 -d &gt; keys/dist_key.pem
+openssl rsa -in keys/dist_key.pem -noout -check
+echo &quot;CERTIFICATE_PRIVATE_KEY=@file:$CM_BUILD_DIR/keys/dist_key.pem&quot; &gt;&gt; $CM_ENV
+
+# next steps
+keychain initialize
+app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
 keychain add-certificates
 xcode-project use-profiles</code></pre>
     <h2 id="s4">Adımlar, sırasıyla</h2>

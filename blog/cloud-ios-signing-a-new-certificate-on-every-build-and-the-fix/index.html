@@ -61,7 +61,13 @@
     <h2 id="s3">The stable setup: one distribution key you keep</h2>
     <p>The fix is to stop letting every build invent its own identity. You create one distribution certificate, keep its private key safe outside the cloud service, and give the build the same key every time. The build then asks the API for the certificate and the provisioning profile, and the API returns the same certificate it already has for that key instead of minting a new one.</p>
     <p>In our pipeline the private key is stored base64 encoded in a secret variable group, next to the App Store Connect API key and its two identifiers. During the build it is decoded to a file and checked with openssl, so a damaged secret fails in the first minute and not at the end of a long build.</p>
-    <pre class="code"><code>app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
+    <pre class="code"><code>echo &quot;$CERTIFICATE_KEY_B64&quot; | base64 -d &gt; keys/dist_key.pem
+openssl rsa -in keys/dist_key.pem -noout -check
+echo &quot;CERTIFICATE_PRIVATE_KEY=@file:$CM_BUILD_DIR/keys/dist_key.pem&quot; &gt;&gt; $CM_ENV
+
+# next steps
+keychain initialize
+app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
 keychain add-certificates
 xcode-project use-profiles</code></pre>
     <h2 id="s4">The steps, in order</h2>

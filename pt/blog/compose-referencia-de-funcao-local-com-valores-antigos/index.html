@@ -60,12 +60,6 @@
     <figure class="pic"><img src="/blog/img/compose-stale-function-reference/flow.pt.webp" width="1200" height="675" alt="Duas referências que capturam estados diferentes são consideradas iguais e a escrita é ignorada; uma lambda com chave é trocada" loading="lazy"><figcaption>Por que a segunda cena ignorava os toques.</figcaption></figure>
     <h2 id="s4">A correção</h2>
     <p>Troque a função local e a referência por uma lambda lembrada com a cena como chave:</p>
-    <pre class="code"><code>// stale: the new reference compares equal to the old one
-SpotImage(onTap = ::tap)
-
-// fixed: a lambda keyed by the scene
-val tap = remember(scene.id) { { x: Float, y: Float -&gt; /* ... */ } }
-SpotImage(onTap = tap)</code></pre>
     <ul><li>val tap = remember(scene.id) { { x: Float, y: Float -&gt; ... } }</li><li>Passe tap, não ::tap, para o componente filho.</li><li>Calcule dentro da lambda se a cena terminou, a partir da lista atual, em vez de capturar um booleano de fora.</li></ul>
     <p>Um id novo gera uma instância nova de lambda, que não é igual à anterior, e o rememberUpdatedState a substitui. O terceiro item pesa tanto quanto o primeiro: um sinalizador de concluído capturado é outra fotografia que pode envelhecer.</p>
     <h2 id="s5">Como perceber no seu código</h2>

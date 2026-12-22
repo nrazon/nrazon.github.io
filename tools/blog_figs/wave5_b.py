@@ -87,7 +87,7 @@ DATA = [
            ("info", "Link genérico", "apps.apple.com/app/id<ID> segue a região do visitante"), ("bad", "Outro país", "O app não existe nessa loja: 404"), ("fix", "Link com país", "apps.apple.com/tr/app/id<ID> abre a loja certa")),
   }),
  dict(module="ios_build_number", pid="ios-build-number-stuck-at-one", n=6, at=0,
-  code=(3, '/usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NO}" iosApp/Info.plist\n/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" iosApp/Info.plist'),
+  code=(4, '# write the number\n/usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NO}" iosApp/Info.plist\n\n# check the finished package before publishing\nunzip -p build/ios/ipa/iosApp.ipa \'Payload/*.app/Info.plist\' > ipa_info.plist\n/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" ipa_info.plist'),
   lang={
    "en": L("App Store Connect refuses the upload because the bundle version is not higher, and the package keeps build number 1. In an XcodeGen project, write CFBundleVersion straight into Info.plist after generating, then print the value from the finished package.",
            "Archive flags and project settings do not reach the packaged Info.plist; writing into the file does", "Where the number has to go.",
@@ -106,9 +106,9 @@ DATA = [
            "Grave no arquivo que é empacotado", "Build na nuvem de um projeto XcodeGen",
            ("bad", "Não funcionou", "Opções de arquivo e mudanças em CURRENT_PROJECT_VERSION"), ("why", "Motivo", "O Info.plist gerado manteve o próprio valor"), ("fix", "Correção", "PlistBuddy define CFBundleVersion depois do xcodegen"), ("info", "Prova", "Imprimir o valor do IPA final antes de enviar")),
   }),
- dict(module="codemagic_signing_certs", pid="cloud-signing-new-certificate-every-build", n=6, at=0,
+ dict(module="codemagic_signing_certs", pid="cloud-signing-new-certificate-every-build", n=6, at=0, arrows=False,
   error="90035 Invalid Signature",
-  code=(2, 'app-store-connect fetch-signing-files "<bundle-id>" --type IOS_APP_STORE --create\nkeychain add-certificates\nxcode-project use-profiles'),
+  code=(2, 'echo "$CERTIFICATE_KEY_B64" | base64 -d > keys/dist_key.pem\nopenssl rsa -in keys/dist_key.pem -noout -check\necho "CERTIFICATE_PRIVATE_KEY=@file:$CM_BUILD_DIR/keys/dist_key.pem" >> $CM_ENV\n\n# next steps\nkeychain initialize\napp-store-connect fetch-signing-files "<bundle-id>" --type IOS_APP_STORE --create\nkeychain add-certificates\nxcode-project use-profiles'),
   lang={
    "en": L("Automatic cloud signing creates a new certificate on every build until you hit the limit and get a missing private key error; signing only at export ends in 90035 Invalid Signature. Keep one distribution private key as a CI secret and fetch the matching certificate and profile each time.",
            "Two failing signing approaches and the working one with a stored distribution key", "Two dead ends and the setup that stayed.",

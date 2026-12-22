@@ -64,7 +64,11 @@
     <h2 id="s4">The test that closes the gap</h2>
     <p>The fix for the string was trivial: remove the second entry. The useful change is a unit test that builds the map on every run, whatever the machine&#x27;s language is. It reads Dict.map, asserts that it is not empty and that every entry has exactly three translations.</p>
     <p>Touching the map is enough to run the duplicate check, so the test fails with the name of the repeated key. It takes a fraction of a second and needs no emulator. I add the same test to new games.</p>
-    <pre class="code"><code>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</code></pre>
+    <pre class="code"><code>@Test
+fun dictBuildsWithoutDuplicates() {
+    assertTrue(Dict.map.isNotEmpty())
+    for ((k, v) in Dict.map) assertEquals(&quot;translation count: $k&quot;, 3, v.size)
+}</code></pre>
     <h2 id="s5">Checking the other languages by hand</h2>
     <p>A unit test covers the table, not the screens. To look at the screens I change the language of one app without changing the whole device, on Android 13 or newer:</p>
     <ul><li>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</li><li>Restart the app and walk through the menus.</li><li>Repeat with es and pt.</li></ul>

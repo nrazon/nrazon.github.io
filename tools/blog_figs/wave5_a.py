@@ -74,7 +74,7 @@ DATA = [
   }),
  dict(module="dict_duplicate_key", pid="duplicate-dictionary-key-crash-turkish-phones", n=9, at=1,
   error="java.lang.IllegalStateException: Dict: yinelenen anahtar <key>",
-  code=(3, "adb shell cmd locale set-app-locales <package> --locales tr"),
+  code=(3, '@Test\nfun dictBuildsWithoutDuplicates() {\n    assertTrue(Dict.map.isNotEmpty())\n    for ((k, v) in Dict.map) assertEquals("translation count: $k", 3, v.size)\n}'),
   lang={
    "en": L("A duplicate key in a translation map that is built lazily only fails on translated languages. Fix: remove the duplicate and add a unit test that touches the map on every run. The message below is from my own check; “yinelenen anahtar” is Turkish for duplicate key.",
            "English skips the translation map while other languages build it and hit the duplicate key; a unit test builds it every time", "Why the English phone never saw the crash.",

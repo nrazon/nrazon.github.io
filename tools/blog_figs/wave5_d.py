@@ -6,7 +6,6 @@ from wave5_a import L
 
 DATA = [
  dict(module="compose_function_ref", pid="compose-stale-function-reference", n=9, at=2,
-  code=(3, "// stale: the new reference compares equal to the old one\nSpotImage(onTap = ::tap)\n\n// fixed: a lambda keyed by the scene\nval tap = remember(scene.id) { { x: Float, y: Float -> /* ... */ } }\nSpotImage(onTap = tap)"),
   lang={
    "en": L("A reference to a local composable function (::tap) compares equal to the previous one even when it captured different state, so rememberUpdatedState keeps the old handler. Pass a lambda remembered with the right key instead.",
            "Two references that capture different state compare equal, so the updated state write is ignored; a keyed lambda is replaced", "Why the second scene ignored taps.",
@@ -44,8 +43,7 @@ DATA = [
            "Pegar o fechamento que não chega", "Um evento por etapa e uma verificação ao retomar",
            ("info", "Callbacks", "loaded, shown, impression, clicked, dismissed, erro"), ("why", "Lembrar", "Ao exibir, guardar formato, adaptador e horário"), ("bad", "Ao retomar", "Nossa atividade volta com o anúncio ainda aberto"), ("fix", "Evento", "Registrar como travado e cruzar formato por etapa")),
   }),
- dict(module="edge_to_edge_clipped_ui", pid="edge-to-edge-three-button-navigation-clipped-ui", n=7, at=2,
-  code=(2, "// wrong: the last row scrolls under the bar\nModifier.weight(1f).verticalScroll(state).navigationBarsPadding()\n\n// right\nModifier.weight(1f).navigationBarsPadding().verticalScroll(state)"),
+ dict(module="edge_to_edge_clipped_ui", pid="edge-to-edge-three-button-navigation-clipped-ui", n=7, at=2, arrows=False,
   lang={
    "en": L("Content under the 3-button bar or a cut bottom line: apps targeting SDK 35 draw edge to edge, and at targetSdk 36 on Android 16 you cannot opt out. Put navigationBarsPadding() before verticalScroll, do not depend on a banner for bottom space, and test with three buttons.",
            "Three clipped-UI causes: bottom space owned by an ad, wrong modifier order and a weight squeezed to zero", "Three bugs, three fixes.",

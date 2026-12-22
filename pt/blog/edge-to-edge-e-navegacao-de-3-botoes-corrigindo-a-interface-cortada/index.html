@@ -61,11 +61,6 @@
     <p>Depois testei cada tela com anúncios ligados e desligados. A regra é simples: se um espaço está preso a um elemento que pode estar ausente, leve-o para o contêiner dele. Esse bug exige um estado específico, a ausência de anúncio, então só aparece se você testar esse estado de propósito.</p>
     <h2 id="s3">Bug 2: o espaço no lugar errado</h2>
     <p>No Pentolings, o conteúdo de ajustes e estatísticas passava por baixo dos botões de navegação. A nota que guardo sobre isso diz que o problema voltou depois de eu o corrigir em outros jogos. A causa era a ordem dos modificadores em uma coluna com rolagem.</p>
-    <pre class="code"><code>// wrong: the last row scrolls under the bar
-Modifier.weight(1f).verticalScroll(state).navigationBarsPadding()
-
-// right
-Modifier.weight(1f).navigationBarsPadding().verticalScroll(state)</code></pre>
     <figure class="pic"><img src="/blog/img/edge-to-edge-three-button-navigation-clipped-ui/flow.pt.webp" width="1200" height="675" alt="Três causas de corte: espaço inferior dependente de anúncio, ordem dos modificadores e um weight espremido a zero" loading="lazy"><figcaption>Três erros, três correções.</figcaption></figure>
     <ul><li>Errado: Modifier.weight(1f).verticalScroll(state).navigationBarsPadding()</li><li>Certo: Modifier.weight(1f).navigationBarsPadding().verticalScroll(state)</li></ul>
     <p>Minha explicação, tirada das notas: se o espaço vem depois de verticalScroll, ele é adicionado dentro do conteúdo rolável. A janela visível da lista continua chegando à borda inferior da tela, e o conteúdo aparece por trás dos botões. Se o espaço vem primeiro, a própria janela termina acima da barra. As telas do Pentolings agora usam a segunda ordem, por exemplo em HelpScreen.kt e Screens.kt.</p>

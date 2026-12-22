@@ -294,5 +294,4 @@ for _l, _d in _W5.items():
     _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
     _c['tldr'] = _d['tldr']
     _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
-    assert not _s[2].get('code'); _s[2]['code'] = '// wrong: the last row scrolls under the bar\nModifier.weight(1f).verticalScroll(state).navigationBarsPadding()\n\n// right\nModifier.weight(1f).navigationBarsPadding().verticalScroll(state)'
 POST['updated'] = '2026-12-22'

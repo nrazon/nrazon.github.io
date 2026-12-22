@@ -62,12 +62,6 @@
     <figure class="pic"><img src="/blog/img/compose-stale-function-reference/flow.en.webp" width="1200" height="675" alt="Two references that capture different state compare equal, so the updated state write is ignored; a keyed lambda is replaced" loading="lazy"><figcaption>Why the second scene ignored taps.</figcaption></figure>
     <h2 id="s4">The fix</h2>
     <p>Replace the local function and its reference with a remembered lambda that is keyed by the scene:</p>
-    <pre class="code"><code>// stale: the new reference compares equal to the old one
-SpotImage(onTap = ::tap)
-
-// fixed: a lambda keyed by the scene
-val tap = remember(scene.id) { { x: Float, y: Float -&gt; /* ... */ } }
-SpotImage(onTap = tap)</code></pre>
     <ul><li>val tap = remember(scene.id) { { x: Float, y: Float -&gt; ... } }</li><li>Pass tap, not ::tap, to the child.</li><li>Compute &quot;is this scene finished&quot; inside the lambda, from the current list, instead of capturing a boolean from outside.</li></ul>
     <p>A new scene id gives a new lambda instance, which is not equal to the old one, so rememberUpdatedState replaces it. The second bullet matters as much as the first: a captured done flag is another snapshot that can go stale.</p>
     <h2 id="s5">How to notice it in your own code</h2>

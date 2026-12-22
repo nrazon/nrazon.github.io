@@ -90,5 +90,5 @@ for _l, _d in _W5.items():
     _c['tldr'] = _d['tldr']
     _s[0]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
     _c['error'] = '90035 Invalid Signature'
-    assert not _s[2].get('code'); _s[2]['code'] = 'app-store-connect fetch-signing-files "<bundle-id>" --type IOS_APP_STORE --create\nkeychain add-certificates\nxcode-project use-profiles'
+    assert not _s[2].get('code'); _s[2]['code'] = 'echo "$CERTIFICATE_KEY_B64" | base64 -d > keys/dist_key.pem\nopenssl rsa -in keys/dist_key.pem -noout -check\necho "CERTIFICATE_PRIVATE_KEY=@file:$CM_BUILD_DIR/keys/dist_key.pem" >> $CM_ENV\n\n# next steps\nkeychain initialize\napp-store-connect fetch-signing-files "<bundle-id>" --type IOS_APP_STORE --create\nkeychain add-certificates\nxcode-project use-profiles'
 POST['updated'] = '2026-12-22'

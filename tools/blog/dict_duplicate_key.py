@@ -112,5 +112,5 @@ for _l, _d in _W5.items():
     _c['tldr'] = _d['tldr']
     _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
     _c['error'] = 'java.lang.IllegalStateException: Dict: yinelenen anahtar <key>'
-    assert not _s[3].get('code'); _s[3]['code'] = 'adb shell cmd locale set-app-locales <package> --locales tr'
+    assert not _s[3].get('code'); _s[3]['code'] = '@Test\nfun dictBuildsWithoutDuplicates() {\n    assertTrue(Dict.map.isNotEmpty())\n    for ((k, v) in Dict.map) assertEquals("translation count: $k", 3, v.size)\n}'
 POST['updated'] = '2026-12-22'

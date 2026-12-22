@@ -62,7 +62,11 @@
     <h2 id="s4">La prueba que cierra el hueco</h2>
     <p>Arreglar el texto fue trivial: quitar la segunda entrada. El cambio útil es una prueba unitaria que construye el mapa en cada ejecución, sea cual sea el idioma de la máquina. Lee Dict.map, comprueba que no está vacío y que cada entrada tiene exactamente tres traducciones.</p>
     <p>Con tocar el mapa basta para que corra la comprobación de duplicados, y la prueba falla con el nombre de la clave repetida. Tarda una fracción de segundo y no necesita emulador. Añado la misma prueba a los juegos nuevos.</p>
-    <pre class="code"><code>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</code></pre>
+    <pre class="code"><code>@Test
+fun dictBuildsWithoutDuplicates() {
+    assertTrue(Dict.map.isNotEmpty())
+    for ((k, v) in Dict.map) assertEquals(&quot;translation count: $k&quot;, 3, v.size)
+}</code></pre>
     <h2 id="s5">Revisar los otros idiomas a mano</h2>
     <p>La prueba cubre la tabla, no las pantallas. Para verlas cambio el idioma de una sola aplicación sin cambiar el del dispositivo, en Android 13 o superior:</p>
     <ul><li>adb shell cmd locale set-app-locales &lt;paquete&gt; --locales tr</li><li>Reinicia la aplicación y recorre los menús.</li><li>Repite con es y pt.</li></ul>

@@ -85,5 +85,5 @@ for _l, _d in _W5.items():
     _c = POST[_l]; _s = _c['sections']; assert len(_s) == 6, len(_s)
     _c['tldr'] = _d['tldr']
     _s[0]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
-    assert not _s[3].get('code'); _s[3]['code'] = '/usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NO}" iosApp/Info.plist\n/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" iosApp/Info.plist'
+    assert not _s[4].get('code'); _s[4]['code'] = '# write the number\n/usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${BUILD_NO}" iosApp/Info.plist\n\n# check the finished package before publishing\nunzip -p build/ios/ipa/iosApp.ipa \'Payload/*.app/Info.plist\' > ipa_info.plist\n/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" ipa_info.plist'
 POST['updated'] = '2026-12-22'

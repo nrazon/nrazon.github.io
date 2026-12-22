@@ -59,7 +59,13 @@
     <h2 id="s3">A configuração estável: uma chave de distribuição que você guarda</h2>
     <p>A solução é parar de deixar cada build inventar a própria identidade. Você cria um único certificado de distribuição, guarda a chave privada em segurança fora do serviço de nuvem e entrega ao build a mesma chave todas as vezes. O build então pede à API o certificado e o perfil de provisionamento, e a API devolve o certificado que já tem para aquela chave em vez de criar um novo.</p>
     <p>No nosso pipeline a chave privada fica codificada em base64 em um grupo de variáveis secretas, ao lado da chave de API do App Store Connect e dos seus dois identificadores. Durante o build ela é decodificada para um arquivo e verificada com o openssl, de modo que um segredo danificado falha no primeiro minuto e não no fim de um build longo.</p>
-    <pre class="code"><code>app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
+    <pre class="code"><code>echo &quot;$CERTIFICATE_KEY_B64&quot; | base64 -d &gt; keys/dist_key.pem
+openssl rsa -in keys/dist_key.pem -noout -check
+echo &quot;CERTIFICATE_PRIVATE_KEY=@file:$CM_BUILD_DIR/keys/dist_key.pem&quot; &gt;&gt; $CM_ENV
+
+# next steps
+keychain initialize
+app-store-connect fetch-signing-files &quot;&lt;bundle-id&gt;&quot; --type IOS_APP_STORE --create
 keychain add-certificates
 xcode-project use-profiles</code></pre>
     <h2 id="s4">Os passos, em ordem</h2>

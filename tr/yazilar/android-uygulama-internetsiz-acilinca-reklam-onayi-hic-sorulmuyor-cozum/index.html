@@ -71,7 +71,8 @@ private fun retryConsent() {
 }
 
 // in the failure callback of requestConsentInfoUpdate:
-consentRetry = { gatherConsent(activity) }</code></pre>
+consentRetry = { gatherConsent(activity) }
+onConsentResolved()   // returns early: ads cannot be requested yet</code></pre>
     <h2 id="s5">Yeniden deneme nerede tetikleniyor</h2>
     <p>retryConsent&#x27;i zaten bir reklam istendiğinde çalışan yerlerden çağırıyorum: ekranların çağırdığı ön yükleme işlevi, geçiş reklamını gösteren işlev ve ödüllü reklamı gösteren işlev. Her biri yüklü reklama bakmadan önce tek bir retryConsent satırıyla başlıyor.</p>
     <p>Bu, bağlantı dinleyicisinden daha hafif bir yoldur. Dinleyici yönetilecek bir yaşam döngüsü daha ekler, reklam katmanı ise zaten doğru anlarda dürtülüyor. Kullanıcı hiç reklam anına gelmezse onayı erkenden istemek için de bir neden yok. Reklam anı geldiğinde saklı bir yeniden deneme varsa bir kez çalışır ve uygulama başarılı olsun olmasın yoluna devam eder.</p>

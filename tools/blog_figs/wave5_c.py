@@ -6,7 +6,7 @@ from wave5_a import L
 
 GW = "gradlew :app:dependencyInsight --dependency hsdp --configuration releaseRuntimeClasspath"
 DATA = [
- dict(module="github_actions_macos_to_codemagic", pid="github-actions-macos-minutes-to-codemagic", n=7, at=2,
+ dict(module="github_actions_macos_to_codemagic", pid="github-actions-macos-minutes-to-codemagic", n=7, at=2, arrows=False,
   lang={
    "en": L("GitHub's free credit for private repositories is money (12 USD), and a macOS minute costs 0.062 USD, so about 193 minutes. Codemagic gives personal accounts 250 free macOS M2 minutes a month (checked 22 December 2026). Move rarely built iOS apps there and start builds by hand.",
            "Comparison of free macOS build time on GitHub Actions and Codemagic", "Free macOS time per month as of 22 December 2026.",
@@ -47,7 +47,6 @@ DATA = [
   }),
  dict(module="dependency_insight_ads_crash", pid="dependency-insight-ads-crash", n=dict(en=10, tr=12, es=10, pt=10), at=2,
   error="targetPackageName is null\n... com.google.android.play ... HsdpShimActivity",
-  code=(2, GW),
   lang={
    "en": L("The HsdpShimActivity crash is not in your code: hsdp arrives through play-services-ads. dependencyInsight shows the chain. Update of 22 December 2026: play-services-ads 25.6.0 is out and still pulls hsdp (now 2.2.0); I have not checked whether it changes this crash.",
            "Chain from the declared ads dependency to the hsdp module that holds the crashing class", "The chain dependencyInsight printed for my release build.",
@@ -67,24 +66,24 @@ DATA = [
            ("info", "Eu declaro", "com.google.android.gms:play-services-ads 25.5.0"), ("why", "Que precisa de", "play-services-ads-api 25.5.0"), ("bad", "Que precisa de", "com.google.android.play:hsdp 2.0.1 (a classe que falha)")),
   }),
  dict(module="ump_consent_offline_retry", pid="ump-consent-offline-retry", n=dict(en=8, tr=10, es=8, pt=8), at=2,
-  code=(3, "private var consentRetry: (() -> Unit)? = null\n\nprivate fun retryConsent() {\n    val retry = consentRetry ?: return\n    consentRetry = null\n    if (!started.get()) retry()\n}\n\n// in the failure callback of requestConsentInfoUpdate:\nconsentRetry = { gatherConsent(activity) }"),
+  code=(3, "private var consentRetry: (() -> Unit)? = null\n\nprivate fun retryConsent() {\n    val retry = consentRetry ?: return\n    consentRetry = null\n    if (!started.get()) retry()\n}\n\n// in the failure callback of requestConsentInfoUpdate:\nconsentRetry = { gatherConsent(activity) }\nonConsentResolved()   // returns early: ads cannot be requested yet"),
   lang={
    "en": L("If the first launch is offline, requestConsentInfoUpdate fails, canRequestAds() stays false and the ad SDK never starts in that session. Store a retry in the failure callback and run it the next time an ad is wanted.",
            "Offline first launch fails the consent request; a stored retry runs at the next ad moment and starts the ads", "The retry that reopens the closed door.",
            "First launch without internet", "What happens with and without a stored retry",
-           ("bad", "Offline start", "Consent update fails, so ads cannot be requested"), ("why", "Without retry", "Nothing asks again: no ads for the whole session"), ("info", "Keep a retry", "The failure callback stores it, and nothing else runs"), ("fix", "Next ad moment", "Retry once, show the form if needed, start the SDK")),
+           ("bad", "Offline start", "Consent update fails, so ads cannot be requested"), ("why", "Without retry", "Nothing asks again: no ads for the whole session"), ("info", "Keep a retry", "Stored in the failure callback; the app carries on without ads"), ("fix", "Next ad moment", "Retry once, show the form if needed, start the SDK")),
    "tr": L("İlk açılış internetsizse requestConsentInfoUpdate başarısız olur, canRequestAds() false kalır ve reklam SDK'si o oturumda hiç başlamaz. Hata geri çağrısında bir yeniden deneme sakla ve bir sonraki reklam anında çalıştır.",
            "İnternetsiz ilk açılışta onay isteği başarısız olur; saklanan deneme sonraki reklam anında çalışıp reklamları başlatır", "Kapanan kapıyı açan yeniden deneme.",
            "İnternetsiz ilk açılış", "Saklanan deneme olunca ve olmayınca",
-           ("bad", "İnternetsiz açılış", "Onay güncellemesi başarısız, reklam istenemez"), ("why", "Deneme yoksa", "Kimse tekrar sormaz: oturum boyunca reklam yok"), ("info", "Denemeyi sakla", "Hata geri çağrısı saklar, başka bir şey çalışmaz"), ("fix", "Sonraki reklam anı", "Bir kez dene, gerekirse formu göster, SDK'yi başlat")),
+           ("bad", "İnternetsiz açılış", "Onay güncellemesi başarısız, reklam istenemez"), ("why", "Deneme yoksa", "Kimse tekrar sormaz: oturum boyunca reklam yok"), ("info", "Denemeyi sakla", "Hata geri çağrısında saklanır; uygulama reklamsız devam eder"), ("fix", "Sonraki reklam anı", "Bir kez dene, gerekirse formu göster, SDK'yi başlat")),
    "es": L("Si el primer arranque es sin conexión, requestConsentInfoUpdate falla, canRequestAds() sigue en false y el SDK de anuncios no arranca en esa sesión. Guarda un reintento en el callback de error y ejecútalo la próxima vez que haga falta un anuncio.",
            "El primer arranque sin conexión falla la consulta de consentimiento; un reintento guardado se ejecuta en el siguiente anuncio", "El reintento que vuelve a abrir la puerta.",
            "Primer arranque sin internet", "Qué pasa con y sin un reintento guardado",
-           ("bad", "Arranque sin red", "Falla la consulta de consentimiento y no se pueden pedir anuncios"), ("why", "Sin reintento", "Nadie vuelve a preguntar: sin anuncios toda la sesión"), ("info", "Guarda el reintento", "El callback de error lo guarda y no hace nada más"), ("fix", "Siguiente anuncio", "Reintenta una vez, muestra el formulario si hace falta e inicia el SDK")),
+           ("bad", "Arranque sin red", "Falla la consulta de consentimiento y no se pueden pedir anuncios"), ("why", "Sin reintento", "Nadie vuelve a preguntar: sin anuncios toda la sesión"), ("info", "Guarda el reintento", "Se guarda en el callback de error; la app sigue sin anuncios"), ("fix", "Siguiente anuncio", "Reintenta una vez, muestra el formulario si hace falta e inicia el SDK")),
    "pt": L("Se a primeira abertura for offline, requestConsentInfoUpdate falha, canRequestAds() fica false e o SDK de anúncios não inicia nessa sessão. Guarde uma nova tentativa no callback de erro e execute na próxima vez que um anúncio for necessário.",
            "A primeira abertura offline falha no consentimento; uma tentativa guardada roda no próximo anúncio e inicia os anúncios", "A nova tentativa que reabre a porta.",
            "Primeira abertura sem internet", "O que acontece com e sem uma tentativa guardada",
-           ("bad", "Abrir offline", "A consulta de consentimento falha e não dá para pedir anúncios"), ("why", "Sem tentativa", "Ninguém pergunta de novo: sem anúncios na sessão toda"), ("info", "Guarde a tentativa", "O callback de erro guarda e não faz mais nada"), ("fix", "Próximo anúncio", "Tenta uma vez, mostra o formulário se preciso e inicia o SDK")),
+           ("bad", "Abrir offline", "A consulta de consentimento falha e não dá para pedir anúncios"), ("why", "Sem tentativa", "Ninguém pergunta de novo: sem anúncios na sessão toda"), ("info", "Guarde a tentativa", "Fica no callback de erro; o app segue sem anúncios"), ("fix", "Próximo anúncio", "Tenta uma vez, mostra o formulário se preciso e inicia o SDK")),
   }),
 ]
 

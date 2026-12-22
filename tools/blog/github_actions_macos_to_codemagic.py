@@ -26,8 +26,7 @@ POST = {'tags': ['ios', 'devlog'],
                       'p': ['A TestFlight run on GitHub took about six minutes in my setup, so roughly 0.37 USD. From 12 USD that is about 32 runs a month, if I did nothing else. On Codemagic my '
                             'notes record builds of about 8 to 10 minutes.',
                             "Codemagic's pricing page says individuals get 250 free minutes per month on macOS M2 machines on a personal account, reset on the first of each month (checked on 22 December 2026; it listed 500 when I first wrote this in November). Beyond that the "
-                            'page lists 0.095 USD per minute for the macOS M2 VM. At 8 to 10 minutes a build, 250 minutes is 25 to 31 builds. Slower per build, but still a somewhat bigger bucket for this '
-                            'workload.',
+                            'page lists 0.095 USD per minute for the macOS M2 VM. At 8 to 10 minutes a build, 250 minutes is 25 to 31 builds. In builds that is about the same as GitHub\'s credit (about 32 runs), so the real gain is a second, separate bucket.',
                             'Prices change. Check the current GitHub and Codemagic pricing pages before you plan around these numbers.',
                             'A worked example helps. Say a new app needs five failed runs before its first good TestFlight build, at about ten minutes each. This is an example, not a record of '
                             'mine.'],
@@ -111,7 +110,7 @@ POST = {'tags': ['ios', 'devlog'],
                             "Codemagic'te notlarım yaklaşık 8-10 dakikalık derlemeler kaydediyor.",
                             "Codemagic'in fiyat sayfası, bireylerin kişisel hesapta macOS M2 makinelerinde ayda 250 ücretsiz dakika aldığını ve bunun her ayın birinde sıfırlandığını söylüyor. Ötesi "
                             'için sayfa macOS M2 sanal makinesine dakikada 0,095 dolar yazıyor. Derleme başına 8-10 dakikayla 250 dakika, 25-31 derleme demek. Derleme başına daha yavaş ama bu iş '
-                            'yükü için yine de biraz daha büyük bir kova.',
+                            'yükü için derleme sayısında GitHub kredisiyle aşağı yukarı aynı (yaklaşık 32 koşu); asıl kazanç ikinci ve ayrı bir kota olması.',
                             "Fiyatlar değişir. Bu rakamlara göre plan yapmadan önce GitHub ve Codemagic'in güncel fiyat sayfalarına bak.",
                             'Çalışılmış bir örnek yardımcı olur. Diyelim ki yeni bir uygulamanın ilk iyi TestFlight derlemesinden önce her biri yaklaşık on dakikalık beş başarısız çalıştırması var. '
                             'Bu bir örnek, benim kaydım değil.'],
@@ -196,7 +195,7 @@ POST = {'tags': ['ios', 'devlog'],
                             'En Codemagic mis notas registran compilaciones de unos 8 a 10 minutos.',
                             'La página de precios de Codemagic dice que las personas reciben 250 minutos gratis al mes en máquinas macOS M2 con una cuenta personal, y que se reinician el día uno de '
                             'cada mes. Más allá de eso, la página indica 0,095 USD por minuto para la VM macOS M2. Con 8 a 10 minutos por compilación, 250 minutos son de 25 a 31 compilaciones. Cada '
-                            'una es más lenta, pero la bolsa sigue siendo algo mayor para esta carga de trabajo.',
+                            'una es más lenta, y en número de compilaciones queda parecido al crédito de GitHub (unas 32), así que la ventaja real es tener una segunda bolsa aparte.',
                             'Los precios cambian. Revisa las páginas de precios actuales de GitHub y de Codemagic antes de planificar con estas cifras.',
                             'Un ejemplo trabajado ayuda. Supongamos que una app nueva necesita cinco ejecuciones fallidas antes de su primera buena compilación de TestFlight, de unos diez minutos '
                             'cada una. Es un ejemplo, no un registro mío.'],
@@ -277,8 +276,8 @@ POST = {'tags': ['ios', 'devlog'],
                       'p': ['Na minha configuração, uma execução de TestFlight no GitHub levou cerca de seis minutos, ou seja, uns 0,37 USD. Com 12 USD são cerca de 32 execuções por mês, se eu não '
                             'fizesse mais nada. No Codemagic minhas notas registram builds de uns 8 a 10 minutos.',
                             'A página de preços do Codemagic diz que pessoas físicas recebem 250 minutos grátis por mês em máquinas macOS M2 com uma conta pessoal, zerados no dia um de cada mês. '
-                            'Além disso, a página lista 0,095 USD por minuto para a VM macOS M2. Com 8 a 10 minutos por build, 250 minutos são de 25 a 31 builds. Cada um é mais lento, mas o balde é '
-                            'ainda um pouco maior para essa carga de trabalho.',
+                            'Além disso, a página lista 0,095 USD por minuto para a VM macOS M2. Com 8 a 10 minutos por build, 250 minutos são de 25 a 31 builds. Cada um é mais lento, mas '
+                            'em número de builds fica parecido com o crédito do GitHub (cerca de 32), então o ganho real é ter um segundo balde separado.',
                             'Os preços mudam. Confira as páginas de preços atuais do GitHub e do Codemagic antes de planejar com esses números.',
                             'Um exemplo ajuda. Suponha que um app novo precise de cinco execuções com falha antes do primeiro bom build de TestFlight, de uns dez minutos cada. É um exemplo, não um '
                             'registro meu.'],

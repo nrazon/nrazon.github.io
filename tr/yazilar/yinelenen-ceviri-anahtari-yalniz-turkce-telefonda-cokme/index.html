@@ -62,7 +62,11 @@
     <h2 id="s4">Boşluğu kapatan test</h2>
     <p>Metnin düzeltmesi basitti: ikinci girdiyi silmek. Asıl işe yarayan değişiklik, makinenin dili ne olursa olsun her çalıştırmada sözlüğü kuran bir birim testi. Dict.map&#x27;i okuyor, boş olmadığını ve her girdinin tam üç çevirisi olduğunu doğruluyor.</p>
     <p>Sözlüğe dokunmak yineleme denetimini çalıştırmaya yetiyor, test de tekrarlanan anahtarın adıyla kalıyor. Saniyenin altında bitiyor ve emülatör istemiyor. Yeni oyunlarıma aynı testi ekliyorum.</p>
-    <pre class="code"><code>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</code></pre>
+    <pre class="code"><code>@Test
+fun dictBuildsWithoutDuplicates() {
+    assertTrue(Dict.map.isNotEmpty())
+    for ((k, v) in Dict.map) assertEquals(&quot;translation count: $k&quot;, 3, v.size)
+}</code></pre>
     <h2 id="s5">Diğer dilleri elle denetlemek</h2>
     <p>Birim testi tabloyu kapsar, ekranları kapsamaz. Ekranlara bakmak için Android 13 ve sonrasında bütün cihazı değil tek bir uygulamanın dilini değiştiriyorum:</p>
     <ul><li>adb shell cmd locale set-app-locales &lt;paket&gt; --locales tr</li><li>Uygulamayı yeniden aç ve menüleri dolaş.</li><li>es ve pt ile tekrarla.</li></ul>

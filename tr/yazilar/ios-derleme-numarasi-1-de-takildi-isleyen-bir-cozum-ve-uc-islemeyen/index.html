@@ -59,11 +59,15 @@
     <p>Nedeni, XcodeGen&#x27;in ürettiği Info.plist&#x27;in derleme numarasını o ayardan almamasıdır. Kendi değeri vardır ve paketlenen odur.</p>
     <h2 id="s4">Üçüncü deneme ve daha iyi bir fikir</h2>
     <p>Aynı fikrin üçüncü bir çeşidi de aynı şekilde başarısız oldu. Değiştirilecek şey derleme ayarları değil, gerçekten okunan dosyaydı: Info.plist.</p>
-    <pre class="code"><code>/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
-/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; iosApp/Info.plist</code></pre>
     <h2 id="s5">Çözüm: değeri Info.plist&#x27;e yazmak</h2>
     <p>Proje üretildikten sonra tek bir komut değeri doğrudan ayarlar: PlistBuddy ile Set :CFBundleVersion ve numara. Numara, 1000 artı CI hizmetinin derleme sayacıdır; böylece hep büyür ve önceki yüklemelerle çakışmaz.</p>
     <p>Çözümün ikinci yarısı bunu kanıtlamaktır. Yüklemeden önce betik, bitmiş paketin içinden CFBundleVersion değerini geri okur ve günlüğe yazar. Değer yanlışsa bunu başarısız bir yüklemeden sonra değil, bir dakika içinde görürsün.</p>
+    <pre class="code"><code># write the number
+/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
+
+# check the finished package before publishing
+unzip -p build/ios/ipa/iosApp.ipa &#x27;Payload/*.app/Info.plist&#x27; &gt; ipa_info.plist
+/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; ipa_info.plist</code></pre>
     <h2 id="s6">Akılda kalacaklar</h2>
     <ul><li>Derleme numarasını, ona ulaşmayabilecek bir ayara değil, paketlenen dosyaya yaz.</li><li>Değeri girdinden değil, son paketten yazdır.</li><li>Yalnızca artan bir sayaç kullan; örneğin sabit bir ofsetli CI derleme numarası.</li><li>Yükleme paket sürümünün daha yüksek olması gerektiğini söylüyorsa önce pakete bak.</li></ul>
     

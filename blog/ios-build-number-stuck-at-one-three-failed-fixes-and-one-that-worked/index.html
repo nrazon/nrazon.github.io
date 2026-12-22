@@ -61,11 +61,15 @@
     <p>The reason is that the Info.plist that XcodeGen produced does not take the build number from that setting. It has its own value, and that value is what gets packaged.</p>
     <h2 id="s4">Attempt three and a better idea</h2>
     <p>A third variation of the same idea failed in the same way. The thing to change was not the build settings but the file that is actually read: the Info.plist.</p>
-    <pre class="code"><code>/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
-/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; iosApp/Info.plist</code></pre>
     <h2 id="s5">The fix: write it into the Info.plist</h2>
     <p>After the project is generated, one command sets the value directly: PlistBuddy with Set :CFBundleVersion and the number. The number is 1000 plus the build counter of the CI service, so it always grows and never collides with the earlier uploads.</p>
     <p>The second half of the fix is to prove it. Before uploading, the script reads CFBundleVersion back out of the finished package and prints it to the log. If the value is wrong, you see it in a minute instead of after a failed upload.</p>
+    <pre class="code"><code># write the number
+/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
+
+# check the finished package before publishing
+unzip -p build/ios/ipa/iosApp.ipa &#x27;Payload/*.app/Info.plist&#x27; &gt; ipa_info.plist
+/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; ipa_info.plist</code></pre>
     <h2 id="s6">What to take away</h2>
     <ul><li>Set the build number in the file that gets packaged, not in a setting that might not reach it.</li><li>Print the value from the final package, not from your input.</li><li>Use a counter that only goes up, such as a CI build number with a fixed offset.</li><li>If the upload says the bundle version must be higher, look at the package first.</li></ul>
     

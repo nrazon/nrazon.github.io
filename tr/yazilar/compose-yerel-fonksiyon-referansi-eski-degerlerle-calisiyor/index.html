@@ -60,12 +60,6 @@
     <figure class="pic"><img src="/blog/img/compose-stale-function-reference/flow.tr.webp" width="1200" height="675" alt="Farklı durum yakalayan iki referans eşit sayıldığı için durum yazımı yok sayılır; anahtarlı lambda ise değişir" loading="lazy"><figcaption>İkinci sahnenin dokunmaları neden yok saydığı.</figcaption></figure>
     <h2 id="s4">Düzeltme</h2>
     <p>Yerel fonksiyon ve referansı yerine, sahneye bağlı hatırlanan bir lambda kullanın:</p>
-    <pre class="code"><code>// stale: the new reference compares equal to the old one
-SpotImage(onTap = ::tap)
-
-// fixed: a lambda keyed by the scene
-val tap = remember(scene.id) { { x: Float, y: Float -&gt; /* ... */ } }
-SpotImage(onTap = tap)</code></pre>
     <ul><li>val tap = remember(scene.id) { { x: Float, y: Float -&gt; ... } }</li><li>Alt bileşene ::tap değil tap geçirin.</li><li>&quot;Bu sahne bitti mi&quot; bilgisini dışarıdan yakalanan bir değerden değil, lambda içinde güncel listeden hesaplayın.</li></ul>
     <p>Yeni sahne kimliği yeni bir lambda nesnesi verir; eskisine eşit olmadığı için rememberUpdatedState onu değiştirir. Üçüncü madde de en az ilki kadar önemli: dışarıda yakalanan bir bitti bayrağı, eskiyebilecek başka bir anlık görüntüdür.</p>
     <h2 id="s5">Kendi kodunuzda nasıl fark edersiniz</h2>

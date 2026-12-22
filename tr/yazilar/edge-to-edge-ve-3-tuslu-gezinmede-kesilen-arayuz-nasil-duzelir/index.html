@@ -63,11 +63,6 @@
     <p>Sonra her ekranı reklam açıkken ve kapalıyken denedim. Kural basit: bir boşluk, yokluğu mümkün bir öğeye bağlıysa onu üst öğesine taşı. Bu hata belirli bir durum ister, yani reklamın olmaması; o durumu bilerek denemezsen hiç görünmez.</p>
     <h2 id="s3">Hata 2: boşluk yanlış yerde</h2>
     <p>Pentolings&#x27;te ayarlar ve istatistik içeriği gezinme düğmelerinin altına akıyordu. Bunun için tuttuğum hafıza notu, başka oyunlarda düzelttikten sonra yeniden çıktığını yazıyor. Neden, kaydırmalı bir sütundaki değiştirici sırasıydı.</p>
-    <pre class="code"><code>// wrong: the last row scrolls under the bar
-Modifier.weight(1f).verticalScroll(state).navigationBarsPadding()
-
-// right
-Modifier.weight(1f).navigationBarsPadding().verticalScroll(state)</code></pre>
     <figure class="pic"><img src="/blog/img/edge-to-edge-three-button-navigation-clipped-ui/flow.tr.webp" width="1200" height="675" alt="Üç kesilme nedeni: reklama bağlı alt boşluk, yanlış modifier sırası ve sıfıra sıkışan weight" loading="lazy"><figcaption>Üç hata, üç çözüm.</figcaption></figure>
     <ul><li>Yanlış: Modifier.weight(1f).verticalScroll(state).navigationBarsPadding()</li><li>Doğru: Modifier.weight(1f).navigationBarsPadding().verticalScroll(state)</li></ul>
     <p>Notlardaki açıklamam şu: boşluk verticalScroll&#x27;dan sonra gelirse kaydırılan içeriğin içine eklenir. Listenin görünür penceresi hâlâ ekranın alt kenarına uzanır, içerik düğmelerin arkasından görünür. Boşluk önce gelirse pencerenin kendisi çubuğun üstünde biter. Pentolings ekranları artık ikinci sırayı kullanıyor, örneğin HelpScreen.kt ve Screens.kt içinde.</p>

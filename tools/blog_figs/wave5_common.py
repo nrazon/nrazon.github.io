@@ -14,7 +14,7 @@ COLORS = {"bad": (240, 110, 110), "why": (240, 200, 90), "fix": (110, 210, 150),
 MARK = "# Dalga 5 eki"
 
 
-def flow(pid, lang, title, sub, steps):
+def flow(pid, lang, title, sub, steps, arrows=True):
     """steps = [(renk anahtari, etiket, metin), ...] 3 ya da 4 adim, ustten alta."""
     im, d = canvas()
     ty = 40
@@ -38,7 +38,7 @@ def flow(pid, lang, title, sub, steps):
         assert len(lines) * (size + 8) <= bh - 6, (pid, lang, body)
         for j, ln in enumerate(lines):
             text(d, (320, y + bh / 2 + (j - (len(lines) - 1) / 2) * (size + 8)), ln, font(size), TEXT, "lm")
-        if i < len(steps) - 1:
+        if arrows and i < len(steps) - 1:
             cx, ay = 160, y + bh
             d.polygon([((cx - 12) * S, (ay + 5) * S), ((cx + 12) * S, (ay + 5) * S), (cx * S, (ay + 18) * S)], fill=DIM)
     save(im, pid, "flow", lang)
@@ -53,7 +53,7 @@ def run(data):
             if l != "tr":
                 bad = set("ığşİĞŞ") & set(repr(d))
                 assert not bad, (x["module"], l, bad)
-            flow(x["pid"], l, *d["fig"])
+            flow(x["pid"], l, *d["fig"], arrows=x.get("arrows", True))
         path = os.path.join(BLOG, x["module"] + ".py")
         g = {"__file__": path}
         exec(open(path, encoding="utf-8").read(), g)

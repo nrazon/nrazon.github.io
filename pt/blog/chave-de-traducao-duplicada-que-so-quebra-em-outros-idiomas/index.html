@@ -62,7 +62,11 @@
     <h2 id="s4">O teste que fecha a brecha</h2>
     <p>Corrigir o texto foi trivial: remover a segunda entrada. A mudança útil é um teste unitário que monta o mapa a cada execução, seja qual for o idioma da máquina. Ele lê Dict.map, confere que não está vazio e que cada entrada tem exatamente três traduções.</p>
     <p>Só de tocar no mapa a conferência de duplicatas já roda, e o teste falha com o nome da chave repetida. Leva uma fração de segundo e não precisa de emulador. Coloco o mesmo teste nos jogos novos.</p>
-    <pre class="code"><code>adb shell cmd locale set-app-locales &lt;package&gt; --locales tr</code></pre>
+    <pre class="code"><code>@Test
+fun dictBuildsWithoutDuplicates() {
+    assertTrue(Dict.map.isNotEmpty())
+    for ((k, v) in Dict.map) assertEquals(&quot;translation count: $k&quot;, 3, v.size)
+}</code></pre>
     <h2 id="s5">Conferir os outros idiomas na mão</h2>
     <p>O teste cobre a tabela, não as telas. Para vê-las eu troco o idioma de um único app sem trocar o do aparelho, no Android 13 ou mais novo:</p>
     <ul><li>adb shell cmd locale set-app-locales &lt;pacote&gt; --locales tr</li><li>Reinicie o app e percorra os menus.</li><li>Repita com es e pt.</li></ul>

@@ -111,5 +111,4 @@ for _l, _d in _W5.items():
     _c = POST[_l]; _s = _c['sections']; assert len(_s) == 9, len(_s)
     _c['tldr'] = _d['tldr']
     _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
-    assert not _s[3].get('code'); _s[3]['code'] = '// stale: the new reference compares equal to the old one\nSpotImage(onTap = ::tap)\n\n// fixed: a lambda keyed by the scene\nval tap = remember(scene.id) { { x: Float, y: Float -> /* ... */ } }\nSpotImage(onTap = tap)'
 POST['updated'] = '2026-12-22'

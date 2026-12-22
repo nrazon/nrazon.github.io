@@ -59,11 +59,15 @@
     <p>El motivo es que el Info.plist que produce XcodeGen no toma el número de compilación de ese ajuste. Tiene su propio valor, y ese es el que se empaqueta.</p>
     <h2 id="s4">Tercer intento y una idea mejor</h2>
     <p>Una tercera variante de la misma idea falló igual. Lo que había que cambiar no eran los ajustes de compilación, sino el archivo que realmente se lee: el Info.plist.</p>
-    <pre class="code"><code>/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
-/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; iosApp/Info.plist</code></pre>
     <h2 id="s5">La solución: escribirlo en el Info.plist</h2>
     <p>Una vez generado el proyecto, un solo comando fija el valor directamente: PlistBuddy con Set :CFBundleVersion y el número. El número es 1000 más el contador de compilaciones del servicio de integración continua, de modo que siempre crece y no choca con subidas anteriores.</p>
     <p>La segunda mitad de la solución es demostrarlo. Antes de subir, el script lee CFBundleVersion del paquete terminado y lo imprime en el registro. Si el valor es incorrecto, lo ves en un minuto y no después de una subida fallida.</p>
+    <pre class="code"><code># write the number
+/usr/libexec/PlistBuddy -c &quot;Set :CFBundleVersion ${BUILD_NO}&quot; iosApp/Info.plist
+
+# check the finished package before publishing
+unzip -p build/ios/ipa/iosApp.ipa &#x27;Payload/*.app/Info.plist&#x27; &gt; ipa_info.plist
+/usr/libexec/PlistBuddy -c &quot;Print :CFBundleVersion&quot; ipa_info.plist</code></pre>
     <h2 id="s6">Qué llevarse</h2>
     <ul><li>Fija el número de compilación en el archivo que se empaqueta, no en un ajuste que quizá no llegue a él.</li><li>Imprime el valor del paquete final, no de tu entrada.</li><li>Usa un contador que solo sube, como el número de compilación de la integración continua con un desplazamiento fijo.</li><li>Si la subida dice que la versión del paquete debe ser mayor, mira primero el paquete.</li></ul>
     

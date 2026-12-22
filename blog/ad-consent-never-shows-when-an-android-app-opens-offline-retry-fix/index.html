@@ -73,7 +73,8 @@ private fun retryConsent() {
 }
 
 // in the failure callback of requestConsentInfoUpdate:
-consentRetry = { gatherConsent(activity) }</code></pre>
+consentRetry = { gatherConsent(activity) }
+onConsentResolved()   // returns early: ads cannot be requested yet</code></pre>
     <h2 id="s5">Where the retry is triggered</h2>
     <p>I call retryConsent from the places that already run when an ad is wanted: the preload function that the screens call, the function that shows an interstitial, and the function that shows a rewarded ad. Each of them starts with a single retryConsent line, before looking for a loaded ad.</p>
     <p>This is lighter than a connectivity listener. A listener adds another lifecycle to manage, and the ad layer already gets poked at the right moments. If the user never reaches an ad moment, there is no reason to ask for consent early. When an ad moment arrives and the stored retry exists, it runs once, and the app moves on whether it succeeds or not.</p>
