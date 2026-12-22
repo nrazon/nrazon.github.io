@@ -103,3 +103,13 @@ POST = {"tags": ["android", "devlog"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'The certificate that signed the build on the phone is not registered in Play Games. Read the real SHA-1 from logcat (Cert SHA1 fingerprint), also look under previous app signing keys, and add one Android OAuth client per key.', 'alt': 'Flow: read the certificate from logcat, compare it with both app signing entries, add a credential for each key', 'cap': 'Measure the certificate first, then add the credential.'}, 'tr': {'tldr': "Telefondaki derlemeyi imzalayan sertifika Play Games'e kayıtlı değil. Gerçek SHA-1'i logcat'ten oku (Cert SHA1 fingerprint), önceki uygulama imzalama anahtarlarına da bak ve her anahtar için bir Android OAuth istemcisi ekle.", 'alt': "Akış: sertifikayı logcat'ten oku, iki imza girdisiyle karşılaştır, her anahtar için kimlik bilgisi ekle", 'cap': 'Önce sertifikayı ölç, sonra kimlik bilgisini ekle.'}, 'es': {'tldr': 'El certificado que firmó la versión instalada no está registrado en Play Games. Lee el SHA-1 real en logcat (Cert SHA1 fingerprint), mira también las claves de firma anteriores y añade un cliente OAuth de Android por cada clave.', 'alt': 'Flujo: leer el certificado en logcat, compararlo con las dos entradas de firma y añadir una credencial por clave', 'cap': 'Primero mide el certificado, luego añade la credencial.'}, 'pt': {'tldr': 'O certificado que assinou a versão no celular não está registrado no Play Games. Leia o SHA-1 real no logcat (Cert SHA1 fingerprint), olhe também as chaves de assinatura anteriores e adicione um cliente OAuth Android para cada chave.', 'alt': 'Fluxo: ler o certificado no logcat, comparar com as duas entradas de assinatura e adicionar uma credencial por chave', 'cap': 'Primeiro meça o certificado, depois adicione a credencial.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == (11 if _l == 'tr' else 10), len(_s)  # TR'de fazladan bir bolum var
+    _c['tldr'] = _d['tldr']
+    _s[2]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = 'APP NOT CORRECTLY CONFIGURED TO USE GOOGLE PLAY GAME SERVICES\nDEVELOPER_ERROR'
+    _k = 4 if _l == 'tr' else 3; assert not _s[_k].get('code'); _s[_k]['code'] = 'adb logcat -d -v time | grep -i "Cert SHA1"\napksigner verify --print-certs base.apk'
+POST['updated'] = '2026-12-22'

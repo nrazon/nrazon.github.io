@@ -86,3 +86,13 @@ POST = {"tags": ["devlog", "android"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'Crash from inside Play Billing 8.0.0 with automatic service reconnection turned on. Fix: move the billing dependency to 8.1.0 or later (I used 8.3.0). The command further down shows which version your build really resolves.', 'alt': 'Flow from service disconnect through automatic reconnection to the stopwatch exception and the version upgrade', 'cap': 'Where the crash comes from and what removes it.'}, 'tr': {'tldr': "Otomatik hizmet yeniden bağlanması açık Play Billing 8.0.0'ın içinden gelen çökme. Çözüm: faturalama bağımlılığını 8.1.0 ya da üstüne çıkar (ben 8.3.0 kullandım). Aşağıdaki komut derlemenin gerçekte hangi sürümü çözdüğünü gösterir.", 'alt': 'Bağlantı kopmasından otomatik yeniden bağlanmaya, kronometre istisnasına ve sürüm yükseltmeye giden akış', 'cap': 'Çökmenin kaynağı ve onu gideren adım.'}, 'es': {'tldr': 'Fallo dentro de Play Billing 8.0.0 con la reconexión automática activada. Solución: subir la dependencia de facturación a la 8.1.0 o posterior (yo usé la 8.3.0). El comando de más abajo muestra qué versión resuelve realmente tu compilación.', 'alt': 'Flujo desde la desconexión del servicio hasta la reconexión automática, la excepción del cronómetro y la actualización', 'cap': 'De dónde viene el fallo y qué lo elimina.'}, 'pt': {'tldr': 'Falha dentro do Play Billing 8.0.0 com a reconexão automática ligada. Correção: subir a dependência de cobrança para a 8.1.0 ou posterior (usei a 8.3.0). O comando mais abaixo mostra qual versão a sua compilação realmente resolve.', 'alt': 'Fluxo da desconexão do serviço à reconexão automática, à exceção do cronômetro e à atualização', 'cap': 'De onde vem a falha e o que a elimina.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 7, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = 'java.lang.IllegalStateException: This stopwatch is already running'
+    assert not _s[5].get('code'); _s[5]['code'] = './gradlew :app:dependencyInsight --dependency billing --configuration releaseRuntimeClasspath'
+POST['updated'] = '2026-12-22'

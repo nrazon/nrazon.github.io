@@ -105,6 +105,11 @@ def block_table(tb):
     return f'<div class="tbl"><table>{cap}{head}<tbody>{rows}</tbody></table></div>'
 
 
+def block_code(code):
+    """"error": yazinin basinda tam hata metni; bolumde "code": komut/kod. Dile gore cevrilmez, lk() uygulanmaz."""
+    return f'<pre class="code"><code>{esc(code)}</code></pre>'
+
+
 def tag_links(tags, lang, index_url):
     return '<p class="tags">' + "".join(f'<a href="{index_url}#{tg}">#{esc(TAGLABEL[tg][lang])}</a>' for tg in tags) + "</p>"
 
@@ -210,6 +215,8 @@ def main():
                 sec.append(f'<h2 id="s{si}">{esc(s["h"])}</h2>')
                 for x in s.get("p", []):
                     sec.append(f"<p>{lk(x)}</p>")
+                if s.get("code"):
+                    sec.append(block_code(s["code"]))
                 if s.get("fig"):
                     sec.append(block_fig(p["id"], s["fig"], lang))
                 if s.get("table"):
@@ -240,7 +247,7 @@ def main():
             if faq:
                 toc_items.append(("faq", t["faq"]))
             body = (f'  <div class="artgrid">{toc_html(lang, toc_items)}\n  <article class="guide">\n    <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{esc(t["home"])}</a> › <a href="{index_urls[lang]}">{esc(b["crumb"])}</a></nav>\n'
-                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}{(" · " + LBL[lang]["upd"] + " " + p["updated"]) if p.get("updated") else ""}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    {('<aside class="tldr"><b>' + LBL[lang]["tldr"] + '</b> ' + lk(c["tldr"]) + '</aside>') if c.get("tldr") else ""}\n    ' + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
+                    f'    <h1>{esc(c["title"])}</h1>\n    <p class="by">{esc(t["by"])} · {p["date"]}{(" · " + LBL[lang]["upd"] + " " + p["updated"]) if p.get("updated") else ""}</p>\n    {(tag_links(ptags, lang, index_urls[lang]) + TAG_CSS) if ptags else ""}\n    <img class="cover" src="/blog/covers/{p['id']}.webp" width="1200" height="630" alt="">\n    <p class="lead">{lk(c["intro"])}</p>\n    {('<aside class="tldr"><b>' + LBL[lang]["tldr"] + '</b> ' + lk(c["tldr"]) + '</aside>') if c.get("tldr") else ""}\n    ' + (block_code(c["error"]) + "\n    " if c.get("error") else "") + (BVE.block(videos.get(p["_module"]), p["_module"], c["title"]) + "\n    " if lang == "en" and videos.get(p["_module"]) else "") + "\n    ".join(sec) + f"\n    {cta}\n    {faqh}\n    {more}\n  </article></div>")
             out = head(lang, c["title"], c["desc"], canon, alternates, og_image, ld, accent) + page_shell(lang, alternates, body, "blog")
             write(f"{DIRS[lang]}/{c['slug']}/index.html", out)
             pages.append({"url": canon, "loc": alternates, "default": "en" if "en" in alternates else plangs[0], "hash": content_hash(out)})

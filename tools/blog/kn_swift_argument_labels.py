@@ -104,3 +104,13 @@ POST = {"tags": ["ios", "devlog", "tools"],
         ],
     },
 }
+
+# Dalga 5 eki (22.12.2026): kisa cevap, tam hata metni, akis semasi, dogrulama komutu
+_W5 = {'en': {'tldr': 'Two Kotlin types exported to Swift share a method name but not the signature, so Swift expects onDone_. Fix: give the platform method its own name, for example showInterstitialAd. The block below shows the shape of the Swift compiler message with our names.', 'alt': 'Two Kotlin interfaces with the same method name and different return types lead to a Swift label error, fixed by renaming', 'cap': 'Same name, different return type: the case that failed for us.'}, 'tr': {'tldr': "Swift'e aktarılan iki Kotlin türü aynı metot adını taşıyor ama imzaları farklı; bu yüzden Swift onDone_ bekliyor. Çözüm: platform metoduna ayrı ad ver, örneğin showInterstitialAd. Aşağıdaki blok, Swift derleyici mesajının bizim adlarımızla biçimidir.", 'alt': 'Aynı metot adına ve farklı dönüş türüne sahip iki Kotlin arayüzü Swift etiket hatasına yol açar, yeniden adlandırmayla çözülür', 'cap': 'Aynı ad, farklı dönüş türü: bizde patlayan durum.'}, 'es': {'tldr': 'Dos tipos de Kotlin exportados a Swift comparten nombre de método pero no firma, así que Swift espera onDone_. Solución: dar al método de la plataforma un nombre propio, por ejemplo showInterstitialAd. El bloque muestra la forma del mensaje del compilador de Swift con nuestros nombres.', 'alt': 'Dos interfaces de Kotlin con el mismo nombre de método y distinto tipo de retorno causan un error de etiquetas en Swift, resuelto al renombrar', 'cap': 'Mismo nombre, distinto retorno: el caso que nos falló.'}, 'pt': {'tldr': 'Dois tipos Kotlin exportados para Swift têm o mesmo nome de método mas assinaturas diferentes, então o Swift espera onDone_. Correção: dar ao método da plataforma um nome próprio, por exemplo showInterstitialAd. O bloco mostra o formato da mensagem do compilador Swift com os nossos nomes.', 'alt': 'Duas interfaces Kotlin com o mesmo nome de método e retorno diferente causam erro de rótulos no Swift, resolvido ao renomear', 'cap': 'Mesmo nome, retorno diferente: o caso que falhou.'}}
+for _l, _d in _W5.items():
+    _c = POST[_l]; _s = _c['sections']; assert len(_s) == 11, len(_s)
+    _c['tldr'] = _d['tldr']
+    _s[1]['fig'] = {'img': 'flow.{lang}.webp', 'alt': _d['alt'], 'cap': _d['cap']}
+    _c['error'] = "method 'showInterstitial(onDone:)' has different argument labels from those required\nby protocol 'IosNativeServices' ('showInterstitial(onDone_:)')"
+    assert not _s[7].get('code'); _s[7]['code'] = 'grep -rn "fun showInterstitial" shared/src'
+POST['updated'] = '2026-12-22'
