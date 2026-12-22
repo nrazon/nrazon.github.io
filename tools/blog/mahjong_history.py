@@ -103,3 +103,30 @@ POST = {
         ],
     },
 }
+
+_MJ = {
+    "en": dict(tldr="No, Mahjong Solitaire is not Mahjong. Mahjong is a four-player game about building a winning hand; Solitaire is a one-player puzzle where you remove matching free tiles. It started as a computer game on PLATO in 1981.",
+               fig=dict(img="timeline.{lang}.webp", alt="Timeline: Mahjong dated to 19th century China, Mah-Jongg on PLATO in 1981, Shanghai in 1986, later Mahjong Titans and phone versions", cap="From table game to solitaire."),
+               fig2=dict(img="free-tile.{lang}.webp", alt="Tiles in a row: the end tiles are free, the middle one is blocked on both sides, a covered tile is blocked while the tile on top of it is free", cap="The rule that makes the puzzle."),
+               head=["", "Mahjong", "Mahjong Solitaire"], rows=[["Players", "4", "1"], ["Goal", "Build a winning hand first", "Clear the whole pile"], ["Move", "Draw and discard", "Remove two matching free tiles"], ["Matching", "Runs and identical sets", "Identical tiles; flowers and seasons usually match in their group"], ["Tiles are", "In a wall and a hand", "Stacked in a layout"]], cap="The two games side by side."),
+    "tr": dict(tldr="Hayır, Mahjong Solitaire Mahjong değildir. Mahjong kazanan eli kurmaya dayanan dört kişilik bir oyundur; Solitaire eşleşen serbest taşları topladığın tek kişilik bir bulmacadır. 1981'de PLATO'da bilgisayar oyunu olarak başladı.",
+               fig=dict(img="timeline.{lang}.webp", alt="Zaman çizelgesi: Mahjong 19. yüzyıl Çin'ine tarihlenir, 1981'de PLATO'da Mah-Jongg, 1986'da Shanghai, sonra Mahjong Titans ve telefon sürümleri", cap="Masa oyunundan bulmacaya."),
+               fig2=dict(img="free-tile.{lang}.webp", alt="Sıradaki taşlar: uçtakiler serbest, ortadaki iki yanından kilitli, üstü kapalı taş kilitliyken üstündeki serbest", cap="Bulmacayı yapan kural."),
+               head=["", "Mahjong", "Mahjong Solitaire"], rows=[["Oyuncu", "4", "1"], ["Amaç", "Kazanan eli önce kurmak", "Bütün yığını temizlemek"], ["Hamle", "Çek ve at", "Eşleşen iki serbest taşı kaldır"], ["Eşleşme", "Diziler ve aynı üçlüler", "Aynı taşlar; çiçek ve mevsimler genelde kendi grubunda eşleşir"], ["Taşların yeri", "Duvarda ve elde", "Dizilişte üst üste"]], cap="İki oyun yan yana."),
+    "es": dict(tldr="No, el Mahjong Solitario no es mahjong. El mahjong es un juego de cuatro para formar una mano ganadora; el solitario es un rompecabezas de una persona en el que se retiran fichas libres iguales. Empezó en 1981 como juego de ordenador en PLATO.",
+               fig=dict(img="timeline.{lang}.webp", alt="Línea de tiempo: el mahjong se fecha en la China del siglo XIX, Mah-Jongg en PLATO en 1981, Shanghai en 1986 y después Mahjong Titans y móviles", cap="Del juego de mesa al solitario."),
+               fig2=dict(img="free-tile.{lang}.webp", alt="Fichas en fila: las de los extremos están libres, la del medio bloqueada por ambos lados, una ficha cubierta bloqueada mientras la de arriba está libre", cap="La regla que crea el rompecabezas."),
+               head=["", "Mahjong", "Mahjong Solitario"], rows=[["Jugadores", "4", "1"], ["Objetivo", "Formar antes la mano ganadora", "Vaciar la pila"], ["Jugada", "Robar y descartar", "Retirar dos fichas libres iguales"], ["Emparejar", "Escaleras y tríos iguales", "Fichas idénticas; flores y estaciones suelen casar entre sí"], ["Las fichas están", "En un muro y en la mano", "Apiladas en una disposición"]], cap="Los dos juegos lado a lado."),
+    "pt": dict(tldr="Não, Mahjong Solitaire não é mahjong. O mahjong é um jogo de quatro pessoas para montar a mão vencedora; o paciência é um quebra-cabeça de um jogador em que se retiram peças livres iguais. Começou em 1981 como jogo de computador no PLATO.",
+               fig=dict(img="timeline.{lang}.webp", alt="Linha do tempo: mahjong datado na China do século XIX, Mah-Jongg no PLATO em 1981, Shanghai em 1986 e depois Mahjong Titans e celulares", cap="Do jogo de mesa à paciência."),
+               fig2=dict(img="free-tile.{lang}.webp", alt="Peças em fila: as das pontas estão livres, a do meio presa dos dois lados, uma peça coberta presa enquanto a de cima está livre", cap="A regra que faz o quebra-cabeça."),
+               head=["", "Mahjong", "Mahjong Solitaire"], rows=[["Jogadores", "4", "1"], ["Objetivo", "Montar antes a mão vencedora", "Limpar a pilha"], ["Jogada", "Comprar e descartar", "Retirar duas peças livres iguais"], ["Combinar", "Sequências e trincas iguais", "Peças idênticas; flores e estações costumam combinar entre si"], ["As peças ficam", "Num muro e na mão", "Empilhadas num desenho"]], cap="Os dois jogos lado a lado."),
+}
+for _l, _d in _MJ.items():
+    _c = POST[_l]
+    _c["tldr"] = _d["tldr"]
+    _s = _c["sections"]
+    _s[2]["fig"] = _d["fig"]
+    _s[6]["fig2"] = _d["fig2"]
+    _s[5]["table"] = dict(head=_d["head"], rows=_d["rows"], cap=_d["cap"], rowhead=True)
+POST["updated"] = "2026-12-22"
