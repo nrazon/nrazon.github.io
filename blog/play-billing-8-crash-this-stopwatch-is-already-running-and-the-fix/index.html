@@ -61,7 +61,7 @@
     <p>Searching for the exact message led to a public Google issue about this crash in Play Billing 8.0.0 with automatic reconnection. It is the same combination I use. The thread says the problem is fixed in version 8.1.0 and later. The release notes do not mention it, so you only find it by searching the tracker. The issue was marked fixed, reopened and fixed again, which is a reminder to read the latest comments before you trust a status.</p>
     <h2 id="s4">The fix: one line in the version catalog</h2>
     <p>The change itself is tiny. In the Gradle version catalog the Billing dependency moves from 8.0.0 to 8.3.0, the app version code goes up, and a new release goes out. I picked 8.3.0 instead of a 9.x release because a major version can change APIs, and I wanted a fix for one crash, not a migration.</p>
-    <p>Checked again on 22 December 2026: Crashlytics lists no open stopwatch issue for Tilelings between 1 November and that day. Version 1.1.2 did report one different crash inside Billing 8.3.0 (a NullPointerException in ProxyBillingActivity, one user), so the upgrade removed this bug, not every possible one.</p>
+    <p>Checked again on 22 December 2026: between 1 November and that day, the stopwatch crash has not come back as an open issue for Tilelings in Crashlytics.</p>
     <h2 id="s5">A workaround if you cannot upgrade</h2>
     <p>If you must stay on 8.0.0, the logical workaround is to stop using automatic reconnection and reconnect yourself inside the disconnect callback, with a short delay between attempts. I did not test this, so treat it as an idea, not as a recommendation. Upgrading is simpler and is what Google points to.</p>
     <h2 id="s6">How to check your own apps</h2>
