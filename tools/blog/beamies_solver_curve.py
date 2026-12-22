@@ -168,3 +168,52 @@ POST = {"tags": ["algorithms", "generation", "game-design"],
         ],
     },
 }
+
+# --- Derinlestirme (22.12.2026, K62): ozet, tek surukleme semasi, gercek ekran, hedef/sonuc grafigi ve tablosu, +2 SSS.
+# Sayilar tools/blog_figs/beamies_solver.py ile levels.txt uzerinde dogrulandi.
+_ROWS = [("1-50", "4.7", "5.5", "49", "1"), ("51-100", "8.0", "8.3", "38", "12"), ("101-150", "10.9", "12.5", "45", "4"), ("151-200", "13.6", "12.0", "35", "13"),
+         ("201-250", "16.2", "18.1", "43", "4"), ("251-300", "18.7", "20.5", "44", "1"), ("301-350", "21.2", "23.2", "40", "2"), ("351-400", "23.5", "19.0", "23", "21")]
+_D = {
+    "en": dict(
+        tldr="Difficulty in Beamies is par: the fewest drags that finish a level. Levels are built backwards, so they are solvable by construction, then a hill climb pushes par toward a target. 317 of 400 reach it; the gaps are mostly in regions 19-20 and 37-40.",
+        shot=("Beamies level 33 on a phone: colored teleport gates with capacity numbers, little aliens, rocks and one angry patrol", "Level 33 in the game. The number on a gate is its remaining capacity."),
+        drag=("Nine small boards showing level 1: one green two by two gate takes eight single-cell steps and beams all six aliens", "The stored solution of level 1: eight steps with the same gate, so one drag."),
+        curve=("Line chart of average target par and delivered par for each of the 40 regions, with dips at regions 19-20 and 37-40", "Delivered par follows the target for most of the game and falls short in two places."),
+        head=["Levels", "Average target par", "Average delivered par", "Reached target", "Below 80 %"], cap="Each block of 50 levels, computed from the shipped file and the target formula.",
+        faq=[["Can a long route still be one move?", "Yes. Level 1 takes eight single-cell steps with the same gate and counts as one drag, so its par is 1."],
+             ["Where does the pack miss its target?", "Mostly in regions 19-20 and 37-40. In the last 50 levels only 23 reach their target and 21 stay below 80 percent of it."]]),
+    "tr": dict(
+        tldr="Beamies'te zorluk par'dır: bölümü bitiren en az sürükleme sayısı. Bölümler tersten kurulduğu için yapısı gereği çözülebilir; ardından bir tepe tırmanışı par'ı hedefe doğru iter. 400 bölümün 317'si hedefe ulaşıyor; açık en çok 19-20 ve 37-40. bölgelerde.",
+        shot=("Telefonda Beamies 33. bölüm: kapasite sayılı renkli ışınlanma kapıları, küçük uzaylılar, kayalar ve sinirli bir devriye", "Oyundaki 33. bölüm. Kapının üzerindeki sayı kalan kapasitesidir."),
+        drag=("1. bölümü gösteren dokuz küçük tahta: yeşil 2'ye 2 kapı sekiz tek hücrelik adımda altı uzaylının hepsini ışınlıyor", "1. bölümün kayıtlı çözümü: aynı kapıyla sekiz adım, yani tek sürükleme."),
+        curve=("40 bölgenin her biri için ortalama hedef par ile gerçekleşen par çizgi grafiği; 19-20 ve 37-40. bölgelerde düşüş var", "Gerçekleşen par oyunun çoğunda hedefi izliyor, iki yerde geride kalıyor."),
+        head=["Bölümler", "Ortalama hedef par", "Ortalama gerçekleşen par", "Hedefe ulaşan", "Yüzde 80'in altında"], cap="50'şer bölümlük her dilim, yayınlanan dosyadan ve hedef formülünden hesaplandı.",
+        faq=[["Uzun bir yol yine de tek hamle olabilir mi?", "Evet. 1. bölüm aynı kapıyla tek hücrelik sekiz adım ister ve tek sürükleme sayılır; yani par'ı 1'dir."],
+             ["Paket hedefini nerede kaçırıyor?", "En çok 19-20 ve 37-40. bölgelerde. Son 50 bölümde yalnız 23'ü hedefine ulaşıyor, 21'i hedefin yüzde 80'inin altında kalıyor."]]),
+    "es": dict(
+        tldr="En Beamies la dificultad es el par: el menor número de arrastres que termina un nivel. Los niveles se construyen al revés, así que se pueden resolver por construcción, y luego una escalada empuja el par hacia un objetivo. 317 de 400 lo alcanzan; los huecos están sobre todo en las regiones 19-20 y 37-40.",
+        shot=("Nivel 33 de Beamies en un teléfono: portales de colores con números de capacidad, pequeños alienígenas, rocas y una patrulla enfadada", "El nivel 33 en el juego. El número de un portal es la capacidad que le queda."),
+        drag=("Nueve tableros pequeños del nivel 1: un portal verde de 2 por 2 da ocho pasos de una casilla y recoge a los seis alienígenas", "La solución guardada del nivel 1: ocho pasos con el mismo portal, o sea un solo arrastre."),
+        curve=("Gráfico de líneas del par objetivo medio y el par logrado en cada una de las 40 regiones, con caídas en las regiones 19-20 y 37-40", "El par logrado sigue al objetivo en casi todo el juego y se queda corto en dos tramos."),
+        head=["Niveles", "Par objetivo medio", "Par logrado medio", "Alcanzan el objetivo", "Menos del 80 %"], cap="Cada bloque de 50 niveles, calculado con el archivo publicado y la fórmula del objetivo.",
+        faq=[["¿Un recorrido largo puede ser una sola jugada?", "Sí. El nivel 1 pide ocho pasos de una casilla con el mismo portal y cuenta como un arrastre, así que su par es 1."],
+             ["¿Dónde no llega el paquete a su objetivo?", "Sobre todo en las regiones 19-20 y 37-40. En los últimos 50 niveles solo 23 alcanzan su objetivo y 21 se quedan por debajo del 80 por ciento."]]),
+    "pt": dict(
+        tldr="Em Beamies a dificuldade é o par: o menor número de arrastos que termina um nível. Os níveis são montados de trás para frente, então têm solução por construção, e depois uma subida de encosta empurra o par até uma meta. 317 de 400 chegam lá; as falhas estão sobretudo nas regiões 19-20 e 37-40.",
+        shot=("Nível 33 de Beamies em um celular: portais coloridos com números de capacidade, pequenos alienígenas, pedras e uma patrulha brava", "O nível 33 no jogo. O número no portal é a capacidade que resta."),
+        drag=("Nove tabuleiros pequenos do nível 1: um portal verde de 2 por 2 dá oito passos de uma casa e leva os seis alienígenas", "A solução gravada do nível 1: oito passos com o mesmo portal, ou seja, um arrasto."),
+        curve=("Gráfico de linhas do par meta médio e do par obtido em cada uma das 40 regiões, com quedas nas regiões 19-20 e 37-40", "O par obtido acompanha a meta na maior parte do jogo e fica abaixo em dois trechos."),
+        head=["Níveis", "Par meta médio", "Par obtido médio", "Atingem a meta", "Abaixo de 80 %"], cap="Cada bloco de 50 níveis, calculado com o arquivo publicado e a fórmula da meta.",
+        faq=[["Um caminho longo pode ser uma jogada só?", "Sim. O nível 1 pede oito passos de uma casa com o mesmo portal e conta como um arrasto, então o par é 1."],
+             ["Onde o pacote não alcança a meta?", "Sobretudo nas regiões 19-20 e 37-40. Nos últimos 50 níveis só 23 atingem a meta e 21 ficam abaixo de 80 por cento dela."]]),
+}
+for _l, _d in _D.items():
+    _c = POST[_l]; _s = _c["sections"]
+    assert len(_s) == 8
+    _c["tldr"] = _d["tldr"]
+    _s[0]["fig"] = {"img": "level33.{lang}.webp", "alt": _d["shot"][0], "cap": _d["shot"][1]}
+    _s[1]["fig"] = {"img": "drag.{lang}.webp", "alt": _d["drag"][0], "cap": _d["drag"][1]}
+    _s[4]["fig"] = {"img": "curve.{lang}.webp", "alt": _d["curve"][0], "cap": _d["curve"][1]}
+    _s[4]["table"] = dict(head=_d["head"], rows=[[r[0]] + [x if _l == "en" else x.replace(".", ",") for x in r[1:]] for r in _ROWS], cap=_d["cap"], rowhead=True)
+    _c["faq"] += _d["faq"]
+POST["updated"] = "2026-12-22"
