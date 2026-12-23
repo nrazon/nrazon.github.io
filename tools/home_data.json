@@ -47,8 +47,15 @@
    "es": "Apunta pompas de jabón en un patio soleado: dispara burbujas, reto diario y modo sin fin.",
    "pt": "Mire bolhas de sabão num pátio ensolarado: atire bolhas, desafio diário e modo sem fim."
   },
-  "status": "soon",
-  "popular": false
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-06",
+  "desc_live": {
+   "tr": "Güneşli bir avluda sabun balonlarına nişan al: balon patlatma, günlük bulmaca ve sonsuz mod.",
+   "en": "Aim soap bubbles in a sunny courtyard: a bubble shooter with daily puzzles and an endless mode.",
+   "es": "Apunta pompas de jabón en un patio soleado: dispara burbujas, reto diario y modo sin fin.",
+   "pt": "Mire bolhas de sabão num pátio ensolarado: atire bolhas, desafio diário e modo sem fim."
+  }
  },
  {
   "slug": "gloplings",

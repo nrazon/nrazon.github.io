@@ -203,6 +203,12 @@
    "tr": "/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
    "es": "/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
    "pt": "/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
+  },
+  "sudslings": {
+   "en": "/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+   "tr": "/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+   "es": "/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+   "pt": "/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
   }
  },
  "pages": [
@@ -2759,6 +2765,50 @@
    "hash": "866c583991d5494f2521b928836d499e"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "b64b35dc7eb437560315fe8fcb15cb62"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "cc34e218df50490dc476d624c315c9fc"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "c010ab6ff229644442cd7ba2f289178f"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "c7702d2f623ecd44067c501c9345f447"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2767,7 +2817,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "c26d17d63308099c45363f02ee6b1033"
+   "hash": "e6848c394c5a3e656a1f8db505b083f6"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2778,7 +2828,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "30c196e78fd742b06360936a39056c7a"
+   "hash": "66e48f2fff9d6252952fe2c0332c16a7"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2789,7 +2839,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "834a438c28146e3e85de7a76fbb61390"
+   "hash": "6c3316507c6248e1c6fad405222f85a4"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2800,7 +2850,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "a9bfd14b21b4ac2ec30cdc5d335f91c7"
+   "hash": "8a03d949329ca8b6209f479e15d585ab"
   }
  ],
  "index": {

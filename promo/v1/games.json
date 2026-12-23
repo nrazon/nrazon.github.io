@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "sudslings",
+   "name": "Sudslings",
+   "pkg": "com.sudslings.nesimapps",
+   "icon": "icons/sudslings.png",
+   "tr": "Güneşli avluda sabun balonu patlatmaca: 200 bölüm, günlük bulmaca ve klasik mod.",
+   "en": "Pop soap bubbles in a sunny courtyard: 200 levels, a daily puzzle and classic mode.",
+   "es": "Explota burbujas en un patio soleado: 200 niveles, puzle diario y modo clásico.",
+   "pt": "Estoure bolhas num pátio ensolarado: 200 níveis, desafio diário e modo clássico."
+  },
+  {
    "key": "pucklings",
    "name": "Pucklings",
    "pkg": "com.pucklings.nesimapps",

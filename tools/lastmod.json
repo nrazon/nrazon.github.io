@@ -1724,7 +1724,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "834a438c28146e3e85de7a76fbb61390",
+  "hash": "6c3316507c6248e1c6fad405222f85a4",
   "date": "2026-12-23",
   "v": 2
  },
@@ -1944,7 +1944,7 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "c26d17d63308099c45363f02ee6b1033",
+  "hash": "e6848c394c5a3e656a1f8db505b083f6",
   "date": "2026-12-23",
   "v": 2
  },
@@ -2319,7 +2319,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "a9bfd14b21b4ac2ec30cdc5d335f91c7",
+  "hash": "8a03d949329ca8b6209f479e15d585ab",
   "date": "2026-12-23",
   "v": 2
  },
@@ -2624,7 +2624,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "30c196e78fd742b06360936a39056c7a",
+  "hash": "66e48f2fff9d6252952fe2c0332c16a7",
   "date": "2026-12-23",
   "v": 2
  },
@@ -5893,6 +5893,46 @@
  },
  "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/": {
   "hash": "06e02c6e3cfd9463ca508e415f7f89d1",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/": {
+  "hash": "c010ab6ff229644442cd7ba2f289178f",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/es/sudslings/": {
+  "hash": "f147138b2f10e1d6a5c5f744e66c8b12",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-sudslings-bubble-shooter-rules-boosters-tips/": {
+  "hash": "b64b35dc7eb437560315fe8fcb15cb62",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/": {
+  "hash": "c7702d2f623ecd44067c501c9345f447",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/sudslings/": {
+  "hash": "3d358eb9d3db130015ac3ea158c77177",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/sudslings/": {
+  "hash": "cfbabedd87b36cb7e1b4ff7338b5ba5f",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/": {
+  "hash": "cc34e218df50490dc476d624c315c9fc",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/sudslings/": {
+  "hash": "eb456b159f51338276b2b35953b356e2",
   "date": "2026-12-23",
   "v": 2
  }

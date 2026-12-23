@@ -1779,6 +1779,58 @@
   "hash": "e0ec806ded3c26104e48ed8057bcc4c7",
   "slug": "sondepremler"
  },
+ "https://nesimapps.com/sudslings/": {
+  "url": "https://nesimapps.com/sudslings/",
+  "loc": {
+   "en": "https://nesimapps.com/sudslings/",
+   "tr": "https://nesimapps.com/tr/sudslings/",
+   "es": "https://nesimapps.com/es/sudslings/",
+   "pt": "https://nesimapps.com/pt/sudslings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "cfbabedd87b36cb7e1b4ff7338b5ba5f",
+  "slug": "sudslings"
+ },
+ "https://nesimapps.com/tr/sudslings/": {
+  "url": "https://nesimapps.com/tr/sudslings/",
+  "loc": {
+   "en": "https://nesimapps.com/sudslings/",
+   "tr": "https://nesimapps.com/tr/sudslings/",
+   "es": "https://nesimapps.com/es/sudslings/",
+   "pt": "https://nesimapps.com/pt/sudslings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "eb456b159f51338276b2b35953b356e2",
+  "slug": "sudslings"
+ },
+ "https://nesimapps.com/es/sudslings/": {
+  "url": "https://nesimapps.com/es/sudslings/",
+  "loc": {
+   "en": "https://nesimapps.com/sudslings/",
+   "tr": "https://nesimapps.com/tr/sudslings/",
+   "es": "https://nesimapps.com/es/sudslings/",
+   "pt": "https://nesimapps.com/pt/sudslings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "f147138b2f10e1d6a5c5f744e66c8b12",
+  "slug": "sudslings"
+ },
+ "https://nesimapps.com/pt/sudslings/": {
+  "url": "https://nesimapps.com/pt/sudslings/",
+  "loc": {
+   "en": "https://nesimapps.com/sudslings/",
+   "tr": "https://nesimapps.com/tr/sudslings/",
+   "es": "https://nesimapps.com/es/sudslings/",
+   "pt": "https://nesimapps.com/pt/sudslings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "3d358eb9d3db130015ac3ea158c77177",
+  "slug": "sudslings"
+ },
  "https://nesimapps.com/tablelings/": {
   "url": "https://nesimapps.com/tablelings/",
   "loc": {
