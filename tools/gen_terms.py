@@ -30,7 +30,7 @@ APPS = {
     "knotlings": ("Knotlings", "game", True, True, True, None),
     "snorelings": ("Snorelings", "game", True, True, True, None),
     "tablelings": ("Tablelings", "game", True, True, True, None),
-    "castlelings": ("Castlelings", "game", False, False, "scores", None),
+    "castlelings": ("Castlelings", "game", True, True, True, None),
     "gloplings": ("Gloplings", "game", True, True, True, None),
     "pucklings": ("Pucklings", "game", True, True, True, None),
     "sudslings": ("Sudslings", "game", True, False, False, None),
@@ -99,13 +99,6 @@ PGS = ({"en": "Google Play Games", "tr": "Google Play Games", "es": "Google Play
         "tr": "Skor tabloları, başarımlar ve bulut kaydı Google Play Games'i kullanır ve isteğe bağlıdır; Google'ın kendi şartlarına tabidir. Bulutta saklanan ilerleme Google'ın hizmetine bağlıdır; her zaman erişilebilir ya da geri yüklenebilir olacağını garanti edemem.",
         "es": "Las clasificaciones, los logros y el guardado en la nube usan Google Play Juegos y son opcionales; se rigen por los términos de Google. El progreso guardado en la nube depende del servicio de Google y no puedo garantizar que siempre esté disponible o se pueda restaurar.",
         "pt": "Placares, conquistas e salvamento na nuvem usam o Google Play Games e são opcionais; seguem os termos do próprio Google. O progresso salvo na nuvem depende do serviço do Google e não posso garantir que esteja sempre disponível ou possa ser restaurado."})
-
-PGS_SCORES = (PGS[0], {
-    "en": "On Android, optional leaderboards and achievements use Google Play Games when configured and are subject to Google's terms. Adventure progress is stored on this device.",
-    "tr": "Android'de isteğe bağlı skor tablosu ve başarımlar, yapılandırıldığında Google Play Games'i kullanır ve Google'ın şartlarına tabidir. Macera ilerlemesi bu cihazda saklanır.",
-    "es": "En Android, la clasificación y los logros opcionales usan Google Play Juegos cuando está configurado y se rigen por los términos de Google. El progreso de la aventura se guarda en este dispositivo.",
-    "pt": "No Android, o placar e as conquistas opcionais usam o Google Play Games quando configurado e seguem os termos do Google. O progresso da aventura fica neste dispositivo.",
-})
 
 NOTES = {
     "casino": ({"en": "Play chips only, adults only", "tr": "Yalnız oyun jetonu, yalnız yetişkinler", "es": "Solo fichas de juego, solo adultos", "pt": "Só fichas de jogo, só adultos"},
@@ -252,6 +245,14 @@ def fill(s, name, kind, lang):
     return out
 
 
+def brand(slug, name, heading, meta):
+    """Sayfa basligi; klasorde icon.png varsa uygulama simgesiyle."""
+    title = f'<h1>{heading}</h1>\n  <p class="meta">{meta}</p>'
+    if not os.path.exists(os.path.join(G, slug, "icon.png")):
+        return "  " + title
+    return f'  <div class="brand"><img src="icon.png" alt="{name}"><div>{title}</div></div>'
+
+
 def build(slug, spec):
     name, kind, ads, iap, pgs, note = spec
     src = io.open(os.path.join(G, slug, "privacy.html"), encoding="utf-8").read()
@@ -263,7 +264,7 @@ def build(slug, spec):
     if ads: secs.append(ADS)
     if iap:
         secs.append(IAP if ads else tuple({k: re.sub(r"\s*\((?:for example|örneğin|por ejemplo|por exemplo)[^)]*\)", "", v) for k, v in d.items()} for d in IAP))
-    if pgs: secs.append(PGS_SCORES if pgs == "scores" else PGS)
+    if pgs: secs.append(PGS)
     if note: secs.append(NOTES[note])
     secs += SEC_TAIL
     parts = []
@@ -288,8 +289,7 @@ def build(slug, spec):
 </head>
 <body>
 <main>
-  <h1>{heading}</h1>
-  <p class="meta">{meta}</p>
+{brand(slug, name, heading, meta)}
   <nav>
 {nav}
   </nav>
