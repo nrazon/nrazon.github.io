@@ -1,4 +1,15 @@
 {
+ "": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": []
+ },
  "agecalculator": {
   "langs": [
    "en",
@@ -705,17 +716,6 @@
    "es",
    "pt"
   ]
- },
- "": {
-  "langs": [
-   "en",
-   "tr",
-   "es",
-   "pt"
-  ],
-  "default": "en",
-  "cat": "games",
-  "priv": []
  },
  "cekilis": {
   "langs": [

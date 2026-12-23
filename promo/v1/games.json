@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "pucklings",
+   "name": "Pucklings",
+   "pkg": "com.pucklings.nesimapps",
+   "icon": "icons/pucklings.png",
+   "tr": "Lunapark iskelesinde hava hokeyi: 18 rakip, 6 masa ve her gün yeni bir maç.",
+   "en": "Air hockey on a funfair pier: 18 rivals, 6 tables and a new match every day.",
+   "es": "Hockey de aire en un muelle de feria: 18 rivales, 6 mesas y una partida nueva cada día.",
+   "pt": "Hóquei de mesa num píer de parque: 18 rivais, 6 mesas e uma partida nova todo dia."
+  },
+  {
    "key": "gloplings",
    "name": "Gloplings",
    "pkg": "com.gloplings.nesimapps",

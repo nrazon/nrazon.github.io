@@ -1344,8 +1344,8 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "62636df641d55e170b4898f1d2cfbf90",
-  "date": "2026-12-19",
+  "hash": "63db08ea55e53bbe99c89d30e646279b",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1539,8 +1539,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/": {
-  "hash": "e2c2c760258785d25bcc579e771e5c4f",
-  "date": "2026-12-19",
+  "hash": "62377e4eb101f3f32fac0212d06fbd95",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -1724,8 +1724,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "e859d6f5b498a08f8138e048ceffcd74",
-  "date": "2026-12-21",
+  "hash": "834a438c28146e3e85de7a76fbb61390",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1944,8 +1944,8 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "53d011d3dd057ee9086afd660ba866ab",
-  "date": "2026-12-21",
+  "hash": "c26d17d63308099c45363f02ee6b1033",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2134,8 +2134,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/": {
-  "hash": "b2308f6d3540bbc41eca1b2af11df839",
-  "date": "2026-12-19",
+  "hash": "6c125ede97baf2def89f1798f050149f",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -2319,8 +2319,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "437cccf2cb0f7a5751f6fc1c537906e2",
-  "date": "2026-12-21",
+  "hash": "a9bfd14b21b4ac2ec30cdc5d335f91c7",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2554,8 +2554,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/": {
-  "hash": "5a95215dc6fb92be9f204e6b6567afca",
-  "date": "2026-12-19",
+  "hash": "bbedffa6c8df43cbfa9b250b0ca19398",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -2624,8 +2624,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "531b34962238f70bd54ee933c98372e8",
-  "date": "2026-12-21",
+  "hash": "30c196e78fd742b06360936a39056c7a",
+  "date": "2026-12-23",
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -5854,6 +5854,46 @@
  "https://nesimapps.com/devtools/pt/markdown/": {
   "hash": "68b329da9893e34099c7d8ad5cb9c940",
   "date": "2026-12-21",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/": {
+  "hash": "843a148b765f1aee8442e5aaf91fd5a2",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/es/pucklings/": {
+  "hash": "ee74eb0e44f1939e8f98555a8aa7636a",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/": {
+  "hash": "905b4eb6514bba88aaf4f82b013ee0a6",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/": {
+  "hash": "866c583991d5494f2521b928836d499e",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/pucklings/": {
+  "hash": "165ed271ecdaece5e93eb70339f86bfa",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/pucklings/": {
+  "hash": "e3f65a29cf246701fa3e48c1a8b9e9f3",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/pucklings/": {
+  "hash": "bd039a181798c22a4c20a0f084f05acf",
+  "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/": {
+  "hash": "06e02c6e3cfd9463ca508e415f7f89d1",
+  "date": "2026-12-23",
   "v": 2
  }
 }

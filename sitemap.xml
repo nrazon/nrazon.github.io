@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nesimapps.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -1594,7 +1594,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -2746,7 +2746,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3013,6 +3013,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-pishti-juego-de-cartas-turco/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pishti-jogo-de-cartas-turco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pishti-turkish-card-game/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-puzle-de-flechas/</loc>
@@ -3366,6 +3375,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/plonklings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/pucklings/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pucklings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/pulselings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pulselings/"/>
@@ -3509,7 +3527,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/guides/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3812,6 +3830,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/guides/how-to-play-slinglings-sling-and-gravity-puzzle/</loc>
@@ -4138,7 +4165,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -5290,7 +5317,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -5575,6 +5602,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-quebra-cabeca-de-setas/</loc>
@@ -5910,6 +5946,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/plonklings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/pucklings/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pucklings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/pulselings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pulselings/"/>
@@ -5998,6 +6043,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/whereami/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/whereami/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/whereami/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pucklings/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pucklings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pulselings/</loc>
@@ -6130,7 +6184,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -6370,6 +6424,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/plonklings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/pucklings/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pucklings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pucklings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/pulselings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/pulselings/"/>
@@ -6380,7 +6443,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -6755,6 +6818,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-plonklings-rompeladrillos/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-plonklings-quebra-tijolos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-plonklings-brick-breaker/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/slinglings-nasil-oynanir-sapan-ve-yercekimi-bulmacasi/</loc>

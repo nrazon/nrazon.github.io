@@ -197,6 +197,12 @@
    "tr": "/tr/rehber/gloplings-nasil-oynanir-birlestirme-kurallari-guclendiriciler/",
    "es": "/es/guias/como-jugar-gloplings-reglas-de-fusion-potenciadores-y-consejos/",
    "pt": "/pt/guias/como-jogar-gloplings-regras-de-fusao-reforcos-e-dicas/"
+  },
+  "pucklings": {
+   "en": "/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+   "tr": "/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+   "es": "/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+   "pt": "/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
   }
  },
  "pages": [
@@ -2709,6 +2715,50 @@
    "hash": "fac106ec7fa642ab5ad3eb795802f157"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
+   },
+   "default": "en",
+   "hash": "905b4eb6514bba88aaf4f82b013ee0a6"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
+   },
+   "default": "en",
+   "hash": "06e02c6e3cfd9463ca508e415f7f89d1"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
+   },
+   "default": "en",
+   "hash": "843a148b765f1aee8442e5aaf91fd5a2"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-pucklings-air-hockey-rules-tables-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/pucklings-nasil-oynanir-hava-hokeyi-kurallari-masalar/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-pucklings-hockey-de-aire-reglas-mesas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-pucklings-hoquei-de-mesa-regras-mesas-dicas/"
+   },
+   "default": "en",
+   "hash": "866c583991d5494f2521b928836d499e"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2717,7 +2767,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "53d011d3dd057ee9086afd660ba866ab"
+   "hash": "c26d17d63308099c45363f02ee6b1033"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2728,7 +2778,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "531b34962238f70bd54ee933c98372e8"
+   "hash": "30c196e78fd742b06360936a39056c7a"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2739,7 +2789,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e859d6f5b498a08f8138e048ceffcd74"
+   "hash": "834a438c28146e3e85de7a76fbb61390"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2750,7 +2800,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "437cccf2cb0f7a5751f6fc1c537906e2"
+   "hash": "a9bfd14b21b4ac2ec30cdc5d335f91c7"
   }
  ],
  "index": {

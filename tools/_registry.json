@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "62636df641d55e170b4898f1d2cfbf90",
+  "hash": "63db08ea55e53bbe99c89d30e646279b",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "5a95215dc6fb92be9f204e6b6567afca",
+  "hash": "bbedffa6c8df43cbfa9b250b0ca19398",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "e2c2c760258785d25bcc579e771e5c4f",
+  "hash": "62377e4eb101f3f32fac0212d06fbd95",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "b2308f6d3540bbc41eca1b2af11df839",
+  "hash": "6c125ede97baf2def89f1798f050149f",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1434,6 +1434,58 @@
   "default": "en",
   "hash": "401222e7a3037b695d2e2603aee0abd4",
   "slug": "plonklings"
+ },
+ "https://nesimapps.com/pucklings/": {
+  "url": "https://nesimapps.com/pucklings/",
+  "loc": {
+   "en": "https://nesimapps.com/pucklings/",
+   "tr": "https://nesimapps.com/tr/pucklings/",
+   "es": "https://nesimapps.com/es/pucklings/",
+   "pt": "https://nesimapps.com/pt/pucklings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "e3f65a29cf246701fa3e48c1a8b9e9f3",
+  "slug": "pucklings"
+ },
+ "https://nesimapps.com/tr/pucklings/": {
+  "url": "https://nesimapps.com/tr/pucklings/",
+  "loc": {
+   "en": "https://nesimapps.com/pucklings/",
+   "tr": "https://nesimapps.com/tr/pucklings/",
+   "es": "https://nesimapps.com/es/pucklings/",
+   "pt": "https://nesimapps.com/pt/pucklings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "bd039a181798c22a4c20a0f084f05acf",
+  "slug": "pucklings"
+ },
+ "https://nesimapps.com/es/pucklings/": {
+  "url": "https://nesimapps.com/es/pucklings/",
+  "loc": {
+   "en": "https://nesimapps.com/pucklings/",
+   "tr": "https://nesimapps.com/tr/pucklings/",
+   "es": "https://nesimapps.com/es/pucklings/",
+   "pt": "https://nesimapps.com/pt/pucklings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "ee74eb0e44f1939e8f98555a8aa7636a",
+  "slug": "pucklings"
+ },
+ "https://nesimapps.com/pt/pucklings/": {
+  "url": "https://nesimapps.com/pt/pucklings/",
+  "loc": {
+   "en": "https://nesimapps.com/pucklings/",
+   "tr": "https://nesimapps.com/tr/pucklings/",
+   "es": "https://nesimapps.com/es/pucklings/",
+   "pt": "https://nesimapps.com/pt/pucklings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "165ed271ecdaece5e93eb70339f86bfa",
+  "slug": "pucklings"
  },
  "https://nesimapps.com/pulselings/": {
   "url": "https://nesimapps.com/pulselings/",
