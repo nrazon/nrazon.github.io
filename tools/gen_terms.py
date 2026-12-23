@@ -32,7 +32,7 @@ APPS = {
     "tablelings": ("Tablelings", "game", True, True, True, None),
     "castlelings": ("Castlelings", "game", False, False, "scores", None),
     "gloplings": ("Gloplings", "game", True, True, True, None),
-    "pucklings": ("Pucklings", "game", True, False, True, None),
+    "pucklings": ("Pucklings", "game", True, True, True, None),
     "sudslings": ("Sudslings", "game", True, False, False, None),
     "okeylings": ("Okeylings", "game", True, True, True, None),
     "dioralings": ("Dioralings", "game", True, True, True, None),
