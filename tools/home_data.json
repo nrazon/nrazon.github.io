@@ -1,5 +1,27 @@
 [
  {
+  "slug": "pucklings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "pucklings/icon.png",
+  "names": {
+   "tr": "Pucklings",
+   "en": "Pucklings",
+   "es": "Pucklings",
+   "pt": "Pucklings"
+  },
+  "tint": "#E8662F",
+  "pkg": "com.pucklings.nesimapps",
+  "desc": {
+   "tr": "Deniz kenarındaki lunapark iskelesinde hava hokeyi: 18 rakip, 6 masa ve her gün yeni bir maç.",
+   "en": "Air hockey on a seaside funfair pier: 18 rivals, 6 tables and a new match every day.",
+   "es": "Hockey de aire en un muelle de feria: 18 rivales, 6 mesas y un partido nuevo cada día.",
+   "pt": "Hóquei de mesa num píer de parque: 18 rivais, 6 mesas e uma partida nova todo dia."
+  },
+  "status": "soon",
+  "popular": false
+ },
+ {
   "slug": "sudslings",
   "cat": "games",
   "shelf": "arcade",

@@ -1,15 +1,4 @@
 {
- "": {
-  "langs": [
-   "en",
-   "tr",
-   "es",
-   "pt"
-  ],
-  "default": "en",
-  "cat": "games",
-  "priv": []
- },
  "agecalculator": {
   "langs": [
    "en",
@@ -480,6 +469,22 @@
    "pt"
   ]
  },
+ "pucklings": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ]
+ },
  "pulselings": {
   "langs": [
    "en",
@@ -700,6 +705,17 @@
    "es",
    "pt"
   ]
+ },
+ "": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": []
  },
  "cekilis": {
   "langs": [
