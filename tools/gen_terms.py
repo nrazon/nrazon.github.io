@@ -26,6 +26,7 @@ APPS = {
     "plonklings": ("Plonklings", "game", True, True, True, None),
     "holelings": ("Holelings", "game", True, True, True, None),
     "cuelings": ("Cuelings", "game", True, True, True, None),
+    "carromlings": ("Carromlings", "game", True, True, True, None),
     "pinlings": ("Pinlings", "game", True, True, True, None),
     "knotlings": ("Knotlings", "game", True, True, True, None),
     "snorelings": ("Snorelings", "game", True, True, True, None),
@@ -214,6 +215,7 @@ DATE_OWN = {"heaplings": {"en": "24 December 2026", "tr": "24 Aralık 2026", "es
             "flipperlings": {"en": "4 December 2026", "tr": "4 Aralık 2026", "es": "4 de diciembre de 2026", "pt": "4 de dezembro de 2026"},
             "bellvault": {"en": "1 December 2026", "tr": "1 Aralık 2026", "es": "1 de diciembre de 2026", "pt": "1 de dezembro de 2026"},
             "lumisprigs": {"en": "29 November 2026", "tr": "29 Kasım 2026", "es": "29 de noviembre de 2026", "pt": "29 de novembro de 2026"},
+            "carromlings": {"en": "25 December 2026", "tr": "25 Aralık 2026", "es": "25 de diciembre de 2026", "pt": "25 de dezembro de 2026"},
             "pathkins": {"en": "2 December 2026", "tr": "2 Aralık 2026", "es": "2 de diciembre de 2026", "pt": "2 de dezembro de 2026"}}
 # App Store incelemesine hazirlanan ama henuz yayinda olmayanlar (ios_apps.json yayindakilerin listesi; rozetleri surer)
 APPLE_TERMS = {"lumisprigs"}
