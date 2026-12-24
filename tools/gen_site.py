@@ -955,11 +955,18 @@ try:
 except OSError:
     pass
 OTHERS = [(f"../{sl}/", NAME_EN[sl], ICON[sl]) for sl in ORDER]
-# Sayfa altindaki liste yalniz kendi ana sayfa kategorisini gosterir (arcade/puzzle/cards/apps); kategorisi bilinmeyen sayfa hepsini gosterir
+# Sayfa altindaki liste yalniz kendi ana sayfa kategorisini gosterir (arcade/puzzle/cards/apps)
 try:
     GROUP = {a["slug"]: (a["shelf"] if a.get("cat") == "games" and a.get("shelf") in _rk else "apps") for a in _hd}
 except NameError:
     GROUP = {}
+# Yayin oncesi sayfa home_data.json'da henuz yoktur: kategorisi buradan verilir (yayin gunu home_data satiri eklenince gereksizlesir)
+PRE_SHELF = {"castlelings": "puzzle"}
+for _sl, _sh in PRE_SHELF.items():
+    GROUP.setdefault(_sl, _sh)
+_nocat = [c["slug"] for c in ALL if c["slug"] not in GROUP]
+if _nocat:  # kategorisiz sayfa altta BUTUN uygulamalari listeliyordu (24.12.2026)
+    raise SystemExit("gen_site: ana sayfa kategorisi olmayan sayfa: %s (home_data.json ya da PRE_SHELF)" % _nocat)
 SLUG_OF = {NAME_EN[sl]: sl for sl in ORDER}
 MORE_CAT = {
     "arcade": {"tr": "Daha fazla Arcade ve Sevimli oyun", "en": "More Arcade & Cozy games", "es": "Más juegos arcade y acogedores", "pt": "Mais jogos arcade e aconchegantes", "fr": "Plus de jeux Arcade et cosy"},
