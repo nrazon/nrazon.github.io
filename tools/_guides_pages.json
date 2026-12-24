@@ -209,6 +209,12 @@
    "tr": "/tr/rehber/sudslings-nasil-oynanir-kabarcik-oyunu-kurallari-guclendiriciler/",
    "es": "/es/guias/como-jugar-sudslings-disparador-de-burbujas-reglas-consejos/",
    "pt": "/pt/guias/como-jogar-sudslings-atirador-de-bolhas-regras-dicas/"
+  },
+  "castlelings": {
+   "en": "/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+   "tr": "/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+   "es": "/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+   "pt": "/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
   }
  },
  "pages": [
@@ -2809,6 +2815,50 @@
    "hash": "c7702d2f623ecd44067c501c9345f447"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+    "tr": "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
+   },
+   "default": "en",
+   "hash": "f77f2cc1d480255c3fa2dbf993e30b19"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+    "tr": "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
+   },
+   "default": "en",
+   "hash": "7c839e0962a68c65902165e51c68db64"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+    "tr": "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
+   },
+   "default": "en",
+   "hash": "5aad452947625e71fa836d82b025b0af"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/",
+    "tr": "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
+   },
+   "default": "en",
+   "hash": "39bfc24ba216355df6a1bb9429185a42"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2817,7 +2867,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "e6848c394c5a3e656a1f8db505b083f6"
+   "hash": "febd503a40dd1d7bc0007709ef6da7c9"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2828,7 +2878,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "66e48f2fff9d6252952fe2c0332c16a7"
+   "hash": "3f721d4d21762f29e143c2557e8d3203"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2839,7 +2889,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "6c3316507c6248e1c6fad405222f85a4"
+   "hash": "4e30ef893f4956d01d3f66853cc3fd94"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2850,7 +2900,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "8a03d949329ca8b6209f479e15d585ab"
+   "hash": "38bc060a169e4d2a505957519aa308fb"
   }
  ],
  "index": {

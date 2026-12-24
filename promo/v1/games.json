@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "castlelings",
+   "name": "Castlelings",
+   "pkg": "com.castlelings.nesimapps",
+   "icon": "icons/castlelings.png",
+   "tr": "Masal adalarında kutu kapmaca: 100 bölüm, günlük bulmaca ve tek telefonda iki kişi.",
+   "en": "Dots and Boxes on fairy-tale islands: 100 levels, a daily puzzle and two players on one phone.",
+   "es": "Puntos y cajas en islas de cuento: 100 niveles, puzle diario y dos jugadores en un teléfono.",
+   "pt": "Jogo dos pontinhos em ilhas encantadas: 100 níveis, desafio diário e dois jogadores no mesmo telefone."
+  },
+  {
    "key": "sudslings",
    "name": "Sudslings",
    "pkg": "com.sudslings.nesimapps",

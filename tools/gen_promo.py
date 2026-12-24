@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('castlelings', 'Castlelings', 'com.castlelings.nesimapps', 'Castlelings'),
     ('sudslings', 'Sudslings', 'com.sudslings.nesimapps', 'Sudslings'),
     ('pucklings', 'Pucklings', 'com.pucklings.nesimapps', 'Pucklings'),
     ('gloplings', 'Gloplings', 'com.gloplings.nesimapps', 'Gloplings'),
@@ -42,6 +43,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'castlelings': ('Masal adalarında kutu kapmaca: 100 bölüm, günlük bulmaca ve tek telefonda iki kişi.',
+                    'Dots and Boxes on fairy-tale islands: 100 levels, a daily puzzle and two players on one phone.',
+                    'Puntos y cajas en islas de cuento: 100 niveles, puzle diario y dos jugadores en un teléfono.',
+                    'Jogo dos pontinhos em ilhas encantadas: 100 níveis, desafio diário e dois jogadores no mesmo telefone.'),
     'sudslings': ('Güneşli avluda sabun balonu patlatmaca: 200 bölüm, günlük bulmaca ve klasik mod.',
                   'Pop soap bubbles in a sunny courtyard: 200 levels, a daily puzzle and classic mode.',
                   'Explota burbujas en un patio soleado: 200 niveles, puzle diario y modo clásico.',

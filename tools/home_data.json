@@ -1,5 +1,34 @@
 [
  {
+  "slug": "castlelings",
+  "cat": "games",
+  "shelf": "puzzle",
+  "icon": "castlelings/icon.png",
+  "names": {
+   "tr": "Castlelings",
+   "en": "Castlelings",
+   "es": "Castlelings",
+   "pt": "Castlelings"
+  },
+  "tint": "#1F8C8C",
+  "pkg": "com.castlelings.nesimapps",
+  "desc": {
+   "tr": "Masal adalarında kutu kapmaca: çizgi çek, ev kur, 100 bölümlük macerada rakiplerini geç.",
+   "en": "Dots and Boxes on fairy-tale islands: draw lines, build houses and beat your rivals across 100 levels.",
+   "es": "Puntos y cajas en islas de cuento: traza líneas, construye casas y vence a tus rivales en 100 niveles.",
+   "pt": "Jogo dos pontinhos em ilhas encantadas: trace linhas, construa casas e vença os adversários em 100 níveis."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-07",
+  "desc_live": {
+   "tr": "Masal adalarında kutu kapmaca: çizgi çek, ev kur, 100 bölümlük macerada rakiplerini geç.",
+   "en": "Dots and Boxes on fairy-tale islands: draw lines, build houses and beat your rivals across 100 levels.",
+   "es": "Puntos y cajas en islas de cuento: traza líneas, construye casas y vence a tus rivales en 100 niveles.",
+   "pt": "Jogo dos pontinhos em ilhas encantadas: trace linhas, construa casas e vença os adversários em 100 níveis."
+  }
+ },
+ {
   "slug": "pucklings",
   "cat": "games",
   "shelf": "arcade",

@@ -427,6 +427,58 @@
   "hash": "de34363815c54a93829de8b0dfdfacb2",
   "slug": "cardles"
  },
+ "https://nesimapps.com/castlelings/": {
+  "url": "https://nesimapps.com/castlelings/",
+  "loc": {
+   "en": "https://nesimapps.com/castlelings/",
+   "tr": "https://nesimapps.com/tr/castlelings/",
+   "es": "https://nesimapps.com/es/castlelings/",
+   "pt": "https://nesimapps.com/pt/castlelings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "1f4e3d758a8cff1d9c99684a24518cd5",
+  "slug": "castlelings"
+ },
+ "https://nesimapps.com/tr/castlelings/": {
+  "url": "https://nesimapps.com/tr/castlelings/",
+  "loc": {
+   "en": "https://nesimapps.com/castlelings/",
+   "tr": "https://nesimapps.com/tr/castlelings/",
+   "es": "https://nesimapps.com/es/castlelings/",
+   "pt": "https://nesimapps.com/pt/castlelings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "a4b04f329b5429a95a37009e29a6dd4f",
+  "slug": "castlelings"
+ },
+ "https://nesimapps.com/es/castlelings/": {
+  "url": "https://nesimapps.com/es/castlelings/",
+  "loc": {
+   "en": "https://nesimapps.com/castlelings/",
+   "tr": "https://nesimapps.com/tr/castlelings/",
+   "es": "https://nesimapps.com/es/castlelings/",
+   "pt": "https://nesimapps.com/pt/castlelings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "730b34f2424801c257733411404b6cbd",
+  "slug": "castlelings"
+ },
+ "https://nesimapps.com/pt/castlelings/": {
+  "url": "https://nesimapps.com/pt/castlelings/",
+  "loc": {
+   "en": "https://nesimapps.com/castlelings/",
+   "tr": "https://nesimapps.com/tr/castlelings/",
+   "es": "https://nesimapps.com/es/castlelings/",
+   "pt": "https://nesimapps.com/pt/castlelings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "91e6450dad7c067e444f31c19dc45e80",
+  "slug": "castlelings"
+ },
  "https://nesimapps.com/cubbles/": {
   "url": "https://nesimapps.com/cubbles/",
   "loc": {

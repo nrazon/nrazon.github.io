@@ -1724,8 +1724,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "6c3316507c6248e1c6fad405222f85a4",
-  "date": "2026-12-23",
+  "hash": "4e30ef893f4956d01d3f66853cc3fd94",
+  "date": "2026-12-24",
   "v": 2
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1944,8 +1944,8 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "e6848c394c5a3e656a1f8db505b083f6",
-  "date": "2026-12-23",
+  "hash": "febd503a40dd1d7bc0007709ef6da7c9",
+  "date": "2026-12-24",
   "v": 2
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2319,8 +2319,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "8a03d949329ca8b6209f479e15d585ab",
-  "date": "2026-12-23",
+  "hash": "38bc060a169e4d2a505957519aa308fb",
+  "date": "2026-12-24",
   "v": 2
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2624,8 +2624,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "66e48f2fff9d6252952fe2c0332c16a7",
-  "date": "2026-12-23",
+  "hash": "3f721d4d21762f29e143c2557e8d3203",
+  "date": "2026-12-24",
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -5934,6 +5934,46 @@
  "https://nesimapps.com/tr/sudslings/": {
   "hash": "eb456b159f51338276b2b35953b356e2",
   "date": "2026-12-23",
+  "v": 2
+ },
+ "https://nesimapps.com/castlelings/": {
+  "hash": "1f4e3d758a8cff1d9c99684a24518cd5",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/es/castlelings/": {
+  "hash": "730b34f2424801c257733411404b6cbd",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/": {
+  "hash": "5aad452947625e71fa836d82b025b0af",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/": {
+  "hash": "f77f2cc1d480255c3fa2dbf993e30b19",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/castlelings/": {
+  "hash": "91e6450dad7c067e444f31c19dc45e80",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/": {
+  "hash": "39bfc24ba216355df6a1bb9429185a42",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/castlelings/": {
+  "hash": "a4b04f329b5429a95a37009e29a6dd4f",
+  "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/": {
+  "hash": "7c839e0962a68c65902165e51c68db64",
+  "date": "2026-12-24",
   "v": 2
  }
 }
