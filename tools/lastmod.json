@@ -1344,8 +1344,8 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "63db08ea55e53bbe99c89d30e646279b",
-  "date": "2026-12-23",
+  "hash": "fd49a00b7507964c18197a0ddfdf112b",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1539,8 +1539,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/": {
-  "hash": "62377e4eb101f3f32fac0212d06fbd95",
-  "date": "2026-12-23",
+  "hash": "e4327e415caead58926f9a7219560706",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -1724,7 +1724,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "7461145704a44514716cf4abad0310d5",
+  "hash": "4a7577b69b7a9c4280bcbab896bae113",
   "date": "2026-12-25",
   "v": 2
  },
@@ -1944,7 +1944,7 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "506d9e1a2375275697c9b6d2af11df85",
+  "hash": "d1f71d709d9cd7298155a3fafca3e9a4",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2134,8 +2134,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/": {
-  "hash": "6c125ede97baf2def89f1798f050149f",
-  "date": "2026-12-23",
+  "hash": "789d72145d84c9295e71873f3472cb4f",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -2319,7 +2319,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "2b50b9525a59d130b52397b23aea7c14",
+  "hash": "9ac94c0443c8fb9f1aeb16be005f3a31",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2554,8 +2554,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/": {
-  "hash": "bbedffa6c8df43cbfa9b250b0ca19398",
-  "date": "2026-12-23",
+  "hash": "f5df38e5b306d8a12dae678c9ecf0ae9",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -2624,7 +2624,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "40b70425e26d2e609971ae4770da7232",
+  "hash": "1a35dbade691a34d477c4851238a4ce9",
   "date": "2026-12-25",
   "v": 2
  },
@@ -6093,6 +6093,46 @@
  },
  "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/": {
   "hash": "386637cb5643384a26f2bfb2ec42ad95",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/carromlings/": {
+  "hash": "7f5051b93fb0b252615d8d656364a471",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/carromlings/": {
+  "hash": "b16fc0d6ff02cb92132b004123072dc8",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/": {
+  "hash": "240afe5e34ff4533c977ac878a3681a3",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/": {
+  "hash": "9f791c6bf0c7c42e79b698adc2497baf",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/carromlings/": {
+  "hash": "554ec1985b9338375fce9665530842cc",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/": {
+  "hash": "0aebad0c9150aca3886221936c046af6",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/carromlings/": {
+  "hash": "566c414a1ee77e532c6154e0f85af4ee",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/": {
+  "hash": "ec908df9dcdfd0dbec70b953844951d4",
   "date": "2026-12-25",
   "v": 2
  }

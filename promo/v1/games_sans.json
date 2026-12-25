@@ -12,6 +12,16 @@
    "pt": "Tômbola e Bingo contra rivais fofos: marque seus números e cante a linha e a cartela cheia primeiro. Sem dinheiro real."
   },
   {
+   "key": "carromlings",
+   "name": "Carromlings",
+   "pkg": "com.carromlings.nesimapps",
+   "icon": "icons/carromlings.png",
+   "tr": "Sevimli taşlarla carrom: nişan al, kraliçeyi kapat; kariyer, atış bulmacası ve iki kişi.",
+   "en": "Carrom with cute little coins: aim, cover the queen; career, trick shots and two players.",
+   "es": "Carrom con fichas simpáticas: apunta y cubre la reina; carrera, retos y dos jugadores.",
+   "pt": "Carrom com peças fofas: mire e cubra a rainha; carreira, desafios e duas pessoas."
+  },
+  {
    "key": "tricklings",
    "name": "Tricklings",
    "pkg": "com.tricklings.nesimapps",

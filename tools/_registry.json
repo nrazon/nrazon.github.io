@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "63db08ea55e53bbe99c89d30e646279b",
+  "hash": "fd49a00b7507964c18197a0ddfdf112b",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "bbedffa6c8df43cbfa9b250b0ca19398",
+  "hash": "f5df38e5b306d8a12dae678c9ecf0ae9",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "62377e4eb101f3f32fac0212d06fbd95",
+  "hash": "e4327e415caead58926f9a7219560706",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "6c125ede97baf2def89f1798f050149f",
+  "hash": "789d72145d84c9295e71873f3472cb4f",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -478,6 +478,58 @@
   "default": "en",
   "hash": "de34363815c54a93829de8b0dfdfacb2",
   "slug": "cardles"
+ },
+ "https://nesimapps.com/carromlings/": {
+  "url": "https://nesimapps.com/carromlings/",
+  "loc": {
+   "en": "https://nesimapps.com/carromlings/",
+   "tr": "https://nesimapps.com/tr/carromlings/",
+   "es": "https://nesimapps.com/es/carromlings/",
+   "pt": "https://nesimapps.com/pt/carromlings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "7f5051b93fb0b252615d8d656364a471",
+  "slug": "carromlings"
+ },
+ "https://nesimapps.com/tr/carromlings/": {
+  "url": "https://nesimapps.com/tr/carromlings/",
+  "loc": {
+   "en": "https://nesimapps.com/carromlings/",
+   "tr": "https://nesimapps.com/tr/carromlings/",
+   "es": "https://nesimapps.com/es/carromlings/",
+   "pt": "https://nesimapps.com/pt/carromlings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "566c414a1ee77e532c6154e0f85af4ee",
+  "slug": "carromlings"
+ },
+ "https://nesimapps.com/es/carromlings/": {
+  "url": "https://nesimapps.com/es/carromlings/",
+  "loc": {
+   "en": "https://nesimapps.com/carromlings/",
+   "tr": "https://nesimapps.com/tr/carromlings/",
+   "es": "https://nesimapps.com/es/carromlings/",
+   "pt": "https://nesimapps.com/pt/carromlings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "b16fc0d6ff02cb92132b004123072dc8",
+  "slug": "carromlings"
+ },
+ "https://nesimapps.com/pt/carromlings/": {
+  "url": "https://nesimapps.com/pt/carromlings/",
+  "loc": {
+   "en": "https://nesimapps.com/carromlings/",
+   "tr": "https://nesimapps.com/tr/carromlings/",
+   "es": "https://nesimapps.com/es/carromlings/",
+   "pt": "https://nesimapps.com/pt/carromlings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "554ec1985b9338375fce9665530842cc",
+  "slug": "carromlings"
  },
  "https://nesimapps.com/castlelings/": {
   "url": "https://nesimapps.com/castlelings/",

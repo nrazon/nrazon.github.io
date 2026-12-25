@@ -233,6 +233,12 @@
    "tr": "/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
    "es": "/es/guias/como-jugar-brassfall-empujador-de-monedas/",
    "pt": "/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
+  },
+  "carromlings": {
+   "en": "/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+   "tr": "/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+   "es": "/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+   "pt": "/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
   }
  },
  "pages": [
@@ -3009,6 +3015,50 @@
    "hash": "fdbcf271fe6aadfa9bfbb895a91e099e"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
+   },
+   "default": "en",
+   "hash": "9f791c6bf0c7c42e79b698adc2497baf"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
+   },
+   "default": "en",
+   "hash": "ec908df9dcdfd0dbec70b953844951d4"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
+   },
+   "default": "en",
+   "hash": "240afe5e34ff4533c977ac878a3681a3"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
+   },
+   "default": "en",
+   "hash": "0aebad0c9150aca3886221936c046af6"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -3017,7 +3067,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "506d9e1a2375275697c9b6d2af11df85"
+   "hash": "d1f71d709d9cd7298155a3fafca3e9a4"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -3028,7 +3078,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "40b70425e26d2e609971ae4770da7232"
+   "hash": "1a35dbade691a34d477c4851238a4ce9"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -3039,7 +3089,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "7461145704a44514716cf4abad0310d5"
+   "hash": "4a7577b69b7a9c4280bcbab896bae113"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -3050,7 +3100,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "2b50b9525a59d130b52397b23aea7c14"
+   "hash": "9ac94c0443c8fb9f1aeb16be005f3a31"
   }
  ],
  "index": {

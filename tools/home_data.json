@@ -1,5 +1,34 @@
 [
  {
+  "slug": "carromlings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "carromlings/icon.png",
+  "names": {
+   "tr": "Carromlings",
+   "en": "Carromlings",
+   "es": "Carromlings",
+   "pt": "Carromlings"
+  },
+  "tint": "#8A2B45",
+  "pkg": "com.carromlings.nesimapps",
+  "desc": {
+   "tr": "Fenerli verandada gülen taşlarla carrom: her yöne nişan al, kraliçeyi kapat; kariyer, 30 atış bulmacası ve günün tahtası.",
+   "en": "Carrom with smiling coins on a lantern-lit veranda: aim in any direction and cover the queen; career, 30 trick shots and a daily board.",
+   "es": "Carrom con fichas sonrientes en una terraza con farolillos: apunta, cubre la reina; carrera, 30 retos de tiro y tablero diario.",
+   "pt": "Carrom com peças sorridentes numa varanda iluminada: mire, cubra a rainha; carreira, 30 desafios de mira e tabuleiro do dia."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-08",
+  "desc_live": {
+   "tr": "Fenerli verandada gülen taşlarla carrom: her yöne nişan al, kraliçeyi kapat; kariyer, 30 atış bulmacası ve günün tahtası.",
+   "en": "Carrom with smiling coins on a lantern-lit veranda: aim in any direction and cover the queen; career, 30 trick shots and a daily board.",
+   "es": "Carrom con fichas sonrientes en una terraza con farolillos: apunta, cubre la reina; carrera, 30 retos de tiro y tablero diario.",
+   "pt": "Carrom com peças sorridentes numa varanda iluminada: mire, cubra a rainha; carreira, 30 desafios de mira e tabuleiro do dia."
+  }
+ },
+ {
   "slug": "brassfall",
   "cat": "games",
   "shelf": "cards",

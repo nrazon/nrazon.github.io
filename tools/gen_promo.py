@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('carromlings', 'Carromlings', 'com.carromlings.nesimapps', 'Carromlings'),
     ('tricklings', 'Tricklings', 'com.tricklings.nesimapps', 'Tricklings'),
     ('heaplings', 'Heaplings', 'com.heaplings.nesimapps', 'Heaplings'),
     ('castlelings', 'Castlelings', 'com.castlelings.nesimapps', 'Castlelings'),
@@ -45,6 +46,10 @@ GAMES = [
     ('tictactoe', 'Tic-Tac-Toe', 'com.tictactoe.nesimapps', 'TicTacToe'),
 ]
 DESC_OVERRIDE = {  # tr, en, es, pt
+    'carromlings': ('Sevimli taşlarla carrom: nişan al, kraliçeyi kapat; kariyer, atış bulmacası ve iki kişi.',
+                    'Carrom with cute little coins: aim, cover the queen; career, trick shots and two players.',
+                    'Carrom con fichas simpáticas: apunta y cubre la reina; carrera, retos y dos jugadores.',
+                    'Carrom com peças fofas: mire e cubra a rainha; carreira, desafios e duas pessoas.'),
     'tricklings': ('Batak, Spades, Hearts ve Sekizli tek masada, sevimli kart karakterlerine karşı.',
                    'Spades, Hearts, Crazy Eights and Batak at one table, against lively card characters.',
                    'Spades, Corazones, Ocho loco y Batak en una mesa, contra personajes muy vivos.',

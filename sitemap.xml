@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nesimapps.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -1134,6 +1134,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/cardles/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/carromlings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/carromlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/castlelings/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/castlelings/"/>
@@ -1612,7 +1621,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -2700,6 +2709,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/cardles/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/carromlings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/carromlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/castlelings/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/castlelings/"/>
@@ -2941,6 +2959,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-brassline-blackjack-ruleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-brassline-blackjack-roleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-brassline-blackjack-roulette-texas-holdem/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/</loc>
@@ -3787,6 +3814,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-brassline-blackjack-roulette-texas-holdem/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-castlelings-dots-and-boxes-rules-strategy/"/>
@@ -4327,7 +4363,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -5415,6 +5451,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/cardles/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/carromlings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/carromlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/castlelings/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/castlelings/"/>
@@ -5575,6 +5620,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-brassline-blackjack-ruleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-brassline-blackjack-roleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-brassline-blackjack-roulette-texas-holdem/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/</loc>
@@ -6445,7 +6499,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -6521,6 +6575,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/cardles/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/cardles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/cardles/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/carromlings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/carromlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/carromlings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/castlelings/</loc>
@@ -6845,6 +6908,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-brassline-blackjack-ruleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-brassline-blackjack-roleta-texas-holdem/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-brassline-blackjack-roulette-texas-holdem/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-carromlings-carrom-rules-aiming-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/</loc>
