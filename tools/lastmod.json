@@ -1724,7 +1724,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "d5bde03ed6fb712f132d351811926076",
+  "hash": "291f7e489a073e94437d4d27c611dcdf",
   "date": "2026-12-25",
   "v": 2
  },
@@ -1944,7 +1944,7 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "950645f99acd1a5c3192deeeeb47befd",
+  "hash": "ad7f621b9d184acc1dd76fd1d7894d89",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2319,7 +2319,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "6c28884f00a9c1d45780bcbe1fae281a",
+  "hash": "b823b8d9b0facc991cf6f24b83461e92",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2624,7 +2624,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "8c9b89604ed9ce377361a65adcc24c10",
+  "hash": "c25972eace94d56bedce44679c56479b",
   "date": "2026-12-25",
   "v": 2
  },
@@ -6013,6 +6013,46 @@
  },
  "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/": {
   "hash": "4a70fec69ec2d573657aaea51bc5183e",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/": {
+  "hash": "ede314dea4d66475f7432ec03b21a2eb",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/tricklings/": {
+  "hash": "9c671e424859261877e5cdba3f6c5d51",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/": {
+  "hash": "a84b65bcd26fdcf4bf661845c973d8a1",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/": {
+  "hash": "89deb353554a4718fc72a49910aae388",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/tricklings/": {
+  "hash": "ae0f7950b00f7653a00023899bf8587c",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/": {
+  "hash": "5fcf4eb610a0b1fbc1c055298aa5abe9",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/tricklings/": {
+  "hash": "943f7733a8259ae461cbecb20a88c818",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tricklings/": {
+  "hash": "ba1fa70a335bc2734b6082ac7175156a",
   "date": "2026-12-25",
   "v": 2
  }

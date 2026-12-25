@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "tricklings",
+   "name": "Tricklings",
+   "pkg": "com.tricklings.nesimapps",
+   "icon": "icons/tricklings.png",
+   "tr": "Batak, Spades, Hearts ve Sekizli tek masada, sevimli kart karakterlerine karşı.",
+   "en": "Spades, Hearts, Crazy Eights and Batak at one table, against lively card characters.",
+   "es": "Spades, Corazones, Ocho loco y Batak en una mesa, contra personajes muy vivos.",
+   "pt": "Spades, Copas, Oito maluco e Batak numa mesa, contra personagens cheios de vida."
+  },
+  {
    "key": "heaplings",
    "name": "Heaplings",
    "pkg": "com.heaplings.nesimapps",

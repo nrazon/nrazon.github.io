@@ -2143,6 +2143,58 @@
   "hash": "062f6311247161143e113e3d2c496d41",
   "slug": "tombalings"
  },
+ "https://nesimapps.com/tricklings/": {
+  "url": "https://nesimapps.com/tricklings/",
+  "loc": {
+   "en": "https://nesimapps.com/tricklings/",
+   "tr": "https://nesimapps.com/tr/tricklings/",
+   "es": "https://nesimapps.com/es/tricklings/",
+   "pt": "https://nesimapps.com/pt/tricklings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "ba1fa70a335bc2734b6082ac7175156a",
+  "slug": "tricklings"
+ },
+ "https://nesimapps.com/tr/tricklings/": {
+  "url": "https://nesimapps.com/tr/tricklings/",
+  "loc": {
+   "en": "https://nesimapps.com/tricklings/",
+   "tr": "https://nesimapps.com/tr/tricklings/",
+   "es": "https://nesimapps.com/es/tricklings/",
+   "pt": "https://nesimapps.com/pt/tricklings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "943f7733a8259ae461cbecb20a88c818",
+  "slug": "tricklings"
+ },
+ "https://nesimapps.com/es/tricklings/": {
+  "url": "https://nesimapps.com/es/tricklings/",
+  "loc": {
+   "en": "https://nesimapps.com/tricklings/",
+   "tr": "https://nesimapps.com/tr/tricklings/",
+   "es": "https://nesimapps.com/es/tricklings/",
+   "pt": "https://nesimapps.com/pt/tricklings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "9c671e424859261877e5cdba3f6c5d51",
+  "slug": "tricklings"
+ },
+ "https://nesimapps.com/pt/tricklings/": {
+  "url": "https://nesimapps.com/pt/tricklings/",
+  "loc": {
+   "en": "https://nesimapps.com/tricklings/",
+   "tr": "https://nesimapps.com/tr/tricklings/",
+   "es": "https://nesimapps.com/es/tricklings/",
+   "pt": "https://nesimapps.com/pt/tricklings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "ae0f7950b00f7653a00023899bf8587c",
+  "slug": "tricklings"
+ },
  "https://nesimapps.com/turksail/": {
   "url": "https://nesimapps.com/turksail/",
   "loc": {

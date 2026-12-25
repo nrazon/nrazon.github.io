@@ -1,5 +1,34 @@
 [
  {
+  "slug": "tricklings",
+  "cat": "games",
+  "shelf": "cards",
+  "icon": "tricklings/icon.png",
+  "names": {
+   "tr": "Tricklings",
+   "en": "Tricklings",
+   "es": "Tricklings",
+   "pt": "Tricklings"
+  },
+  "tint": "#8A4B1F",
+  "pkg": "com.tricklings.nesimapps",
+  "desc": {
+   "tr": "Batak, Spades, Hearts ve Sekizli tek masada: sevimli kart karakterlerine karşı, internetsiz de oynanır.",
+   "en": "Spades, Hearts, Crazy Eights and Batak at one table, against lively card characters. Works offline.",
+   "es": "Spades, Corazones, Ocho loco y Batak en una mesa, contra personajes muy vivos. Sin conexión.",
+   "pt": "Spades, Copas, Oito maluco e Batak numa mesa, contra personagens cheios de vida. Sem internet."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-08",
+  "desc_live": {
+   "tr": "Batak, Spades, Hearts ve Sekizli tek masada: sevimli kart karakterlerine karşı, internetsiz de oynanır.",
+   "en": "Spades, Hearts, Crazy Eights and Batak at one table, against lively card characters. Works offline.",
+   "es": "Spades, Corazones, Ocho loco y Batak en una mesa, contra personajes muy vivos. Sin conexión.",
+   "pt": "Spades, Copas, Oito maluco e Batak numa mesa, contra personagens cheios de vida. Sem internet."
+  }
+ },
+ {
   "slug": "heaplings",
   "cat": "games",
   "shelf": "puzzle",

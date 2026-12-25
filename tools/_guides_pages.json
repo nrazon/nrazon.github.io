@@ -221,6 +221,12 @@
    "tr": "/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
    "es": "/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
    "pt": "/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
+  },
+  "tricklings": {
+   "en": "/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+   "tr": "/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+   "es": "/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+   "pt": "/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
   }
  },
  "pages": [
@@ -2909,6 +2915,50 @@
    "hash": "841122b95b4f070e24fa8e755583d129"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+    "tr": "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
+   },
+   "default": "en",
+   "hash": "a84b65bcd26fdcf4bf661845c973d8a1"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+    "tr": "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
+   },
+   "default": "en",
+   "hash": "5fcf4eb610a0b1fbc1c055298aa5abe9"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+    "tr": "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
+   },
+   "default": "en",
+   "hash": "ede314dea4d66475f7432ec03b21a2eb"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-tricklings-spades-hearts-batak-crazy-eights/",
+    "tr": "https://nesimapps.com/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
+   },
+   "default": "en",
+   "hash": "89deb353554a4718fc72a49910aae388"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2917,7 +2967,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "950645f99acd1a5c3192deeeeb47befd"
+   "hash": "ad7f621b9d184acc1dd76fd1d7894d89"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2928,7 +2978,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "8c9b89604ed9ce377361a65adcc24c10"
+   "hash": "c25972eace94d56bedce44679c56479b"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2939,7 +2989,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "d5bde03ed6fb712f132d351811926076"
+   "hash": "291f7e489a073e94437d4d27c611dcdf"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2950,7 +3000,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "6c28884f00a9c1d45780bcbe1fae281a"
+   "hash": "b823b8d9b0facc991cf6f24b83461e92"
   }
  ],
  "index": {
