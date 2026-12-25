@@ -1,0 +1,4 @@
+{"games": [
+  {"pkg": "com.bellvault.nesimapps", "name": "Bellvault", "icon": "bellvault"},
+  {"pkg": "com.brassline.nesimapps", "name": "Brassline", "icon": "brassline"}
+]}

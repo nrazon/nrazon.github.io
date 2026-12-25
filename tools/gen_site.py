@@ -22,20 +22,20 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = set()  # Castlelings 24.12.2026 yayinda: cikarildi. Sudslings 23.12.2026 yayinda: cikarildi. Pucklings 23.12.2026 yayinda: cikarildi. Sudslings yayin oncesi (noindex, bagsiz; yayin gunu cikar). Gloplings 19.12.2026 yayinda: cikarildi. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
+HIDDEN = {"brassfall"}  # Brassfall yayin oncesi (noindex, bagsiz; yayin gunu cikar). Castlelings 24.12.2026 yayinda: cikarildi. Sudslings 23.12.2026 yayinda: cikarildi. Pucklings 23.12.2026 yayinda: cikarildi. Sudslings yayin oncesi (noindex, bagsiz; yayin gunu cikar). Gloplings 19.12.2026 yayinda: cikarildi. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
 # eski not: Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # NO_PROMO = Play incelemesi icin UYGULAMA ICI capraz tanitima girmeyen uygulamalar (kullanici karari 10.11.2026). SITEDE UYGULANMAZ
 # (kullanici karari 21.12.2026): site sayfalarindaki kategori listelerinde bu uygulamalar da gorunur ve kendi sayfalarinda da liste vardir.
-NO_PROMO = {"brassline", "bellvault"}
+NO_PROMO = {"brassline", "bellvault", "brassfall"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
-NO_STORE_LINK = set()  # Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
+NO_STORE_LINK = {"brassfall"}  # yayin gunu cikar. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
 SOON_BADGE = {"en": "Coming soon to Google Play", "tr": "Google Play'de çok yakında", "es": "Próximamente en Google Play", "pt": "Em breve no Google Play"}
 NO_CARD = set()  # Gloplings 19.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 # Ana sayfada kartında data-pkg olmayan (henüz "yakında" kartı olan) uygulamaların paket adları.
 VIDEOS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "videos.json"), encoding="utf-8"))
 VIDEO_LABEL = {"tr": "Tanıtım videosu", "en": "Promo video", "es": "Vídeo de presentación", "pt": "Vídeo de apresentação"}
 VIDEO_PLAY = {"tr": "Tanıtım videosunu oynat", "en": "Play promo video", "es": "Reproducir el vídeo", "pt": "Reproduzir o vídeo"}
-PKG_FALLBACK = {"castlelings": "com.castlelings.nesimapps", "pucklings": "com.pucklings.nesimapps", "sudslings": "com.sudslings.nesimapps", "gloplings": "com.gloplings.nesimapps", "okeylings": "com.okeylings.nesimapps", "snorelings": "com.snorelings.nesimapps", "tablelings": "com.tablelings.nesimapps", "knotlings": "com.knotlings.nesimapps", "dioralings": "com.dioralings.nesimapps", "pinlings": "com.pinlings.nesimapps", "cuelings": "com.cuelings.nesimapps", "holelings": "com.holelings.nesimapps", "bellvault": "com.bellvault.nesimapps", "plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
+PKG_FALLBACK = {"brassfall": "com.brassfall.nesimapps", "castlelings": "com.castlelings.nesimapps", "pucklings": "com.pucklings.nesimapps", "sudslings": "com.sudslings.nesimapps", "gloplings": "com.gloplings.nesimapps", "okeylings": "com.okeylings.nesimapps", "snorelings": "com.snorelings.nesimapps", "tablelings": "com.tablelings.nesimapps", "knotlings": "com.knotlings.nesimapps", "dioralings": "com.dioralings.nesimapps", "pinlings": "com.pinlings.nesimapps", "cuelings": "com.cuelings.nesimapps", "holelings": "com.holelings.nesimapps", "bellvault": "com.bellvault.nesimapps", "plonklings": "com.plonklings.nesimapps", "flipperlings": "com.flipperlings.nesimapps", "lumisprigs": "com.lumisprigs.nesimapps", "flowlings": "com.flowlings.nesimapps", "slinglings": "com.slinglings.nesimapps", "snowlings": "com.snowlings.nesimapps", "calisan": "com.calisanasistani.nesimapps", "uzaygunlugu": "com.uzaygunlugu.nesimapps", "haftasonum": "com.haftasonum.nesimapps", "beamies": "com.beamies.nesimapps", "logiclings": "com.logiclings.nesimapps", "grumblings": "com.grumblings.nesimapps", "nudgelings": "com.nudgelings.nesimapps", "pentolings": "com.pentolings.nesimapps", "tombalings": "com.tombalings.nesimapps", "astrolings": "com.astrolings.nesimapps", "nuzzlings": "com.nuzzlingscat.nesimapps", "brassline": "com.brassline.nesimapps", "pulselings": "com.pulselings.nesimapps", "pathkins": "com.pathkins.nesimapps"}
 REF = "&referrer=utm_source%3Dnrazon.github.io%26utm_medium%3Dweb"
 
 # ------------------------------------------------------------------ ortak: göz takip betiği
@@ -696,6 +696,7 @@ LANDING_CSS += VIDEO_CSS
 
 # slug, klasör, ad(tr), ad(en), simge, tint, ekran görüntüsü kaynakları {dil: klasör}, yeni-rozet
 APPDEFS = [
+    ("brassfall", "Brassfall", "Brassfall", "Brassfall", "icon.png", "#17705E", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("castlelings", "Castlelings", "Castlelings", "Castlelings", "icon.png", "#1F8C8C", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("pucklings", "Pucklings", "Pucklings", "Pucklings", "icon.png", "#E8662F", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
     ("sudslings", "Sudslings", "Sudslings", "Sudslings", "icon.png", "#E8337A", {"en": "en", "tr": "tr", "es": "es", "pt": "pt"}, None),
@@ -918,6 +919,13 @@ def build_apps():
                     "es": "Bellvault es para adultos (18+) y solo para entretenimiento. Usa fichas de juego gratis: sin dinero real, sin premios, sin venta de fichas. Las fichas no tienen valor ni se pueden canjear. Jugar aquí no dice nada sobre el éxito en juegos de azar reales.",
                     "pt": "Bellvault é para adultos (18+) e apenas para diversão. Usa fichas de jogo grátis: sem dinheiro real, sem prêmios, sem venda de fichas. As fichas não têm valor e não podem ser trocadas. Jogar aqui não diz nada sobre sucesso em jogos de azar reais.",
                 }
+            if slug == "brassfall":  # simule salon oyunu: acik uyari her dilde
+                cfg["note"] = {
+                    "en": "Brassfall is for adults (18+) and for entertainment only. It uses play coins: no real money, no prizes, no coin sales. Coins have no value and cannot be cashed out.",
+                    "tr": "Brassfall yetişkinler (18+) içindir ve yalnızca eğlence amaçlıdır. Oyun jetonu kullanır: gerçek para yok, ödül yok, jeton satışı yok. Jetonların değeri yoktur, paraya çevrilemez.",
+                    "es": "Brassfall es para adultos (18+) y solo para entretenimiento. Usa monedas de juego: sin dinero real, sin premios, sin venta de monedas. Las monedas no tienen valor ni se pueden canjear.",
+                    "pt": "Brassfall é para adultos (18+) e apenas para diversão. Usa moedas de jogo: sem dinheiro real, sem prêmios, sem venda de moedas. As moedas não têm valor e não podem ser trocadas.",
+                }
             if slug == "tombalings":  # tombala/bingo web araclari (18.12.2026)
                 cfg["note"] = {
                     "en": 'Free web tools: <a href="/tambola-ticket-generator/">printable tambola (housie) tickets</a>, <a href="/tambola-number-caller/">online number caller</a> and <a href="/bingo-card-generator/">75-ball bingo cards</a>. Nothing is stored on a server.',
@@ -961,7 +969,7 @@ try:
 except NameError:
     GROUP = {}
 # Yayin oncesi sayfa home_data.json'da henuz yoktur: kategorisi buradan verilir (yayin gunu home_data satiri eklenince gereksizlesir)
-PRE_SHELF = {}
+PRE_SHELF = {"brassfall": "cards"}
 for _sl, _sh in PRE_SHELF.items():
     GROUP.setdefault(_sl, _sh)
 _nocat = [c["slug"] for c in ALL if c["slug"] not in GROUP]
