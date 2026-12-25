@@ -2764,7 +2764,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -2977,6 +2977,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-grumblings-puzle-de-laberinto/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-grumblings-quebra-cabeca-de-labirinto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-grumblings-maze-puzzle/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-holelings-minigolf-consejos/</loc>
@@ -3312,6 +3321,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/block-puzzle-tips-and-tricks/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/heaplings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/heaplings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/holelings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/holelings/"/>
@@ -3572,7 +3590,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/guides/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3794,6 +3812,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-grumblings-puzle-de-laberinto/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-grumblings-quebra-cabeca-de-labirinto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-grumblings-maze-puzzle/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/guides/how-to-play-holelings-mini-golf-tips/</loc>
@@ -4122,6 +4149,15 @@
   <url>
     <loc>https://nesimapps.com/haftasonum/</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/heaplings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/heaplings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/holelings/</loc>
@@ -5389,7 +5425,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -5557,6 +5593,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-grumblings-puzle-de-laberinto/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-grumblings-quebra-cabeca-de-labirinto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-grumblings-maze-puzzle/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-holelings-minigolfe-dicas/</loc>
@@ -5935,6 +5980,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/sudoku-seis-guia-sudoku-6x6/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/sudoku-seis-guia-sudoku-6x6/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/sudoku-six-6x6-sudoku-guide/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/heaplings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/heaplings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/holelings/</loc>
@@ -6442,6 +6496,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/grumblings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/tr/heaplings/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/heaplings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/heaplings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/tr/holelings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/holelings/"/>
@@ -6560,7 +6623,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -6764,6 +6827,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/que-solitario-elegir-klondike-spider-freecell-tripeaks/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/qual-paciencia-escolher-klondike-spider-freecell-tripeaks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/which-solitaire-should-you-play-klondike-spider-freecell-tripeaks/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/holelings-nasil-oynanir-mini-golf-ipuclari/</loc>

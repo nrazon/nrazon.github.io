@@ -111,6 +111,22 @@
    "pt"
   ]
  },
+ "brassfall": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ]
+ },
  "brassline": {
   "langs": [
    "en",
@@ -139,6 +155,22 @@
   ]
  },
  "cardles": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ]
+ },
+ "carromlings": {
   "langs": [
    "en",
    "tr",
@@ -307,6 +339,22 @@
   "priv": [
    "tr",
    "en"
+  ]
+ },
+ "heaplings": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": [
+   "en",
+   "tr",
+   "es",
+   "pt"
   ]
  },
  "holelings": {
@@ -680,6 +728,22 @@
   ]
  },
  "tombalings": {
+  "langs": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ],
+  "default": "en",
+  "cat": "games",
+  "priv": [
+   "en",
+   "tr",
+   "es",
+   "pt"
+  ]
+ },
+ "tricklings": {
   "langs": [
    "en",
    "tr",

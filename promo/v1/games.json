@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "heaplings",
+   "name": "Heaplings",
+   "pkg": "com.heaplings.nesimapps",
+   "icon": "icons/heaplings.png",
+   "tr": "Ormandaki kütük masada altıgen yığınları diz, renkler aksın, onluklar patlasın: 200 bölüm.",
+   "en": "Stack hexagon friends on a forest table, let colors flow and burst in tens: 200 levels.",
+   "es": "Apila hexágonos en una mesa del bosque y haz estallar grupos de diez: 200 niveles.",
+   "pt": "Empilhe hexágonos numa mesa na floresta e estoure grupos de dez: 200 fases."
+  },
+  {
    "key": "castlelings",
    "name": "Castlelings",
    "pkg": "com.castlelings.nesimapps",

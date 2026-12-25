@@ -215,6 +215,12 @@
    "tr": "/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/",
    "es": "/es/guias/como-jugar-castlelings-puntos-y-cajas-reglas-estrategia/",
    "pt": "/pt/guias/como-jogar-castlelings-pontinhos-regras-estrategia/"
+  },
+  "heaplings": {
+   "en": "/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+   "tr": "/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+   "es": "/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+   "pt": "/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
   }
  },
  "pages": [
@@ -2859,6 +2865,50 @@
    "hash": "39bfc24ba216355df6a1bb9429185a42"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "879d7379adba34e68b064210e76aeca8"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "4a70fec69ec2d573657aaea51bc5183e"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "557bcd00024e553431dd64bd94da451d"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/"
+   },
+   "default": "en",
+   "hash": "841122b95b4f070e24fa8e755583d129"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2867,7 +2917,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "febd503a40dd1d7bc0007709ef6da7c9"
+   "hash": "950645f99acd1a5c3192deeeeb47befd"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2878,7 +2928,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3f721d4d21762f29e143c2557e8d3203"
+   "hash": "8c9b89604ed9ce377361a65adcc24c10"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2889,7 +2939,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "4e30ef893f4956d01d3f66853cc3fd94"
+   "hash": "d5bde03ed6fb712f132d351811926076"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -2900,7 +2950,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "38bc060a169e4d2a505957519aa308fb"
+   "hash": "6c28884f00a9c1d45780bcbe1fae281a"
   }
  ],
  "index": {

@@ -1724,8 +1724,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "4e30ef893f4956d01d3f66853cc3fd94",
-  "date": "2026-12-24",
+  "hash": "d5bde03ed6fb712f132d351811926076",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1944,8 +1944,8 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "febd503a40dd1d7bc0007709ef6da7c9",
-  "date": "2026-12-24",
+  "hash": "950645f99acd1a5c3192deeeeb47befd",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2319,8 +2319,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "38bc060a169e4d2a505957519aa308fb",
-  "date": "2026-12-24",
+  "hash": "6c28884f00a9c1d45780bcbe1fae281a",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2624,8 +2624,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "3f721d4d21762f29e143c2557e8d3203",
-  "date": "2026-12-24",
+  "hash": "8c9b89604ed9ce377361a65adcc24c10",
+  "date": "2026-12-25",
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -5974,6 +5974,46 @@
  "https://nesimapps.com/tr/rehber/castlelings-nasil-oynanir-kutu-kapmaca-kurallari-taktikleri/": {
   "hash": "7c839e0962a68c65902165e51c68db64",
   "date": "2026-12-24",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-heaplings-puzle-de-hexagonos-reglas-consejos/": {
+  "hash": "557bcd00024e553431dd64bd94da451d",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/heaplings/": {
+  "hash": "31453d26afe52c55638b9e69080d2318",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-heaplings-hexagon-puzzle-rules-tips/": {
+  "hash": "879d7379adba34e68b064210e76aeca8",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/heaplings/": {
+  "hash": "9489ae27ca9e969f54e0f23aa722f527",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-heaplings-quebra-cabeca-de-hexagonos-regras-dicas/": {
+  "hash": "841122b95b4f070e24fa8e755583d129",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/heaplings/": {
+  "hash": "0812da7375a399db16418151c918c37c",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/heaplings/": {
+  "hash": "c19860da1d99b9e3444b8c53e655273a",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/heaplings-nasil-oynanir-altigen-bulmaca-kurallari-taktikleri/": {
+  "hash": "4a70fec69ec2d573657aaea51bc5183e",
+  "date": "2026-12-25",
   "v": 2
  }
 }

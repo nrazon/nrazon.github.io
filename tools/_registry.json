@@ -905,6 +905,58 @@
   "hash": "fe76de46a32074a2bf3a43919151200a",
   "slug": "haftasonum"
  },
+ "https://nesimapps.com/heaplings/": {
+  "url": "https://nesimapps.com/heaplings/",
+  "loc": {
+   "en": "https://nesimapps.com/heaplings/",
+   "tr": "https://nesimapps.com/tr/heaplings/",
+   "es": "https://nesimapps.com/es/heaplings/",
+   "pt": "https://nesimapps.com/pt/heaplings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "9489ae27ca9e969f54e0f23aa722f527",
+  "slug": "heaplings"
+ },
+ "https://nesimapps.com/tr/heaplings/": {
+  "url": "https://nesimapps.com/tr/heaplings/",
+  "loc": {
+   "en": "https://nesimapps.com/heaplings/",
+   "tr": "https://nesimapps.com/tr/heaplings/",
+   "es": "https://nesimapps.com/es/heaplings/",
+   "pt": "https://nesimapps.com/pt/heaplings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "c19860da1d99b9e3444b8c53e655273a",
+  "slug": "heaplings"
+ },
+ "https://nesimapps.com/es/heaplings/": {
+  "url": "https://nesimapps.com/es/heaplings/",
+  "loc": {
+   "en": "https://nesimapps.com/heaplings/",
+   "tr": "https://nesimapps.com/tr/heaplings/",
+   "es": "https://nesimapps.com/es/heaplings/",
+   "pt": "https://nesimapps.com/pt/heaplings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "31453d26afe52c55638b9e69080d2318",
+  "slug": "heaplings"
+ },
+ "https://nesimapps.com/pt/heaplings/": {
+  "url": "https://nesimapps.com/pt/heaplings/",
+  "loc": {
+   "en": "https://nesimapps.com/heaplings/",
+   "tr": "https://nesimapps.com/tr/heaplings/",
+   "es": "https://nesimapps.com/es/heaplings/",
+   "pt": "https://nesimapps.com/pt/heaplings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "0812da7375a399db16418151c918c37c",
+  "slug": "heaplings"
+ },
  "https://nesimapps.com/holelings/": {
   "url": "https://nesimapps.com/holelings/",
   "loc": {
