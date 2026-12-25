@@ -313,6 +313,58 @@
   "hash": "868ea86e3e3ae023bf3f26e2d9f9003c",
   "slug": "bmicalculator"
  },
+ "https://nesimapps.com/brassfall/": {
+  "url": "https://nesimapps.com/brassfall/",
+  "loc": {
+   "en": "https://nesimapps.com/brassfall/",
+   "tr": "https://nesimapps.com/tr/brassfall/",
+   "es": "https://nesimapps.com/es/brassfall/",
+   "pt": "https://nesimapps.com/pt/brassfall/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "b05fd29646e2333492023d349d608553",
+  "slug": "brassfall"
+ },
+ "https://nesimapps.com/tr/brassfall/": {
+  "url": "https://nesimapps.com/tr/brassfall/",
+  "loc": {
+   "en": "https://nesimapps.com/brassfall/",
+   "tr": "https://nesimapps.com/tr/brassfall/",
+   "es": "https://nesimapps.com/es/brassfall/",
+   "pt": "https://nesimapps.com/pt/brassfall/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "7177be138db2ff038baebc8dee578227",
+  "slug": "brassfall"
+ },
+ "https://nesimapps.com/es/brassfall/": {
+  "url": "https://nesimapps.com/es/brassfall/",
+  "loc": {
+   "en": "https://nesimapps.com/brassfall/",
+   "tr": "https://nesimapps.com/tr/brassfall/",
+   "es": "https://nesimapps.com/es/brassfall/",
+   "pt": "https://nesimapps.com/pt/brassfall/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "50c0792f3ac30aa0a75e019a1df5dad7",
+  "slug": "brassfall"
+ },
+ "https://nesimapps.com/pt/brassfall/": {
+  "url": "https://nesimapps.com/pt/brassfall/",
+  "loc": {
+   "en": "https://nesimapps.com/brassfall/",
+   "tr": "https://nesimapps.com/tr/brassfall/",
+   "es": "https://nesimapps.com/es/brassfall/",
+   "pt": "https://nesimapps.com/pt/brassfall/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "1b83642d486317cd5c64af6810b21019",
+  "slug": "brassfall"
+ },
  "https://nesimapps.com/brassline/": {
   "url": "https://nesimapps.com/brassline/",
   "loc": {

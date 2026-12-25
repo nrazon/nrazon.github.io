@@ -1724,7 +1724,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "291f7e489a073e94437d4d27c611dcdf",
+  "hash": "7461145704a44514716cf4abad0310d5",
   "date": "2026-12-25",
   "v": 2
  },
@@ -1944,7 +1944,7 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "ad7f621b9d184acc1dd76fd1d7894d89",
+  "hash": "506d9e1a2375275697c9b6d2af11df85",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2319,7 +2319,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "b823b8d9b0facc991cf6f24b83461e92",
+  "hash": "2b50b9525a59d130b52397b23aea7c14",
   "date": "2026-12-25",
   "v": 2
  },
@@ -2624,7 +2624,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "c25972eace94d56bedce44679c56479b",
+  "hash": "40b70425e26d2e609971ae4770da7232",
   "date": "2026-12-25",
   "v": 2
  },
@@ -6053,6 +6053,46 @@
  },
  "https://nesimapps.com/tricklings/": {
   "hash": "ba1fa70a335bc2734b6082ac7175156a",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/brassfall/": {
+  "hash": "b05fd29646e2333492023d349d608553",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/brassfall/": {
+  "hash": "50c0792f3ac30aa0a75e019a1df5dad7",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/": {
+  "hash": "a95da4d3f23021246dacd7cab6d144bb",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/": {
+  "hash": "8cbd2d2797a77cda0e6a2d9bb4e54adb",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/brassfall/": {
+  "hash": "1b83642d486317cd5c64af6810b21019",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/": {
+  "hash": "fdbcf271fe6aadfa9bfbb895a91e099e",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/brassfall/": {
+  "hash": "7177be138db2ff038baebc8dee578227",
+  "date": "2026-12-25",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/": {
+  "hash": "386637cb5643384a26f2bfb2ec42ad95",
   "date": "2026-12-25",
   "v": 2
  }

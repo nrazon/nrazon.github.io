@@ -22,13 +22,13 @@ def apple_url(v):
 BASE = "https://nesimapps.com"
 # Yayına henüz çıkmamış uygulamaların detay sayfaları: URL'den açılır ama ana sayfa kartı, "Diğer uygulamalarım" listeleri ve sitemap'e GİRMEZ,
 # sayfada noindex var. Uygulama Play'de yayınlanınca slug buradan silinir (ve home_data.json'da status=live yapılır).
-HIDDEN = {"brassfall", "carromlings"}  # Brassfall yayin oncesi (noindex, bagsiz; yayin gunu cikar). Castlelings 24.12.2026 yayinda: cikarildi. Sudslings 23.12.2026 yayinda: cikarildi. Pucklings 23.12.2026 yayinda: cikarildi. Sudslings yayin oncesi (noindex, bagsiz; yayin gunu cikar). Gloplings 19.12.2026 yayinda: cikarildi. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
+HIDDEN = {"carromlings"}  # Brassfall 25.12.2026 yayinda: cikarildi. Castlelings 24.12.2026 yayinda: cikarildi. Sudslings 23.12.2026 yayinda: cikarildi. Pucklings 23.12.2026 yayinda: cikarildi. Sudslings yayin oncesi (noindex, bagsiz; yayin gunu cikar). Gloplings 19.12.2026 yayinda: cikarildi. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi.
 # eski not: Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi. Plonklings 6.12.2026 yayinda: cikarildi. Pulselings: Play incelemesinde (13.11.2026), yayin gunu buradan SIL. Yayinda olmayan uygulama onceden buraya eklenir, yayin gunu silinir (Brassline 13.11.2026 yayinda: cikarildi)
 # NO_PROMO = Play incelemesi icin UYGULAMA ICI capraz tanitima girmeyen uygulamalar (kullanici karari 10.11.2026). SITEDE UYGULANMAZ
 # (kullanici karari 21.12.2026): site sayfalarindaki kategori listelerinde bu uygulamalar da gorunur ve kendi sayfalarinda da liste vardir.
 NO_PROMO = {"brassline", "bellvault", "brassfall"}
 # Play'de henuz CANLI olmayan uygulama: detay sayfasinda Google Play dugmesi yerine "yakinda" rozeti, JSON-LD installUrl yok (yayin gunu slug buradan SIL).
-NO_STORE_LINK = {"brassfall", "carromlings"}  # yayin gunu cikar. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
+NO_STORE_LINK = {"carromlings"}  # yayin gunu cikar. Okeylings 18.12.2026 yayinda: cikarildi. Snorelings 17.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: Pinlings 9.12.2026 yayinda: cikarildi. Eski not: Cuelings 9.12.2026 yayinda: cikarildi. Bellvault 8.12.2026 yayinda: cikarildi. Holelings 7.12.2026 yayinda: cikarildi
 SOON_BADGE = {"en": "Coming soon to Google Play", "tr": "Google Play'de çok yakında", "es": "Próximamente en Google Play", "pt": "Em breve no Google Play"}
 NO_CARD = set()  # Gloplings 19.12.2026 yayinda: cikarildi. Tablelings 13.12.2026 yayinda: cikarildi. Eski: Knotlings 12.12.2026 yayinda: cikarildi. Eski: Dioralings 11.12.2026 yayinda: cikarildi. Eski: ana sayfada karti olmayan slug kumesi (Brassline 13.11.2026: kart acildi)
 # Ana sayfada kartında data-pkg olmayan (henüz "yakında" kartı olan) uygulamaların paket adları.
@@ -972,7 +972,7 @@ try:
 except NameError:
     GROUP = {}
 # Yayin oncesi sayfa home_data.json'da henuz yoktur: kategorisi buradan verilir (yayin gunu home_data satiri eklenince gereksizlesir)
-PRE_SHELF = {"brassfall": "cards", "carromlings": "arcade"}
+PRE_SHELF = {"carromlings": "arcade"}
 for _sl, _sh in PRE_SHELF.items():
     GROUP.setdefault(_sl, _sh)
 _nocat = [c["slug"] for c in ALL if c["slug"] not in GROUP]

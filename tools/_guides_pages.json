@@ -227,6 +227,12 @@
    "tr": "/tr/rehber/tricklings-nasil-oynanir-batak-spades-hearts-sekizli/",
    "es": "/es/guias/como-jugar-tricklings-spades-corazones-batak-ocho-loco/",
    "pt": "/pt/guias/como-jogar-tricklings-spades-copas-batak-oito-maluco/"
+  },
+  "brassfall": {
+   "en": "/guides/how-to-play-brassfall-coin-pusher-tips/",
+   "tr": "/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+   "es": "/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+   "pt": "/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
   }
  },
  "pages": [
@@ -2959,6 +2965,50 @@
    "hash": "89deb353554a4718fc72a49910aae388"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
+   },
+   "default": "en",
+   "hash": "8cbd2d2797a77cda0e6a2d9bb4e54adb"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
+   },
+   "default": "en",
+   "hash": "386637cb5643384a26f2bfb2ec42ad95"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
+   },
+   "default": "en",
+   "hash": "a95da4d3f23021246dacd7cab6d144bb"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-brassfall-coin-pusher-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/brassfall-nasil-oynanir-jeton-itme-oyunu-taktikleri/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-brassfall-empujador-de-monedas/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-brassfall-empurrador-de-moedas/"
+   },
+   "default": "en",
+   "hash": "fdbcf271fe6aadfa9bfbb895a91e099e"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -2967,7 +3017,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "ad7f621b9d184acc1dd76fd1d7894d89"
+   "hash": "506d9e1a2375275697c9b6d2af11df85"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -2978,7 +3028,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "c25972eace94d56bedce44679c56479b"
+   "hash": "40b70425e26d2e609971ae4770da7232"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -2989,7 +3039,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "291f7e489a073e94437d4d27c611dcdf"
+   "hash": "7461145704a44514716cf4abad0310d5"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -3000,7 +3050,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "b823b8d9b0facc991cf6f24b83461e92"
+   "hash": "2b50b9525a59d130b52397b23aea7c14"
   }
  ],
  "index": {

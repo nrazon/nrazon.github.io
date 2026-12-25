@@ -672,6 +672,23 @@
   }
  },
  {
+  "slug": "brassfall",
+  "cat": "games",
+  "shelf": "cards",
+  "icon": "brassfall/icon.png",
+  "names": {"tr": "Brassfall", "en": "Brassfall", "es": "Brassfall", "pt": "Brassfall"},
+  "tint": "#17705E",
+  "pkg": "com.brassfall.nesimapps",
+  "new": "2026-12-25",
+  "desc": {
+   "tr": "Jeton itme makinesi: jeton bırak, masayı salla, ödülleri öne it. Yalnız oyun jetonu, gerçek para yok. 18+.",
+   "en": "Coin pusher: drop coins, shake the table and push prizes over the edge. Play coins only, no real money. 18+.",
+   "es": "Empujador de monedas: suelta, sacude la mesa y tira los premios. Solo monedas de juego, sin dinero real. 18+.",
+   "pt": "Empurrador de moedas: solte, sacuda a mesa e derrube os prêmios. Só moedas de jogo, sem dinheiro real. 18+."
+  },
+  "status": "live"
+ },
+ {
   "slug": "nuzzlings",
   "cat": "games",
   "shelf": "arcade",
