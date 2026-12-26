@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-25T12:13:51Z",
+ "uretim": "2026-12-26T11:41:05Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-26",
+   "baslik": "Starry Night by Jean-François Millet",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "ozet_en": "Explanation: An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet. It features a dramatic and astronomical dark night sky with shooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.",
+   "kredi": "Digital reproduction: Yale University Art Gallery - Text Acknowledgement: Letty Bonnell",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-25",
    "baslik": "Star Forming Region S106: The Celestial Snow Angel",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
    "ozet_en": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak.",
    "kredi": "Eder Galway",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-16",
-   "baslik": "LBN 777: the Baby Eagle Nebula",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-   "ozet_en": "Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself.",
-   "kredi": "Nicola Bugin",
    "nasa_kaynakli": false
   }
  ],
@@ -178,17 +178,10 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-25",
-   "2027-01-08"
+   "2026-12-26",
+   "2027-01-09"
   ],
   "liste": [
-   {
-    "ad": "(2026 XF3)",
-    "tarih": "2026-Dec-25 19:07",
-    "mesafe_ay": 13.6,
-    "hiz_kms": 6.2,
-    "cap_m": 21
-   },
    {
     "ad": "(2026 YE1)",
     "tarih": "2026-Dec-26 04:50",
@@ -265,6 +258,13 @@
     "mesafe_ay": 17.6,
     "hiz_kms": 6.8,
     "cap_m": 28
+   },
+   {
+    "ad": "(2023 FP1)",
+    "tarih": "2027-Jan-05 02:23",
+    "mesafe_ay": 10.4,
+    "hiz_kms": 2.7,
+    "cap_m": 17
    }
   ],
   "kredi": "NASA/JPL CNEOS"
@@ -274,9 +274,9 @@
    {
     "baslik": "Tropical Cyclone 08P",
     "tur": "Severe Storms",
-    "tarih": "2026-12-24",
+    "tarih": "2026-12-25",
     "boylam": -148.9,
-    "enlem": -14.9
+    "enlem": -15.3
    },
    {
     "baslik": "Prescribed Fire Rx Newton 0510, Newton, Texas",
@@ -382,25 +382,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-25T04:28:58.967040",
-  "MEAN_MOTION": 15.499865,
-  "ECCENTRICITY": 0.0006737,
+  "EPOCH": "2026-12-25T16:51:43.133184",
+  "MEAN_MOTION": 15.4999616,
+  "ECCENTRICITY": 0.00066468,
   "INCLINATION": 51.6324,
-  "RA_OF_ASC_NODE": 74.7365,
-  "ARG_OF_PERICENTER": 165.0456,
-  "MEAN_ANOMALY": 195.0733,
+  "RA_OF_ASC_NODE": 72.1812,
+  "ARG_OF_PERICENTER": 167.1757,
+  "MEAN_ANOMALY": 192.9402,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60136,
-  "BSTAR": 0.00011495376,
-  "MEAN_MOTION_DOT": 6.108e-05,
+  "REV_AT_EPOCH": 60144,
+  "BSTAR": 0.00011918023,
+  "MEAN_MOTION_DOT": 6.352e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-24",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-24&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-25",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-25&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
