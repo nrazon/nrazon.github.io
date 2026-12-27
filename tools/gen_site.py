@@ -1009,7 +1009,13 @@ def make_thumbs():
             cfg["shotfiles"][l] = rels
     manifest_p = os.path.join(SCR, "thumbs_manifest.json")
     manifest = json.load(open(manifest_p)) if os.path.exists(manifest_p) else {}
-    todo = [(s_, r) for s_, r in jobs if r not in manifest or not os.path.exists(os.path.join(G, r))]
+    # Kaynak görsel değişince küçük yeniden üretilir (27.12.2026: yalnız "dosya yoksa" üretildiği için sayfalarda eski tasarım kalmıştı).
+    # tools/thumbs_src.json kaynağın özetini tutar (commit edilir); kaydı olmayan küçük için yalnız özet yazılır.
+    import hashlib
+    src_p = os.path.join(SCR, "thumbs_src.json")
+    srcs = json.load(open(src_p)) if os.path.exists(src_p) else {}
+    now = {r: hashlib.md5(open(s_, "rb").read()).hexdigest() for s_, r in jobs}
+    todo = [(s_, r) for s_, r in jobs if r not in manifest or not os.path.exists(os.path.join(G, r)) or srcs.get(r, now[r]) != now[r]]
     if todo:
         page_p = os.path.join(SCR, "thumbs.html")
         js_jobs = json.dumps([[("file:///" + s_.replace("\\", "/")), r] for s_, r in todo])
@@ -1085,6 +1091,8 @@ window.addEventListener("load", function () {
             open(out, "wb").write(base64.b64decode(it["d"]))
             manifest[it["rel"]] = [it["w"], it["h"]]
         json.dump(manifest, open(manifest_p, "w"))
+    if now != srcs:
+        json.dump(now, open(src_p, "w"), indent=0, sort_keys=True)
     for cfg in APPCFGS:
         cfg["dims"] = {f: manifest[f"{cfg['slug']}/{f}"] for fl in cfg["shotfiles"].values() for f in fl}
 
