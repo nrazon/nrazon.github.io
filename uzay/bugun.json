@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-26T11:41:05Z",
+ "uretim": "2026-12-27T11:47:56Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-27",
+   "baslik": "Geminid Meteors over the Mangyu Waterfall",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "ozet_en": "Explanation: Meteors have been flowing out from the constellation Gemini. This was expected, as mid-December is the time of the yearly Geminid Meteor Shower.",
+   "kredi": "Luo Hongyang",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-26",
    "baslik": "Starry Night by Jean-François Millet",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
    "ozet_en": "Explanation: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected.",
    "kredi": "NASA, Fermi Mission, Swift Mission; h/t: D. Palmer",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-17",
-   "baslik": "Geminids Between Winter Walnut Trees",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "ozet_en": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak.",
-   "kredi": "Eder Galway",
    "nasa_kaynakli": false
   }
  ],
@@ -178,24 +178,10 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-26",
-   "2027-01-09"
+   "2026-12-27",
+   "2027-01-10"
   ],
   "liste": [
-   {
-    "ad": "(2026 YE1)",
-    "tarih": "2026-Dec-26 04:50",
-    "mesafe_ay": 18.7,
-    "hiz_kms": 4.8,
-    "cap_m": 26
-   },
-   {
-    "ad": "(2021 PF7)",
-    "tarih": "2026-Dec-26 19:18",
-    "mesafe_ay": 15.5,
-    "hiz_kms": 7.7,
-    "cap_m": 10
-   },
    {
     "ad": "(2026 YP)",
     "tarih": "2026-Dec-27 10:05",
@@ -232,6 +218,13 @@
     "cap_m": 30
    },
    {
+    "ad": "(2026 YP2)",
+    "tarih": "2026-Dec-29 12:20",
+    "mesafe_ay": 1.1,
+    "hiz_kms": 14.6,
+    "cap_m": 14
+   },
+   {
     "ad": "(2026 XO9)",
     "tarih": "2026-Dec-30 05:40",
     "mesafe_ay": 7.5,
@@ -240,7 +233,7 @@
    },
    {
     "ad": "(2026 XM6)",
-    "tarih": "2027-Jan-02 11:27",
+    "tarih": "2027-Jan-02 11:18",
     "mesafe_ay": 16.4,
     "hiz_kms": 10.3,
     "cap_m": 55
@@ -382,25 +375,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-25T16:51:43.133184",
-  "MEAN_MOTION": 15.4999616,
-  "ECCENTRICITY": 0.00066468,
-  "INCLINATION": 51.6324,
-  "RA_OF_ASC_NODE": 72.1812,
-  "ARG_OF_PERICENTER": 167.1757,
-  "MEAN_ANOMALY": 192.9402,
+  "EPOCH": "2026-12-26T16:04:20.616384",
+  "MEAN_MOTION": 15.50007816,
+  "ECCENTRICITY": 0.0006566,
+  "INCLINATION": 51.6322,
+  "RA_OF_ASC_NODE": 67.3895,
+  "ARG_OF_PERICENTER": 170.3643,
+  "MEAN_ANOMALY": 189.7473,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60144,
-  "BSTAR": 0.00011918023,
-  "MEAN_MOTION_DOT": 6.352e-05,
+  "REV_AT_EPOCH": 60159,
+  "BSTAR": 0.00010664,
+  "MEAN_MOTION_DOT": 5.637e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-25",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-25&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-26",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-26&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
