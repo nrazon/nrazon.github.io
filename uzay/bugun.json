@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-28T14:17:57Z",
+ "uretim": "2026-12-29T13:32:29Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-29",
+   "baslik": "The Rings and Moons of Uranus",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "ozet_en": "Explanation: “O, swear not by the moon, the inconstant moon,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes.",
+   "kredi": "NASA, ESA, CSA, STScI",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-28",
    "baslik": "Moon Corona, Halo, and Arcs over Manitoba",
@@ -82,126 +91,103 @@
    "ozet_en": "Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA.",
    "kredi": "Aaron Wilhelm",
    "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-19",
-   "baslik": "Pinhole Panorama Solargraph",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "ozet_en": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame.",
-   "kredi": "Anna Milovanova",
-   "nasa_kaynakli": false
   }
  ],
  "epic": {
-  "gun": "2026-12-23",
+  "gun": "2026-12-27",
   "kareler": [
    {
-    "zaman": "2026-12-23 00:13:03",
+    "zaman": "2026-12-27 00:59:48",
+    "enlem": -29.25,
+    "boylam": 171.3,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227010436.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227010436.jpg"
+   },
+   {
+    "zaman": "2026-12-27 03:09:50",
+    "enlem": -29.25,
+    "boylam": 138.91,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227031438.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227031438.jpg"
+   },
+   {
+    "zaman": "2026-12-27 05:19:52",
+    "enlem": -29.25,
+    "boylam": 106.44,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227052441.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227052441.jpg"
+   },
+   {
+    "zaman": "2026-12-27 07:29:54",
+    "enlem": -29.25,
+    "boylam": 73.96,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227073443.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227073443.jpg"
+   },
+   {
+    "zaman": "2026-12-27 09:39:56",
+    "enlem": -29.23,
+    "boylam": 41.49,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227094445.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227094445.jpg"
+   },
+   {
+    "zaman": "2026-12-27 11:49:58",
+    "enlem": -29.26,
+    "boylam": 9.03,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227115447.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227115447.jpg"
+   },
+   {
+    "zaman": "2026-12-27 14:00:00",
+    "enlem": -29.23,
+    "boylam": -23.43,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227140449.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227140449.jpg"
+   },
+   {
+    "zaman": "2026-12-27 16:10:03",
+    "enlem": -29.23,
+    "boylam": -55.85,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227161452.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227161452.jpg"
+   },
+   {
+    "zaman": "2026-12-27 18:20:06",
+    "enlem": -29.22,
+    "boylam": -88.29,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227182454.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227182454.jpg"
+   },
+   {
+    "zaman": "2026-12-27 20:30:08",
     "enlem": -29.2,
-    "boylam": -179.3,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223001751.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223001751.jpg"
+    "boylam": -120.76,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227203457.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227203457.jpg"
    },
    {
-    "zaman": "2026-12-23 02:23:05",
-    "enlem": -29.19,
-    "boylam": 148.21,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223022754.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223022754.jpg"
-   },
-   {
-    "zaman": "2026-12-23 04:33:07",
-    "enlem": -29.19,
-    "boylam": 115.8,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223043756.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223043756.jpg"
-   },
-   {
-    "zaman": "2026-12-23 06:43:10",
-    "enlem": -29.2,
-    "boylam": 83.32,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223064759.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223064759.jpg"
-   },
-   {
-    "zaman": "2026-12-23 08:53:12",
-    "enlem": -29.22,
-    "boylam": 50.91,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223085801.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223085801.jpg"
-   },
-   {
-    "zaman": "2026-12-23 11:03:14",
-    "enlem": -29.22,
-    "boylam": 18.39,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223110803.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223110803.jpg"
-   },
-   {
-    "zaman": "2026-12-23 13:13:16",
-    "enlem": -29.22,
-    "boylam": -14.0,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223131805.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223131805.jpg"
-   },
-   {
-    "zaman": "2026-12-23 15:23:19",
-    "enlem": -29.2,
-    "boylam": -46.49,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223152807.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223152807.jpg"
-   },
-   {
-    "zaman": "2026-12-23 17:33:21",
-    "enlem": -29.28,
-    "boylam": -78.95,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223173810.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223173810.jpg"
-   },
-   {
-    "zaman": "2026-12-23 19:43:24",
-    "enlem": -29.22,
-    "boylam": -111.39,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223194812.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223194812.jpg"
-   },
-   {
-    "zaman": "2026-12-23 21:53:26",
-    "enlem": -29.27,
-    "boylam": -143.85,
-    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg",
-    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/thumbs/epic_1b_20261223215815.jpg"
+    "zaman": "2026-12-27 22:40:10",
+    "enlem": -29.17,
+    "boylam": -153.24,
+    "url": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227224459.jpg",
+    "kucuk": "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/thumbs/epic_1b_20261227224459.jpg"
    }
   ],
   "kredi": "NASA EPIC / DSCOVR"
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-28",
-   "2027-01-11"
+   "2026-12-29",
+   "2027-01-12"
   ],
   "liste": [
    {
-    "ad": "(2024 XH2)",
-    "tarih": "2026-Dec-28 06:47",
-    "mesafe_ay": 16.1,
-    "hiz_kms": 8.4,
-    "cap_m": 60
-   },
-   {
-    "ad": "(2026 XD5)",
-    "tarih": "2026-Dec-28 08:19",
-    "mesafe_ay": 14.9,
-    "hiz_kms": 6.6,
-    "cap_m": 23
-   },
-   {
-    "ad": "(2026 YS2)",
-    "tarih": "2026-Dec-28 20:02",
-    "mesafe_ay": 13.1,
-    "hiz_kms": 12.5,
-    "cap_m": 93
+    "ad": "(2026 YW2)",
+    "tarih": "2026-Dec-29 06:31",
+    "mesafe_ay": 17.3,
+    "hiz_kms": 14.1,
+    "cap_m": 26
    },
    {
     "ad": "(2026 YS1)",
@@ -237,6 +223,13 @@
     "mesafe_ay": 2.2,
     "hiz_kms": 7.2,
     "cap_m": 28
+   },
+   {
+    "ad": "(2026 YX2)",
+    "tarih": "2027-Jan-03 20:58",
+    "mesafe_ay": 7.5,
+    "hiz_kms": 7.4,
+    "cap_m": 11
    },
    {
     "ad": "(2026 YM)",
@@ -368,25 +361,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-27T15:16:57.428256",
-  "MEAN_MOTION": 15.50019224,
-  "ECCENTRICITY": 0.00065181,
-  "INCLINATION": 51.6323,
-  "RA_OF_ASC_NODE": 62.597,
-  "ARG_OF_PERICENTER": 173.8499,
-  "MEAN_ANOMALY": 186.2571,
+  "EPOCH": "2026-12-29T04:25:06.885408",
+  "MEAN_MOTION": 15.50040661,
+  "ECCENTRICITY": 0.00064756,
+  "INCLINATION": 51.6326,
+  "RA_OF_ASC_NODE": 54.9294,
+  "ARG_OF_PERICENTER": 179.1142,
+  "MEAN_ANOMALY": 180.9859,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60174,
-  "BSTAR": 9.9677441e-05,
-  "MEAN_MOTION_DOT": 5.241e-05,
+  "REV_AT_EPOCH": 60198,
+  "BSTAR": 0.00011170446,
+  "MEAN_MOTION_DOT": 5.935e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-27",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-27&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-28",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-28&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
