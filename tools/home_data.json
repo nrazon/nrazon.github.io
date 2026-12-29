@@ -1098,6 +1098,34 @@
   }
  },
  {
+  "slug": "snugview",
+  "cat": "apps",
+  "icon": "snugview/icon.png",
+  "names": {
+   "tr": "Snugview",
+   "en": "Snugview",
+   "es": "Snugview",
+   "pt": "Snugview"
+  },
+  "tint": "#C25A1E",
+  "pkg": "com.snugview.nesimapps",
+  "new": "2027-01-13",
+  "desc": {
+   "tr": "Telefonun ve TV'n için şömine, akvaryum, yağmurlu pencere ve deniz manzarası. Chromecast ile TV'de, uyku zamanlayıcılı.",
+   "en": "Cozy fireplace, aquarium, rainy window and beach scenes for your phone and TV. Cast with Chromecast, with a sleep timer.",
+   "es": "Chimenea, acuario, ventana con lluvia y playa para tu móvil y tu tele. Con Chromecast y temporizador.",
+   "pt": "Lareira, aquário, janela com chuva e praia para o celular e a TV. Com Chromecast e timer de sono."
+  },
+  "status": "live",
+  "popular": false,
+  "desc_live": {
+   "tr": "Telefonun ve TV'n için şömine, akvaryum, yağmurlu pencere ve deniz manzarası. Chromecast ile TV'de, uyku zamanlayıcılı.",
+   "en": "Cozy fireplace, aquarium, rainy window and beach scenes for your phone and TV. Cast with Chromecast, with a sleep timer.",
+   "es": "Chimenea, acuario, ventana con lluvia y playa para tu móvil y tu tele. Con Chromecast y temporizador.",
+   "pt": "Lareira, aquário, janela com chuva e praia para o celular e a TV. Com Chromecast e timer de sono."
+  }
+ },
+ {
   "slug": "astrolings",
   "cat": "apps",
   "icon": "astrolings/icon.png",

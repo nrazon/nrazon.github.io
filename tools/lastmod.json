@@ -6135,5 +6135,25 @@
   "hash": "ec908df9dcdfd0dbec70b953844951d4",
   "date": "2026-12-25",
   "v": 2
+ },
+ "https://nesimapps.com/es/snugview/": {
+  "hash": "4fdf273c7b091b8a0d33116b5e51873c",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/snugview/": {
+  "hash": "ca4c92875f3e7cab72198bd86879b4a1",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/snugview/": {
+  "hash": "ac12abaab36d45f47a18757822c7a760",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/snugview/": {
+  "hash": "cbf4bd4e715d4422e126c416ac7c06fa",
+  "date": "2026-12-30",
+  "v": 2
  }
 }

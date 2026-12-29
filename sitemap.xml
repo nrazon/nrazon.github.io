@@ -3546,6 +3546,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/snugview/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snugview/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/sudslings/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/sudslings/"/>
@@ -6288,6 +6297,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/snugview/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snugview/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/sudslings/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/sudslings/"/>
@@ -6416,6 +6434,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snowlings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snowlings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/snugview/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snugview/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/sondepremler/</loc>
@@ -7412,6 +7439,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snowlings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snowlings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snowlings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/snugview/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/snugview/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/snugview/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/sondepremler/</loc>

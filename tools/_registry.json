@@ -1965,6 +1965,58 @@
   "hash": "1d71f7d35a95d1afce7bb6ed67f51776",
   "slug": "snowlings"
  },
+ "https://nesimapps.com/snugview/": {
+  "url": "https://nesimapps.com/snugview/",
+  "loc": {
+   "en": "https://nesimapps.com/snugview/",
+   "tr": "https://nesimapps.com/tr/snugview/",
+   "es": "https://nesimapps.com/es/snugview/",
+   "pt": "https://nesimapps.com/pt/snugview/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "ac12abaab36d45f47a18757822c7a760",
+  "slug": "snugview"
+ },
+ "https://nesimapps.com/tr/snugview/": {
+  "url": "https://nesimapps.com/tr/snugview/",
+  "loc": {
+   "en": "https://nesimapps.com/snugview/",
+   "tr": "https://nesimapps.com/tr/snugview/",
+   "es": "https://nesimapps.com/es/snugview/",
+   "pt": "https://nesimapps.com/pt/snugview/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "cbf4bd4e715d4422e126c416ac7c06fa",
+  "slug": "snugview"
+ },
+ "https://nesimapps.com/es/snugview/": {
+  "url": "https://nesimapps.com/es/snugview/",
+  "loc": {
+   "en": "https://nesimapps.com/snugview/",
+   "tr": "https://nesimapps.com/tr/snugview/",
+   "es": "https://nesimapps.com/es/snugview/",
+   "pt": "https://nesimapps.com/pt/snugview/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "4fdf273c7b091b8a0d33116b5e51873c",
+  "slug": "snugview"
+ },
+ "https://nesimapps.com/pt/snugview/": {
+  "url": "https://nesimapps.com/pt/snugview/",
+  "loc": {
+   "en": "https://nesimapps.com/snugview/",
+   "tr": "https://nesimapps.com/tr/snugview/",
+   "es": "https://nesimapps.com/es/snugview/",
+   "pt": "https://nesimapps.com/pt/snugview/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "ca4c92875f3e7cab72198bd86879b4a1",
+  "slug": "snugview"
+ },
  "https://nesimapps.com/sondepremler/": {
   "url": "https://nesimapps.com/sondepremler/",
   "loc": {
