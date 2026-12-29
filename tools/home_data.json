@@ -1010,10 +1010,10 @@
   "pkg": "com.game2048.nesimapps",
   "new": null,
   "desc": {
-   "tr": "Klasik sayı bulmacası: kaydır, aynı sayıları birleştir, 2048 taşına ulaş.",
-   "en": "The classic number puzzle: swipe, merge matching numbers and reach the 2048 tile.",
-   "es": "El clásico puzle de números: desliza, combina números iguales y llega a la ficha 2048.",
-   "pt": "O clássico quebra-cabeça de números: deslize, combine números iguais e chegue à peça 2048."
+   "tr": "Kaydır, birleştir, 2048 yap: Klasik mod, 200 bölümlük Yolculuk, Günlük ve 5x5 Büyük tahta.",
+   "en": "Swipe, merge, reach 2048: Classic, a 200-level Journey, a Daily board and a 5x5 Big board.",
+   "es": "Desliza, une y llega a 2048: modo Clásico, Travesía de 200 niveles, tablero Diario y tablero 5x5.",
+   "pt": "Deslize, junte e chegue a 2048: modo Clássico, Jornada de 200 fases, tabuleiro Diário e tabuleiro 5x5."
   },
   "status": "live",
   "popular": false
