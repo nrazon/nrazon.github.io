@@ -35,6 +35,7 @@ APPS = {
     "gloplings": ("Gloplings", "game", True, True, True, None),
     "pucklings": ("Pucklings", "game", True, True, True, None),
     "sudslings": ("Sudslings", "game", True, False, False, None),
+    "snugview": ("Snugview", "app", True, True, False, None),
     "tricklings": ("Tricklings", "game", True, True, True, None),
     "heaplings": ("Heaplings", "game", True, True, True, None),
     "okeylings": ("Okeylings", "game", True, True, True, None),
@@ -196,7 +197,7 @@ SEC_TAIL = [
 
 IOS_APPS = __import__("json").load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ios_apps.json"), encoding="utf-8"))
 DATE_IOS = {"en": "15 November 2026", "tr": "15 Kasım 2026", "es": "15 de noviembre de 2026", "pt": "15 de novembro de 2026"}  # App Store maddesi eklenen uygulamalarda yürürlük tarihi
-DATE_OWN = {"heaplings": {"en": "24 December 2026", "tr": "24 Aralık 2026", "es": "24 de diciembre de 2026", "pt": "24 de dezembro de 2026"},
+DATE_OWN = {"snugview": {"en": "29 December 2026", "tr": "29 Aralık 2026", "es": "29 de diciembre de 2026", "pt": "29 de dezembro de 2026"}, "heaplings": {"en": "24 December 2026", "tr": "24 Aralık 2026", "es": "24 de diciembre de 2026", "pt": "24 de dezembro de 2026"},
             "tricklings": {"en": "24 December 2026", "tr": "24 Aralık 2026", "es": "24 de diciembre de 2026", "pt": "24 de dezembro de 2026"},
             "sudslings": {"en": "23 December 2026", "tr": "23 Aralık 2026", "es": "23 de diciembre de 2026", "pt": "23 de dezembro de 2026"},
             "pucklings": {"en": "23 December 2026", "tr": "23 Aralık 2026", "es": "23 de diciembre de 2026", "pt": "23 de dezembro de 2026"},
