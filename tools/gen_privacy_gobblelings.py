@@ -42,10 +42,10 @@ P = {
 }
 
 
-PATH = {"en": ("Settings → Privacy options", "Settings → About → Privacy options"),
-        "tr": ("Ayarlar → Gizlilik seçenekleri", "Ayarlar → Hakkında → Gizlilik seçenekleri"),
-        "es": ("Ajustes → Opciones de privacidad", "Ajustes → Acerca de → Opciones de privacidad"),
-        "pt": ("Ajustes → Opções de privacidade", "Ajustes → Sobre → Opções de privacidade")}
+PATH = {"en": ("Settings → Privacy options", "Settings → Ad choices"),
+        "tr": ("Ayarlar → Gizlilik seçenekleri", "Ayarlar → Reklam tercihleri"),
+        "es": ("Ajustes → Opciones de privacidad", "Ajustes → Opciones de anuncios"),
+        "pt": ("Ajustes → Opções de privacidade", "Ajustes → Opções de anúncios")}
 
 
 def section(lang, body):
