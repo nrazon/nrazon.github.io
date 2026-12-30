@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """Snugview gizlilik sayfasini (snugview/privacy.html) uretir; stil ve cokme/haklar/iletisim bolumleri Slinglings'ten alinir.
 Uygulamaya ozgu bolumler asagida (koddan dogrulandi 29.12.2026: Analytics.kt, AdMobAds.kt, PlayBilling.kt, CastLink.kt, Access.kt).
-iOS surumu gonderilirken iPhone bolumu eklenir. Calistir: py -3 tools/gen_privacy_snugview.py"""
+iPhone bolumu 30.12.2026'da eklendi (NativeServices.swift). Calistir: py -3 tools/gen_privacy_snugview.py"""
 import io, os, re, shutil
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = io.open(os.path.join(G, "slinglings", "privacy.html"), encoding="utf-8").read()
 
-DATE = {"en": "29 December 2026", "tr": "29 Aralık 2026", "es": "29 de diciembre de 2026", "pt": "29 de dezembro de 2026"}
+DATE = {"en": "30 December 2026", "tr": "30 Aralık 2026", "es": "30 de diciembre de 2026", "pt": "30 de dezembro de 2026"}
 LABEL = {"en": ("Privacy Policy", "Effective date"), "tr": ("Gizlilik Politikası", "Yürürlük tarihi"),
          "es": ("Política de privacidad", "Fecha de entrada en vigor"), "pt": ("Política de Privacidade", "Data de vigência")}
 CRASH_SWAP = {"en": ("the game", "the app"), "tr": ("Oyun", "Uygulama"), "es": ("el juego", "la app"), "pt": ("o jogo", "o app")}
@@ -47,6 +47,13 @@ P = {
     ],
 }
 
+IPHONE = {
+    "en": ("On iPhone", "The iPhone version has no Google Cast and no in-app purchase: you unlock scenes by watching an ad, and you watch on a TV with Apple AirPlay. Before ads are requested, iOS asks whether the app may track you (App Tracking Transparency). If you allow it, Google may use your device's advertising identifier to show more relevant ads; if you don't, it isn't used and the app works the same. You can change this in Settings &gt; Privacy &amp; Security &gt; Tracking. Usage statistics and crash reports are collected with Google Firebase without the advertising identifier."),
+    "tr": ("iPhone'da", "iPhone sürümünde Google Cast ve uygulama içi satın alma yoktur: sahneler reklam izleyerek açılır, televizyonda izlemek için Apple AirPlay kullanılır. Reklam istenmeden önce iOS, uygulamanın seni takip edip edemeyeceğini sorar (App Tracking Transparency). İzin verirsen Google daha uygun reklamlar göstermek için cihazının reklam kimliğini kullanabilir; vermezsen kullanılmaz ve uygulama aynı şekilde çalışır. Bunu Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme bölümünden değiştirebilirsin. Kullanım istatistikleri ve çökme raporları, reklam kimliği olmadan Google Firebase ile toplanır."),
+    "es": ("En iPhone", "La versión para iPhone no tiene Google Cast ni compras dentro de la app: las escenas se desbloquean viendo un anuncio y se ven en el televisor con Apple AirPlay. Antes de pedir anuncios, iOS pregunta si la app puede rastrearte (App Tracking Transparency). Si lo permites, Google puede usar el identificador de publicidad de tu dispositivo para mostrar anuncios más relevantes; si no, no se usa y la app funciona igual. Puedes cambiarlo en Ajustes &gt; Privacidad y seguridad &gt; Rastreo. Las estadísticas de uso y los informes de fallos se recogen con Google Firebase sin el identificador de publicidad."),
+    "pt": ("No iPhone", "A versão para iPhone não tem Google Cast nem compra no app: as cenas são desbloqueadas assistindo a um anúncio e, para ver na TV, usa-se o Apple AirPlay. Antes de pedir anúncios, o iOS pergunta se o app pode rastrear você (App Tracking Transparency). Se você permitir, o Google pode usar o identificador de publicidade do aparelho para mostrar anúncios mais relevantes; caso contrário, ele não é usado e o app funciona da mesma forma. Você pode mudar isso em Ajustes &gt; Privacidade e Segurança &gt; Rastreamento. Estatísticas de uso e relatórios de falhas são coletados com o Google Firebase sem o identificador de publicidade."),
+}
+
 
 def section(lang, old):
     parts = re.split(r"(?=<h3>)", old)
@@ -57,7 +64,7 @@ def section(lang, old):
     tail = tail.replace(a, b).replace(a.capitalize(), b.capitalize())
     tail = tail.replace("La app no está dirigido", "La app no está dirigida")  # cinsiyet uyumu
     head = '<section id="%s" lang="%s">\n    <h2>%s</h2>\n    <p class="meta">%s: %s</p>\n' % (lang, lang, LABEL[lang][0], LABEL[lang][1], DATE[lang])
-    body = "".join(("    <h3>%s</h3>\n" % h if h else "") + "    <p>%s</p>\n" % t for h, t in P[lang])
+    body = "".join(("    <h3>%s</h3>\n" % h if h else "") + "    <p>%s</p>\n" % t for h, t in P[lang] + [IPHONE[lang]])
     return head + body + "    " + tail + rights + contact
 
 
@@ -70,6 +77,11 @@ for lang in ("en", "tr", "es", "pt"):
     b = src.index("</section>", a)
     out += section(lang, src[a:b]) + "</section>\n\n  "
 out = out.rstrip() + src[src.rindex("</section>") + len("</section>"):]
+# Uygulama iki platformda: cokme metni ve aciklama yalniz Android demesin.
+for a, b in (("Android and app version", "operating system and app version"), ("Android ve uygulama sürümü", "işletim sistemi ve uygulama sürümü"),
+             ("versión de Android y de la app", "versión del sistema y de la app"), ("versão do Android e do app", "versão do sistema e do app"),
+             ("what data the Android app uses", "what data the app uses")):
+    out = out.replace(a, b)
 out = re.sub(r'<img src="icon.png"[^>]*>', "", out)  # magaza simgesi hazir olunca eklenir
 dst = os.path.join(G, "snugview")
 os.makedirs(dst, exist_ok=True)
