@@ -12,6 +12,16 @@
    "pt": "Tômbola e Bingo contra rivais fofos: marque seus números e cante a linha e a cartela cheia primeiro. Sem dinheiro real."
   },
   {
+   "key": "fairlings",
+   "name": "Fairlings",
+   "pkg": "com.fairlings.nesimapps",
+   "icon": "icons/fairlings.png",
+   "tr": "Gezilen lunapark: on iki stand, üç şirin rakip ve gece turnuvası.",
+   "en": "A carnival to stroll: twelve stands, three cheeky rivals and a night tournament.",
+   "es": "Una feria para pasear: doce casetas, tres rivales y un torneo nocturno.",
+   "pt": "Um parque para passear: doze barracas, três rivais e um torneio da noite."
+  },
+  {
    "key": "carromlings",
    "name": "Carromlings",
    "pkg": "com.carromlings.nesimapps",

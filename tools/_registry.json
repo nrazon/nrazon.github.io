@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "fd49a00b7507964c18197a0ddfdf112b",
+  "hash": "04538bd031083baa4ddc907d01425541",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "f5df38e5b306d8a12dae678c9ecf0ae9",
+  "hash": "1e56489916aeca0c2a8e75d3a563e277",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "e4327e415caead58926f9a7219560706",
+  "hash": "f4a42c7705d7bb2da097c563d5da586c",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "789d72145d84c9295e71873f3472cb4f",
+  "hash": "192b983f0f3ebc546f1a9c473d478071",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -424,7 +424,7 @@
   },
   "lang": "tr",
   "default": "tr",
-  "hash": "6ccdfaaf7be4e102906c251ec4bbe8d7",
+  "hash": "9ddd4f638cc7e6556eab86c408ee20d0",
   "slug": "calisan"
  },
  "https://nesimapps.com/cardles/": {
@@ -738,6 +738,58 @@
   "default": "en",
   "hash": "8229f410f77875d480c160886b1f9d90",
   "slug": "dioralings"
+ },
+ "https://nesimapps.com/fairlings/": {
+  "url": "https://nesimapps.com/fairlings/",
+  "loc": {
+   "en": "https://nesimapps.com/fairlings/",
+   "tr": "https://nesimapps.com/tr/fairlings/",
+   "es": "https://nesimapps.com/es/fairlings/",
+   "pt": "https://nesimapps.com/pt/fairlings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "10035895840b7fc8e66069eda9629dfc",
+  "slug": "fairlings"
+ },
+ "https://nesimapps.com/tr/fairlings/": {
+  "url": "https://nesimapps.com/tr/fairlings/",
+  "loc": {
+   "en": "https://nesimapps.com/fairlings/",
+   "tr": "https://nesimapps.com/tr/fairlings/",
+   "es": "https://nesimapps.com/es/fairlings/",
+   "pt": "https://nesimapps.com/pt/fairlings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "ce5fb03104563ca59faaa7061d52c4c2",
+  "slug": "fairlings"
+ },
+ "https://nesimapps.com/es/fairlings/": {
+  "url": "https://nesimapps.com/es/fairlings/",
+  "loc": {
+   "en": "https://nesimapps.com/fairlings/",
+   "tr": "https://nesimapps.com/tr/fairlings/",
+   "es": "https://nesimapps.com/es/fairlings/",
+   "pt": "https://nesimapps.com/pt/fairlings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "012b6dd3d22c7dcc63f580e6671becb3",
+  "slug": "fairlings"
+ },
+ "https://nesimapps.com/pt/fairlings/": {
+  "url": "https://nesimapps.com/pt/fairlings/",
+  "loc": {
+   "en": "https://nesimapps.com/fairlings/",
+   "tr": "https://nesimapps.com/tr/fairlings/",
+   "es": "https://nesimapps.com/es/fairlings/",
+   "pt": "https://nesimapps.com/pt/fairlings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "d5fd3f4a5268e26350b159a78c61d324",
+  "slug": "fairlings"
  },
  "https://nesimapps.com/flipperlings/": {
   "url": "https://nesimapps.com/flipperlings/",

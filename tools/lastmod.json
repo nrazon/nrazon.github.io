@@ -1344,8 +1344,8 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "fd49a00b7507964c18197a0ddfdf112b",
-  "date": "2026-12-25",
+  "hash": "04538bd031083baa4ddc907d01425541",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/agecalculator/": {
@@ -1524,8 +1524,8 @@
   "v": 2
  },
  "https://nesimapps.com/calisan/": {
-  "hash": "6ccdfaaf7be4e102906c251ec4bbe8d7",
-  "date": "2026-12-21",
+  "hash": "9ddd4f638cc7e6556eab86c408ee20d0",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/cardles/": {
@@ -1539,8 +1539,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/": {
-  "hash": "e4327e415caead58926f9a7219560706",
-  "date": "2026-12-25",
+  "hash": "f4a42c7705d7bb2da097c563d5da586c",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/es/agecalculator/": {
@@ -1724,8 +1724,8 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "4a7577b69b7a9c4280bcbab896bae113",
-  "date": "2026-12-25",
+  "hash": "d85c0a1ef82ccc4dd88e13e6b6bf800f",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/es/guias/2048-despues-4096-8192-errores-comunes/": {
@@ -1944,8 +1944,8 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "d1f71d709d9cd7298155a3fafca3e9a4",
-  "date": "2026-12-25",
+  "hash": "e52519d02acee085a7384f48e77a22e7",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/guides/2048-beyond-4096-8192-common-mistakes/": {
@@ -2134,8 +2134,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/": {
-  "hash": "789d72145d84c9295e71873f3472cb4f",
-  "date": "2026-12-25",
+  "hash": "192b983f0f3ebc546f1a9c473d478071",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/pt/agecalculator/": {
@@ -2319,8 +2319,8 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "9ac94c0443c8fb9f1aeb16be005f3a31",
-  "date": "2026-12-25",
+  "hash": "8bcdfd0523cb34c57bf61fa79ea4aa39",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/pt/guias/2048-depois-4096-8192-erros-comuns/": {
@@ -2554,8 +2554,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/": {
-  "hash": "f5df38e5b306d8a12dae678c9ecf0ae9",
-  "date": "2026-12-25",
+  "hash": "1e56489916aeca0c2a8e75d3a563e277",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/tr/agecalculator/": {
@@ -2624,8 +2624,8 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "1a35dbade691a34d477c4851238a4ce9",
-  "date": "2026-12-25",
+  "hash": "bab9e048e9566d91b8a9cfdc24134d91",
+  "date": "2026-12-30",
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/2048-den-sonra-4096-8192-ve-sik-yapilan-hatalar/": {
@@ -6153,6 +6153,46 @@
  },
  "https://nesimapps.com/tr/snugview/": {
   "hash": "cbf4bd4e715d4422e126c416ac7c06fa",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/es/fairlings/": {
+  "hash": "012b6dd3d22c7dcc63f580e6671becb3",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/": {
+  "hash": "03ad51a3c636c1e10b092e7838b294ba",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/fairlings/": {
+  "hash": "10035895840b7fc8e66069eda9629dfc",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/": {
+  "hash": "82ec5538b6e599d8730c060979fd979c",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/fairlings/": {
+  "hash": "d5fd3f4a5268e26350b159a78c61d324",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/": {
+  "hash": "8b8196479f3b6e0517e6924aa3a42ae8",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/fairlings/": {
+  "hash": "ce5fb03104563ca59faaa7061d52c4c2",
+  "date": "2026-12-30",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/": {
+  "hash": "c15a0695d4e74ef74e97051a7077c727",
   "date": "2026-12-30",
   "v": 2
  }

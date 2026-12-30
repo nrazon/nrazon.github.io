@@ -1,5 +1,34 @@
 [
  {
+  "slug": "fairlings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "fairlings/icon.png",
+  "names": {
+   "tr": "Fairlings",
+   "en": "Fairlings",
+   "es": "Fairlings",
+   "pt": "Fairlings"
+  },
+  "tint": "#6B2F8E",
+  "pkg": "com.fairlings.nesimapps",
+  "desc": {
+   "tr": "Gezilen bir lunapark: on iki standda Bibi, Momo ve Lulu ile yarış, gece turnuvasını kazan, biletlerle pelüş ve şapka topla.",
+   "en": "A carnival you can stroll: play twelve stands against Bibi, Momo and Lulu, win the night tournament and collect plush toys and hats.",
+   "es": "Una feria para pasear: juega en doce casetas contra Bibi, Momo y Lulu, gana el torneo nocturno y colecciona peluches y gorros.",
+   "pt": "Um parque para passear: jogue em doze barracas contra Bibi, Momo e Lulu, vença o torneio da noite e junte pelúcias e chapéus."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-13",
+  "desc_live": {
+   "tr": "Gezilen bir lunapark: on iki standda Bibi, Momo ve Lulu ile yarış, gece turnuvasını kazan, biletlerle pelüş ve şapka topla.",
+   "en": "A carnival you can stroll: play twelve stands against Bibi, Momo and Lulu, win the night tournament and collect plush toys and hats.",
+   "es": "Una feria para pasear: juega en doce casetas contra Bibi, Momo y Lulu, gana el torneo nocturno y colecciona peluches y gorros.",
+   "pt": "Um parque para passear: jogue em doze barracas contra Bibi, Momo e Lulu, vença o torneio da noite e junte pelúcias e chapéus."
+  }
+ },
+ {
   "slug": "carromlings",
   "cat": "games",
   "shelf": "arcade",

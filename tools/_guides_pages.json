@@ -239,6 +239,12 @@
    "tr": "/tr/rehber/carromlings-nasil-oynanir-carrom-kurallari-nisan-taktikleri/",
    "es": "/es/guias/como-jugar-carromlings-reglas-del-carrom-punteria-consejos/",
    "pt": "/pt/guias/como-jogar-carromlings-regras-do-carrom-mira-dicas/"
+  },
+  "fairlings": {
+   "en": "/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+   "tr": "/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+   "es": "/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+   "pt": "/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"
   }
  },
  "pages": [
@@ -3059,6 +3065,50 @@
    "hash": "0aebad0c9150aca3886221936c046af6"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"
+   },
+   "default": "en",
+   "hash": "82ec5538b6e599d8730c060979fd979c"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"
+   },
+   "default": "en",
+   "hash": "c15a0695d4e74ef74e97051a7077c727"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"
+   },
+   "default": "en",
+   "hash": "03ad51a3c636c1e10b092e7838b294ba"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"
+   },
+   "default": "en",
+   "hash": "8b8196479f3b6e0517e6924aa3a42ae8"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -3067,7 +3117,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "d1f71d709d9cd7298155a3fafca3e9a4"
+   "hash": "e52519d02acee085a7384f48e77a22e7"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -3078,7 +3128,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "1a35dbade691a34d477c4851238a4ce9"
+   "hash": "bab9e048e9566d91b8a9cfdc24134d91"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -3089,7 +3139,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "4a7577b69b7a9c4280bcbab896bae113"
+   "hash": "d85c0a1ef82ccc4dd88e13e6b6bf800f"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -3100,7 +3150,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "9ac94c0443c8fb9f1aeb16be005f3a31"
+   "hash": "8bcdfd0523cb34c57bf61fa79ea4aa39"
   }
  ],
  "index": {

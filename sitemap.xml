@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nesimapps.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -1122,7 +1122,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/calisan/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://nesimapps.com/cardles/</loc>
@@ -1621,7 +1621,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -2754,6 +2754,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/dioralings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/fairlings/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/fairlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/flipperlings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/flipperlings/"/>
@@ -2800,7 +2809,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3004,6 +3013,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-damas-turcas-y-brasilenas/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-damas-turcas-e-brasileiras/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-turkish-and-brazilian-checkers/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/es/guias/como-jugar-freecell-estrategia/</loc>
@@ -3618,6 +3636,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/whereami/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/fairlings/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/fairlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/flipperlings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/flipperlings/"/>
@@ -3671,7 +3698,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/guides/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -3866,6 +3893,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/guides/how-to-play-flipperlings-pinball/</loc>
@@ -4372,7 +4408,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -5505,6 +5541,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/dioralings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/fairlings/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/fairlings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/flipperlings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/flipperlings/"/>
@@ -5551,7 +5596,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -5683,6 +5728,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-a-dioralings-encuentra-las-diferencias-y-rompecabezas/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-dioralings-jogo-dos-erros-e-quebra-cabeca/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-dioralings-spot-the-difference-and-jigsaw/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/pt/guias/como-jogar-flipperlings-pinball/</loc>
@@ -6526,7 +6580,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/"/>
@@ -6647,6 +6701,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/dioralings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/dioralings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/dioralings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/fairlings/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/fairlings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/fairlings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/flipperlings/</loc>
@@ -6821,7 +6884,7 @@
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/"/>
@@ -6989,6 +7052,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/bloques-que-caen-estrategia-explotar-colores/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/blocos-que-caem-estrategia-estourar-cores/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/falling-blocks-color-pop-strategy/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rehber/fairlings-nasil-oynanir-lunapark-standlari-taktikler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/guias/como-jugar-fairlings-juegos-de-feria-trucos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/guias/como-jogar-fairlings-jogos-de-parque-dicas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/guides/how-to-play-fairlings-carnival-games-stands-tips/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/flipperlings-nasil-oynanir-pinball/</loc>
