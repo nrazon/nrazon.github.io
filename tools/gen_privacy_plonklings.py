@@ -3,9 +3,11 @@
 Oyuna ozgu bolumler asagida (koddan dogrulandi 5.12.2026: Analytics.kt, AdMobAds.kt, PlayBilling.kt, MoreGames.kt).
 Calistir: py -3 tools/gen_privacy_plonklings.py   Yururluk tarihi (DATE) YAYIN GUNUNDE guncellenir; iOS (Game Center/iCloud) paragrafi iOS surumu gelince eklenir."""
 import io, os, re
+import ios_privacy
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = io.open(os.path.join(G, "slinglings", "privacy.html"), encoding="utf-8").read()
+src = ios_privacy.strip(src)
 
 DATE = {"en": "7 December 2026", "tr": "7 Aralık 2026", "es": "7 de diciembre de 2026", "pt": "7 de dezembro de 2026"}
 
@@ -85,3 +87,4 @@ dst = os.path.join(G, "plonklings")
 os.makedirs(dst, exist_ok=True)
 io.open(os.path.join(dst, "privacy.html"), "w", encoding="utf-8", newline="\n").write(out)
 print("ok", os.path.join(dst, "privacy.html"))
+ios_privacy.apply("plonklings")

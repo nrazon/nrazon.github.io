@@ -5,9 +5,11 @@ Koddan dogrulandi 19.12.2026: Analytics.kt olaylari game_start / game_over / tie
 eklenince bu dosyadaki metinler ve sayfa guncellenir.
 Calistir: py -3 -X utf8 tools/gen_privacy_gloplings.py   Yururluk tarihi yayin gununde guncellenir."""
 import io, os, re
+import ios_privacy
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = io.open(os.path.join(G, "okeylings", "privacy.html"), encoding="utf-8").read()
+src = ios_privacy.strip(src)
 DATE = {"en": "19 December 2026", "tr": "19 Aralık 2026", "es": "19 de diciembre de 2026", "pt": "19 de dezembro de 2026"}
 
 P = {
@@ -76,3 +78,4 @@ dst = os.path.join(G, "gloplings")
 os.makedirs(dst, exist_ok=True)
 io.open(os.path.join(dst, "privacy.html"), "w", encoding="utf-8", newline="\n").write(out)
 print("ok", os.path.join(dst, "privacy.html"))
+ios_privacy.apply("gloplings")

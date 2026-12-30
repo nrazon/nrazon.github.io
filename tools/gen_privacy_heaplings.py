@@ -7,6 +7,8 @@ import io, os, re
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = io.open(os.path.join(G, "gloplings", "privacy.html"), encoding="utf-8").read()
+import ios_privacy
+src = ios_privacy.strip(src)
 DATE = {"en": "24 December 2026", "tr": "24 Aralık 2026", "es": "24 de diciembre de 2026", "pt": "24 de dezembro de 2026"}
 
 P = {

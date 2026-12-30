@@ -6,9 +6,11 @@ Play Games (23.12.2026): bulut kaydi, iki liderlik tablosu, basarimlar.
 Odullu reklam (dunun gunluk maci, erken parca) ve reklamsiz satin alma (Play Billing, yalniz Android) 23.12.2026.
 Calistir: py -3 -X utf8 tools/gen_privacy_pucklings.py   Yururluk tarihi yayin gununde guncellenir."""
 import io, os, re
+import ios_privacy
 
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = io.open(os.path.join(G, "gloplings", "privacy.html"), encoding="utf-8").read()
+src = ios_privacy.strip(src)
 DATE = {"en": "23 December 2026", "tr": "23 Aralık 2026", "es": "23 de diciembre de 2026", "pt": "23 de dezembro de 2026"}
 
 P = {
@@ -86,3 +88,4 @@ dst = os.path.join(G, "pucklings")
 os.makedirs(dst, exist_ok=True)
 io.open(os.path.join(dst, "privacy.html"), "w", encoding="utf-8", newline="\n").write(out)
 print("ok", os.path.join(dst, "privacy.html"))
+ios_privacy.apply("pucklings")
