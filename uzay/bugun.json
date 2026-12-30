@@ -1,7 +1,16 @@
 {
- "uretim": "2026-12-29T13:32:29Z",
+ "uretim": "2026-12-30T12:51:17Z",
  "surum": 1,
  "apod": [
+  {
+   "tarih": "2026-12-30",
+   "baslik": "Geminids Above the Road to a New Year",
+   "tur": "image",
+   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "ozet_en": "Explanation: How does the Earth shower? Today's composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids.",
+   "kredi": "Likai Lin",
+   "nasa_kaynakli": false
+  },
   {
    "tarih": "2026-12-29",
    "baslik": "The Rings and Moons of Uranus",
@@ -81,15 +90,6 @@
    "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
    "ozet_en": "Explanation: Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly.",
    "kredi": "Michele Hernandez Bayliss",
-   "nasa_kaynakli": false
-  },
-  {
-   "tarih": "2026-12-20",
-   "baslik": "Solstice: A Year of California Sunsets",
-   "tur": "image",
-   "baglanti": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "ozet_en": "Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA.",
-   "kredi": "Aaron Wilhelm",
    "nasa_kaynakli": false
   }
  ],
@@ -178,37 +178,30 @@
  },
  "asteroitler": {
   "aralik": [
-   "2026-12-29",
-   "2027-01-12"
+   "2026-12-30",
+   "2027-01-13"
   ],
   "liste": [
-   {
-    "ad": "(2026 YW2)",
-    "tarih": "2026-Dec-29 06:31",
-    "mesafe_ay": 17.3,
-    "hiz_kms": 14.1,
-    "cap_m": 26
-   },
-   {
-    "ad": "(2026 YS1)",
-    "tarih": "2026-Dec-29 08:36",
-    "mesafe_ay": 19.1,
-    "hiz_kms": 11.9,
-    "cap_m": 30
-   },
-   {
-    "ad": "(2026 YP2)",
-    "tarih": "2026-Dec-29 12:24",
-    "mesafe_ay": 1.1,
-    "hiz_kms": 14.6,
-    "cap_m": 13
-   },
    {
     "ad": "(2026 XO9)",
     "tarih": "2026-Dec-30 05:39",
     "mesafe_ay": 7.5,
     "hiz_kms": 10.5,
     "cap_m": 41
+   },
+   {
+    "ad": "(2026 YA3)",
+    "tarih": "2026-Dec-30 07:07",
+    "mesafe_ay": 1.8,
+    "hiz_kms": 9.6,
+    "cap_m": 12
+   },
+   {
+    "ad": "(2017 YL5)",
+    "tarih": "2026-Dec-30 08:48",
+    "mesafe_ay": 3.8,
+    "hiz_kms": 20.7,
+    "cap_m": 62
    },
    {
     "ad": "(2026 XM6)",
@@ -361,25 +354,25 @@
  "iss_tle": {
   "OBJECT_NAME": "ISS (ZARYA)",
   "OBJECT_ID": "1998-067A",
-  "EPOCH": "2026-12-29T04:25:06.885408",
-  "MEAN_MOTION": 15.50040661,
-  "ECCENTRICITY": 0.00064756,
+  "EPOCH": "2026-12-30T05:10:32.122848",
+  "MEAN_MOTION": 15.50060364,
+  "ECCENTRICITY": 0.00064275,
   "INCLINATION": 51.6326,
-  "RA_OF_ASC_NODE": 54.9294,
-  "ARG_OF_PERICENTER": 179.1142,
-  "MEAN_ANOMALY": 180.9859,
+  "RA_OF_ASC_NODE": 49.8177,
+  "ARG_OF_PERICENTER": 183.1613,
+  "MEAN_ANOMALY": 176.9336,
   "EPHEMERIS_TYPE": 0,
   "CLASSIFICATION_TYPE": "U",
   "NORAD_CAT_ID": 25544,
   "ELEMENT_SET_NO": 999,
-  "REV_AT_EPOCH": 60198,
-  "BSTAR": 0.00011170446,
-  "MEAN_MOTION_DOT": 5.935e-05,
+  "REV_AT_EPOCH": 60214,
+  "BSTAR": 0.00017179874,
+  "MEAN_MOTION_DOT": 9.385e-05,
   "MEAN_MOTION_DDOT": 0
  },
  "gibs": {
-  "tarih": "2026-12-28",
-  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-28&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
+  "tarih": "2026-12-29",
+  "turkiye": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&CRS=EPSG:4326&TIME=2026-12-29&WRAP=DAY&BBOX=34.0,25.0,43.0,45.5&FORMAT=image/jpeg&WIDTH=1230&HEIGHT=540&AUTOSCALE=FALSE",
   "kredi": "NASA GIBS / Worldview"
  }
 }
