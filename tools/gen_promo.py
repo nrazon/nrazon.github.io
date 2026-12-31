@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('mobblings', 'Mobblings', 'com.mobblings.nesimapps', 'Mobblings'),
     ('rallylings', 'Rallylings', 'com.rallylings.nesimapps', 'Rallylings'),
     ('fairlings', 'Fairlings', 'com.fairlings.nesimapps', 'Fairlings'),
     ('carromlings', 'Carromlings', 'com.carromlings.nesimapps', 'Carromlings'),
@@ -101,6 +102,10 @@ DESC_OVERRIDE = {  # tr, en, es, pt
                    'Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.',
                    'Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.',
                    'Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário.'),
+    'mobblings': ('Tek parmakla sürüden kurtul: silahlarını dönüştür, patronları yen, her turda farklı güçler dene.',
+                  'One-finger swarm survival: evolve your weapons, beat big bosses and try new powers every run.',
+                  'Sobrevive al enjambre con un dedo: evoluciona tus armas, vence a jefes y prueba poderes nuevos.',
+                  'Sobreviva ao enxame com um dedo: evolua suas armas, vença chefes e teste poderes novos.'),
     'rallylings': ('Karakterli masa tenisi: parmağını savur, smaç vur ve falso ver; 6 salonda 18 rakibi yen.',
                    'Table tennis with characters: swipe to smash and spin, and beat 18 rivals across six venues.',
                    'Tenis de mesa con personajes: desliza para rematar y dar efecto, y vence a 18 rivales en seis salas.',

@@ -1331,6 +1331,58 @@
   "hash": "e344aef96f6ea89c10d028bb62222c7f",
   "slug": "medyafobi"
  },
+ "https://nesimapps.com/mobblings/": {
+  "url": "https://nesimapps.com/mobblings/",
+  "loc": {
+   "en": "https://nesimapps.com/mobblings/",
+   "tr": "https://nesimapps.com/tr/mobblings/",
+   "es": "https://nesimapps.com/es/mobblings/",
+   "pt": "https://nesimapps.com/pt/mobblings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "c7eb81d035dc9d812527b3613e66c5ca",
+  "slug": "mobblings"
+ },
+ "https://nesimapps.com/tr/mobblings/": {
+  "url": "https://nesimapps.com/tr/mobblings/",
+  "loc": {
+   "en": "https://nesimapps.com/mobblings/",
+   "tr": "https://nesimapps.com/tr/mobblings/",
+   "es": "https://nesimapps.com/es/mobblings/",
+   "pt": "https://nesimapps.com/pt/mobblings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "3ed3fe867e80f789aff73f21bbe3367b",
+  "slug": "mobblings"
+ },
+ "https://nesimapps.com/es/mobblings/": {
+  "url": "https://nesimapps.com/es/mobblings/",
+  "loc": {
+   "en": "https://nesimapps.com/mobblings/",
+   "tr": "https://nesimapps.com/tr/mobblings/",
+   "es": "https://nesimapps.com/es/mobblings/",
+   "pt": "https://nesimapps.com/pt/mobblings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "585c50c410c76867e212f6ab17d0d422",
+  "slug": "mobblings"
+ },
+ "https://nesimapps.com/pt/mobblings/": {
+  "url": "https://nesimapps.com/pt/mobblings/",
+  "loc": {
+   "en": "https://nesimapps.com/mobblings/",
+   "tr": "https://nesimapps.com/tr/mobblings/",
+   "es": "https://nesimapps.com/es/mobblings/",
+   "pt": "https://nesimapps.com/pt/mobblings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "1b74269cb3c27bc8b6b48fa0e304e276",
+  "slug": "mobblings"
+ },
  "https://nesimapps.com/nudgelings/": {
   "url": "https://nesimapps.com/nudgelings/",
   "loc": {

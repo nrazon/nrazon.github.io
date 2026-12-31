@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "mobblings",
+   "name": "Mobblings",
+   "pkg": "com.mobblings.nesimapps",
+   "icon": "icons/mobblings.png",
+   "tr": "Tek parmakla sürüden kurtul: silahlarını dönüştür, patronları yen, her turda farklı güçler dene.",
+   "en": "One-finger swarm survival: evolve your weapons, beat big bosses and try new powers every run.",
+   "es": "Sobrevive al enjambre con un dedo: evoluciona tus armas, vence a jefes y prueba poderes nuevos.",
+   "pt": "Sobreviva ao enxame com um dedo: evolua suas armas, vença chefes e teste poderes novos."
+  },
+  {
    "key": "rallylings",
    "name": "Rallylings",
    "pkg": "com.rallylings.nesimapps",

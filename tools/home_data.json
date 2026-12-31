@@ -388,6 +388,29 @@
   "new": "2026-12-25"
  },
  {
+  "slug": "mobblings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "mobblings/icon.png",
+  "names": {
+   "tr": "Mobblings",
+   "en": "Mobblings",
+   "es": "Mobblings",
+   "pt": "Mobblings"
+  },
+  "tint": "#4A2A7A",
+  "pkg": "com.mobblings.nesimapps",
+  "desc": {
+   "tr": "Tek parmakla sürüden kurtul: silahlarını dönüştür, patronları yen, her turda farklı güçler dene.",
+   "en": "One-finger swarm survival: evolve your weapons, beat big bosses and try new powers every run.",
+   "es": "Sobrevive al enjambre con un dedo: evoluciona tus armas, vence a jefes y prueba poderes nuevos.",
+   "pt": "Sobreviva ao enxame com um dedo: evolua suas armas, vença chefes e teste poderes novos."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2027-01-01"
+ },
+ {
   "slug": "rallylings",
   "cat": "games",
   "shelf": "arcade",

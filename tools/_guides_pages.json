@@ -251,6 +251,12 @@
    "tr": "/tr/rehber/rallylings-masa-tenisi-nasil-oynanir-ipuclari/",
    "es": "/es/guias/como-jugar-rallylings-tenis-de-mesa-consejos/",
    "pt": "/pt/guias/como-jogar-rallylings-tenis-de-mesa-dicas/"
+  },
+  "mobblings": {
+   "en": "/guides/how-to-play-mobblings-survival-tips/",
+   "tr": "/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+   "es": "/es/guias/como-jugar-mobblings-consejos/",
+   "pt": "/pt/guias/como-jogar-mobblings-dicas/"
   }
  },
  "pages": [
@@ -3159,6 +3165,50 @@
    "hash": "47d1a40485308079871178bccb279b0e"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-mobblings-survival-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-mobblings-survival-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-mobblings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-mobblings-dicas/"
+   },
+   "default": "en",
+   "hash": "25f1ecfc11517d6029b8e7a4d3819793"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-mobblings-survival-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-mobblings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-mobblings-dicas/"
+   },
+   "default": "en",
+   "hash": "4e6f83c9ac9c628489a064568fab46f1"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-mobblings-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-mobblings-survival-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-mobblings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-mobblings-dicas/"
+   },
+   "default": "en",
+   "hash": "f530a99d9f0dadd538753e4dd9502994"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-mobblings-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-mobblings-survival-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-mobblings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-mobblings-dicas/"
+   },
+   "default": "en",
+   "hash": "ee1ae3bd07133dd1f819da95e381bb8b"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -3167,7 +3217,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "20902c3d28d67bd81060941bf7474648"
+   "hash": "0d02cc2ed9a5153e337af2ffd99ff9c3"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -3178,7 +3228,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "13834c341c6f3a4e98ffa8b11006d7ad"
+   "hash": "3c19d5283216fd7ec93ef4fa504dbd0b"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -3189,7 +3239,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "ab6165b56eaefd35db282bd9616d4a9b"
+   "hash": "fb891c4eb36e60b77ea34fc92ebcbb17"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -3200,7 +3250,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "79746cf51e76ac2d99220bb6ef614aa7"
+   "hash": "054bee61fd0801e490925e04b80845ae"
   }
  ],
  "index": {
