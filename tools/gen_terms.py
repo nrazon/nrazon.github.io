@@ -37,6 +37,7 @@ APPS = {
     "pucklings": ("Pucklings", "game", True, True, True, None),
     "gobblelings": ("Gobblelings", "game", True, True, True, None),
     "rallylings": ("Rallylings", "game", True, True, False, None),
+    "mobblings": ("Mobblings", "game", True, True, False, None),
     "sultanlings": ("Sultanlings", "game", True, True, True, None),
     "sudslings": ("Sudslings", "game", True, False, False, None),
     "snugview": ("Snugview", "app", True, True, False, None),
