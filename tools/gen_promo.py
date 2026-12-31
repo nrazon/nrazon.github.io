@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('rallylings', 'Rallylings', 'com.rallylings.nesimapps', 'Rallylings'),
     ('fairlings', 'Fairlings', 'com.fairlings.nesimapps', 'Fairlings'),
     ('carromlings', 'Carromlings', 'com.carromlings.nesimapps', 'Carromlings'),
     ('tricklings', 'Tricklings', 'com.tricklings.nesimapps', 'Tricklings'),
@@ -100,6 +101,10 @@ DESC_OVERRIDE = {  # tr, en, es, pt
                    'Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.',
                    'Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.',
                    'Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário.'),
+    'rallylings': ('Karakterli masa tenisi: parmağını savur, smaç vur ve falso ver; 6 salonda 18 rakibi yen.',
+                   'Table tennis with characters: swipe to smash and spin, and beat 18 rivals across six venues.',
+                   'Tenis de mesa con personajes: desliza para rematar y dar efecto, y vence a 18 rivales en seis salas.',
+                   'Tênis de mesa com personagens: deslize para cortar e dar efeito e vença 18 rivais em seis arenas.'),
     'pinlings': ('Sevimli lobut karakterleriyle neon bowling: üç salonda rakipleri yen, günlük bulmacayı çöz.',
                  'Neon bowling with cute pin characters: beat rivals across three lanes and solve the daily puzzle.',
                  'Bolos de neón con adorables bolos con carita: vence a rivales en tres salones y resuelve el puzle diario.',

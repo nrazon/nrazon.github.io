@@ -1799,6 +1799,58 @@
   "hash": "6501b44c536b509c1e32de18992f6c90",
   "slug": "pulselings"
  },
+ "https://nesimapps.com/rallylings/": {
+  "url": "https://nesimapps.com/rallylings/",
+  "loc": {
+   "en": "https://nesimapps.com/rallylings/",
+   "tr": "https://nesimapps.com/tr/rallylings/",
+   "es": "https://nesimapps.com/es/rallylings/",
+   "pt": "https://nesimapps.com/pt/rallylings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "c531f392acf7fc1c2c0f69e8cf4d89cc",
+  "slug": "rallylings"
+ },
+ "https://nesimapps.com/tr/rallylings/": {
+  "url": "https://nesimapps.com/tr/rallylings/",
+  "loc": {
+   "en": "https://nesimapps.com/rallylings/",
+   "tr": "https://nesimapps.com/tr/rallylings/",
+   "es": "https://nesimapps.com/es/rallylings/",
+   "pt": "https://nesimapps.com/pt/rallylings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "9ee83751e168e277cb0e2ea326e57dc9",
+  "slug": "rallylings"
+ },
+ "https://nesimapps.com/es/rallylings/": {
+  "url": "https://nesimapps.com/es/rallylings/",
+  "loc": {
+   "en": "https://nesimapps.com/rallylings/",
+   "tr": "https://nesimapps.com/tr/rallylings/",
+   "es": "https://nesimapps.com/es/rallylings/",
+   "pt": "https://nesimapps.com/pt/rallylings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "c8dd6d35363a7aa52e24100ef4d15937",
+  "slug": "rallylings"
+ },
+ "https://nesimapps.com/pt/rallylings/": {
+  "url": "https://nesimapps.com/pt/rallylings/",
+  "loc": {
+   "en": "https://nesimapps.com/rallylings/",
+   "tr": "https://nesimapps.com/tr/rallylings/",
+   "es": "https://nesimapps.com/es/rallylings/",
+   "pt": "https://nesimapps.com/pt/rallylings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "b10d40136a3cf05b22fec61c9c9abb87",
+  "slug": "rallylings"
+ },
  "https://nesimapps.com/sansoyunlari/": {
   "url": "https://nesimapps.com/sansoyunlari/",
   "loc": {

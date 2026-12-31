@@ -6195,5 +6195,25 @@
   "hash": "c15a0695d4e74ef74e97051a7077c727",
   "date": "2026-12-30",
   "v": 2
+ },
+ "https://nesimapps.com/es/rallylings/": {
+  "hash": "c8dd6d35363a7aa52e24100ef4d15937",
+  "date": "2026-12-31",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/rallylings/": {
+  "hash": "b10d40136a3cf05b22fec61c9c9abb87",
+  "date": "2026-12-31",
+  "v": 2
+ },
+ "https://nesimapps.com/rallylings/": {
+  "hash": "c531f392acf7fc1c2c0f69e8cf4d89cc",
+  "date": "2026-12-31",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rallylings/": {
+  "hash": "9ee83751e168e277cb0e2ea326e57dc9",
+  "date": "2026-12-31",
+  "v": 2
  }
 }

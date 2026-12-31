@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "rallylings",
+   "name": "Rallylings",
+   "pkg": "com.rallylings.nesimapps",
+   "icon": "icons/rallylings.png",
+   "tr": "Karakterli masa tenisi: parmağını savur, smaç vur ve falso ver; 6 salonda 18 rakibi yen.",
+   "en": "Table tennis with characters: swipe to smash and spin, and beat 18 rivals across six venues.",
+   "es": "Tenis de mesa con personajes: desliza para rematar y dar efecto, y vence a 18 rivales en seis salas.",
+   "pt": "Tênis de mesa com personagens: deslize para cortar e dar efeito e vença 18 rivais em seis arenas."
+  },
+  {
    "key": "fairlings",
    "name": "Fairlings",
    "pkg": "com.fairlings.nesimapps",

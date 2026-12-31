@@ -388,6 +388,29 @@
   "new": "2026-12-25"
  },
  {
+  "slug": "rallylings",
+  "cat": "games",
+  "shelf": "arcade",
+  "icon": "rallylings/icon.png",
+  "names": {
+   "tr": "Rallylings",
+   "en": "Rallylings",
+   "es": "Rallylings",
+   "pt": "Rallylings"
+  },
+  "tint": "#2F8FD8",
+  "pkg": "com.rallylings.nesimapps",
+  "desc": {
+   "tr": "Karakterli masa tenisi: parmağını savur, smaç vur ve falso ver; 6 salonda 18 rakibi yen.",
+   "en": "Table tennis with characters: swipe to smash and spin, and beat 18 rivals across six venues.",
+   "es": "Tenis de mesa con personajes: desliza para rematar y dar efecto, y vence a 18 rivales en seis salas.",
+   "pt": "Tênis de mesa com personagens: deslize para cortar e dar efeito e vença 18 rivais em seis arenas."
+  },
+  "status": "live",
+  "popular": false,
+  "new": "2026-12-31"
+ },
+ {
   "slug": "pinlings",
   "cat": "games",
   "shelf": "arcade",

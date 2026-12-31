@@ -3528,6 +3528,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pulselings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/es/rallylings/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/rallylings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/es/slinglings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/slinglings/"/>
@@ -6315,6 +6324,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pulselings/"/>
   </url>
   <url>
+    <loc>https://nesimapps.com/pt/rallylings/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/rallylings/"/>
+  </url>
+  <url>
     <loc>https://nesimapps.com/pt/slinglings/</loc>
     <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/slinglings/"/>
@@ -6439,6 +6457,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pulselings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pulselings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pulselings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/rallylings/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/rallylings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/sansoyunlari/</loc>
@@ -6881,6 +6908,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/pulselings/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/pulselings/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/pulselings/"/>
+  </url>
+  <url>
+    <loc>https://nesimapps.com/tr/rallylings/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nesimapps.com/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://nesimapps.com/tr/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nesimapps.com/es/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nesimapps.com/pt/rallylings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nesimapps.com/rallylings/"/>
   </url>
   <url>
     <loc>https://nesimapps.com/tr/rehber/</loc>
