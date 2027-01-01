@@ -36,6 +36,7 @@ APPS = {
     "gloplings": ("Gloplings", "game", True, True, True, None),
     "pucklings": ("Pucklings", "game", True, True, True, None),
     "gobblelings": ("Gobblelings", "game", True, True, True, None),
+    "grainlings": ("Grainlings", "game", True, True, True, None),
     "rallylings": ("Rallylings", "game", True, True, False, None),
     "mobblings": ("Mobblings", "game", True, True, True, None),
     "sultanlings": ("Sultanlings", "game", True, True, True, None),
