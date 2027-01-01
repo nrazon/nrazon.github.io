@@ -52,12 +52,18 @@
     return b.length < 2 ? tam : tam + "." + b[1].slice(0, 2);
   }
 
-  // ====================================================================== Parametreler (2026; kaynaklar: calisan/params.json)
+  // ====================================================================== Parametreler (2026-2027; kaynaklar: calisan/params.json)
   var DILIM_SON = Infinity;
   var P2026 = {
     yil: 2026, asgariUcretBrut: 33030.0, sgkTavan: 297270.0, sgkIsciOrani: 0.14, issizlikIsciOrani: 0.01, sgdpIsciOrani: 0.075, damgaOrani: 0.00759,
     dilimler: [{ ust: 190000.0, oran: 0.15 }, { ust: 400000.0, oran: 0.20 }, { ust: 1500000.0, oran: 0.27 }, { ust: 5300000.0, oran: 0.35 }, { ust: DILIM_SON, oran: 0.40 }],
   };
+  var P2027 = {
+    yil: 2027, asgariUcretBrut: 42966.0, sgkTavan: 386694.0, sgkIsciOrani: 0.14, issizlikIsciOrani: 0.01, sgdpIsciOrani: 0.075, damgaOrani: 0.00759,
+    dilimler: [{ ust: 240000.0, oran: 0.15 }, { ust: 500000.0, oran: 0.20 }, { ust: 1900000.0, oran: 0.27 }, { ust: 6700000.0, oran: 0.35 }, { ust: DILIM_SON, oran: 0.40 }],
+  };
+  /** [y] yılının parametreleri; tanımlı olmayan yıl için en yakın tanımlı yıl (Kotlin: ParamSeti.yil). */
+  function yilParam(y) { return y >= 2027 ? P2027 : P2026; }
   function vergi(p, kum) {
     var kalan = Math.max(0, kum), alt = 0, toplam = 0;
     for (var i = 0; i < p.dilimler.length; i++) {
@@ -309,7 +315,7 @@
     return uz.sort(function (a, b) { return b.verim - a.verim || a.baslangic - b.baslangic; });
   }
 
-  api.P2026 = P2026; api.yuvarla = yuvarla; api.tl = tl; api.vergi = vergi; api.dilimOrani = dilimOrani; api.dilimUst = dilimUst;
+  api.P2026 = P2026; api.P2027 = P2027; api.yilParam = yilParam; api.yuvarla = yuvarla; api.tl = tl; api.vergi = vergi; api.dilimOrani = dilimOrani; api.dilimUst = dilimUst;
   api.ay = ay; api.yil = yil; api.brutBul = brutBul; api.netten = netten; api.devir = devir; api.asgariVergiMatrahi = asgariVergiMatrahi;
   api.primIndirim = primIndirim; api.primAy = primAy; api.odemeTarihi = odemeTarihi; api.ongoru = ongoru; api.yeniYil = yeniYil;
   api.tatilYil = tatilYil; api.tatilSonraki = tatilSonraki; api.kopruOnerileri = kopruOnerileri; api.ld = ld;
@@ -415,7 +421,9 @@
     function e(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
     function upperTr(s) { return s.toLocaleUpperCase("tr-TR"); }
     function track(name, params) { try { if (typeof window.gtag === "function") window.gtag("event", name, params); } catch (x) {} }
-    var P = P2026;
+    // Bugünün yılı esas; Ocak'ta yatan Aralık maaşı ve yeni yıl tahmini için önceki/sonraki yılın seti ayrıca geçilir.
+    var P, PG, PO;
+    function paramSec(bugun) { P = yilParam(Y(bugun)); PG = yilParam(Y(bugun) + 1); PO = yilParam(Y(bugun) - 1); }
     var yuzde = function (o) { return "%" + Math.round(o * 100); };
     var gunAy = function (d) { return D(d) + " " + ayAd(M(d)); };
     var fark = function (f) { return (f > 0 ? "+ " : "− ") + tl(Math.abs(f)); };
@@ -443,6 +451,7 @@
     function mount(root) {
       if (root.__cal) return root.__cal;
       var bugun = today();
+      paramSec(bugun);
       var S = {
         page: "ana", hist: [], sheet: null, balon: false, mesajSira: 0, tikSay: 0, started: false, endSent: false, yil: Y(bugun), izinSecimi: 1, secili: null,
         ayar: { tutar: "", net: false, giris: null, emekli: false, sonrakiAy: true, gun: "5", sozlesme: "", prim: "", primBas: 1, primTaksit: 0, primBirikimli: false, kgvm: "", kgvmAy: M(bugun), kgvmYil: Y(bugun) },
@@ -572,7 +581,7 @@
             ms.k.map(function (k) { return '<button type="button" class="cal-pill" data-go="' + k[1] + '">' + k[0] + "</button>"; }).join("") + "</div></div>";
         }
         h += '<div class="cal-card cal-tatil"><div class="cal-tatilkart">' + tk + "</div></div>";
-        var ozet = null, o = profilDolu() ? ongoru(P, profil(), bugun, P, P) : null;
+        var ozet = null, o = profilDolu() ? ongoru(P, profil(), bugun, PG, PO) : null;
         if (o) ozet = ayAd(o.siradaki.ay) + " maaşı: " + tl(o.siradaki.sonuc.net, false);
         function kutu(cls, go, em, bas, alt) { return tapCard(cls, go, '<span class="cal-box"><span class="e">' + em + '</span><span><b class="cal-t-' + cls + '">' + bas + "</b><span>" + alt + "</span></span></span>"); }
         h += '<div class="cal-grid2">' + kutu("maas", "maas", "💸", "Net maaş", ozet || "Sıradaki maaşın ne kadar?") + kutu("tazminat", "sheet:tazminat", "🧳", "Tazminat", "Kıdem ve ihbar") + "</div>";
@@ -633,8 +642,8 @@
           field("ayar.kgvm", "Son bordromdaki toplam KGVM (kümülatif GV matrahı)", a.kgvm, { dolgu: dolgu, ondalik: true }) +
           '<div id="cal-kgvm-ay" class="cal-col" style="gap:6px;' + (a.kgvm === "" ? "display:none" : "") + '"><span class="cal-small cal-soluk">Bu rakam hangi ayın bordrosunda?</span>' + chips(aylar, a.kgvmAy, "kgvmay", { vars: "--cb:" + dolgu }) + "</div>" +
           not("Bordronda \"Toplam KGVM\" ya da \"Kümülatif GV matrahı\" olarak yazar. İşe giriş tarihin ve bu rakam varsa vergi dilimi geçişin bordroya göre hesaplanır.") + "</div>");
-        h += card("maas", '<div class="cal-in cal-col" style="gap:4px"><h3 class="cal-title cal-t-maas">Rakamlar</h3><p class="cal-p">' + P.yil + " yılı rakamları kullanılıyor (asgari ücret, vergi dilimleri, kıdem tavanı).</p>" +
-          '<p class="cal-small cal-soluk">Son güncelleme: 30 Ekim 2026. Uygulamada yeni rakamlar internetten gelir; bu demo gömülü ' + P.yil + " rakamlarıyla çalışır.</p></div>");
+        h += card("maas", '<div class="cal-in cal-col" style="gap:4px"><h3 class="cal-title cal-t-maas">Rakamlar</h3><p class="cal-p">' + P.yil + " yılı rakamları kullanılıyor (asgari ücret, SGK sınırları, vergi dilimleri). Ocak ayında yatan Aralık maaşı bir önceki yılın rakamlarıyla hesaplanır.</p>" +
+          '<p class="cal-small cal-soluk">Son güncelleme: 1 Ocak 2027. Uygulamada yeni rakamlar internetten gelir; bu demo gömülü ' + P.yil + " rakamlarıyla çalışır.</p></div>");
         h += card("yuzey", '<div style="padding:8px 0"><a class="cal-link" href="/calisan/privacy.html" target="_blank" rel="noopener">Gizlilik politikası<i>›</i></a><button type="button" class="cal-link" data-go="sheet:geri">Geri bildirim gönder<i>›</i></button></div>');
         h += card("yuzey", '<div class="cal-in cal-col" style="gap:6px"><h3 class="cal-title">Hakkında</h3><p class="cal-p">Çalışan Asistanı · web demosu</p><p class="cal-small cal-soluk" style="font-size:13px">Nesim Razon</p><p class="cal-small cal-soluk">Hesaplamalar tahmin ve bilgilendirme amaçlıdır; resmî bordro, mali, vergi veya hukuki danışmanlık yerine geçmez. Tazminat hesapları 4857 sayılı İş Kanunu\'na tabi işçiler içindir.</p></div>');
         h += '<button type="button" class="cal-ghost cal-uyari" data-act="sil">Tüm verilerimi sil</button>';
@@ -675,7 +684,7 @@
 
       function maasHTML() {
         var pr = profil();
-        var temel = ongoru(P, pr, bugun, P, P);
+        var temel = ongoru(P, pr, bugun, PG, PO);
         var h = '<div class="cal-col">' + top("Net maaşım");
         if (!temel) return h + baslangicHTML() + "</div>";
         // zam
@@ -685,10 +694,10 @@
         var ozel = parseFloat(Z.ozel);
         var oran = (ozel > 0 ? ozel : Z.yuzde) / 100;
         var zam = Z.acik && zamAy >= 1 && zamAy <= 12 ? { ay: zamAy, oran: oran } : null;
-        var o = zam ? ongoru(P, copy(pr, { zam: zam }), bugun, P, P) : temel;
-        var yeni = Z.acik && zamAy === 13 ? yeniYil(P, P, pr, bugun, oran) : null;
-        var yeni0 = Z.acik && zamAy === 13 ? yeniYil(P, P, pr, bugun, 0.0) : null;
-        var siz = pr.primAylik > 0 && !pr.net ? ongoru(P, copy(pr, { primAylik: 0.0, zam: zam }), bugun, P, P) : null;
+        var o = zam ? ongoru(P, copy(pr, { zam: zam }), bugun, PG, PO) : temel;
+        var yeni = Z.acik && zamAy === 13 ? yeniYil(P, PG, pr, bugun, oran) : null;
+        var yeni0 = Z.acik && zamAy === 13 ? yeniYil(P, PG, pr, bugun, 0.0) : null;
+        var siz = pr.primAylik > 0 && !pr.net ? ongoru(P, copy(pr, { primAylik: 0.0, zam: zam }), bugun, PG, PO) : null;
         var idx = clamp(S.secili === null ? temel.seciliIndex : S.secili, 0, o.aylar.length - 1);
         if (!S.endSent) { S.endSent = true; track("demo_end", { app: "calisan", result: "maas" }); }
 
@@ -710,16 +719,17 @@
 
         // vergi dilimi
         var kum = sira.sonuc.devir.gvMatrah, gecis = o.sonrakiGecis;
-        var k2 = '<h3 class="cal-sub cal-t-tazminat">Vergi diliminle ilgili</h3><p class="cal-p">Sıradaki maaşın (' + ayAd(sira.ay) + ") gelir vergisi diliminin " + yuzde(sira.dilimOrani) + " oranında hesaplandı. O ay sonunda bu yıl biriken vergi matrahın " + tl(kum, false) + ".</p>";
+        var k2 = '<h3 class="cal-sub cal-t-tazminat">Vergi diliminle ilgili</h3><p class="cal-p">Sıradaki maaşın (' + ayAd(sira.ay) + ") gelir vergisi diliminin " + yuzde(sira.dilimOrani) + " oranında hesaplandı. O ay sonunda " + (sira.yil < Y(bugun) ? sira.yil + " yılında" : "bu yıl") + " biriken vergi matrahın " + tl(kum, false) + ".</p>";
         if (gecis) {
           var gI = o.aylar.indexOf(gecis), sonrakiAy = o.aylar[gI + 1];
-          var tamNet = (sonrakiAy || gecis).sonuc.net, ff = tamNet - sira.sonuc.net;
-          var fm = Math.abs(ff) < 1 ? "" : " (sıradaki maaşına göre " + tl(Math.abs(ff), false) + " " + (ff < 0 ? "az" : "fazla") + ")";
+          var gecenYil = sira.yil < Y(bugun), baz = gecenYil ? o.aylar[0] : sira;
+          var tamNet = (sonrakiAy || gecis).sonuc.net, ff = tamNet - baz.sonuc.net;
+          var fm = Math.abs(ff) < 1 ? "" : " (" + (gecenYil ? ayAd(baz.ay) : "sıradaki") + " maaşına göre " + tl(Math.abs(ff), false) + " " + (ff < 0 ? "az" : "fazla") + ")";
           k2 += '<p class="cal-p"><b>' + ayAd(gecis.ay) + " ayında " + yuzde(gecis.dilimOrani) + " dilimine geçiyorsun. " + (sonrakiAy ? "Maaşın " + ayAd(gecis.ay) + "'da " + tl(gecis.sonuc.net, false) + ", " + ayAd(sonrakiAy.ay) + " ayından itibaren " + tl(sonrakiAy.sonuc.net, false) + " olacak" + fm + "." : "O ay maaşın " + tl(gecis.sonuc.net, false) + " olacak" + fm + ".") + "</b></p>";
         } else if (o.yeniYilOcak) {
           k2 += '<p class="cal-p">Yıl sonuna kadar diliminin değişmiyor. Ocak\'ta yeni yıl başlar: matrah sıfırlanır, vergi yeniden %15\'ten başlar ve maaşın ' + tl(o.yeniYilOcak.sonuc.net, false) + " olur (zam hariç).</p>";
         } else k2 += '<p class="cal-p">Yıl sonuna kadar diliminin değişmiyor; maaşın aynı kalıyor.</p>';
-        var ust = dilimUst(P, kum);
+        var ust = dilimUst(sira.yil < Y(bugun) ? PO : P, kum);
         if (ust !== null && !gecis && sira.sonuc.gvMatrah > 0) {
           var kalanM = ust - kum, ayN = Math.ceil(kalanM / sira.sonuc.gvMatrah);
           if (ayN >= 1 && ayN <= 12) k2 += '<p class="cal-small cal-soluk">Bir üst dilime ' + tl(kalanM, false) + " matrah kaldı (≈ " + ayN + " ay).</p>";
@@ -914,7 +924,7 @@
       });
 
       render(false);
-      var api2 = { state: S, go: go, render: render, setProfil: function (o) { for (var k in o) S.ayar[k] = o[k]; render(false); }, setBugun: function (d) { bugun = d; render(false); } };
+      var api2 = { state: S, go: go, render: render, setProfil: function (o) { for (var k in o) S.ayar[k] = o[k]; render(false); }, setBugun: function (d) { bugun = d; paramSec(d); render(false); } };
       root.__cal = api2;
       return api2;
     }

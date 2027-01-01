@@ -12,6 +12,16 @@ const t = (a, g, y) => C.ld(y || 2026, a, g);
 const profil = (o) => Object.assign({ tutar: 0, net: false, emekli: false, giris: null, primAylik: 0, primBaslangicAy: 1, primTaksit: 0, primBirikimli: false, sonBordro: null, maasGunu: 5, maasSonrakiAy: true, zam: null }, o);
 const kardes = profil({ tutar: 190000, emekli: true, giris: t(7, 1), primAylik: 8069.68 });
 
+ok("2027: asgari ücret brütü -> resmî net (36.521,10)", () => {
+  esit(36521.10, C.ay(C.P2027, { brut: 42966 }, C.devir()).net, "ocak net");
+  assert.strictEqual(C.yilParam(2026), C.P2026); assert.strictEqual(C.yilParam(2027), C.P2027);
+});
+ok("1 Ocak 2027: sıradaki maaş Aralık 2026 (2026 rakamları), sonraki Ocak 2027 (2027 rakamları)", () => {
+  const o = C.ongoru(C.P2027, profil({ tutar: 42966 }), t(1, 1, 2027), C.P2027, C.P2026);
+  assert.strictEqual(o.siradaki.yil, 2026); assert.strictEqual(o.siradaki.ay, 12);
+  esit(C.ongoru(C.P2026, profil({ tutar: 42966 }), t(12, 1, 2026)).aylar[11].sonuc.net, o.siradaki.sonuc.net, "aralık 2026");
+  assert.strictEqual(o.sonraki.yil, 2027); esit(36521.10, o.sonraki.sonuc.net, "ocak 2027");
+});
 // ------------------------------------------------------------------ MaasHesabi
 ok("vergi dilimleri kümülatif", () => {
   esit(25500, C.vergi(p, 170000), "170 bin"); esit(58500, C.vergi(p, 340000), "340 bin"); esit(100200, C.vergi(p, 510000), "510 bin");

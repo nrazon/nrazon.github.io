@@ -497,7 +497,7 @@ def page(cfg):
     if ios_id:
         appstore_html = (f'<a class="play appstore" href="{apple_url(ios_id)}"><img src="../badges/app-store-tr.svg" alt="App Store\'dan indir" data-l="tr">'
                          + "".join(f'<img src="../badges/app-store-en.svg" alt="Download on the App Store" data-l="{l}">' for l in L if l != "tr") + '</a>')
-    demo_attr = {"tictactoe": ("data-ttt", "ttt.js?v=3"), "game2048": ("data-g2048", "g2048.js?v=2"), "calisan": ("data-calisan", "calisan.js?v=3"), "grumblings": ("data-grumblings", "grumblings.js?v=2")}.get(cfg["slug"])
+    demo_attr = {"tictactoe": ("data-ttt", "ttt.js?v=3"), "game2048": ("data-g2048", "g2048.js?v=2"), "calisan": ("data-calisan", "calisan.js?v=4"), "grumblings": ("data-grumblings", "grumblings.js?v=2")}.get(cfg["slug"])
     demo_block = (f'  <section class="block" aria-labelledby="h-demo">\n    <h2 class="h" id="h-demo">{multi(SEC["try"], L)}</h2>\n'
                   f'    <div class="demo-wrap"><div {demo_attr[0]} data-play="{play}"></div></div>\n  </section>\n\n') if demo_attr else ""
     ttt_script = f'\n<script src="../{demo_attr[1]}" defer></script>' if demo_attr else ""
@@ -507,7 +507,7 @@ def page(cfg):
                       f'    <div class="demo-wrap" id="demo-body" hidden><div data-calisan data-play="{play}"></div></div>\n  </section>\n\n')
         ttt_script = ("\n<script>(function(){var b=document.querySelector('.demo-open');if(!b)return;b.addEventListener('click',function(){var w=document.getElementById('demo-body'),o=w.hidden;"
                       "w.hidden=!o;b.setAttribute('aria-expanded',o);b.querySelector('.ar').textContent=o?'▼':'▶';"
-                      "if(o&&!document.getElementById('demo-js')){var s=document.createElement('script');s.id='demo-js';s.src='../calisan.js?v=3';document.head.appendChild(s);}"
+                      "if(o&&!document.getElementById('demo-js')){var s=document.createElement('script');s.id='demo-js';s.src='../calisan.js?v=4';document.head.appendChild(s);}"
                       "if(o)setTimeout(function(){w.scrollIntoView({behavior:'smooth',block:'start'});},50);});})();</script>")
     soon_badge_html = (f'<span class="soonbadge" style="display:inline-block;padding:10px 18px;border-radius:12px;border:1.5px dashed currentColor;font-weight:700;opacity:.9">{multi(SOON_BADGE, L, "span")}</span>' if slug in NO_STORE_LINK else "")
     play_btn_html = soon_badge_html if slug in NO_STORE_LINK else (f'''<a class="play" href="{play}"><img src="../badges/google-play-tr.svg" alt="Google Play" data-l="tr"><img src="../badges/google-play-en.svg" alt="Get it on Google Play" data-l="en">{"".join(f'<img src="../badges/google-play-en.svg" alt="Google Play" data-l="{l}">' for l in L if l not in ("tr", "en"))}</a>''')
