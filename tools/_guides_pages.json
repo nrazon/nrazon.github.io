@@ -257,6 +257,12 @@
    "tr": "/tr/rehber/mobblings-nasil-oynanir-ipuclari/",
    "es": "/es/guias/como-jugar-mobblings-consejos/",
    "pt": "/pt/guias/como-jogar-mobblings-dicas/"
+  },
+  "gobblelings": {
+   "en": "/guides/how-to-play-gobblelings-tips/",
+   "tr": "/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+   "es": "/es/guias/como-jugar-gobblelings-consejos/",
+   "pt": "/pt/guias/como-jogar-gobblelings-dicas/"
   }
  },
  "pages": [
@@ -3209,6 +3215,50 @@
    "hash": "ee1ae3bd07133dd1f819da95e381bb8b"
   },
   {
+   "url": "https://nesimapps.com/guides/how-to-play-gobblelings-tips/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gobblelings-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/"
+   },
+   "default": "en",
+   "hash": "89a5d6f6fc6f82af2a67ed84cb2fb2f1"
+  },
+  {
+   "url": "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gobblelings-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/"
+   },
+   "default": "en",
+   "hash": "2e2d2056bccb2ef725c4b076c5e02617"
+  },
+  {
+   "url": "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gobblelings-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/"
+   },
+   "default": "en",
+   "hash": "472a39dbcb7771c660c1a067bc216349"
+  },
+  {
+   "url": "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/",
+   "loc": {
+    "en": "https://nesimapps.com/guides/how-to-play-gobblelings-tips/",
+    "tr": "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/",
+    "es": "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/",
+    "pt": "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/"
+   },
+   "default": "en",
+   "hash": "9154526c227b6ceb7762c5abdf0f6f54"
+  },
+  {
    "url": "https://nesimapps.com/guides/",
    "loc": {
     "en": "https://nesimapps.com/guides/",
@@ -3217,7 +3267,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "0d02cc2ed9a5153e337af2ffd99ff9c3"
+   "hash": "ef3952f2adee20a54b71705ecc8eeaf9"
   },
   {
    "url": "https://nesimapps.com/tr/rehber/",
@@ -3228,7 +3278,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "3c19d5283216fd7ec93ef4fa504dbd0b"
+   "hash": "c9e4c1dc2fcfc2315feacc1570cc06d8"
   },
   {
    "url": "https://nesimapps.com/es/guias/",
@@ -3239,7 +3289,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "fb891c4eb36e60b77ea34fc92ebcbb17"
+   "hash": "bbbde2f6ff5a8de50a1e881e413da86c"
   },
   {
    "url": "https://nesimapps.com/pt/guias/",
@@ -3250,7 +3300,7 @@
     "pt": "https://nesimapps.com/pt/guias/"
    },
    "default": "en",
-   "hash": "054bee61fd0801e490925e04b80845ae"
+   "hash": "3f2c342d90eddf92232244882fae1138"
   }
  ],
  "index": {

@@ -11,6 +11,7 @@ ROOT = os.path.dirname(SITE)
 
 # (anahtar, ad, paket, klasor)   en yeni en ustte
 GAMES = [
+    ('gobblelings', 'Gobblelings', 'com.gobblelings.nesimapps', 'Gobblelings'),
     ('mobblings', 'Mobblings', 'com.mobblings.nesimapps', 'Mobblings'),
     ('rallylings', 'Rallylings', 'com.rallylings.nesimapps', 'Rallylings'),
     ('fairlings', 'Fairlings', 'com.fairlings.nesimapps', 'Fairlings'),
@@ -102,6 +103,7 @@ DESC_OVERRIDE = {  # tr, en, es, pt
                    'Cozy miniature worlds: spot the hidden differences or build the same scene as a jigsaw, with a new daily set.',
                    'Mundos en miniatura acogedores: encuentra las diferencias ocultas o arma la misma escena como puzle, con un set diario.',
                    'Mundos em miniatura aconchegantes: encontre as diferenças escondidas ou monte a mesma cena como quebra-cabeça, com um conjunto diário.'),
+    'gobblelings': ('Aç bir ağzı gezdir, şehri yut ve rakiplerinden daha çok büyü: 4 yer, yarış ve süpür modları.', 'Steer a hungry mouth, swallow the town and outgrow your rivals: four places, race and sweep modes.', 'Guía una boca hambrienta, trágate la ciudad y crece más que tus rivales: cuatro lugares y dos modos.', 'Guie uma boca faminta, engula a cidade e cresça mais que os rivais: quatro lugares e dois modos.'),
     'mobblings': ('Tek parmakla sürüden kurtul: silahlarını dönüştür, patronları yen, her turda farklı güçler dene.',
                   'One-finger swarm survival: evolve your weapons, beat big bosses and try new powers every run.',
                   'Sobrevive al enjambre con un dedo: evoluciona tus armas, vence a jefes y prueba poderes nuevos.',

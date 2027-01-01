@@ -9,7 +9,7 @@
   },
   "lang": "en",
   "default": "en",
-  "hash": "b80ab21ff2f7415d97467898113f2af3",
+  "hash": "c7efe042c75fcafc05bb9b7ada966d3f",
   "slug": ""
  },
  "https://nesimapps.com/tr/": {
@@ -22,7 +22,7 @@
   },
   "lang": "tr",
   "default": "en",
-  "hash": "c53edd37f7344107216c97bea9f2bc13",
+  "hash": "73e907937e0f0897feb61e699618f620",
   "slug": ""
  },
  "https://nesimapps.com/es/": {
@@ -35,7 +35,7 @@
   },
   "lang": "es",
   "default": "en",
-  "hash": "8e13f8def0e47cd5ec8eb778510dab4e",
+  "hash": "eafc742b9b237adbe46be85124f5a6c6",
   "slug": ""
  },
  "https://nesimapps.com/pt/": {
@@ -48,7 +48,7 @@
   },
   "lang": "pt",
   "default": "en",
-  "hash": "5ee74d29f2ad007410486a03b0c6e33f",
+  "hash": "c56449d4ac5eec5cc08087ae2d396f70",
   "slug": ""
  },
  "https://nesimapps.com/agecalculator/": {
@@ -998,6 +998,58 @@
   "default": "en",
   "hash": "99c80381468cd9ff338dd4213407048f",
   "slug": "gloplings"
+ },
+ "https://nesimapps.com/gobblelings/": {
+  "url": "https://nesimapps.com/gobblelings/",
+  "loc": {
+   "en": "https://nesimapps.com/gobblelings/",
+   "tr": "https://nesimapps.com/tr/gobblelings/",
+   "es": "https://nesimapps.com/es/gobblelings/",
+   "pt": "https://nesimapps.com/pt/gobblelings/"
+  },
+  "lang": "en",
+  "default": "en",
+  "hash": "141fe95def56bb4498318894c73f2c42",
+  "slug": "gobblelings"
+ },
+ "https://nesimapps.com/tr/gobblelings/": {
+  "url": "https://nesimapps.com/tr/gobblelings/",
+  "loc": {
+   "en": "https://nesimapps.com/gobblelings/",
+   "tr": "https://nesimapps.com/tr/gobblelings/",
+   "es": "https://nesimapps.com/es/gobblelings/",
+   "pt": "https://nesimapps.com/pt/gobblelings/"
+  },
+  "lang": "tr",
+  "default": "en",
+  "hash": "b5859cb6d1b20e402bf163fb87b75ce9",
+  "slug": "gobblelings"
+ },
+ "https://nesimapps.com/es/gobblelings/": {
+  "url": "https://nesimapps.com/es/gobblelings/",
+  "loc": {
+   "en": "https://nesimapps.com/gobblelings/",
+   "tr": "https://nesimapps.com/tr/gobblelings/",
+   "es": "https://nesimapps.com/es/gobblelings/",
+   "pt": "https://nesimapps.com/pt/gobblelings/"
+  },
+  "lang": "es",
+  "default": "en",
+  "hash": "815d1f183ce33932155d557fd9f00221",
+  "slug": "gobblelings"
+ },
+ "https://nesimapps.com/pt/gobblelings/": {
+  "url": "https://nesimapps.com/pt/gobblelings/",
+  "loc": {
+   "en": "https://nesimapps.com/gobblelings/",
+   "tr": "https://nesimapps.com/tr/gobblelings/",
+   "es": "https://nesimapps.com/es/gobblelings/",
+   "pt": "https://nesimapps.com/pt/gobblelings/"
+  },
+  "lang": "pt",
+  "default": "en",
+  "hash": "4b26bd858e6bde39e9854d5918fa8888",
+  "slug": "gobblelings"
  },
  "https://nesimapps.com/grumblings/": {
   "url": "https://nesimapps.com/grumblings/",

@@ -1344,7 +1344,7 @@
   "date": "2026-11-15"
  },
  "https://nesimapps.com/": {
-  "hash": "b80ab21ff2f7415d97467898113f2af3",
+  "hash": "c7efe042c75fcafc05bb9b7ada966d3f",
   "date": "2027-01-01",
   "v": 2
  },
@@ -1539,7 +1539,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/": {
-  "hash": "8e13f8def0e47cd5ec8eb778510dab4e",
+  "hash": "eafc742b9b237adbe46be85124f5a6c6",
   "date": "2027-01-01",
   "v": 2
  },
@@ -1724,7 +1724,7 @@
   "v": 2
  },
  "https://nesimapps.com/es/guias/": {
-  "hash": "fb891c4eb36e60b77ea34fc92ebcbb17",
+  "hash": "bbbde2f6ff5a8de50a1e881e413da86c",
   "date": "2027-01-01",
   "v": 2
  },
@@ -1944,7 +1944,7 @@
   "v": 2
  },
  "https://nesimapps.com/guides/": {
-  "hash": "0d02cc2ed9a5153e337af2ffd99ff9c3",
+  "hash": "ef3952f2adee20a54b71705ecc8eeaf9",
   "date": "2027-01-01",
   "v": 2
  },
@@ -2134,7 +2134,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/": {
-  "hash": "5ee74d29f2ad007410486a03b0c6e33f",
+  "hash": "c56449d4ac5eec5cc08087ae2d396f70",
   "date": "2027-01-01",
   "v": 2
  },
@@ -2319,7 +2319,7 @@
   "v": 2
  },
  "https://nesimapps.com/pt/guias/": {
-  "hash": "054bee61fd0801e490925e04b80845ae",
+  "hash": "3f2c342d90eddf92232244882fae1138",
   "date": "2027-01-01",
   "v": 2
  },
@@ -2554,7 +2554,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/": {
-  "hash": "c53edd37f7344107216c97bea9f2bc13",
+  "hash": "73e907937e0f0897feb61e699618f620",
   "date": "2027-01-01",
   "v": 2
  },
@@ -2624,7 +2624,7 @@
   "v": 2
  },
  "https://nesimapps.com/tr/rehber/": {
-  "hash": "3c19d5283216fd7ec93ef4fa504dbd0b",
+  "hash": "c9e4c1dc2fcfc2315feacc1570cc06d8",
   "date": "2027-01-01",
   "v": 2
  },
@@ -6273,6 +6273,46 @@
  },
  "https://nesimapps.com/tr/rehber/mobblings-nasil-oynanir-ipuclari/": {
   "hash": "4e6f83c9ac9c628489a064568fab46f1",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/es/gobblelings/": {
+  "hash": "815d1f183ce33932155d557fd9f00221",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/es/guias/como-jugar-gobblelings-consejos/": {
+  "hash": "472a39dbcb7771c660c1a067bc216349",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/gobblelings/": {
+  "hash": "141fe95def56bb4498318894c73f2c42",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/guides/how-to-play-gobblelings-tips/": {
+  "hash": "89a5d6f6fc6f82af2a67ed84cb2fb2f1",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/gobblelings/": {
+  "hash": "4b26bd858e6bde39e9854d5918fa8888",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/pt/guias/como-jogar-gobblelings-dicas/": {
+  "hash": "9154526c227b6ceb7762c5abdf0f6f54",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/gobblelings/": {
+  "hash": "b5859cb6d1b20e402bf163fb87b75ce9",
+  "date": "2027-01-01",
+  "v": 2
+ },
+ "https://nesimapps.com/tr/rehber/gobblelings-nasil-oynanir-ipuclari/": {
+  "hash": "2e2d2056bccb2ef725c4b076c5e02617",
   "date": "2027-01-01",
   "v": 2
  }

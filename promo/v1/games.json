@@ -2,6 +2,16 @@
  "v": 1,
  "games": [
   {
+   "key": "gobblelings",
+   "name": "Gobblelings",
+   "pkg": "com.gobblelings.nesimapps",
+   "icon": "icons/gobblelings.png",
+   "tr": "Aç bir ağzı gezdir, şehri yut ve rakiplerinden daha çok büyü: 4 yer, yarış ve süpür modları.",
+   "en": "Steer a hungry mouth, swallow the town and outgrow your rivals: four places, race and sweep modes.",
+   "es": "Guía una boca hambrienta, trágate la ciudad y crece más que tus rivales: cuatro lugares y dos modos.",
+   "pt": "Guie uma boca faminta, engula a cidade e cresça mais que os rivais: quatro lugares e dois modos."
+  },
+  {
    "key": "mobblings",
    "name": "Mobblings",
    "pkg": "com.mobblings.nesimapps",
