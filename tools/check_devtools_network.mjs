@@ -1,7 +1,8 @@
 // Canli devtools sayfalarinda ag denetimi: her araci gorunmez Chrome'da kullanir ve
 // girilen metin bir yere gonderiliyor mu diye butun istekleri izler. Yayindan SONRA elle calistirilir.
 //   node tools/check_devtools_network.mjs                 (https://nesimapps.com)
-//   node tools/check_devtools_network.mjs --selftest      (bilerek eklenen 4 sizinti YAKALANMALI)
+//   node tools/check_devtools_network.mjs --selftest      (yalniz oz sinama)
+// Her calistirma ONCE oz sinama yapar (bilerek eklenen 4 sizinti yakalanmali); biri kacarsa denetim baslamaz.
 //   node tools/check_devtools_network.mjs --base http://localhost:8000
 // Gerekli: Araclar/devtools_vendor icinde `npm install` (playwright-core) ve kurulu Chrome.
 import { createRequire } from 'node:module'
@@ -173,7 +174,7 @@ if (!pages.length) throw new Error('devtools sayfasi bulunamadi')
 // Bayrak olmadan yalitilmis iframe ayri surecte acilir ve ilk istekleri kayda girmez.
 const browser = await chromium.launch({ channel: 'chrome', args: ['--disable-features=IsolateSandboxedIframes'] })
 let failed = 0
-if (selftest) {
+{
   const clean = await check(browser, '/devtools/json/')
   console.log(clean.problems.length ? 'KALDI temiz sayfa: ' + clean.problems.join(' | ') : 'GECTI temiz sayfa')
   failed += clean.problems.length ? 1 : 0
@@ -183,7 +184,9 @@ if (selftest) {
     console.log(problems.length ? `YAKALANDI ${name}: ${problems.join(' | ')}` : `KACTI ${name}`)
     failed += problems.length ? 0 : 1
   }
-} else {
+}
+if (failed) console.log('OZ SINAMA KALDI: canli denetim yapilmadi')
+else if (!selftest) {
   let total = 0
   for (const route of pages) {
     const { problems, count } = await check(browser, route)
