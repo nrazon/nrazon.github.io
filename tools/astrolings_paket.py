@@ -55,7 +55,19 @@ def kontrol():
         have = set(json.load(open(os.path.join(V1, "surum.json"), encoding="utf-8"))["paketler"])
     except Exception:
         have = set()
-    missing = [n for n in need if n not in have]
+
+    def tam(ay):  # dosyanin varligi yetmez: aya degen BUTUN ISO haftalari icinde olmali (1.1.2027 Ocak boslugu)
+        if ay not in have:
+            return False
+        y, m = map(int, ay.split("-"))
+        d, gereken = datetime.date(y, m, 1), set()
+        while d.month == m:
+            gereken.add("%04d-W%02d" % d.isocalendar()[:2])
+            d += datetime.timedelta(days=1)
+        paket = json.load(open(os.path.join(V1, ay + ".json"), encoding="utf-8"))
+        return gereken <= {h["hafta"] for h in paket["haftalar"]}
+
+    missing = [n for n in need if not tam(n)]
     if missing:
         print("EKSIK: " + ", ".join(missing))
         sys.exit(1)
