@@ -146,7 +146,7 @@ SHOW_TAG = {  # büyük oyun kartlarının kısa sloganı
     "cubbles": {"tr": "Sevimli yüzlü blok bulmaca", "en": "A block puzzle with cute faces", "es": "Puzle de bloques con caritas", "pt": "Quebra-cabeça de blocos com carinhas"},
 }
 PLAY_DEV = "https://play.google.com/store/apps/dev?id=4632277715794688965"
-SOCIAL = [("LinkedIn", "https://www.linkedin.com/in/nesimrazon/"), ("X", "https://x.com/nrazon"), ("Instagram", "https://www.instagram.com/nesimrazon/"), ("YouTube", "https://www.youtube.com/@NesimApps"), ("DEV.to", "https://dev.to/nesimrazon"), ("Medium", "https://medium.com/@nesim.razon")]
+SOCIAL = [("LinkedIn", "https://www.linkedin.com/in/nesimrazon/"), ("X", "https://x.com/nrazon"), ("Instagram", "https://www.instagram.com/nesimapps/"), ("Facebook", "https://www.facebook.com/nesimapps"), ("YouTube", "https://www.youtube.com/@NesimApps"), ("DEV.to", "https://dev.to/nesimrazon"), ("Medium", "https://medium.com/@nesim.razon")]
 
 
 def darken(hexc, f):
